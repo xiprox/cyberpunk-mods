@@ -8,7 +8,7 @@
 
 namespace nv
 {
-// The radio plays in both ears, as in the headset, never in one (RECORD.md, 2026-11-07): the headset's clamp covers both
+// The radio plays in both ears, as in the headset, never in one (record/areas/nightcoop-voice/log.md, 2026-11-07): the headset's clamp covers both
 // ears either way. This puts it at a nearby voice's level; a single earpiece had needed about 4 dB more.
 constexpr float kRadioBothEarsGain = 0.63f; // about -4 dB
 

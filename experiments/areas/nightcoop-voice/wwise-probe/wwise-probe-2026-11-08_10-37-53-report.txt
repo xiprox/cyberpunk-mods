@@ -1,0 +1,141 @@
+﻿891.0 s, 81632 finished-mix buffers (92 a second), 1605461 bus readings, 96 of 669 buses ever made a sound
+finished mix: loudest peak -0.0 dB; over -14 dB in 38.1% of buffers
+
+buses that made a sound, in tree order: loudest peak, loudest rms, share of time sounding, typical peak
+  -10.4   -17.6   28.1%   -21.4  DVR_Bypass
+   -8.4   -15.7   28.1%   -19.5    Music_DVR
+   -8.4   -15.7   28.1%   -19.4      Music_Radio_Car_Player_DVR
+  -25.0   -33.4    0.1%   -33.7          Music_Dgtc_Pocket_Radio
+   -8.4   -15.7   17.3%   -19.3          Music_Diagetic_Radios_Vehicle_Player_EXT
+   -9.7   -16.3    8.9%   -22.1            Music_Dgtc_Car_Sports_EXT
+   -8.4   -15.7    8.4%   -16.3            Music_Dgtc_Mbike_EXT
+  -14.7   -21.2   10.8%   -19.5          Music_Diagetic_Radios_Vehicle_Player_INT
+  -14.7   -21.2   10.8%   -19.5            Music_Dgtc_Car_Sports_INT
+    9.1    -3.2  100.8%   -24.1  Master Audio Bus
+    2.7    -4.7  100.6%   -29.1    Effect_Bus
+    2.7    -4.7   92.0%   -29.4      SFX
+  -18.1   -27.7   91.0%   -40.4        Ambiences
+  -36.8   -44.9   89.4%   -55.3          Ambient_Wind
+  -16.8   -24.5   13.1%   -51.0        Devices
+  -29.8   -40.1   27.9%   -48.7        Foley
+  -29.6   -36.0    0.0%   -56.1        Locomotion
+  -14.9   -20.1   25.0%   -50.8        Locomotion_Player
+  -27.3   -36.7    2.5%   -62.5        Quest
+   -6.9    -9.1    0.6%   -32.0        Time_Dilation
+  -13.7   -21.7    0.6%   -39.5          FX_slowmo_reverb
+   -3.0    -5.1    0.5%   -26.1          Time_Dilation_Stingers
+    3.7    -5.1    9.1%   -38.6        UI
+   -3.2   -11.1    0.5%   -38.8            UI_Detection
+   -5.5   -11.9    0.3%   -40.5            UI_HitMarker
+   -8.3   -15.6    0.7%   -44.3            UI_HitMarker_Kill
+   -5.2    -8.3    0.2%   -30.8            UI_Player_Damage
+   -2.6   -11.6    0.5%   -29.9            UI_Loot
+   -3.1    -9.0   36.6%   -23.9        Vehicles
+   -5.4   -10.8   14.1%   -31.9          v_car_player_backfire
+    5.6     0.1   24.9%   -13.9          v_car_player_engine
+   -6.6   -15.8   32.7%   -26.7          v_car_player_tires
+   -9.7   -17.6    4.2%   -39.4        Vehicles_Suspensions
+    1.5    -6.0    0.5%   -23.9        VFX_Fullscreen
+   -0.9    -5.8   10.5%   -33.1        Weapons
+   -3.6   -12.9    3.0%   -25.4          Bullet_Impacts
+    1.1    -1.8    9.4%   -29.7          Guns
+   -3.8    -6.4    5.7%   -27.9              Guns_Acoustics
+    8.0     5.2    3.9%   -15.1              Guns_Firing
+   -0.3    -3.4    1.9%   -28.8                Guns_Muzzle_Break
+    6.3    -3.8    3.1%   -30.0              Guns_Firing_Mech
+    2.3    -8.1    5.4%   -36.2              Guns_Foley
+    2.3    -8.1    2.1%   -32.2                Guns_Foley_Reload
+  -10.4   -15.8   10.8%   -37.9      UI_Menu
+   -9.8   -13.9    6.0%   -37.5      UI_Menu_Ingame
+    0.5    -5.7    4.7%   -33.3      VO
+   -4.7   -11.7    1.7%   -26.8          VO_Phone
+   -4.1   -13.9    0.8%   -33.3          VO_V
+    0.7    -4.7    0.9%   -21.4        VO_focus_mode_FX
+   11.2    -1.2   90.4%   -26.6    Effect_Bus_SP
+  -16.7   -27.5    7.7%   -53.0      Music_SP
+  -16.7   -27.5    7.7%   -53.0        Music_Diagetic_RTPC
+  -34.7   -37.8    0.1%   -53.0          Music_Diagetic_Clubs
+  -10.6   -17.4   89.8%   -40.2      Reverbs_SP
+  -12.2   -16.7   70.9%   -39.3          revb_exterior_default__large
+   -5.4   -10.0   70.6%   -32.9          revb_exterior_default__medium
+    6.1     1.4   63.0%   -29.2          revb_exterior_default__small
+  -21.7   -29.3    1.8%   -31.8          revb_exterior_default_2_large
+  -30.5   -39.0    1.8%   -39.5          revb_exterior_default_2_medium
+   -9.3   -17.7    1.6%   -20.2          revb_exterior_default_2_small
+    2.9    -4.0   15.5%   -21.2          revb_indoor_car_hipercar
+  -20.3   -25.1    2.2%   -40.9          revb_interior_megabuilding_corridor_large__large
+  -17.8   -23.2    2.1%   -29.7          revb_interior_megabuilding_corridor_large__medium
+  -27.6   -34.0    2.1%   -38.4          revb_interior_megabuilding_corridor_large__small
+   11.2    -1.2   86.7%   -27.4      SFX_SP
+   -9.7   -20.4   62.8%   -42.6        Ambiences_SP
+   -7.2   -13.4   35.5%   -30.4          Ambient_EM_main_adverts_SP
+  -26.3   -30.8    9.7%   -57.7        Community_SP
+  -40.7   -50.2    5.2%   -64.3            Community_Emotes_Breathing_SP
+   -4.3    -9.8    2.0%   -36.2        Devices_SP
+   -6.5   -25.7    0.6%   -40.8        Enemies_SP
+   -5.4   -10.8    1.5%   -39.6        Explosions_SP
+    3.6    -0.0    0.3%   -32.1          Expl_LFE
+  -14.6   -23.5   24.8%   -58.0        Locomotion_SP
+   -6.0   -15.0    3.0%   -43.3        Physics
+  -12.5   -17.6   62.3%   -44.5        Reflections_SP
+   -2.9    -8.7    3.9%   -30.1        TV
+   12.2    -0.2   85.6%   -30.8        Vehicles_SP
+    2.1    -3.1   57.4%   -34.8          V_Avs_SP
+    2.1    -3.1   57.4%   -34.8            V_AVs_Traffic_SP
+   -5.5   -11.4   50.0%   -33.4          v_car_traffic_engines
+  -10.6   -19.4    4.8%   -34.9          v_car_traffic_horns
+   -1.1   -10.7   44.0%   -33.0          v_car_traffic_tires
+   15.1     2.8    6.9%   -40.8          v_destruction
+  -21.6   -28.9    9.4%   -41.5          V_Motorbikes_SP
+    1.7    -5.8    8.4%   -33.2        Weapons_SP
+  -60.8   -69.3    0.1%   -69.5            Time_Dilation_Bullet_Trails
+    4.4    -3.0    1.2%   -25.0          Grenades_SP
+    5.2    -1.3    7.3%   -25.8            Guns_NPC
+    7.2     0.7    7.0%   -23.2              Gun_NPC_Fire
+   -0.9    -9.9    4.4%   -32.4      VO_SP
+    0.1    -8.9    4.4%   -31.7        3D_SP
+    0.1    -8.9    2.0%   -35.0          VO_Flavor_SP
+   -5.2   -12.0    2.5%   -29.4          VO_Gameplay_SP
+    5.1     4.9    5.8%   -27.9  Motion_Bus
+  -11.7   -15.2    3.8%   -43.2    Motion_Bus_Aux
+
+how long before the next finished-mix buffer each bus reading came, ms: min 0.01, median 0.10, 90% 0.27, max 22.64
+
+loudest single bus in the 31121 buffers where the finished mix went over -14 dB:
+  31.3%  Master Audio Bus/Effect_Bus/SFX/Vehicles/v_car_player_engine
+  17.8%  DVR_Bypass/Music_DVR/Music_Radio_Car_Player_DVR/Music_Diagetic_Radios_Vehicle_Player_DVR/Music_Diagetic_Radios_Vehicle_Player_EXT/Music_Dgtc_Mbike_EXT
+  10.7%  Master Audio Bus/Effect_Bus_SP/SFX_SP/Vehicles_SP/V_Avs_SP/V_AVs_Traffic_SP
+   7.2%  Master Audio Bus/Effect_Bus_SP/Reverbs_SP/exterior_default/revb_exterior_default__small
+   4.2%  Master Audio Bus/Effect_Bus_SP/SFX_SP/Weapons_SP/Guns_SP/Guns_NPC/Gun_NPC_Fire
+   3.1%  Master Audio Bus/Effect_Bus/SFX/Vehicles/v_car_player_tires
+   2.8%  Master Audio Bus/Effect_Bus_SP/SFX_SP/Vehicles_SP/v_car_traffic_tires
+   2.7%  Master Audio Bus/Effect_Bus_SP/SFX_SP/Vehicles_SP/v_destruction
+   2.5%  Master Audio Bus/Effect_Bus_SP/SFX_SP/Ambiences_SP/Ambient_EM_main_adverts_SP
+   2.3%  Master Audio Bus/Effect_Bus/SFX/Vehicles/v_car_player_backfire
+   2.2%  Master Audio Bus/Effect_Bus/SFX/Weapons/Guns/Guns_Player/Guns_Firing_Mech
+   2.0%  Master Audio Bus/Effect_Bus/SFX/Weapons/Guns/Guns_Player/Guns_Firing/Guns_Muzzle_Break
+   1.4%  DVR_Bypass/Music_DVR/Music_Radio_Car_Player_DVR/Music_Diagetic_Radios_Vehicle_Player_DVR/Music_Diagetic_Radios_Vehicle_Player_EXT/Music_Dgtc_Car_Sports_EXT
+   1.3%  Master Audio Bus/Effect_Bus/VO/2D/VO_Phone
+   0.9%  Master Audio Bus/Effect_Bus/VO/2D/VO_V
+   0.9%  Master Audio Bus/Effect_Bus/VO/VO_focus_mode_FX
+   0.7%  Master Audio Bus/Effect_Bus/SFX/Weapons/Guns/Guns_Player/Guns_Foley/Guns_Foley_Reload
+   0.7%  Master Audio Bus/Effect_Bus_SP/Reverbs_SP/interior_megabuilding_corridors_large/revb_interior_megabuilding_corridor_large__large
+   0.6%  Master Audio Bus/Effect_Bus/UI_Menu_Ingame
+   0.6%  Master Audio Bus/Effect_Bus_SP/VO_SP/3D_SP/VO_Gameplay_SP
+   0.5%  DVR_Bypass/Music_DVR/Music_Radio_Car_Player_DVR/Music_Diagetic_Radios_Vehicle_Player_DVR/Music_Diagetic_Radios_Vehicle_Player_INT/Music_Dgtc_Car_Sports_INT
+   0.5%  Master Audio Bus/Effect_Bus_SP/SFX_SP/Vehicles_SP/v_car_traffic_horns
+   0.4%  Master Audio Bus/Effect_Bus_SP/Reverbs_SP/interior_megabuilding_corridors_large/revb_interior_megabuilding_corridor_large__medium
+   0.4%  Master Audio Bus/Effect_Bus_SP/Reverbs_SP/interior_car/revb_indoor_car_hipercar
+   0.3%  Master Audio Bus/Effect_Bus/SFX/UI/UI_Gameplay/UI_Loot
+   0.3%  Master Audio Bus/Effect_Bus/SFX/Time_Dilation/Time_Dilation_Stingers
+   0.3%  Master Audio Bus/Effect_Bus_SP/SFX_SP/Explosions_SP/Expl_LFE
+   0.3%  Master Audio Bus/Effect_Bus_SP/SFX_SP/Reflections_SP
+   0.2%  Master Audio Bus/Effect_Bus_SP/Reverbs_SP/exterior_default/revb_exterior_default__medium
+   0.2%  Master Audio Bus/Effect_Bus/SFX/UI/UI_Feedback/UI_Detection
+   0.2%  Master Audio Bus/Effect_Bus_SP/Reverbs_SP/exterior_default_2/revb_exterior_default_2_small
+   0.1%  Master Audio Bus/Effect_Bus/SFX/UI/UI_Feedback/UI_HitMarker_Kill
+   0.0%  Master Audio Bus/Effect_Bus/SFX/Vehicles_Suspensions
+   0.0%  Master Audio Bus/Effect_Bus/SFX/UI/UI_Feedback/UI_Player_Damage
+   0.0%  Master Audio Bus/Effect_Bus/SFX/UI/UI_Feedback/UI_HitMarker
+   0.0%  Master Audio Bus/Effect_Bus/SFX/Devices
+   0.0%  Master Audio Bus/Effect_Bus_SP/Reverbs_SP/exterior_default/revb_exterior_default__large

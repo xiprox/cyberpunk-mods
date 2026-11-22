@@ -80,12 +80,12 @@ When NightCoop refuses a message for its rate, its frames are dropped, never ret
 On Always, a player tells partners in their presence, so they stop trying direct with them.
 `relay:` lines in NightCoop's log count what went each way every 30 s.
 
-A player's mod list can fail to register on another machine: on one join, Bleack's NightCoop never registered Bossun's, for any mod, so Bleack never answered Bossun's link offers, and the cause inside NightCoop is unknown (measured in the crew's logs, [RECORD.md](RECORD.md), 2026-11-03).
+A player's mod list can fail to register on another machine: on one join, Bleack's NightCoop never registered Bossun's, for any mod, so Bleack never answered Bossun's link offers, and the cause inside NightCoop is unknown (measured in the crew's logs, [record/areas/nightcoop-voice/log.md](../../record/areas/nightcoop-voice/log.md), 2026-11-03).
 So while some player has no link, or no word of their mods, the mod registers and unregisters a throwaway mod, which makes NightCoop send its list again, first after `ResendSchedule::kFirstMs` and then less and less often (`src/net/resend.hpp`).
 
 Settings are stored per PC in `%LOCALAPPDATA%\NightCoopVoice\settings.ini`, so sharing the mod folder doesn't share them.
 NightCoop's co-op menu also has a mute item and a radio mic item on its Mods page.
-[RECORD.md](RECORD.md) says why each part is the way it is.
+[The log in record/areas/nightcoop-voice](../../record/areas/nightcoop-voice/log.md) says why each part is the way it is.
 
 ### How it sounds
 
@@ -137,12 +137,7 @@ After that, [CLAUDE.md](CLAUDE.md#building-and-installing) has the commands to r
 - the Relay, over a fake NightCoop channel with its rate limit
 - the audio devices, unless it's given `--no-devices`
 
-Two tools try a headset-style clamp on the game's sound, outside the game and not part of the mod:
-
-- `build/Release/record_game.exe` records what the default output plays into `recordings/`.
-  Page Up starts and stops it, with two rising beeps for recording and two falling ones for stopped, neither recorded, and while it runs the game doesn't get Page Up.
-- `build/Release/headset_clamp.exe <recording.wav>` writes `-limiter`, `-headset`, `-headset2`, and `-headset3` versions next to the recording, at the same level, to compare by ear.
-  `--at <dB>` sets one clamp level for every recording.
+The two tools that tried a headset-style clamp on recordings of the game are an experiment, in [experiments/areas/nightcoop-voice/headset-clamp](../../experiments/areas/nightcoop-voice/headset-clamp/README.md).
 
 ### How the crew gets it
 

@@ -1,11 +1,11 @@
 # NightCoop Voice
 
 Co-op voice for Cyberpunk 2077 on the NightCoop mod; [README.md](README.md) says what it does and how it's built.
-`RECORD.md` holds what we found and decided, newest entry first; add an entry when a finding or decision changes how the mod works, and keep its "Installed" and "Not yet checked in the game" lines current.
+Its [plan](../../record/areas/nightcoop-voice/plan.md) says where it stands, and its [log](../../record/areas/nightcoop-voice/log.md) what we found and decided.
 
 - The user approves a design before any building starts. Realism beats clarity, and nobody should have to adjust levels, so no volume or distance sliders.
 - Say what went untested in the game. Tests measure the sound but can't judge it: only the user's ears can, so don't call something fixed until they've heard it.
-- Read the logs first for anything in-game: `C:\Users\wayne\Documents\Choom Collector Logs\<YYYY-MM-DD> <code>\<player>\game\red4ext\plugins\NightCoop\nightcoop.log` (before 2026-11-13: `CP77 Collected Logs\<player>\...`). `xip` is the user, `Bobson` is Bossun (clock 7 h behind), `Bleack` (clock 1 h ahead). Look for `levels:`, `rays:`, `acoustics:`, `tuning:`, `time:`, `relay:` and `headset:` lines.
+- Read the logs first for anything in-game: `C:\Users\wayne\Documents\Choom Collector Logs\<YYYY-MM-DD> <code>\<player>\game\red4ext\plugins\NightCoop\nightcoop.log` (before 2026-11-13: `CP77 Collected Logs\<player>\...`). `xip` is the user, `bossun` (`Bobson` in the old collector) is Bossun (clock 7 h behind), `Bleack` (clock 1 h ahead). Look for `levels:`, `rays:`, `acoustics:`, `tuning:`, `time:`, `relay:` and `headset:` lines.
 
 ## Building and installing
 
@@ -25,7 +25,7 @@ powershell -File ../../tools/check-scripts.ps1 -Mod nightcoop-voice
 cmake --install build --config Release --prefix build/stage
 ```
 
-- While the user is testing and tweaking in game, edit code only, and build, test, package and install when they say so ("install and restart"). Levels can still change live through `tuning.ini` (RECORD.md).
+- While the user is testing and tweaking in game, edit code only, and build, test, package and install when they say so ("install and restart"). Levels can still change live through `tuning.ini` ([its log](../../record/areas/nightcoop-voice/log.md)).
 - While the game runs, never install, and never close it without being asked. Pass `--no-devices` to `voice_test`. `check-scripts.ps1` runs on a hidden desktop so a compile error's dialog can't appear over the game; don't run `scc` any other way then.
 - Install by copying `build/stage` over the game folder, then compare file hashes.
   Installing on the user's PC is how updates reach the others, through their log collector.

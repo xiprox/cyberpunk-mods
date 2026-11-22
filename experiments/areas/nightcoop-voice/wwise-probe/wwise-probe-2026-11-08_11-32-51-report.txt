@@ -1,0 +1,64 @@
+﻿546.9 s, 49471 finished-mix buffers (90 a second), 237257 bus readings, 42 of 669 buses ever made a sound
+finished mix: loudest peak -2.5 dB; over -14 dB in 1.5% of buffers
+
+buses that made a sound, in tree order: loudest peak, loudest rms, share of time sounding, typical peak
+   -9.4   -14.4   99.9%   -43.7  Master Audio Bus
+   -5.7    -9.6   99.7%   -42.4    Effect_Bus
+   -5.7    -9.6    9.2%   -34.7      SFX
+  -25.4   -31.0    9.0%   -35.0        Ambiences
+  -55.3   -64.4    9.0%   -63.0          Ambient_Wind
+  -34.7   -45.7    0.9%   -52.8        Foley
+  -23.4   -31.2    1.1%   -53.6        Locomotion_Player
+  -43.1   -61.5    0.1%   -64.8        Quest
+  -27.0   -33.8    0.2%   -43.3        UI
+  -18.0   -23.9    1.2%   -52.8        Vehicles
+   -4.8    -8.6    1.7%   -38.5        Weapons
+   -0.7    -4.6    1.7%   -35.4          Guns
+    6.3     2.4    0.6%    -3.8              Guns_Firing
+   -5.0   -17.0    0.7%   -46.1              Guns_Firing_Mech
+    0.8   -10.6    1.1%   -39.6              Guns_Foley
+    0.8   -10.6    0.5%   -32.5                Guns_Foley_Reload
+  -20.2   -25.9   90.5%   -43.2      UI_Menu
+   -7.4   -14.1    9.7%   -33.0    Effect_Bus_SP
+  -26.4   -37.0    8.5%   -36.8      Music_SP
+  -26.4   -37.0    8.5%   -36.8        Music_Diagetic_RTPC
+  -23.3   -31.0    9.7%   -37.0      Reverbs_SP
+  -19.8   -27.1    9.6%   -33.7          revb_exterior_default__large
+  -12.1   -21.0    9.5%   -27.0          revb_exterior_default__medium
+   -9.1   -14.9    9.4%   -25.4          revb_exterior_default__small
+   -5.5   -12.6    9.2%   -17.5      SFX_SP
+  -17.0   -24.6    7.6%   -30.9        Ambiences_SP
+  -10.0   -17.6    7.6%   -25.6          Ambient_EM_main_adverts_SP
+  -45.7   -58.3    0.0%   -67.6        Locomotion_SP
+  -16.6   -27.0    0.3%   -48.3        Physics
+  -16.6   -23.8    9.1%   -37.0        Reflections_SP
+   -4.7   -11.6    9.2%   -17.0        Vehicles_SP
+   -2.4    -9.8    9.2%   -18.6          V_Avs_SP
+   -2.4    -9.8    9.2%   -18.6            V_AVs_Traffic_SP
+   -7.3   -10.0    9.2%   -18.3          v_car_traffic_engines
+  -17.2   -26.1    1.2%   -35.6          v_car_traffic_horns
+  -10.1   -22.9    6.1%   -38.1          v_car_traffic_tires
+  -11.1   -23.8    0.7%   -42.6        Weapons_SP
+  -17.2   -26.2    2.9%   -36.5      VO_SP
+  -16.2   -25.2    3.0%   -35.9        3D_SP
+  -16.2   -25.2    3.0%   -35.9          VO_Flavor_SP
+   -3.9    -9.9    0.2%   -18.7  Motion_Bus
+   -3.1    -5.3    0.0%   -15.3    Motion_Bus_Aux
+
+channel layouts the buses reported: channels, kind, channel mask, how many buses, and some of them
+   2  standard    00003    19  3D_SP, Effect_Bus_SP, Locomotion_SP, Master Audio Bus, Motion_Bus_Aux, Music_Diagetic_RTPC, Music_SP, Physics
+   8  standard    0063f    17  Ambiences, Ambient_Wind, Effect_Bus, Foley, Guns, Guns_Firing, Guns_Firing_Mech, Guns_Foley
+   6  standard    0060f     6  Kereznikov_Reverb, Reverbs_SP, Sandevistan_Reverb, revb_exterior_default__large, revb_exterior_default__medium, revb_exterior_default__small
+  36  ambisonic   00000     2  Ambiences_SP, Ambient_EM_main_adverts_SP
+   2  anonymous   00000     1  Motion_Bus
+
+how long before the next finished-mix buffer each bus reading came, ms: min 0.01, median 0.05, 90% 0.23, max 3.90
+
+loudest single bus in the 734 buffers where the finished mix went over -14 dB:
+  62.7%  Master Audio Bus/Effect_Bus_SP/SFX_SP/Vehicles_SP/V_Avs_SP/V_AVs_Traffic_SP
+  23.0%  Master Audio Bus/Effect_Bus_SP/SFX_SP/Ambiences_SP/Ambient_EM_main_adverts_SP
+   4.6%  Master Audio Bus/Effect_Bus_SP/Reverbs_SP/exterior_default/revb_exterior_default__small
+   4.4%  Master Audio Bus/Effect_Bus/SFX/Weapons/Guns/Guns_Player/Guns_Firing_Mech
+   3.4%  Master Audio Bus/Effect_Bus/SFX/Weapons/Guns/Guns_Player/Guns_Foley/Guns_Foley_Reload
+   1.4%  Motion_Bus/Motion_Bus_Aux
+   0.5%  Master Audio Bus/Effect_Bus_SP/Reverbs_SP/exterior_default/revb_exterior_default__medium

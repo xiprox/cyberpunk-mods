@@ -1,4 +1,4 @@
-// Turns a recording of the game into versions to compare by ear, for the headset idea in RECORD.md (2026-11-07):
+// Turns a recording of the game into versions to compare by ear, for the headset idea in record/areas/nightcoop-voice/log.md (2026-11-07):
 //   <name>-limiter.wav   a plain fast limiter on each ear, about how a clamp in the mod could act
 //   <name>-headset.wav   a model of a tactical headset: what its outside microphones pick up is limited and loses a little
 //                        top end, while what leaks through the ear cups never is, but loses far more treble than bass.

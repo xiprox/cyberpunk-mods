@@ -1,5 +1,5 @@
 """Writes src/audio/car_meshes.inc, the box of every car window, windscreen and door mesh in the game, so Voice can tell
-where a car's openings are and how big (RECORD.md, 2026-11-13), and src/audio/car_open_tops.inc, the appearances with no
+where a car's openings are and how big (record/areas/nightcoop-voice/log.md, 2026-11-13), and src/audio/car_open_tops.inc, the appearances with no
 roof. The game gives a part's pivot and its mesh's hash; the mesh's own box, in the part's space, is only in the game
 files.
 

@@ -3612,7 +3612,7 @@ void TestDevices()
     Check(loopback.Open("", true), "the output loopback opens");
 }
 
-// ---- the radio headset (RECORD.md, 2026-11-07)
+// ---- the radio headset (record/areas/nightcoop-voice/log.md, 2026-11-07)
 
 float SignalDb(const float* aSamples, size_t aCount, size_t aStride)
 {
