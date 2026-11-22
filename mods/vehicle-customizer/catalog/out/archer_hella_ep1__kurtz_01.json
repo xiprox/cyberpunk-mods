@@ -18,11 +18,14 @@
   {
    "id": "archer_hella_kurtz_basic_kurtz_1",
    "code": "archer_hella_kurtz_basic_kurtz_1",
-   "label": "Archer hella kurtz basic kurtz",
+   "label": "Kurtz basic kurtz",
    "base_look": "archer_hella_kurtz_basic_kurtz_1",
    "looks": [
     "archer_hella_kurtz_basic_kurtz_1"
    ],
+   "look_labels": {
+    "archer_hella_kurtz_basic_kurtz_1": "Kurtz basic kurtz"
+   },
    "options": {
     "bumper_front.bumper": "4ff6b1ea",
     "bumper_back.bumper": "4731867c",
@@ -37,7 +40,11 @@
     "base.window.window_br": "9536cf76",
     "wheel.tire": "52297090",
     "wheel.wheel": "655220bd",
-    "door.door": "8b101775"
+    "door.door": "8b101775",
+    "paint.chasis": "2eb46c73",
+    "paint.door_mirror_fl_01": "fbeaf582",
+    "paint.door_mirror_fr_01": "b94a66de",
+    "paint.fuel_cap": "aefdd1e0"
    },
    "kits": [
     "6th_street_045e",
@@ -50,11 +57,14 @@
   {
    "id": "archer_hella_kurtz_basic_kurtz_2",
    "code": "archer_hella_kurtz_basic_kurtz_2",
-   "label": "Archer hella kurtz basic kurtz 2",
+   "label": "Kurtz basic kurtz 2",
    "base_look": "archer_hella_kurtz_basic_kurtz_2",
    "looks": [
     "archer_hella_kurtz_basic_kurtz_2"
    ],
+   "look_labels": {
+    "archer_hella_kurtz_basic_kurtz_2": "Kurtz basic kurtz 2"
+   },
    "options": {
     "bumper_front.bumper": "4ff6b1ea",
     "bumper_back.bumper": "4731867c",
@@ -69,7 +79,11 @@
     "base.window.window_br": "9536cf76",
     "wheel.tire": "91100bc8",
     "wheel.wheel": "aaa9b40d",
-    "door.door": "8b101775"
+    "door.door": "8b101775",
+    "paint.chasis": "2eb46c73",
+    "paint.door_mirror_fl_01": "fbeaf582",
+    "paint.door_mirror_fr_01": "b94a66de",
+    "paint.fuel_cap": "aefdd1e0"
    },
    "kits": [
     "6th_street_045e",
@@ -82,11 +96,14 @@
   {
    "id": "archer_hella_kurtz_basic_kurtz_3",
    "code": "archer_hella_kurtz_basic_kurtz_3",
-   "label": "Archer hella kurtz basic kurtz 3",
+   "label": "Kurtz basic kurtz 3",
    "base_look": "archer_hella_kurtz_basic_kurtz_3",
    "looks": [
     "archer_hella_kurtz_basic_kurtz_3"
    ],
+   "look_labels": {
+    "archer_hella_kurtz_basic_kurtz_3": "Kurtz basic kurtz 3"
+   },
    "options": {
     "bumper_front.bumper": "4ff6b1ea",
     "bumper_back.bumper": "4731867c",
@@ -101,7 +118,11 @@
     "base.window.window_br": "9536cf76",
     "wheel.tire": "91100bc8",
     "wheel.wheel": "aaa9b40d",
-    "door.door": "8b101775"
+    "door.door": "8b101775",
+    "paint.chasis": "2eb46c73",
+    "paint.door_mirror_fl_01": "fbeaf582",
+    "paint.door_mirror_fr_01": "b94a66de",
+    "paint.fuel_cap": "aefdd1e0"
    },
    "kits": [
     "6th_street_045e",
@@ -2957,6 +2978,661 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "2eb46c73",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_archer_hella\\entities\\meshes\\v_standard2_archer_hella__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "yellow_brakes",
+     "paints": [
+      "red_brakes",
+      "yellow_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "archer_hella__basic:6th_street_01",
+      "archer_hella__basic:after_accident_01",
+      "archer_hella__basic:combatcab_01",
+      "archer_hella__basic:deathrace_01",
+      "archer_hella__basic:deathrace_burnt_01",
+      "archer_hella__basic:default",
+      "archer_hella__basic:ep_10",
+      "archer_hella__basic:player_01",
+      "archer_hella__basic:player_burnt_01",
+      "archer_hella__basic:player_damaged_01",
+      "archer_hella__basic:police_01",
+      "archer_hella__basic:police_burnt_01",
+      "archer_hella__basic:poor_1",
+      "archer_hella__basic:poor_1_1",
+      "archer_hella__basic:poor_1_2",
+      "archer_hella__basic:poor_1_3",
+      "archer_hella__basic:poor_1_4",
+      "archer_hella__basic:poor_1_5",
+      "archer_hella__basic:poor_1_6",
+      "archer_hella__basic:poor_1_7",
+      "archer_hella__basic:poor_2",
+      "archer_hella__basic:poor_2_1",
+      "archer_hella__basic:poor_2_2",
+      "archer_hella__basic:poor_2_3",
+      "archer_hella__basic:poor_2_4",
+      "archer_hella__basic:poor_3",
+      "archer_hella__basic:poor_3_1",
+      "archer_hella__basic:poor_3_2",
+      "archer_hella__basic:poor_3_3",
+      "archer_hella__basic:poor_3_4",
+      "archer_hella__basic:poor_4",
+      "archer_hella__basic:poor_4_1",
+      "archer_hella__basic:poor_4_2",
+      "archer_hella__basic:q304_combatcab_01",
+      "archer_hella__basic:scavenger_1",
+      "archer_hella__basic:scavenger_2",
+      "archer_hella__basic:suburban_1",
+      "archer_hella__basic:suburban_1_1",
+      "archer_hella__basic:suburban_1_2",
+      "archer_hella__basic:suburban_1_3",
+      "archer_hella__basic:suburban_1_4",
+      "archer_hella__basic:suburban_2",
+      "archer_hella__basic:suburban_2_1",
+      "archer_hella__basic:suburban_2_2",
+      "archer_hella__basic:suburban_2_3",
+      "archer_hella__basic:suburban_2_4",
+      "archer_hella__basic_burnt_01",
+      "archer_hella_kurtz_basic_kurtz_1",
+      "archer_hella_kurtz_basic_kurtz_2",
+      "archer_hella_kurtz_basic_kurtz_3"
+     ],
+     "origins": [
+      "look:6th_street_01",
+      "look:after_accident_01",
+      "look:combatcab_01",
+      "look:deathrace_01",
+      "look:deathrace_burnt_01",
+      "look:default",
+      "look:ep_10",
+      "look:player_01",
+      "look:player_burnt_01",
+      "look:player_damaged_01",
+      "look:police_01",
+      "look:police_burnt_01",
+      "look:poor_1",
+      "look:poor_1_1",
+      "look:poor_1_2",
+      "look:poor_1_3",
+      "look:poor_1_4",
+      "look:poor_1_5",
+      "look:poor_1_6",
+      "look:poor_1_7",
+      "look:poor_2",
+      "look:poor_2_1",
+      "look:poor_2_2",
+      "look:poor_2_3",
+      "look:poor_2_4",
+      "look:poor_3",
+      "look:poor_3_1",
+      "look:poor_3_2",
+      "look:poor_3_3",
+      "look:poor_3_4",
+      "look:poor_4",
+      "look:poor_4_1",
+      "look:poor_4_2",
+      "look:q304_combatcab_01",
+      "look:scavenger_1",
+      "look:scavenger_2",
+      "look:suburban_1",
+      "look:suburban_1_1",
+      "look:suburban_1_2",
+      "look:suburban_1_3",
+      "look:suburban_1_4",
+      "look:suburban_2",
+      "look:suburban_2_1",
+      "look:suburban_2_2",
+      "look:suburban_2_3",
+      "look:suburban_2_4",
+      "style:archer_hella_kurtz_basic_kurtz_1",
+      "style:archer_hella_kurtz_basic_kurtz_2",
+      "style:archer_hella_kurtz_basic_kurtz_3",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.door_mirror_fl_01",
+   "label": "Door mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "door_mirror_fl_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "fbeaf582",
+     "code": "door_mirror_fl_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_archer_hella\\entities\\meshes\\v_standard2_archer_hella__ext01_door_mirror_fl_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "police_01",
+     "paints": [
+      "6th_street_01",
+      "combatcab_01",
+      "deathrace_01",
+      "police_01",
+      "police_02",
+      "poor_01",
+      "poor_02",
+      "poor_03",
+      "poor_04",
+      "poor_05",
+      "primer_black",
+      "primer_gray",
+      "primer_red",
+      "stickerbomb_01",
+      "stickerbomb_02",
+      "suburban_01",
+      "suburban_02",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05"
+     ],
+     "looks": [
+      "archer_hella__basic:6th_street_01",
+      "archer_hella__basic:after_accident_01",
+      "archer_hella__basic:combatcab_01",
+      "archer_hella__basic:deathrace_01",
+      "archer_hella__basic:default",
+      "archer_hella__basic:ep_10",
+      "archer_hella__basic:player_01",
+      "archer_hella__basic:player_damaged_01",
+      "archer_hella__basic:police_01",
+      "archer_hella__basic:poor_1",
+      "archer_hella__basic:poor_1_1",
+      "archer_hella__basic:poor_1_2",
+      "archer_hella__basic:poor_1_3",
+      "archer_hella__basic:poor_1_4",
+      "archer_hella__basic:poor_1_5",
+      "archer_hella__basic:poor_1_6",
+      "archer_hella__basic:poor_1_7",
+      "archer_hella__basic:poor_2",
+      "archer_hella__basic:poor_2_1",
+      "archer_hella__basic:poor_2_2",
+      "archer_hella__basic:poor_2_3",
+      "archer_hella__basic:poor_2_4",
+      "archer_hella__basic:poor_3",
+      "archer_hella__basic:poor_3_1",
+      "archer_hella__basic:poor_3_2",
+      "archer_hella__basic:poor_3_3",
+      "archer_hella__basic:poor_3_4",
+      "archer_hella__basic:poor_4",
+      "archer_hella__basic:poor_4_1",
+      "archer_hella__basic:poor_4_2",
+      "archer_hella__basic:q304_combatcab_01",
+      "archer_hella__basic:scavenger_1",
+      "archer_hella__basic:scavenger_2",
+      "archer_hella__basic:suburban_1",
+      "archer_hella__basic:suburban_1_1",
+      "archer_hella__basic:suburban_1_2",
+      "archer_hella__basic:suburban_1_3",
+      "archer_hella__basic:suburban_1_4",
+      "archer_hella__basic:suburban_2",
+      "archer_hella__basic:suburban_2_1",
+      "archer_hella__basic:suburban_2_2",
+      "archer_hella__basic:suburban_2_3",
+      "archer_hella__basic:suburban_2_4",
+      "archer_hella_kurtz_basic_kurtz_1",
+      "archer_hella_kurtz_basic_kurtz_2",
+      "archer_hella_kurtz_basic_kurtz_3"
+     ],
+     "origins": [
+      "look:6th_street_01",
+      "look:after_accident_01",
+      "look:combatcab_01",
+      "look:deathrace_01",
+      "look:default",
+      "look:ep_10",
+      "look:player_01",
+      "look:player_damaged_01",
+      "look:police_01",
+      "look:poor_1",
+      "look:poor_1_1",
+      "look:poor_1_2",
+      "look:poor_1_3",
+      "look:poor_1_4",
+      "look:poor_1_5",
+      "look:poor_1_6",
+      "look:poor_1_7",
+      "look:poor_2",
+      "look:poor_2_1",
+      "look:poor_2_2",
+      "look:poor_2_3",
+      "look:poor_2_4",
+      "look:poor_3",
+      "look:poor_3_1",
+      "look:poor_3_2",
+      "look:poor_3_3",
+      "look:poor_3_4",
+      "look:poor_4",
+      "look:poor_4_1",
+      "look:poor_4_2",
+      "look:q304_combatcab_01",
+      "look:scavenger_1",
+      "look:scavenger_2",
+      "look:suburban_1",
+      "look:suburban_1_1",
+      "look:suburban_1_2",
+      "look:suburban_1_3",
+      "look:suburban_1_4",
+      "look:suburban_2",
+      "look:suburban_2_1",
+      "look:suburban_2_2",
+      "look:suburban_2_3",
+      "look:suburban_2_4",
+      "style:archer_hella_kurtz_basic_kurtz_1",
+      "style:archer_hella_kurtz_basic_kurtz_2",
+      "style:archer_hella_kurtz_basic_kurtz_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.door_mirror_fr_01",
+   "label": "Door mirror front right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "door_mirror_fr_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "b94a66de",
+     "code": "door_mirror_fr_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_archer_hella\\entities\\meshes\\v_standard2_archer_hella__ext01_door_mirror_fr_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "primer_black",
+     "paints": [
+      "6th_street_01",
+      "combatcab_01",
+      "deathrace_01",
+      "police_01",
+      "police_02",
+      "poor_01",
+      "poor_02",
+      "poor_04",
+      "poor_05",
+      "primer_black",
+      "primer_gray",
+      "primer_red",
+      "stickerbomb_01",
+      "stickerbomb_02",
+      "suburban_01",
+      "suburban_02",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05",
+      "poor_03"
+     ],
+     "looks": [
+      "archer_hella__basic:6th_street_01",
+      "archer_hella__basic:after_accident_01",
+      "archer_hella__basic:combatcab_01",
+      "archer_hella__basic:deathrace_01",
+      "archer_hella__basic:default",
+      "archer_hella__basic:ep_10",
+      "archer_hella__basic:player_01",
+      "archer_hella__basic:player_damaged_01",
+      "archer_hella__basic:police_01",
+      "archer_hella__basic:poor_1",
+      "archer_hella__basic:poor_1_1",
+      "archer_hella__basic:poor_1_2",
+      "archer_hella__basic:poor_1_3",
+      "archer_hella__basic:poor_1_4",
+      "archer_hella__basic:poor_1_5",
+      "archer_hella__basic:poor_1_6",
+      "archer_hella__basic:poor_1_7",
+      "archer_hella__basic:poor_2",
+      "archer_hella__basic:poor_2_1",
+      "archer_hella__basic:poor_2_2",
+      "archer_hella__basic:poor_2_3",
+      "archer_hella__basic:poor_2_4",
+      "archer_hella__basic:poor_3",
+      "archer_hella__basic:poor_3_1",
+      "archer_hella__basic:poor_3_2",
+      "archer_hella__basic:poor_3_3",
+      "archer_hella__basic:poor_3_4",
+      "archer_hella__basic:poor_4",
+      "archer_hella__basic:poor_4_1",
+      "archer_hella__basic:poor_4_2",
+      "archer_hella__basic:q304_combatcab_01",
+      "archer_hella__basic:scavenger_1",
+      "archer_hella__basic:scavenger_2",
+      "archer_hella__basic:suburban_1",
+      "archer_hella__basic:suburban_1_1",
+      "archer_hella__basic:suburban_1_2",
+      "archer_hella__basic:suburban_1_3",
+      "archer_hella__basic:suburban_1_4",
+      "archer_hella__basic:suburban_2",
+      "archer_hella__basic:suburban_2_1",
+      "archer_hella__basic:suburban_2_2",
+      "archer_hella__basic:suburban_2_3",
+      "archer_hella__basic:suburban_2_4",
+      "archer_hella_kurtz_basic_kurtz_1",
+      "archer_hella_kurtz_basic_kurtz_2",
+      "archer_hella_kurtz_basic_kurtz_3"
+     ],
+     "origins": [
+      "look:6th_street_01",
+      "look:after_accident_01",
+      "look:combatcab_01",
+      "look:deathrace_01",
+      "look:default",
+      "look:ep_10",
+      "look:player_01",
+      "look:player_damaged_01",
+      "look:police_01",
+      "look:poor_1",
+      "look:poor_1_1",
+      "look:poor_1_2",
+      "look:poor_1_3",
+      "look:poor_1_4",
+      "look:poor_1_5",
+      "look:poor_1_6",
+      "look:poor_1_7",
+      "look:poor_2",
+      "look:poor_2_1",
+      "look:poor_2_2",
+      "look:poor_2_3",
+      "look:poor_2_4",
+      "look:poor_3",
+      "look:poor_3_1",
+      "look:poor_3_2",
+      "look:poor_3_3",
+      "look:poor_3_4",
+      "look:poor_4",
+      "look:poor_4_1",
+      "look:poor_4_2",
+      "look:q304_combatcab_01",
+      "look:scavenger_1",
+      "look:scavenger_2",
+      "look:suburban_1",
+      "look:suburban_1_1",
+      "look:suburban_1_2",
+      "look:suburban_1_3",
+      "look:suburban_1_4",
+      "look:suburban_2",
+      "look:suburban_2_1",
+      "look:suburban_2_2",
+      "look:suburban_2_3",
+      "look:suburban_2_4",
+      "style:archer_hella_kurtz_basic_kurtz_1",
+      "style:archer_hella_kurtz_basic_kurtz_2",
+      "style:archer_hella_kurtz_basic_kurtz_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "aefdd1e0",
+     "code": "fuel_cap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_archer_hella\\entities\\meshes\\v_standard2_archer_hella__ext01_fuel_cap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "poor_05",
+     "paints": [
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "combatcab_01",
+      "police_02",
+      "police_01",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "deathrace_01",
+      "6th_street_01",
+      "stickerbomb_02",
+      "stickerbomb_01",
+      "primer_red",
+      "primer_black",
+      "primer_gray"
+     ],
+     "looks": [
+      "archer_hella__basic:6th_street_01",
+      "archer_hella__basic:after_accident_01",
+      "archer_hella__basic:combatcab_01",
+      "archer_hella__basic:deathrace_01",
+      "archer_hella__basic:deathrace_burnt_01",
+      "archer_hella__basic:default",
+      "archer_hella__basic:ep_10",
+      "archer_hella__basic:player_01",
+      "archer_hella__basic:player_burnt_01",
+      "archer_hella__basic:player_damaged_01",
+      "archer_hella__basic:police_01",
+      "archer_hella__basic:police_burnt_01",
+      "archer_hella__basic:poor_1",
+      "archer_hella__basic:poor_1_1",
+      "archer_hella__basic:poor_1_2",
+      "archer_hella__basic:poor_1_3",
+      "archer_hella__basic:poor_1_4",
+      "archer_hella__basic:poor_1_5",
+      "archer_hella__basic:poor_1_6",
+      "archer_hella__basic:poor_1_7",
+      "archer_hella__basic:poor_2",
+      "archer_hella__basic:poor_2_1",
+      "archer_hella__basic:poor_2_2",
+      "archer_hella__basic:poor_2_3",
+      "archer_hella__basic:poor_2_4",
+      "archer_hella__basic:poor_3",
+      "archer_hella__basic:poor_3_1",
+      "archer_hella__basic:poor_3_2",
+      "archer_hella__basic:poor_3_3",
+      "archer_hella__basic:poor_3_4",
+      "archer_hella__basic:poor_4",
+      "archer_hella__basic:poor_4_1",
+      "archer_hella__basic:poor_4_2",
+      "archer_hella__basic:q304_combatcab_01",
+      "archer_hella__basic:scavenger_1",
+      "archer_hella__basic:scavenger_2",
+      "archer_hella__basic:suburban_1",
+      "archer_hella__basic:suburban_1_1",
+      "archer_hella__basic:suburban_1_2",
+      "archer_hella__basic:suburban_1_3",
+      "archer_hella__basic:suburban_1_4",
+      "archer_hella__basic:suburban_2",
+      "archer_hella__basic:suburban_2_1",
+      "archer_hella__basic:suburban_2_2",
+      "archer_hella__basic:suburban_2_3",
+      "archer_hella__basic:suburban_2_4",
+      "archer_hella__basic_burnt_01",
+      "archer_hella_kurtz_basic_kurtz_1",
+      "archer_hella_kurtz_basic_kurtz_2",
+      "archer_hella_kurtz_basic_kurtz_3"
+     ],
+     "origins": [
+      "look:6th_street_01",
+      "look:after_accident_01",
+      "look:combatcab_01",
+      "look:deathrace_01",
+      "look:deathrace_burnt_01",
+      "look:default",
+      "look:ep_10",
+      "look:player_01",
+      "look:player_burnt_01",
+      "look:player_damaged_01",
+      "look:police_01",
+      "look:police_burnt_01",
+      "look:poor_1",
+      "look:poor_1_1",
+      "look:poor_1_2",
+      "look:poor_1_3",
+      "look:poor_1_4",
+      "look:poor_1_5",
+      "look:poor_1_6",
+      "look:poor_1_7",
+      "look:poor_2",
+      "look:poor_2_1",
+      "look:poor_2_2",
+      "look:poor_2_3",
+      "look:poor_2_4",
+      "look:poor_3",
+      "look:poor_3_1",
+      "look:poor_3_2",
+      "look:poor_3_3",
+      "look:poor_3_4",
+      "look:poor_4",
+      "look:poor_4_1",
+      "look:poor_4_2",
+      "look:q304_combatcab_01",
+      "look:scavenger_1",
+      "look:scavenger_2",
+      "look:suburban_1",
+      "look:suburban_1_1",
+      "look:suburban_1_2",
+      "look:suburban_1_3",
+      "look:suburban_1_4",
+      "look:suburban_2",
+      "look:suburban_2_1",
+      "look:suburban_2_2",
+      "look:suburban_2_3",
+      "look:suburban_2_4",
+      "style:archer_hella_kurtz_basic_kurtz_1",
+      "style:archer_hella_kurtz_basic_kurtz_2",
+      "style:archer_hella_kurtz_basic_kurtz_3",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -4755,6 +5431,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4832,6 +5514,18 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_mirror_fl_01": {
+     "all": "door_mirror_fl_01"
+    },
+    "paint.door_mirror_fr_01": {
+     "all": "door_mirror_fr_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4907,6 +5601,18 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_mirror_fl_01": {
+     "all": "door_mirror_fl_01"
+    },
+    "paint.door_mirror_fr_01": {
+     "all": "door_mirror_fr_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4984,6 +5690,18 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_mirror_fl_01": {
+     "all": "door_mirror_fl_01"
+    },
+    "paint.door_mirror_fr_01": {
+     "all": "door_mirror_fr_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

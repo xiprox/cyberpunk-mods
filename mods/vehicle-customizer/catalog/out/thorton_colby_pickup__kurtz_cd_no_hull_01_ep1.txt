@@ -3,11 +3,11 @@ records: Vehicle.v_standard25_thorton_colby_pickup_kurtz_cd_no_hull
 generated 2026-11-08
 
 STYLES (1; a style's other looks are its factory paints)
-  thorton_colby_pickup_kurtz_cd_kurtz_04 Thorton colby pickup kurtz cd kurtz 04 1 looks
+  thorton_colby_pickup_kurtz_cd_kurtz_04 Colby BARGHEST   1 looks
                                             kits: hood_scoop_01, kit_kurtz_body, kit_kurtz_body_interior, kit_kurtz_body_doors_2, kit_kurtz_body_bumper
 WRECKS: thorton_colby_pickup_kurtz_burnt_01_cd_no_hull
 
-SLOTS (15)
+SLOTS (20)
   Front bumper [bumper_front.bumper] (bumper_front): 1 options
     bumper_f_01                                    18 paints  29 looks  [look: cd_kurtz_05] [look: cd_militia_01] [look: default_01] [look: jake_estevez_01] [look: kurtz_01] ...
   Rear bumper [bumper_back.bumper] (bumper_back): 1 options
@@ -33,7 +33,7 @@ SLOTS (15)
     fr_wheel_cover_01                               5 paints  17 looks  [car: v_standard2_thorton_colby_kurtz] [look: burnt_01] [look: burnt_01_cd] [look: burnt_01_no_hull] [look: cd_kurtz_05] ...
   Windshield [base.window] (Base): 2 options
     window_b_01                                     1 paints  17 looks  [look: burnt_01] [look: default_01] [look: jake_estevez_01] [look: ma_bls_ina_se1_44] [look: player_01] ...
-    window_f_01                                     0 paints   5 looks  [car: v_standard2_thorton_colby_kurtz] [look: burnt_01_cd] [look: cd_kurtz_05] [look: cd_militia_01] [style: Thorton colby pickup kurtz cd kurtz 04] ...
+    window_f_01                                     0 paints   5 looks  [car: v_standard2_thorton_colby_kurtz] [look: burnt_01_cd] [look: cd_kurtz_05] [look: cd_militia_01] [style: Colby BARGHEST] ...
   Tires [wheel.tire] (wheel_front_left, wheel_front_right, wheel_back_left, wheel_back_right): 2 options
     tire_01                                         1 paints  16 looks  [look: default_01] [look: jake_estevez_01] [look: ma_bls_ina_se1_44] [look: player_01] [look: poor_1] ...
     v_standard25_thorton_colby_kurtz_tire_kurtz_01  0 paints  13 looks  [car: v_standard2_thorton_colby_kurtz] [look: cd_kurtz_05] [look: cd_militia_01] [look: kurtz_01] [look: kurtz_01_no_hull] ...
@@ -45,7 +45,17 @@ SLOTS (15)
     door_01                                        29 paints  29 looks  [look: cd_kurtz_05] [look: cd_militia_01] [look: default_01] [look: jake_estevez_01] [look: kurtz_01] ...
   Side windows [window.window] (window_front_left_a, window_front_right_a): 2 options
     window_01                                       1 paints  26 looks  [look: default_01] [look: jake_estevez_01] [look: kurtz_01] [look: kurtz_01_no_hull] [look: kurtz_02] ...
-    window_01                                       2 paints   3 looks  [car: Colby "Vulture"] [look: cd_kurtz_05] [look: cd_militia_01] [style: Thorton colby pickup kurtz cd kurtz 04]
+    window_01                                       2 paints   3 looks  [car: Colby "Vulture"] [look: cd_kurtz_05] [look: cd_militia_01] [style: Colby BARGHEST]
+  Chassis [paint.chassis] (Base): 1 options
+    chassis_01                                      3 paints  34 looks  [look: burnt_01] [look: burnt_01_cd] [look: burnt_01_no_hull] [look: cd_kurtz_05] [look: cd_militia_01] ...
+  Door mirror front left [paint.door_mirror_fl_01] (Base): 1 options
+    door_mirror_fl_01                              17 paints  29 looks  [look: cd_kurtz_05] [look: cd_militia_01] [look: default_01] [look: jake_estevez_01] [look: kurtz_01] ...
+  Door mirror front right [paint.door_mirror_fr_01] (Base): 1 options
+    door_mirror_fr_01                              17 paints  29 looks  [look: cd_kurtz_05] [look: cd_militia_01] [look: default_01] [look: jake_estevez_01] [look: kurtz_01] ...
+  Door step [paint.door_step_01] (Base): 1 options
+    door_step_01                                   18 paints  34 looks  [look: burnt_01] [look: burnt_01_cd] [look: burnt_01_no_hull] [look: cd_kurtz_05] [look: cd_militia_01] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                     26 paints  34 looks  [look: burnt_01] [look: burnt_01_cd] [look: burnt_01_no_hull] [look: cd_kurtz_05] [look: cd_militia_01] ...
 
 KITS (19)
   kit_6th_street_body                            2 parts   1 looks  [look: jake_estevez_01]
@@ -69,7 +79,7 @@ KITS (19)
   grate_f_01                                     1 parts  12 looks  [look: burnt_01] [look: burnt_01_no_hull] [look: kurtz_01] [look: kurtz_01_no_hull] [look: kurtz_02] ...
   hood_scoop_01                                  1 parts  29 looks  [look: cd_kurtz_05] [look: cd_militia_01] [look: default_01] [look: jake_estevez_01] [look: kurtz_01] ...
                                                  made to sit on Hood
-  kit_kurtz_body                                 8 parts   5 looks  [look: burnt_01_cd] [look: cd_kurtz_05] [look: cd_militia_01] [style: Thorton colby pickup kurtz cd kurtz 04] [wreck: thorton_colby_pickup_kurtz_burnt_01_cd_no_hull]
+  kit_kurtz_body                                 8 parts   5 looks  [look: burnt_01_cd] [look: cd_kurtz_05] [look: cd_militia_01] [style: Colby BARGHEST] [wreck: thorton_colby_pickup_kurtz_burnt_01_cd_no_hull]
   kit_kurtz_body_2                               2 parts   3 looks  [look: cd_militia_01] [look: militia_01] [look: militia_01_no_hull]
   kit_kurtz_body_3                               2 parts   1 looks  [look: cd_militia_01]
                                                  made to sit on Windshield, Rims
@@ -77,7 +87,7 @@ KITS (19)
                                                  made to sit on Wheel (Base): v standard2 thorton colby kurtz front left cover, Wheel (Base): v standard2 thorton colby kurtz front right cover, Front bumper, Rims
   kit_kurtz_body_doors                           6 parts  10 looks  [look: kurtz_01] [look: kurtz_01_no_hull] [look: kurtz_02] [look: kurtz_03] [look: kurtz_04] ...
                                                  made to sit on Doors, Side windows
-  kit_kurtz_body_doors_2                         11 parts   3 looks  [look: cd_kurtz_05] [look: cd_militia_01] [style: Thorton colby pickup kurtz cd kurtz 04]
+  kit_kurtz_body_doors_2                         11 parts   3 looks  [look: cd_kurtz_05] [look: cd_militia_01] [style: Colby BARGHEST]
                                                  made to sit on Windshield, Doors, Side windows
   kit_kurtz_body_interior                        14 parts  17 looks  [look: burnt_01] [look: burnt_01_cd] [look: burnt_01_no_hull] [look: cd_kurtz_05] [look: cd_militia_01] ...
                                                  made to sit on Wheel (Base): v standard2 thorton colby kurtz front left cover, Wheel (Base): v standard2 thorton colby kurtz front right cover

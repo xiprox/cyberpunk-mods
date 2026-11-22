@@ -17,7 +17,7 @@ STYLES (6; a style's other looks are its factory paints)
                                             kits: light_device_medium_02_q000_streetkid, kit_nomad_doors, police_door_br_01, kit_police_body, police_body_01_display, kit_police_bumper_doors_hood_trunk, kit_police_doors, kit_police_body_doors_hood_trunk, police_vehicle_lights_01
 WRECKS: burnt_01, burnt_police
 
-SLOTS (13)
+SLOTS (17)
   Front bumper [bumper_front.bumper] (bumper_front): 2 options
     bumper_f_01                                    29 paints  41 looks  [look: arasaka_01] [look: default] [look: delamain] [look: delamain_bulletholes] [look: delamain_dented_q005] ...
     bumper_f_q000_streetkid                        29 paints   2 looks  [style: Police q000 streetkid] [style: Police q000 streetkid 02]
@@ -54,6 +54,14 @@ SLOTS (13)
   Door (window) [window.door] (window_front_left_a, window_front_right_a, window_back_left_a, window_back_right_a): 2 options
     door_window_01                                  2 paints  42 looks  [look: arasaka_01] [look: default] [look: delamain] [look: delamain_bulletholes] [look: delamain_dented_q005] ...
     door_window_01 + door_window_02                 2 paints   1 looks  [look: delamain_q307]
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      3 paints  45 looks  [look: arasaka_01] [look: default] [look: delamain] [look: delamain_bulletholes] [look: delamain_dented_q005] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                     29 paints  45 looks  [look: arasaka_01] [look: default] [look: delamain] [look: delamain_bulletholes] [look: delamain_dented_q005] ...
+  Mirror front left [paint.mirror_fl] (Base): 1 options
+    door_fl_mirror_01                              29 paints  43 looks  [look: arasaka_01] [look: default] [look: delamain] [look: delamain_bulletholes] [look: delamain_dented_q005] ...
+  Mirror front right [paint.mirror_fr] (Base): 1 options
+    door_fr_mirror_01                              29 paints  43 looks  [look: arasaka_01] [look: default] [look: delamain] [look: delamain_bulletholes] [look: delamain_dented_q005] ...
 
 KITS (23)
   door_fl_stickers_aldecaldos_01                 1 parts   2 looks  [look: q108_15c_arasaka] [look: trevors]

@@ -9,7 +9,7 @@ STYLES (2; a style's other looks are its factory paints)
                                             kits: light_device_medium_02, kit_police_doors, kit_police_doors_2, kit_police_body, kit_police_hood_trunk
 WRECKS: deathrace_burnt_01, police_burnt_01
 
-SLOTS (18)
+SLOTS (22)
   Front bumper [bumper_front.bumper] (bumper_front): 2 options
     bumper_f_01                                    20 paints  38 looks  [look: 6th_street_01] [look: after_accident_01] [look: combatcab_01] [look: default] [look: ep_10] ...
     junk_bumper_f_01                                2 paints   8 looks  [look: poor_3] [look: poor_3_1] [look: poor_3_2] [look: poor_3_3] [look: poor_3_4] ...
@@ -58,6 +58,14 @@ SLOTS (18)
     seat_fl_b_01                                   15 paints   1 looks  [look: ep_10]
   Seats [backrest_front_right.seat] (backrest_front_right): 1 options
     seat_fr_b_01                                   15 paints   1 looks  [look: ep_10]
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      3 paints  50 looks  [look: 6th_street_01] [look: after_accident_01] [look: burnt_01] [look: combatcab_01] [look: default] ...
+  Door mirror front left [paint.door_mirror_fl_01] (Base): 1 options
+    door_mirror_fl_01                              20 paints  46 looks  [look: 6th_street_01] [look: after_accident_01] [look: combatcab_01] [look: default] [look: ep_10] ...
+  Door mirror front right [paint.door_mirror_fr_01] (Base): 1 options
+    door_mirror_fr_01                              20 paints  46 looks  [look: 6th_street_01] [look: after_accident_01] [look: combatcab_01] [look: default] [look: ep_10] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuel_cap_01                                    20 paints  50 looks  [look: 6th_street_01] [look: after_accident_01] [look: burnt_01] [look: combatcab_01] [look: default] ...
 
 KITS (18)
   door_br_sticker_6th_street                     1 parts  27 looks  [look: 6th_street_01] [look: combatcab_01] [look: kurtz_2] [look: poor_1] [look: poor_1_1] ...

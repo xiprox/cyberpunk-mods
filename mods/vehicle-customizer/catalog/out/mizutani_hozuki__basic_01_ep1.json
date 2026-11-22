@@ -15,6 +15,87 @@
  ],
  "styles": [
   {
+   "id": "player_01",
+   "code": "player_01",
+   "label": "Hoseki",
+   "base_look": "mizutani_hozuki__basic_player_01",
+   "looks": [
+    "mizutani_hozuki__basic_player_01"
+   ],
+   "look_labels": {
+    "mizutani_hozuki__basic_player_01": "Hoseki"
+   },
+   "options": {
+    "bumper_front.bumper": "dcdc20ab",
+    "bumper_back.bumper": "f1d859f5",
+    "hood_a.hood": "90af82e9",
+    "trunk_a.trunk": "bd29ebbd",
+    "base.body": "dd39815a",
+    "base.body.body_headlight": "a0912ac3",
+    "base.exhaust": "851033ac",
+    "base.interior": "d69078e2",
+    "base.mirror": "3f5306e0",
+    "base.window": "94211161",
+    "wheel.wheel": "72c8f57d",
+    "door.door": "f5127301",
+    "trunk_b.trunk": "20ee87af",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
+   },
+   "kits": [
+    "player_b1c0"
+   ]
+  },
+  {
+   "id": "urban_05",
+   "code": "urban_05",
+   "label": "Hozuki MH2",
+   "base_look": "mizutani_hozuki__basic_urban_05",
+   "looks": [
+    "mizutani_hozuki__basic_urban_05",
+    "mizutani_hozuki__basic_urban_06",
+    "mizutani_hozuki__basic_urban_07",
+    "mizutani_hozuki__basic_urban_08",
+    "mizutani_hozuki__basic_poor_03",
+    "mizutani_hozuki__basic_poor_06",
+    "mizutani_hozuki__basic_suburban_04",
+    "mizutani_hozuki__basic_suburban_08"
+   ],
+   "look_labels": {
+    "mizutani_hozuki__basic_urban_05": "Hozuki MH2",
+    "mizutani_hozuki__basic_urban_06": "Urban 06",
+    "mizutani_hozuki__basic_urban_07": "Urban 07",
+    "mizutani_hozuki__basic_urban_08": "Urban 08",
+    "mizutani_hozuki__basic_poor_03": "Poor 03",
+    "mizutani_hozuki__basic_poor_06": "Poor 06",
+    "mizutani_hozuki__basic_suburban_04": "Suburban 04",
+    "mizutani_hozuki__basic_suburban_08": "Suburban 08"
+   },
+   "options": {
+    "bumper_front.bumper": "bffac4c7",
+    "bumper_back.bumper": "7e84712d",
+    "hood_a.hood": "4b4906a1",
+    "trunk_a.trunk": "14dc68d5",
+    "base.body": "0a64410c",
+    "base.body.body_headlight": "9cf32fbf",
+    "base.exhaust": "2da8cdf2",
+    "base.interior": "d69078e2",
+    "base.mirror": "3f5306e0",
+    "base.window": "39b160b9",
+    "wheel.tire": "5dd95fc8",
+    "wheel.wheel": "14fad995",
+    "door.door": "f5127301",
+    "trunk_b.trunk": "2c92efcb",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
+   },
+   "kits": []
+  },
+  {
    "id": "poor_01",
    "code": "poor_01",
    "label": "Poor",
@@ -26,6 +107,13 @@
     "mizutani_hozuki__basic_poor_11",
     "mizutani_hozuki__basic_poor_15"
    ],
+   "look_labels": {
+    "mizutani_hozuki__basic_poor_01": "Poor",
+    "mizutani_hozuki__basic_poor_04": "Poor 04",
+    "mizutani_hozuki__basic_poor_08": "Poor 08",
+    "mizutani_hozuki__basic_poor_11": "Poor 11",
+    "mizutani_hozuki__basic_poor_15": "Poor 15"
+   },
    "options": {
     "bumper_front.bumper": "bffac4c7",
     "bumper_back.bumper": "7e84712d",
@@ -40,7 +128,11 @@
     "wheel.tire": "3546ca88",
     "wheel.wheel": "259540ad",
     "door.door": "f5127301",
-    "trunk_b.trunk": "2c92efcb"
+    "trunk_b.trunk": "2c92efcb",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
    },
    "kits": []
   },
@@ -56,6 +148,13 @@
     "mizutani_hozuki__basic_suburban_01",
     "mizutani_hozuki__basic_q301_no_wheels_01"
    ],
+   "look_labels": {
+    "mizutani_hozuki__basic_poor_05": "Poor 05",
+    "mizutani_hozuki__basic_poor_10": "Poor 10",
+    "mizutani_hozuki__basic_poor_14": "Poor 14",
+    "mizutani_hozuki__basic_suburban_01": "Suburban",
+    "mizutani_hozuki__basic_q301_no_wheels_01": "Q301 no wheels"
+   },
    "options": {
     "bumper_front.bumper": "bffac4c7",
     "bumper_back.bumper": "7e84712d",
@@ -70,7 +169,11 @@
     "wheel.tire": "3546ca88",
     "wheel.wheel": "b04164e5",
     "door.door": "f5127301",
-    "trunk_b.trunk": "2c92efcb"
+    "trunk_b.trunk": "2c92efcb",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
    },
    "kits": []
   },
@@ -84,6 +187,11 @@
     "mizutani_hozuki__basic_poor_12",
     "mizutani_hozuki__basic_suburban_09"
    ],
+   "look_labels": {
+    "mizutani_hozuki__basic_poor_07": "Poor 07",
+    "mizutani_hozuki__basic_poor_12": "Poor 12",
+    "mizutani_hozuki__basic_suburban_09": "Suburban 09"
+   },
    "options": {
     "bumper_front.bumper": "bffac4c7",
     "bumper_back.bumper": "7e84712d",
@@ -98,7 +206,11 @@
     "wheel.tire": "3546ca88",
     "wheel.wheel": "d52203cd",
     "door.door": "f5127301",
-    "trunk_b.trunk": "2c92efcb"
+    "trunk_b.trunk": "2c92efcb",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
    },
    "kits": []
   },
@@ -110,6 +222,9 @@
    "looks": [
     "mizutani_hozuki__basic_poor_junk_01"
    ],
+   "look_labels": {
+    "mizutani_hozuki__basic_poor_junk_01": "Poor junk"
+   },
    "options": {
     "bumper_front.bumper": "9d5e1cfc",
     "bumper_back.bumper": "e4493e5e",
@@ -124,7 +239,13 @@
     "wheel.tire": "3546ca88",
     "wheel.wheel": "d52203cd",
     "door.door": "f5127301",
-    "trunk_b.trunk": "2c92efcb"
+    "trunk_b.trunk": "2c92efcb",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.junk_enginebay": "8db6a8af",
+    "paint.junk_fuelcell": "2264528f",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
    },
    "kits": []
   },
@@ -136,6 +257,9 @@
    "looks": [
     "mizutani_hozuki__basic_poor_junk_02"
    ],
+   "look_labels": {
+    "mizutani_hozuki__basic_poor_junk_02": "Poor junk 02"
+   },
    "options": {
     "bumper_front.bumper": "9d5e1cfc",
     "bumper_back.bumper": "e4493e5e",
@@ -149,7 +273,13 @@
     "wheel.tire": "3546ca88",
     "wheel.wheel": "259540ad",
     "door.door": "f5127301",
-    "trunk_b.trunk": "2c92efcb"
+    "trunk_b.trunk": "2c92efcb",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.junk_enginebay": "8db6a8af",
+    "paint.junk_fuelcell": "2264528f",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
    },
    "kits": []
   },
@@ -162,6 +292,10 @@
     "mizutani_hozuki__basic_poor_junk_03",
     "mizutani_hozuki__basic_q301_no_wheels_02"
    ],
+   "look_labels": {
+    "mizutani_hozuki__basic_poor_junk_03": "Poor junk 03",
+    "mizutani_hozuki__basic_q301_no_wheels_02": "Q301 no wheels 02"
+   },
    "options": {
     "bumper_front.bumper": "9d5e1cfc",
     "bumper_back.bumper": "e4493e5e",
@@ -176,7 +310,13 @@
     "wheel.tire": "3546ca88",
     "wheel.wheel": "f657c335",
     "door.door": "f5127301",
-    "trunk_b.trunk": "2c92efcb"
+    "trunk_b.trunk": "2c92efcb",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.junk_enginebay": "8db6a8af",
+    "paint.junk_fuelcell": "2264528f",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
    },
    "kits": []
   },
@@ -188,6 +328,9 @@
    "looks": [
     "mizutani_hozuki__basic_poor_junk_04"
    ],
+   "look_labels": {
+    "mizutani_hozuki__basic_poor_junk_04": "Poor junk 04"
+   },
    "options": {
     "bumper_front.bumper": "9d5e1cfc",
     "bumper_back.bumper": "e4493e5e",
@@ -202,7 +345,11 @@
     "wheel.tire": "5dd95fc8",
     "wheel.wheel": "14fad995",
     "door.door": "f5127301",
-    "trunk_b.trunk": "2c92efcb"
+    "trunk_b.trunk": "2c92efcb",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
    },
    "kits": []
   },
@@ -220,6 +367,15 @@
     "mizutani_hozuki__basic_urban_01",
     "mizutani_hozuki__basic_urban_09"
    ],
+   "look_labels": {
+    "mizutani_hozuki__basic_suburban_05": "Suburban 05",
+    "mizutani_hozuki__basic_suburban_06": "Suburban 06",
+    "mizutani_hozuki__basic_suburban_07": "Suburban 07",
+    "mizutani_hozuki__basic_suburban_10": "Suburban 10",
+    "mizutani_hozuki__basic_web_01": "Web",
+    "mizutani_hozuki__basic_urban_01": "Urban",
+    "mizutani_hozuki__basic_urban_09": "Urban 09"
+   },
    "options": {
     "bumper_front.bumper": "bffac4c7",
     "bumper_back.bumper": "7e84712d",
@@ -234,7 +390,11 @@
     "wheel.tire": "3546ca88",
     "wheel.wheel": "9108cd9d",
     "door.door": "f5127301",
-    "trunk_b.trunk": "2c92efcb"
+    "trunk_b.trunk": "2c92efcb",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
    },
    "kits": []
   },
@@ -254,6 +414,17 @@
     "mizutani_hozuki__basic_suburban_02",
     "mizutani_hozuki__basic_suburban_03"
    ],
+   "look_labels": {
+    "mizutani_hozuki__basic_urban_02": "Urban 02",
+    "mizutani_hozuki__basic_urban_03": "Urban 03",
+    "mizutani_hozuki__basic_urban_04": "Urban 04",
+    "mizutani_hozuki__basic_urban_10": "Urban 10",
+    "mizutani_hozuki__basic_poor_02": "Poor 02",
+    "mizutani_hozuki__basic_poor_09": "Poor 09",
+    "mizutani_hozuki__basic_poor_13": "Poor 13",
+    "mizutani_hozuki__basic_suburban_02": "Suburban 02",
+    "mizutani_hozuki__basic_suburban_03": "Suburban 03"
+   },
    "options": {
     "bumper_front.bumper": "bffac4c7",
     "bumper_back.bumper": "7e84712d",
@@ -268,69 +439,13 @@
     "wheel.tire": "3546ca88",
     "wheel.wheel": "f657c335",
     "door.door": "f5127301",
-    "trunk_b.trunk": "2c92efcb"
+    "trunk_b.trunk": "2c92efcb",
+    "paint.chasis": "504e277a",
+    "paint.fuel_cap": "72e3cc86",
+    "paint.lidar_01": "2f690329",
+    "paint.wipers_01": "9bc9bc9f"
    },
    "kits": []
-  },
-  {
-   "id": "urban_05",
-   "code": "urban_05",
-   "label": "Urban 05",
-   "base_look": "mizutani_hozuki__basic_urban_05",
-   "looks": [
-    "mizutani_hozuki__basic_urban_05",
-    "mizutani_hozuki__basic_urban_06",
-    "mizutani_hozuki__basic_urban_07",
-    "mizutani_hozuki__basic_urban_08",
-    "mizutani_hozuki__basic_poor_03",
-    "mizutani_hozuki__basic_poor_06",
-    "mizutani_hozuki__basic_suburban_04",
-    "mizutani_hozuki__basic_suburban_08"
-   ],
-   "options": {
-    "bumper_front.bumper": "bffac4c7",
-    "bumper_back.bumper": "7e84712d",
-    "hood_a.hood": "4b4906a1",
-    "trunk_a.trunk": "14dc68d5",
-    "base.body": "0a64410c",
-    "base.body.body_headlight": "9cf32fbf",
-    "base.exhaust": "2da8cdf2",
-    "base.interior": "d69078e2",
-    "base.mirror": "3f5306e0",
-    "base.window": "39b160b9",
-    "wheel.tire": "5dd95fc8",
-    "wheel.wheel": "14fad995",
-    "door.door": "f5127301",
-    "trunk_b.trunk": "2c92efcb"
-   },
-   "kits": []
-  },
-  {
-   "id": "player_01",
-   "code": "player_01",
-   "label": "V's own",
-   "base_look": "mizutani_hozuki__basic_player_01",
-   "looks": [
-    "mizutani_hozuki__basic_player_01"
-   ],
-   "options": {
-    "bumper_front.bumper": "dcdc20ab",
-    "bumper_back.bumper": "f1d859f5",
-    "hood_a.hood": "90af82e9",
-    "trunk_a.trunk": "bd29ebbd",
-    "base.body": "dd39815a",
-    "base.body.body_headlight": "a0912ac3",
-    "base.exhaust": "851033ac",
-    "base.interior": "d69078e2",
-    "base.mirror": "3f5306e0",
-    "base.window": "94211161",
-    "wheel.wheel": "72c8f57d",
-    "door.door": "f5127301",
-    "trunk_b.trunk": "20ee87af"
-   },
-   "kits": [
-    "player_b1c0"
-   ]
   }
  ],
  "wrecks": [
@@ -2698,6 +2813,640 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "504e277a",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard2_mizutani_hozuki\\entities\\meshes\\v_standard2_mizutani_hozuki__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "poor_01",
+     "paints": [
+      "poor_01",
+      "urban_01",
+      "suburban_01"
+     ],
+     "looks": [
+      "mizutani_hozuki__basic_burnt_01",
+      "mizutani_hozuki__basic_player_01",
+      "mizutani_hozuki__basic_poor_01",
+      "mizutani_hozuki__basic_poor_02",
+      "mizutani_hozuki__basic_poor_03",
+      "mizutani_hozuki__basic_poor_04",
+      "mizutani_hozuki__basic_poor_05",
+      "mizutani_hozuki__basic_poor_06",
+      "mizutani_hozuki__basic_poor_07",
+      "mizutani_hozuki__basic_poor_08",
+      "mizutani_hozuki__basic_poor_09",
+      "mizutani_hozuki__basic_poor_10",
+      "mizutani_hozuki__basic_poor_11",
+      "mizutani_hozuki__basic_poor_12",
+      "mizutani_hozuki__basic_poor_13",
+      "mizutani_hozuki__basic_poor_14",
+      "mizutani_hozuki__basic_poor_15",
+      "mizutani_hozuki__basic_poor_junk_01",
+      "mizutani_hozuki__basic_poor_junk_02",
+      "mizutani_hozuki__basic_poor_junk_03",
+      "mizutani_hozuki__basic_poor_junk_04",
+      "mizutani_hozuki__basic_q301_no_wheels_01",
+      "mizutani_hozuki__basic_q301_no_wheels_02",
+      "mizutani_hozuki__basic_suburban_01",
+      "mizutani_hozuki__basic_suburban_02",
+      "mizutani_hozuki__basic_suburban_03",
+      "mizutani_hozuki__basic_suburban_04",
+      "mizutani_hozuki__basic_suburban_05",
+      "mizutani_hozuki__basic_suburban_06",
+      "mizutani_hozuki__basic_suburban_07",
+      "mizutani_hozuki__basic_suburban_08",
+      "mizutani_hozuki__basic_suburban_09",
+      "mizutani_hozuki__basic_suburban_10",
+      "mizutani_hozuki__basic_urban_01",
+      "mizutani_hozuki__basic_urban_02",
+      "mizutani_hozuki__basic_urban_03",
+      "mizutani_hozuki__basic_urban_04",
+      "mizutani_hozuki__basic_urban_05",
+      "mizutani_hozuki__basic_urban_06",
+      "mizutani_hozuki__basic_urban_07",
+      "mizutani_hozuki__basic_urban_08",
+      "mizutani_hozuki__basic_urban_09",
+      "mizutani_hozuki__basic_urban_10",
+      "mizutani_hozuki__basic_web_01"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_05",
+      "style:poor_07",
+      "style:poor_junk_01",
+      "style:poor_junk_02",
+      "style:poor_junk_03",
+      "style:poor_junk_04",
+      "style:suburban_05",
+      "style:urban_02",
+      "style:urban_05",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "72e3cc86",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard2_mizutani_hozuki\\entities\\meshes\\v_standard2_mizutani_hozuki__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "poor_02",
+     "paints": [
+      "poor_14",
+      "poor_15",
+      "poor_12",
+      "poor_13",
+      "poor_10",
+      "poor_11",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_10",
+      "suburban_09",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_10",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_09",
+      "urban_08",
+      "player_01"
+     ],
+     "looks": [
+      "mizutani_hozuki__basic_burnt_01",
+      "mizutani_hozuki__basic_player_01",
+      "mizutani_hozuki__basic_poor_01",
+      "mizutani_hozuki__basic_poor_02",
+      "mizutani_hozuki__basic_poor_03",
+      "mizutani_hozuki__basic_poor_04",
+      "mizutani_hozuki__basic_poor_05",
+      "mizutani_hozuki__basic_poor_06",
+      "mizutani_hozuki__basic_poor_07",
+      "mizutani_hozuki__basic_poor_08",
+      "mizutani_hozuki__basic_poor_09",
+      "mizutani_hozuki__basic_poor_10",
+      "mizutani_hozuki__basic_poor_11",
+      "mizutani_hozuki__basic_poor_12",
+      "mizutani_hozuki__basic_poor_13",
+      "mizutani_hozuki__basic_poor_14",
+      "mizutani_hozuki__basic_poor_15",
+      "mizutani_hozuki__basic_poor_junk_01",
+      "mizutani_hozuki__basic_poor_junk_02",
+      "mizutani_hozuki__basic_poor_junk_03",
+      "mizutani_hozuki__basic_poor_junk_04",
+      "mizutani_hozuki__basic_q301_no_wheels_01",
+      "mizutani_hozuki__basic_q301_no_wheels_02",
+      "mizutani_hozuki__basic_suburban_01",
+      "mizutani_hozuki__basic_suburban_02",
+      "mizutani_hozuki__basic_suburban_03",
+      "mizutani_hozuki__basic_suburban_04",
+      "mizutani_hozuki__basic_suburban_05",
+      "mizutani_hozuki__basic_suburban_06",
+      "mizutani_hozuki__basic_suburban_07",
+      "mizutani_hozuki__basic_suburban_08",
+      "mizutani_hozuki__basic_suburban_09",
+      "mizutani_hozuki__basic_suburban_10",
+      "mizutani_hozuki__basic_urban_01",
+      "mizutani_hozuki__basic_urban_02",
+      "mizutani_hozuki__basic_urban_03",
+      "mizutani_hozuki__basic_urban_04",
+      "mizutani_hozuki__basic_urban_05",
+      "mizutani_hozuki__basic_urban_06",
+      "mizutani_hozuki__basic_urban_07",
+      "mizutani_hozuki__basic_urban_08",
+      "mizutani_hozuki__basic_urban_09",
+      "mizutani_hozuki__basic_urban_10",
+      "mizutani_hozuki__basic_web_01"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_05",
+      "style:poor_07",
+      "style:poor_junk_01",
+      "style:poor_junk_02",
+      "style:poor_junk_03",
+      "style:poor_junk_04",
+      "style:suburban_05",
+      "style:urban_02",
+      "style:urban_05",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.junk_enginebay",
+   "label": "Junk enginebay",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "junk_enginebay"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "8db6a8af",
+     "code": "junk_enginebay_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard2_mizutani_hozuki\\entities\\meshes\\v_standard2_mizutani_hozuki__ext01_junk_enginebay_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "junk_01",
+     "paints": [
+      "junk_03",
+      "junk_02",
+      "junk_01"
+     ],
+     "looks": [
+      "mizutani_hozuki__basic_poor_junk_01",
+      "mizutani_hozuki__basic_poor_junk_02",
+      "mizutani_hozuki__basic_poor_junk_03",
+      "mizutani_hozuki__basic_q301_no_wheels_02"
+     ],
+     "origins": [
+      "style:poor_junk_01",
+      "style:poor_junk_02",
+      "style:poor_junk_03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.junk_fuelcell",
+   "label": "Junk fuelcell",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "junk_fuelcell"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "2264528f",
+     "code": "junk_fuelcell_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard2_mizutani_hozuki\\entities\\meshes\\v_standard2_mizutani_hozuki__ext01_junk_fuelcell_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "junk_01",
+     "paints": [
+      "junk_03",
+      "junk_02",
+      "junk_01"
+     ],
+     "looks": [
+      "mizutani_hozuki__basic_poor_junk_01",
+      "mizutani_hozuki__basic_poor_junk_02",
+      "mizutani_hozuki__basic_poor_junk_03",
+      "mizutani_hozuki__basic_q301_no_wheels_02"
+     ],
+     "origins": [
+      "style:poor_junk_01",
+      "style:poor_junk_02",
+      "style:poor_junk_03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.lidar_01",
+   "label": "Lidar",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "lidar_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "2f690329",
+     "code": "lidar_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard2_mizutani_hozuki\\entities\\meshes\\v_standard2_mizutani_hozuki__ext01_lidar_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "poor_01",
+     "paints": [
+      "poor_01",
+      "suburban_01",
+      "urban_01"
+     ],
+     "looks": [
+      "mizutani_hozuki__basic_burnt_01",
+      "mizutani_hozuki__basic_player_01",
+      "mizutani_hozuki__basic_poor_01",
+      "mizutani_hozuki__basic_poor_02",
+      "mizutani_hozuki__basic_poor_03",
+      "mizutani_hozuki__basic_poor_04",
+      "mizutani_hozuki__basic_poor_05",
+      "mizutani_hozuki__basic_poor_06",
+      "mizutani_hozuki__basic_poor_07",
+      "mizutani_hozuki__basic_poor_08",
+      "mizutani_hozuki__basic_poor_09",
+      "mizutani_hozuki__basic_poor_10",
+      "mizutani_hozuki__basic_poor_11",
+      "mizutani_hozuki__basic_poor_12",
+      "mizutani_hozuki__basic_poor_13",
+      "mizutani_hozuki__basic_poor_14",
+      "mizutani_hozuki__basic_poor_15",
+      "mizutani_hozuki__basic_poor_junk_01",
+      "mizutani_hozuki__basic_poor_junk_02",
+      "mizutani_hozuki__basic_poor_junk_03",
+      "mizutani_hozuki__basic_poor_junk_04",
+      "mizutani_hozuki__basic_q301_no_wheels_01",
+      "mizutani_hozuki__basic_q301_no_wheels_02",
+      "mizutani_hozuki__basic_suburban_01",
+      "mizutani_hozuki__basic_suburban_02",
+      "mizutani_hozuki__basic_suburban_03",
+      "mizutani_hozuki__basic_suburban_04",
+      "mizutani_hozuki__basic_suburban_05",
+      "mizutani_hozuki__basic_suburban_06",
+      "mizutani_hozuki__basic_suburban_07",
+      "mizutani_hozuki__basic_suburban_08",
+      "mizutani_hozuki__basic_suburban_09",
+      "mizutani_hozuki__basic_suburban_10",
+      "mizutani_hozuki__basic_urban_01",
+      "mizutani_hozuki__basic_urban_02",
+      "mizutani_hozuki__basic_urban_03",
+      "mizutani_hozuki__basic_urban_04",
+      "mizutani_hozuki__basic_urban_05",
+      "mizutani_hozuki__basic_urban_06",
+      "mizutani_hozuki__basic_urban_07",
+      "mizutani_hozuki__basic_urban_08",
+      "mizutani_hozuki__basic_urban_09",
+      "mizutani_hozuki__basic_urban_10",
+      "mizutani_hozuki__basic_web_01"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_05",
+      "style:poor_07",
+      "style:poor_junk_01",
+      "style:poor_junk_02",
+      "style:poor_junk_03",
+      "style:poor_junk_04",
+      "style:suburban_05",
+      "style:urban_02",
+      "style:urban_05",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.wipers_01",
+   "label": "Wipers",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "wipers_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "9bc9bc9f",
+     "code": "wipers_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard2_mizutani_hozuki\\entities\\meshes\\v_standard2_mizutani_hozuki__ext01_wipers_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "poor_02",
+     "paints": [
+      "poor_01",
+      "suburban_01",
+      "urban_01",
+      "player_01",
+      "poor_02",
+      "poor_03",
+      "poor_04",
+      "poor_05",
+      "poor_06",
+      "poor_07",
+      "poor_08",
+      "poor_09",
+      "poor_10",
+      "poor_11",
+      "poor_12",
+      "poor_13",
+      "poor_14",
+      "poor_15",
+      "suburban_02",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "suburban_09",
+      "suburban_10",
+      "urban_02",
+      "urban_03",
+      "urban_04",
+      "urban_05",
+      "urban_06",
+      "urban_07",
+      "urban_08",
+      "urban_09",
+      "urban_10"
+     ],
+     "looks": [
+      "mizutani_hozuki__basic_burnt_01",
+      "mizutani_hozuki__basic_player_01",
+      "mizutani_hozuki__basic_poor_01",
+      "mizutani_hozuki__basic_poor_02",
+      "mizutani_hozuki__basic_poor_03",
+      "mizutani_hozuki__basic_poor_04",
+      "mizutani_hozuki__basic_poor_05",
+      "mizutani_hozuki__basic_poor_06",
+      "mizutani_hozuki__basic_poor_07",
+      "mizutani_hozuki__basic_poor_08",
+      "mizutani_hozuki__basic_poor_09",
+      "mizutani_hozuki__basic_poor_10",
+      "mizutani_hozuki__basic_poor_11",
+      "mizutani_hozuki__basic_poor_12",
+      "mizutani_hozuki__basic_poor_13",
+      "mizutani_hozuki__basic_poor_14",
+      "mizutani_hozuki__basic_poor_15",
+      "mizutani_hozuki__basic_poor_junk_01",
+      "mizutani_hozuki__basic_poor_junk_02",
+      "mizutani_hozuki__basic_poor_junk_03",
+      "mizutani_hozuki__basic_poor_junk_04",
+      "mizutani_hozuki__basic_q301_no_wheels_01",
+      "mizutani_hozuki__basic_q301_no_wheels_02",
+      "mizutani_hozuki__basic_suburban_01",
+      "mizutani_hozuki__basic_suburban_02",
+      "mizutani_hozuki__basic_suburban_03",
+      "mizutani_hozuki__basic_suburban_04",
+      "mizutani_hozuki__basic_suburban_05",
+      "mizutani_hozuki__basic_suburban_06",
+      "mizutani_hozuki__basic_suburban_07",
+      "mizutani_hozuki__basic_suburban_08",
+      "mizutani_hozuki__basic_suburban_09",
+      "mizutani_hozuki__basic_suburban_10",
+      "mizutani_hozuki__basic_urban_01",
+      "mizutani_hozuki__basic_urban_02",
+      "mizutani_hozuki__basic_urban_03",
+      "mizutani_hozuki__basic_urban_04",
+      "mizutani_hozuki__basic_urban_05",
+      "mizutani_hozuki__basic_urban_06",
+      "mizutani_hozuki__basic_urban_07",
+      "mizutani_hozuki__basic_urban_08",
+      "mizutani_hozuki__basic_urban_09",
+      "mizutani_hozuki__basic_urban_10",
+      "mizutani_hozuki__basic_web_01"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_05",
+      "style:poor_07",
+      "style:poor_junk_01",
+      "style:poor_junk_02",
+      "style:poor_junk_03",
+      "style:poor_junk_04",
+      "style:suburban_05",
+      "style:urban_02",
+      "style:urban_05",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -2997,6 +3746,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3062,6 +3823,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3127,6 +3900,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3195,6 +3980,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3221,6 +4018,18 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3286,6 +4095,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3351,6 +4172,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3416,6 +4249,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3481,6 +4326,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3546,6 +4403,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3611,6 +4480,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3676,6 +4557,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3741,6 +4634,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3806,6 +4711,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3871,6 +4788,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -3936,6 +4865,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4001,6 +4942,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4066,6 +5019,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4131,6 +5096,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4196,6 +5173,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4261,6 +5250,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4326,6 +5327,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4391,6 +5404,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4456,6 +5481,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4521,6 +5558,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4586,6 +5635,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4651,6 +5712,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4716,6 +5789,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4781,6 +5866,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4846,6 +5943,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4911,6 +6020,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -4976,6 +6097,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5041,6 +6174,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5106,6 +6251,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5171,6 +6328,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5236,6 +6405,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5301,6 +6482,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5366,6 +6559,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5431,6 +6636,24 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_enginebay": {
+     "all": "junk_enginebay"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5496,6 +6719,24 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_enginebay": {
+     "all": "junk_enginebay"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5561,6 +6802,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5623,6 +6876,24 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_enginebay": {
+     "all": "junk_enginebay"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5688,6 +6959,24 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_enginebay": {
+     "all": "junk_enginebay"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   },
@@ -5753,6 +7042,18 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.lidar_01": {
+     "all": "lidar_01"
+    },
+    "paint.wipers_01": {
+     "all": "wipers_01"
     }
    }
   }

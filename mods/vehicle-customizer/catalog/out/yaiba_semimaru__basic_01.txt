@@ -3,34 +3,36 @@ records: Vehicle.v_sport1_yaiba_semimaru_player
 generated 2026-11-08
 
 STYLES (1; a style's other looks are its factory paints)
-  yaiba_semimaru_basic_urban_01 Yaiba semimaru basic urban 5 looks
+  yaiba_semimaru_basic_urban_01 ARV-Q340 Semimaru 5 looks
                                             paints: yaiba_semimaru_basic_urban_02, yaiba_semimaru_basic_urban_03, yaiba_semimaru_basic_urban_04, yaiba_semimaru_basic_urban_05
 WRECKS: yaiba_semimaru_basic_burnt_01
 
-SLOTS (12)
+SLOTS (13)
   Front bumper [bumper_front.bumper] (bumper_front): 1 options
-    bumper_f_01                                     4 paints   5 looks  [style: Yaiba semimaru basic urban]
+    bumper_f_01                                     4 paints   5 looks  [style: ARV-Q340 Semimaru]
   Rear bumper [bumper_back.bumper] (bumper_back): 1 options
-    bumper_b_01                                     4 paints   5 looks  [style: Yaiba semimaru basic urban]
+    bumper_b_01                                     4 paints   5 looks  [style: ARV-Q340 Semimaru]
   Trunk [hood_a.trunk] (hood_a): 1 options
-    trunk_01                                        4 paints   5 looks  [style: Yaiba semimaru basic urban]
+    trunk_01                                        4 paints   5 looks  [style: ARV-Q340 Semimaru]
   Hood [trunk_a.hood] (trunk_a): 1 options
-    hood_01                                         4 paints   5 looks  [style: Yaiba semimaru basic urban]
+    hood_01                                         4 paints   5 looks  [style: ARV-Q340 Semimaru]
   Body [base.body] (Base): 1 options
-    body_01                                         4 paints   6 looks  [style: Yaiba semimaru basic urban] [wreck: yaiba_semimaru_basic_burnt_01]
+    body_01                                         4 paints   6 looks  [style: ARV-Q340 Semimaru] [wreck: yaiba_semimaru_basic_burnt_01]
   Interior [base.interior] (Base): 1 options
-    interior_01                                     2 paints   6 looks  [style: Yaiba semimaru basic urban] [wreck: yaiba_semimaru_basic_burnt_01]
+    interior_01                                     2 paints   6 looks  [style: ARV-Q340 Semimaru] [wreck: yaiba_semimaru_basic_burnt_01]
   Seats: front left [base.seat] (Base): 1 options
-    seat_fl_01                                      2 paints   6 looks  [style: Yaiba semimaru basic urban] [wreck: yaiba_semimaru_basic_burnt_01]
+    seat_fl_01                                      2 paints   6 looks  [style: ARV-Q340 Semimaru] [wreck: yaiba_semimaru_basic_burnt_01]
   Seats: front right [base.seat.seats_fr] (Base): 1 options
-    seat_fr_01                                      2 paints   6 looks  [style: Yaiba semimaru basic urban] [wreck: yaiba_semimaru_basic_burnt_01]
+    seat_fr_01                                      2 paints   6 looks  [style: ARV-Q340 Semimaru] [wreck: yaiba_semimaru_basic_burnt_01]
   Rims [wheel.wheel] (wheel_front_left, wheel_front_right, wheel_back_left, wheel_back_right): 1 options
-    wheel_01                                        2 paints   5 looks  [style: Yaiba semimaru basic urban]
+    wheel_01                                        2 paints   5 looks  [style: ARV-Q340 Semimaru]
   Doors: a [door.door] (door_front_left_a, door_front_right_a): 1 options
-    door_a_01                                       4 paints   5 looks  [style: Yaiba semimaru basic urban]
+    door_a_01                                       4 paints   5 looks  [style: ARV-Q340 Semimaru]
   Doors: mirror [door.door.door_mirror] (door_front_left_a, door_front_right_a): 1 options
-    door_mirror_01                                  4 paints   5 looks  [style: Yaiba semimaru basic urban]
+    door_mirror_01                                  4 paints   5 looks  [style: ARV-Q340 Semimaru]
   Wheel (brake) [brake.wheel] (brake_front_left, brake_front_right): 1 options
-    wheel_02                                        3 paints   5 looks  [style: Yaiba semimaru basic urban]
+    wheel_02                                        3 paints   5 looks  [style: ARV-Q340 Semimaru]
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                      4 paints   6 looks  [style: ARV-Q340 Semimaru] [wreck: yaiba_semimaru_basic_burnt_01]
 
 KITS (0)

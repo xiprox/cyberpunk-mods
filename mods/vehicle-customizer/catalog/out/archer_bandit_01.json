@@ -16,16 +16,21 @@
   {
    "id": "archer_bandit_bandit_01",
    "code": "archer_bandit_bandit_01",
-   "label": "Archer bandit bandit",
+   "label": "Bandit",
    "base_look": "archer_bandit_bandit_01",
    "looks": [
     "archer_bandit_bandit_01",
     "archer_bandit_bandit_02"
    ],
+   "look_labels": {
+    "archer_bandit_bandit_01": "Bandit",
+    "archer_bandit_bandit_02": "Bandit 02"
+   },
    "options": {
     "base.body": "0ada66c8",
     "door.door": "88342189",
-    "door.door.mirror": "d9b29646"
+    "door.door.mirror": "d9b29646",
+    "paint.chasis": "ac5b0f95"
    },
    "kits": [
     "nomad_bf64"
@@ -238,6 +243,66 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "ac5b0f95",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_archer_quartz\\entities\\meshes\\v_standard2_archer_quartz__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "yellow_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "archer_bandit_bandit_01",
+      "archer_bandit_bandit_02",
+      "archer_bandit_burnt_01"
+     ],
+     "origins": [
+      "style:archer_bandit_bandit_01",
+      "wreck:archer_bandit_burnt_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -397,6 +462,9 @@
      "fr": "wheel_fr_05",
      "bl": "wheel_bl_05",
      "br": "wheel_br_05"
+    },
+    "paint.chasis": {
+     "all": "chasis"
     }
    }
   },
@@ -432,6 +500,9 @@
     },
     "base.interior": {
      "all": "interior_02"
+    },
+    "paint.chasis": {
+     "all": "chasis"
     }
    }
   },
@@ -497,6 +568,9 @@
      "fr": "wheel_fr_05",
      "bl": "wheel_bl_05",
      "br": "wheel_br_05"
+    },
+    "paint.chasis": {
+     "all": "chasis"
     }
    }
   }

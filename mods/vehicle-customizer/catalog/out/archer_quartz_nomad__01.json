@@ -17,7 +17,7 @@
   {
    "id": "archer_quartz_nomad_aldecados_02",
    "code": "archer_quartz_nomad_aldecados_02",
-   "label": "Archer quartz nomad aldecados 02",
+   "label": "Aldecados 02",
    "base_look": "archer_quartz_nomad_aldecados_02",
    "looks": [
     "archer_quartz_nomad_aldecados_02",
@@ -32,6 +32,19 @@
     "archer_quartz_nomad_aldecados_03_missiles",
     "archer_quartz_nomad_aldecados_05_missiles"
    ],
+   "look_labels": {
+    "archer_quartz_nomad_aldecados_02": "Aldecados 02",
+    "archer_quartz_nomad_aldecados_03": "Aldecados 03",
+    "archer_quartz_nomad_aldecados_04": "Aldecados 04",
+    "archer_quartz_nomad_aldecados_05": "Aldecados 05",
+    "archer_quartz_nomad_aldecados_01_1": "Aldecados 01",
+    "archer_quartz_nomad_wraiths_03": "Wraiths 03",
+    "archer_quartz_nomad_wraiths_01_1": "Wraiths 01",
+    "archer_quartz_nomad_wraiths_03_missiles": "Wraiths 03 missiles",
+    "archer_quartz_nomad_aldecados_02_missiles": "Aldecados 02 missiles",
+    "archer_quartz_nomad_aldecados_03_missiles": "Aldecados 03 missiles",
+    "archer_quartz_nomad_aldecados_05_missiles": "Aldecados 05 missiles"
+   },
    "options": {
     "bumper_front.bumper": "1e6ab950",
     "bumper_back.bumper": "f8c5ed7a",
@@ -42,7 +55,9 @@
     "base.window.window_f": "9ec39f89",
     "wheel.tire": "c1572690",
     "wheel.wheel": "7256e82d",
-    "door.door": "edba2943"
+    "door.door": "edba2943",
+    "paint.chasis": "32704d05",
+    "paint.fuel_cap": "e9506315"
    },
    "kits": [
     "nomad_0845",
@@ -50,13 +65,52 @@
    ]
   },
   {
+   "id": "archer_quartz_nomad_player_01_missiles",
+   "code": "archer_quartz_nomad_player_01_missiles",
+   "label": "Sidewinder",
+   "base_look": "archer_quartz_nomad_player_01_missiles",
+   "looks": [
+    "archer_quartz_nomad_player_01_missiles",
+    "archer_quartz_nomad_wraiths_04",
+    "archer_quartz_nomad_player_01"
+   ],
+   "look_labels": {
+    "archer_quartz_nomad_player_01_missiles": "Sidewinder",
+    "archer_quartz_nomad_wraiths_04": "Wraiths 04",
+    "archer_quartz_nomad_player_01": "V's own"
+   },
+   "options": {
+    "bumper_front.bumper": "1e6ab950",
+    "bumper_back.bumper": "f8c5ed7a",
+    "hood_a.hood": "8ee0f8f2",
+    "trunk_a.trunk": "74dd0450",
+    "base.body": "a397da9d",
+    "base.interior": "f2374c7b",
+    "base.trunk": "78eeac9c",
+    "base.window.window_f": "9ec39f89",
+    "wheel.tire": "c1572690",
+    "wheel.wheel": "7256e82d",
+    "door.door": "edba2943",
+    "paint.chasis": "32704d05",
+    "paint.fuel_cap": "e9506315"
+   },
+   "kits": [
+    "nomad_0845",
+    "nomad_4e8e",
+    "nomad_8bf0"
+   ]
+  },
+  {
    "id": "archer_quartz_nomad_player_02",
    "code": "archer_quartz_nomad_player_02",
-   "label": "Archer quartz nomad player 02",
+   "label": "Specter",
    "base_look": "archer_quartz_nomad_player_02",
    "looks": [
     "archer_quartz_nomad_player_02"
    ],
+   "look_labels": {
+    "archer_quartz_nomad_player_02": "Specter"
+   },
    "options": {
     "bumper_front.bumper": "1e6ab950",
     "bumper_back.bumper": "f8c5ed7a",
@@ -68,7 +122,9 @@
     "wheel.tire": "c1572690",
     "wheel.wheel": "308a27fd",
     "wheel.wheel.wheel_a1880": "5894c75b",
-    "door.door": "edba2943"
+    "door.door": "edba2943",
+    "paint.chasis": "32704d05",
+    "paint.fuel_cap": "e9506315"
    },
    "kits": [
     "nomad_0845",
@@ -78,7 +134,7 @@
   {
    "id": "archer_quartz_nomad_wraiths_01",
    "code": "archer_quartz_nomad_wraiths_01",
-   "label": "Archer quartz nomad wraiths",
+   "label": "Wraiths",
    "base_look": "archer_quartz_nomad_wraiths_01",
    "looks": [
     "archer_quartz_nomad_wraiths_01",
@@ -90,6 +146,16 @@
     "archer_quartz_nomad_wraiths_05_missiles",
     "archer_quartz_nomad_aldecados_01_missiles"
    ],
+   "look_labels": {
+    "archer_quartz_nomad_wraiths_01": "Wraiths",
+    "archer_quartz_nomad_wraiths_02": "Wraiths 02",
+    "archer_quartz_nomad_wraiths_05": "Wraiths 05",
+    "archer_quartz_nomad_aldecados_01": "Aldecados",
+    "archer_quartz_nomad_wraiths_01_missiles": "Wraiths 01 missiles",
+    "archer_quartz_nomad_wraiths_02_missiles": "Wraiths 02 missiles",
+    "archer_quartz_nomad_wraiths_05_missiles": "Wraiths 05 missiles",
+    "archer_quartz_nomad_aldecados_01_missiles": "Aldecados 01 missiles"
+   },
    "options": {
     "bumper_front.bumper": "1e6ab950",
     "bumper_back.bumper": "f8c5ed7a",
@@ -101,41 +167,14 @@
     "base.window.window_f": "9ec39f89",
     "wheel.tire": "c1572690",
     "wheel.wheel": "7256e82d",
-    "door.door": "edba2943"
+    "door.door": "edba2943",
+    "paint.chasis": "32704d05",
+    "paint.fuel_cap": "e9506315"
    },
    "kits": [
     "nomad_0845",
     "nomad_4e8e",
     "nomad_73a3",
-    "nomad_8bf0"
-   ]
-  },
-  {
-   "id": "archer_quartz_nomad_wraiths_04",
-   "code": "archer_quartz_nomad_wraiths_04",
-   "label": "Archer quartz nomad wraiths 04",
-   "base_look": "archer_quartz_nomad_wraiths_04",
-   "looks": [
-    "archer_quartz_nomad_wraiths_04",
-    "archer_quartz_nomad_player_01",
-    "archer_quartz_nomad_player_01_missiles"
-   ],
-   "options": {
-    "bumper_front.bumper": "1e6ab950",
-    "bumper_back.bumper": "f8c5ed7a",
-    "hood_a.hood": "8ee0f8f2",
-    "trunk_a.trunk": "74dd0450",
-    "base.body": "a397da9d",
-    "base.interior": "f2374c7b",
-    "base.trunk": "78eeac9c",
-    "base.window.window_f": "9ec39f89",
-    "wheel.tire": "c1572690",
-    "wheel.wheel": "7256e82d",
-    "door.door": "edba2943"
-   },
-   "kits": [
-    "nomad_0845",
-    "nomad_4e8e",
     "nomad_8bf0"
    ]
   }
@@ -222,9 +261,9 @@
      ],
      "origins": [
       "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
       "style:archer_quartz_nomad_player_02",
-      "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04"
+      "style:archer_quartz_nomad_wraiths_01"
      ]
     }
    ]
@@ -304,9 +343,9 @@
      ],
      "origins": [
       "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
       "style:archer_quartz_nomad_player_02",
-      "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04"
+      "style:archer_quartz_nomad_wraiths_01"
      ]
     }
    ]
@@ -389,9 +428,9 @@
      ],
      "origins": [
       "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
       "style:archer_quartz_nomad_player_02",
-      "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04"
+      "style:archer_quartz_nomad_wraiths_01"
      ]
     }
    ]
@@ -472,9 +511,9 @@
      ],
      "origins": [
       "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
       "style:archer_quartz_nomad_player_02",
-      "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04"
+      "style:archer_quartz_nomad_wraiths_01"
      ]
     }
    ]
@@ -566,9 +605,9 @@
      ],
      "origins": [
       "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
       "style:archer_quartz_nomad_player_02",
       "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04",
       "wreck:archer_quartz_nomad_burnt_01"
      ]
     }
@@ -648,9 +687,9 @@
      ],
      "origins": [
       "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
       "style:archer_quartz_nomad_player_02",
       "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04",
       "wreck:archer_quartz_nomad_burnt_01"
      ]
     }
@@ -719,8 +758,8 @@
       "archer_quartz_nomad_wraiths_05_missiles"
      ],
      "origins": [
-      "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04"
+      "style:archer_quartz_nomad_player_01_missiles",
+      "style:archer_quartz_nomad_wraiths_01"
      ]
     }
    ]
@@ -799,9 +838,9 @@
      ],
      "origins": [
       "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
       "style:archer_quartz_nomad_player_02",
       "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04",
       "wreck:archer_quartz_nomad_burnt_01"
      ]
     }
@@ -934,9 +973,9 @@
      ],
      "origins": [
       "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
       "style:archer_quartz_nomad_player_02",
-      "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04"
+      "style:archer_quartz_nomad_wraiths_01"
      ]
     }
    ]
@@ -1057,8 +1096,8 @@
      ],
      "origins": [
       "style:archer_quartz_nomad_aldecados_02",
-      "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04"
+      "style:archer_quartz_nomad_player_01_missiles",
+      "style:archer_quartz_nomad_wraiths_01"
      ]
     },
     {
@@ -1264,9 +1303,182 @@
      ],
      "origins": [
       "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
+      "style:archer_quartz_nomad_player_02",
+      "style:archer_quartz_nomad_wraiths_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "32704d05",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_archer_quartz_nomad\\entities\\meshes\\v_standard2_archer_quartz_nomad__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "aldecaldos_01",
+     "paints": [
+      "aldecaldos_01",
+      "wraiths_01",
+      "wraiths_02",
+      "aldecaldos_02",
+      "player_02"
+     ],
+     "looks": [
+      "archer_quartz_nomad_aldecados_01",
+      "archer_quartz_nomad_aldecados_01_1",
+      "archer_quartz_nomad_aldecados_01_missiles",
+      "archer_quartz_nomad_aldecados_02",
+      "archer_quartz_nomad_aldecados_02_missiles",
+      "archer_quartz_nomad_aldecados_03",
+      "archer_quartz_nomad_aldecados_03_missiles",
+      "archer_quartz_nomad_aldecados_04",
+      "archer_quartz_nomad_aldecados_05",
+      "archer_quartz_nomad_aldecados_05_missiles",
+      "archer_quartz_nomad_burnt_01",
+      "archer_quartz_nomad_player_01",
+      "archer_quartz_nomad_player_01_missiles",
+      "archer_quartz_nomad_player_02",
+      "archer_quartz_nomad_wraiths_01",
+      "archer_quartz_nomad_wraiths_01_1",
+      "archer_quartz_nomad_wraiths_01_missiles",
+      "archer_quartz_nomad_wraiths_02",
+      "archer_quartz_nomad_wraiths_02_missiles",
+      "archer_quartz_nomad_wraiths_03",
+      "archer_quartz_nomad_wraiths_03_missiles",
+      "archer_quartz_nomad_wraiths_04",
+      "archer_quartz_nomad_wraiths_05",
+      "archer_quartz_nomad_wraiths_05_missiles"
+     ],
+     "origins": [
+      "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
       "style:archer_quartz_nomad_player_02",
       "style:archer_quartz_nomad_wraiths_01",
-      "style:archer_quartz_nomad_wraiths_04"
+      "wreck:archer_quartz_nomad_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "e9506315",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_archer_quartz_nomad\\entities\\meshes\\v_standard2_archer_quartz_nomad__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "wraiths_01",
+     "paints": [
+      "wraiths_01",
+      "wraiths_02",
+      "aldecaldos_01",
+      "aldecaldos_02",
+      "aldecaldos_05",
+      "player_02"
+     ],
+     "looks": [
+      "archer_quartz_nomad_aldecados_01",
+      "archer_quartz_nomad_aldecados_01_1",
+      "archer_quartz_nomad_aldecados_01_missiles",
+      "archer_quartz_nomad_aldecados_02",
+      "archer_quartz_nomad_aldecados_02_missiles",
+      "archer_quartz_nomad_aldecados_03",
+      "archer_quartz_nomad_aldecados_03_missiles",
+      "archer_quartz_nomad_aldecados_04",
+      "archer_quartz_nomad_aldecados_05",
+      "archer_quartz_nomad_aldecados_05_missiles",
+      "archer_quartz_nomad_burnt_01",
+      "archer_quartz_nomad_player_01",
+      "archer_quartz_nomad_player_01_missiles",
+      "archer_quartz_nomad_player_02",
+      "archer_quartz_nomad_wraiths_01",
+      "archer_quartz_nomad_wraiths_01_1",
+      "archer_quartz_nomad_wraiths_01_missiles",
+      "archer_quartz_nomad_wraiths_02",
+      "archer_quartz_nomad_wraiths_02_missiles",
+      "archer_quartz_nomad_wraiths_03",
+      "archer_quartz_nomad_wraiths_03_missiles",
+      "archer_quartz_nomad_wraiths_04",
+      "archer_quartz_nomad_wraiths_05",
+      "archer_quartz_nomad_wraiths_05_missiles"
+     ],
+     "origins": [
+      "style:archer_quartz_nomad_aldecados_02",
+      "style:archer_quartz_nomad_player_01_missiles",
+      "style:archer_quartz_nomad_player_02",
+      "style:archer_quartz_nomad_wraiths_01",
+      "wreck:archer_quartz_nomad_burnt_01"
      ]
     }
    ]
@@ -1611,9 +1823,9 @@
    "needs": [],
    "origins": [
     "style:archer_quartz_nomad_aldecados_02",
+    "style:archer_quartz_nomad_player_01_missiles",
     "style:archer_quartz_nomad_player_02",
     "style:archer_quartz_nomad_wraiths_01",
-    "style:archer_quartz_nomad_wraiths_04",
     "wreck:archer_quartz_nomad_burnt_01"
    ]
   },
@@ -1688,8 +1900,8 @@
    "made_for": [],
    "needs": [],
    "origins": [
-    "style:archer_quartz_nomad_wraiths_01",
-    "style:archer_quartz_nomad_wraiths_04"
+    "style:archer_quartz_nomad_player_01_missiles",
+    "style:archer_quartz_nomad_wraiths_01"
    ]
   },
   {
@@ -1899,9 +2111,9 @@
    "needs": [],
    "origins": [
     "style:archer_quartz_nomad_aldecados_02",
+    "style:archer_quartz_nomad_player_01_missiles",
     "style:archer_quartz_nomad_player_02",
-    "style:archer_quartz_nomad_wraiths_01",
-    "style:archer_quartz_nomad_wraiths_04"
+    "style:archer_quartz_nomad_wraiths_01"
    ]
   },
   {
@@ -2011,6 +2223,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2069,6 +2287,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2092,6 +2316,12 @@
     },
     "base.interior.nomad_interior": {
      "all": "v_standard2_archer_quartz_nomad__int01_interior_02"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2147,6 +2377,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2202,6 +2438,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2260,6 +2502,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2315,6 +2563,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2370,6 +2624,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2425,13 +2685,19 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "archer_quartz_nomad_wraiths_04": {
    "app": "base\\vehicles\\appearances\\standard\\archer_quartz_nomad.app",
    "app_look": "wraiths_04",
-   "style": "archer_quartz_nomad_wraiths_04",
+   "style": "archer_quartz_nomad_player_01_missiles",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -2483,6 +2749,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2538,6 +2810,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2596,6 +2874,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2651,13 +2935,19 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "archer_quartz_nomad_player_01": {
    "app": "base\\vehicles\\appearances\\standard\\archer_quartz_nomad.app",
    "app_look": "player_01",
-   "style": "archer_quartz_nomad_wraiths_04",
+   "style": "archer_quartz_nomad_player_01_missiles",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -2709,6 +2999,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2764,13 +3060,19 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "archer_quartz_nomad_player_01_missiles": {
    "app": "base\\vehicles\\appearances\\standard\\archer_quartz_nomad.app",
    "app_look": "player_01_missiles",
-   "style": "archer_quartz_nomad_wraiths_04",
+   "style": "archer_quartz_nomad_player_01_missiles",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -2822,6 +3124,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2880,6 +3188,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2935,6 +3249,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2993,6 +3313,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3048,6 +3374,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3103,6 +3435,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3161,6 +3499,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3219,6 +3563,12 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3278,6 +3628,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

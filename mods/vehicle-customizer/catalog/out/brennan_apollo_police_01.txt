@@ -3,32 +3,40 @@ records: Vehicle.ncpd_brennan_apollo_bike, Vehicle.v_sportbike3_brennan_apollo_p
 generated 2026-11-08
 
 STYLES (2; a style's other looks are its factory paints)
-  brennan_apollo_basic_player_02 Brennan apollo basic player 02 1 looks
-                                            kits: engine_player_a_01
-  brennan_apollo_police_basic_police_01 Brennan apollo police basic police 1 looks
+  brennan_apollo_police_basic_police_01 Apollo 650-S Scout 1 looks
                                             kits: kit_police_body_fairing
+  brennan_apollo_basic_player_02 Basic player 02  1 looks
+                                            kits: engine_player_a_01
 WRECKS: brennan_apollo_basic_burnt_player_02, brennan_apollo_police_basic_burnt_police_01
 
-SLOTS (6)
+SLOTS (10)
   Body: a police [base.body] (Base): 2 options
-    body_a_police_01                                1 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo police basic police] [wreck: brennan_apollo_police_basic_burnt_police_01]
-    body_b_player_01                                0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
+    body_a_police_01                                1 paints   2 looks  [style: Apollo 650-S Scout] [wreck: brennan_apollo_police_basic_burnt_police_01]
+    body_b_player_01                                0 paints   2 looks  [style: Basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
   Body: back police [base.body.body_b_police] (Base): 2 options
-    body_a_player_01                                0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
-    body_b_police_01                                1 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo police basic police] [wreck: brennan_apollo_police_basic_burnt_police_01]
+    body_a_player_01                                0 paints   2 looks  [style: Basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
+    body_b_police_01                                1 paints   2 looks  [style: Apollo 650-S Scout] [wreck: brennan_apollo_police_basic_burnt_police_01]
   Exhaust [base.exhaust] (Base): 2 options
-    exhaust_02                                      1 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo police basic police] [wreck: brennan_apollo_police_basic_burnt_police_01]
-    exhaust_04                                      0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
+    exhaust_02                                      1 paints   2 looks  [style: Apollo 650-S Scout] [wreck: brennan_apollo_police_basic_burnt_police_01]
+    exhaust_04                                      0 paints   2 looks  [style: Basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
   Fairing [base.fairing] (Base): 2 options
-    fairing_player_01                               0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
-    fairing_police_01                               0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo police basic police] [wreck: brennan_apollo_police_basic_burnt_police_01]
+    fairing_player_01                               0 paints   2 looks  [style: Basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
+    fairing_police_01                               0 paints   2 looks  [style: Apollo 650-S Scout] [wreck: brennan_apollo_police_basic_burnt_police_01]
   Wheel (axle_back_wheel) [axle_back_wheel.wheel] (axle_back_wheel): 2 options
-    wheel_b_02                                      1 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic player 02] [style: Brennan apollo police basic police]
-    wheel_b_kurtz_01                                1 paints   1 looks  [car: v_sportbike3_brennan_apollo] [wreck: brennan_apollo_police_basic_burnt_police_01]
+    wheel_b_02                                      1 paints   2 looks  [style: Basic player 02] [style: Apollo 650-S Scout]
+    wheel_b_kurtz_01                                1 paints   1 looks  [wreck: brennan_apollo_police_basic_burnt_police_01]
   Wheel (wheel_front_rot_set) [wheel_front_rot_set.wheel] (wheel_front_rot_set): 2 options
-    wheel_f_02                                      1 paints   3 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic player 02] [style: Brennan apollo police basic police] [wreck: brennan_apollo_basic_burnt_player_02]
-    wheel_f_kurtz_01                                1 paints   1 looks  [car: v_sportbike3_brennan_apollo] [wreck: brennan_apollo_police_basic_burnt_police_01]
+    wheel_f_02                                      1 paints   3 looks  [style: Basic player 02] [style: Apollo 650-S Scout] [wreck: brennan_apollo_basic_burnt_player_02]
+    wheel_f_kurtz_01                                1 paints   1 looks  [wreck: brennan_apollo_police_basic_burnt_police_01]
+  Axle a [paint.axle_a_01] (Base): 1 options
+    axle_a_01                                       3 paints   4 looks  [style: Basic player 02] [style: Apollo 650-S Scout] [wreck: brennan_apollo_basic_burnt_player_02] [wreck: brennan_apollo_police_basic_burnt_police_01]
+  Axle back [paint.axle_b_01] (Base): 1 options
+    axle_b_02                                       3 paints   4 looks  [style: Basic player 02] [style: Apollo 650-S Scout] [wreck: brennan_apollo_basic_burnt_player_02] [wreck: brennan_apollo_police_basic_burnt_police_01]
+  Fuel cap [paint.fuelcap_01] (fuel_cap): 1 options
+    fuelcap_01                                     16 paints   4 looks  [style: Basic player 02] [style: Apollo 650-S Scout] [wreck: brennan_apollo_basic_burnt_player_02] [wreck: brennan_apollo_police_basic_burnt_police_01]
+  Handlebar [paint.handlebar_01] (Base): 1 options
+    steering_01                                    10 paints   4 looks  [style: Basic player 02] [style: Apollo 650-S Scout] [wreck: brennan_apollo_basic_burnt_player_02] [wreck: brennan_apollo_police_basic_burnt_police_01]
 
 KITS (2)
-  engine_player_a_01                             1 parts   2 looks  [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
-  kit_police_body_fairing                        3 parts   2 looks  [style: Brennan apollo police basic police] [wreck: brennan_apollo_police_basic_burnt_police_01]
+  engine_player_a_01                             1 parts   2 looks  [style: Basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
+  kit_police_body_fairing                        3 parts   2 looks  [style: Apollo 650-S Scout] [wreck: brennan_apollo_police_basic_burnt_police_01]

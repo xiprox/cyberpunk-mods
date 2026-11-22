@@ -16,11 +16,14 @@
   {
    "id": "mahir_supron_kurtz_basic_base_01",
    "code": "mahir_supron_kurtz_basic_base_01",
-   "label": "Mahir supron kurtz basic base",
+   "label": "Base",
    "base_look": "mahir_supron_kurtz_basic_base_01",
    "looks": [
     "mahir_supron_kurtz_basic_base_01"
    ],
+   "look_labels": {
+    "mahir_supron_kurtz_basic_base_01": "Base"
+   },
    "options": {
     "base.body": "a2c15eb6",
     "base.body.v_standard25_mahir_supron_kurtz_ext01_body_front_kurtz": "3cba3707",
@@ -45,11 +48,14 @@
   {
    "id": "mahir_supron_kurtz_basic_kurtz_01",
    "code": "mahir_supron_kurtz_basic_kurtz_01",
-   "label": "Mahir supron kurtz basic kurtz",
+   "label": "Kurtz",
    "base_look": "mahir_supron_kurtz_basic_kurtz_01",
    "looks": [
     "mahir_supron_kurtz_basic_kurtz_01"
    ],
+   "look_labels": {
+    "mahir_supron_kurtz_basic_kurtz_01": "Kurtz"
+   },
    "options": {
     "base.body": "a2c15eb6",
     "base.body.v_standard25_mahir_supron_kurtz_ext01_body_front_kurtz": "3cba3707",
@@ -76,11 +82,14 @@
   {
    "id": "mahir_supron_kurtz_basic_kurtz_militia_01",
    "code": "mahir_supron_kurtz_basic_kurtz_militia_01",
-   "label": "Mahir supron kurtz basic kurtz militia",
+   "label": "Kurtz militia",
    "base_look": "mahir_supron_kurtz_basic_kurtz_militia_01",
    "looks": [
     "mahir_supron_kurtz_basic_kurtz_militia_01"
    ],
+   "look_labels": {
+    "mahir_supron_kurtz_basic_kurtz_militia_01": "Kurtz militia"
+   },
    "options": {
     "base.body": "a2c15eb6",
     "base.body.v_standard25_mahir_supron_kurtz_ext01_body_front_kurtz": "3cba3707",
@@ -107,11 +116,14 @@
   {
    "id": "mahir_supron_kurtz_basic_player_01",
    "code": "mahir_supron_kurtz_basic_player_01",
-   "label": "Mahir supron kurtz basic player",
+   "label": "Trailbruiser",
    "base_look": "mahir_supron_kurtz_basic_player_01",
    "looks": [
     "mahir_supron_kurtz_basic_player_01"
    ],
+   "look_labels": {
+    "mahir_supron_kurtz_basic_player_01": "Trailbruiser"
+   },
    "options": {
     "base.body": "a2c15eb6",
     "base.body.v_standard25_mahir_supron_kurtz_ext01_body_front_kurtz": "f7587840",
@@ -172,7 +184,7 @@
     {
      "id": "a2c15eb6",
      "code": "body_base_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_body_base_01.mesh"
      },
@@ -248,7 +260,7 @@
     {
      "id": "3cba3707",
      "code": "v_standard25_mahir_supron_kurtz_body_front_kurtz_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz_ext01_body_front_kurtz_01.mesh"
      },
@@ -288,7 +300,7 @@
     {
      "id": "f7587840",
      "code": "v_standard25_mahir_supron_kurtz_body_front_kurtz_02",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz_ext01_body_front_kurtz_02.mesh"
      },
@@ -349,7 +361,7 @@
     {
      "id": "4e6c0fe7",
      "code": "v_standard25_mahir_supron_kurtz_body_kurtz_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz_ext01_body_kurtz_01.mesh"
      },
@@ -389,7 +401,7 @@
     {
      "id": "8bfb90d1",
      "code": "v_standard25_mahir_supron_kurtz_body_kurtz_03",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz_ext01_body_kurtz_03.mesh"
      },
@@ -447,7 +459,7 @@
     {
      "id": "265476f1",
      "code": "interior_kurtz_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__int01_interior_kurtz_01.mesh"
      },
@@ -518,7 +530,7 @@
     {
      "id": "c8145bf8",
      "code": "v_standard25_mahir_supron_kurtz_roof_kurtz_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz_ext01_roof_kurtz_01.mesh"
      },
@@ -595,7 +607,7 @@
     {
      "id": "690a5e99",
      "code": "v_standard25_mahir_supron_kurtz_roof_parts_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz_ext01_roof_parts_01.mesh"
      },
@@ -623,7 +635,7 @@
     {
      "id": "5798b108",
      "code": "v_standard25_mahir_supron_kurtz_roof_lights_militia_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz_ext01_roof_lights_militia_01.mesh"
      },
@@ -678,7 +690,7 @@
     {
      "id": "3b3cf1f2",
      "code": "window_kurtz_f_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_window_kurtz_f_01.mesh"
      },
@@ -704,7 +716,7 @@
     {
      "id": "509f0a89",
      "code": "window_f_02",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron__ext01_window_f_02.mesh"
      },
@@ -801,7 +813,7 @@
     {
      "id": "f2b10b58",
      "code": "tire_kurtz_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_tire_kurtz_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_tire_kurtz_01.mesh",
@@ -839,7 +851,7 @@
     {
      "id": "87384af8",
      "code": "tire_03",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron__ext01_tire_fl_03.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron__ext01_tire_fl_03.mesh",
@@ -942,7 +954,7 @@
     {
      "id": "f543dd35",
      "code": "wheel_kurtz_02",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_wheel_kurtz_02.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_wheel_kurtz_02.mesh",
@@ -969,7 +981,7 @@
     {
      "id": "cd972873",
      "code": "wheel_kurtz_01 + wheel_kurtz_02",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_wheel_kurtz_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_wheel_kurtz_01.mesh",
@@ -996,7 +1008,7 @@
     {
      "id": "51cd2945",
      "code": "wheel_kurtz_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_wheel_kurtz_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_wheel_kurtz_01.mesh",
@@ -1021,7 +1033,7 @@
     {
      "id": "ddc7f325",
      "code": "wheel_kurtz_03",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_wheel_kurtz_03.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_wheel_kurtz_03.mesh",
@@ -1117,7 +1129,7 @@
     {
      "id": "199ab371",
      "code": "door_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_door_fl_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_door_fr_01.mesh",
@@ -1235,7 +1247,7 @@
     {
      "id": "7326dcf9",
      "code": "window_kurtz_01",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_window_fl_kurtz_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_window_fr_kurtz_01.mesh",
@@ -1263,7 +1275,7 @@
     {
      "id": "de1eba73",
      "code": "window_kurtz_01 + window_kurtz_02",
-     "vehicle": "v_standard3_mahir_supron_kurtz",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_window_fl_kurtz_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_mahir_supron_kurtz\\entities\\meshes\\v_standard25_mahir_supron_kurtz__ext01_window_fr_kurtz_01.mesh",

@@ -23,13 +23,17 @@
    "looks": [
     "kaukaz_bratsk__basic_concrete_truck_01"
    ],
+   "look_labels": {
+    "kaukaz_bratsk__basic_concrete_truck_01": "Concrete truck"
+   },
    "options": {
     "base.body": "2d776852",
     "base.interior": "207e9efc",
     "wheel.tire": "b69f0ad0",
     "door.door": "5f8b9f99",
     "bumper_front_b.bumper": "773e6425",
-    "wheel_b.tire": "6ea4a147"
+    "wheel_b.tire": "6ea4a147",
+    "paint.bumper_b_01": "d46e503d"
    },
    "kits": []
   }
@@ -819,6 +823,127 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.bumper_b_01",
+   "label": "Bumper back",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "bumper_b_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "d46e503d",
+     "code": "bumper_b_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_bumper_b_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "industrial_04",
+     "paints": [
+      "industrial_02",
+      "industrial_03",
+      "industrial_01",
+      "industrial_04",
+      "industrial_05",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "militech_01",
+      "urban_05",
+      "urban_04",
+      "urban_01",
+      "urban_03",
+      "urban_02"
+     ],
+     "looks": [
+      "kaukaz_bratsk__basic:burnt_01",
+      "kaukaz_bratsk__basic:container_truck_01",
+      "kaukaz_bratsk__basic:container_truck_02",
+      "kaukaz_bratsk__basic:container_truck_03",
+      "kaukaz_bratsk__basic:container_truck_04",
+      "kaukaz_bratsk__basic:container_truck_05",
+      "kaukaz_bratsk__basic:container_truck_burnt_01",
+      "kaukaz_bratsk__basic:default",
+      "kaukaz_bratsk__basic:dump_truck_01",
+      "kaukaz_bratsk__basic:dump_truck_02",
+      "kaukaz_bratsk__basic:dump_truck_03",
+      "kaukaz_bratsk__basic:dump_truck_burnt_01",
+      "kaukaz_bratsk__basic:flatbed_truck_01",
+      "kaukaz_bratsk__basic:flatbed_truck_02",
+      "kaukaz_bratsk__basic:flatbed_truck_03",
+      "kaukaz_bratsk__basic:flatbed_truck_04",
+      "kaukaz_bratsk__basic:fuel_truck",
+      "kaukaz_bratsk__basic:fuel_truck_burnt_01",
+      "kaukaz_bratsk__basic:machine_truck_01",
+      "kaukaz_bratsk__basic:machine_truck_02",
+      "kaukaz_bratsk__basic:machine_truck_burnt_01",
+      "kaukaz_bratsk__basic:metalstud_truck_01",
+      "kaukaz_bratsk__basic:metalstud_truck_02",
+      "kaukaz_bratsk__basic:metalstud_truck_burnt_01",
+      "kaukaz_bratsk__basic_concrete_truck_01",
+      "kaukaz_bratsk__basic_concrete_truck_burnt_01"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:container_truck_01",
+      "look:container_truck_02",
+      "look:container_truck_03",
+      "look:container_truck_04",
+      "look:container_truck_05",
+      "look:container_truck_burnt_01",
+      "look:default",
+      "look:dump_truck_01",
+      "look:dump_truck_02",
+      "look:dump_truck_03",
+      "look:dump_truck_burnt_01",
+      "look:flatbed_truck_01",
+      "look:flatbed_truck_02",
+      "look:flatbed_truck_03",
+      "look:flatbed_truck_04",
+      "look:fuel_truck",
+      "look:fuel_truck_burnt_01",
+      "look:machine_truck_01",
+      "look:machine_truck_02",
+      "look:machine_truck_burnt_01",
+      "look:metalstud_truck_01",
+      "look:metalstud_truck_02",
+      "look:metalstud_truck_burnt_01",
+      "style:concrete_truck_01",
+      "wreck:concrete_truck_burnt_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [],
@@ -880,6 +1005,9 @@
     },
     "base.tank.concrete_tank_a": {
      "all": "v_utility4_kaukaz_bratsk__ext01_concrete_tank_a"
+    },
+    "paint.bumper_b_01": {
+     "all": "bumper_b_01"
     }
    }
   },
@@ -909,6 +1037,9 @@
     },
     "base.tank.concrete_tank_a": {
      "all": "v_utility4_kaukaz_bratsk__ext01_concrete_tank_a"
+    },
+    "paint.bumper_b_01": {
+     "all": "bumper_b_01"
     }
    }
   }

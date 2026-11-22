@@ -14,7 +14,9 @@ whole model family, every look file of the same car. For each it writes:
   an option has meshes, shadows, a default paint, the paints its mesh offers, origin tags and, when it is
   another car's part, that car's name;
 - kits: decorative parts that always appear together in the same looks, as add-ons;
-- looks: for each look, which part fills each slot, so the engine can find it as the car is built.
+- looks: for each look, which part fills each slot, so the engine can find it as the car is built, and its name:
+  the game's own where a record wears it (the Nazare "Racer"), else tidied from the look's;
+- slots for paint alone: a part with no alternatives that the game's own looks repaint (a bike's frame and forks).
 Part numbers are the game's own mesh names, tidied (user, 2026-11-06).
 
 Outputs:
@@ -57,6 +59,8 @@ NOT_A_PAINT = re.compile(r"holo|burnt|damaged|crashed|destroy|wreck|after_accide
 # Looks that are quest effects, not something to sell: the q305 holograms (one spelled "hologrom").
 NOT_A_STYLE = re.compile(r"holo|ghost|glitch|scanner|xray")
 DAMAGE = re.compile(r"bullethole|damage|burnt|dirt_decal")
+# What takes a slot for paint alone must be painted bodywork; these repaint between looks but aren't paint.
+NOT_PAINTED = re.compile(r"light|lamp|glass|window|windscreen|windshield|emissive|proxy|cutout|wheel|tire|rim_")
 DECOR = re.compile(r"sticker|stripe|decal|antenna|light_device|vehicle_lights|sensor|radar|livery|player|police|kurtz|nomad")
 FAMILIES = ["6th_street", "combatcab", "kurtz", "scavengers", "scavenger", "police", "nomad", "player", "deathrace",
             "valentinos", "maelstrom", "tyger", "animals", "sixth", "wraiths", "aldecaldos", "voodoo", "moxes",
@@ -101,6 +105,16 @@ def folder_of(path):
     """The vehicle folder a mesh lives in, such as v_standard2_archer_hella."""
     m = re.search(r"\\(v_[a-z0-9]+_[a-z0-9_]+?|av_[a-z0-9_]+?)\\entities\\", path)
     return m.group(1) if m else ""
+
+
+def paint_label(name):
+    """A part's name for the player: axle_f_01 is "Axle front", ..._ext01_fuelcap_01 "Fuel cap"."""
+    tail = re.sub(r"^.*__(?:ext|int)\d+_", "", name)
+    sides = {"f": "front", "b": "back", "l": "left", "r": "right", "fl": "front left", "fr": "front right",
+             "bl": "back left", "br": "back right"}
+    words = [sides.get(w, w) for w in tail.split("_") if not re.fullmatch(r"[a-z]?\d+", w)]
+    text = " ".join(words).replace("fuelcap", "fuel cap") or name
+    return text[:1].upper() + text[1:]
 
 
 def tail_tokens(mesh):
@@ -667,7 +681,8 @@ def build_catalog(r, ent, family_ents, names_by_folder, entry):
             meshes = [o["meshes"][c] for c in corners]
             folder = folder_of(meshes[0])
             vehicle = None
-            if folder and family_key(folder + "__.ent") != family:
+            # Another car's only if its folder isn't this model's: the Nazare's family is v_..._nemesis_basic, its folder v_..._nemesis.
+            if folder and family != family_key(folder + "__.ent") and not family.startswith(family_key(folder + "__.ent") + "_"):
                 vehicle = names_by_folder.get(family_key(folder + "__.ent")) or folder
             paints = [p for p in r.paints(meshes[0]) if not NOT_A_PAINT.search(p)]
             usual = [p for p, _n in o["paint_use"].most_common() if not NOT_A_PAINT.search(p)]
@@ -811,7 +826,75 @@ def build_catalog(r, ent, family_ents, names_by_folder, entry):
             kit["code"] += f"_{counts[kit['code']]}"
     kits.sort(key=lambda k: (k["family"], k["code"]))
 
+    # --- parts the game only repaints ---
+    # A part with no alternatives and no mount point (a bike's frame, forks, fuel cap) never got a slot, so nothing could
+    # paint it, though the game's own looks do: the Racer is seven parts in one paint (RECORD.md, 2026-11-08). One gets a
+    # slot for paint alone if it's on the outside and the looks wear at least two paints. Where its mesh differs from look
+    # to look (handlebars follow the fairing) each mesh is an option, so a style offers the paints its own mesh has.
+    taken = {n for by in slot_parts.values() for v in by.values() for n in v.values()} | {p["name"] for k in kits for p in k["parts"]}
+    plain = collections.defaultdict(lambda: {"by_look": {}, "worn": collections.Counter(), "classes": set(), "slot": None})
+    for (app, app_look), data in looks.items():
+        key = look_key(app, app_look)
+        for name, part in data["parts"].items():
+            text = (name + " " + base_name(part["mesh"])).lower()
+            if name in taken or "Mesh" not in part["cls"] or "__ext" not in base_name(part["mesh"]).lower() \
+                    or NOT_A_PART.search(text) or NOT_PAINTED.search(text):
+                continue
+            info = plain[name]
+            info["by_look"][key] = part["mesh"]
+            info["classes"].add(part["cls"])
+            info["slot"] = info["slot"] or part["slot"]
+            if not NOT_A_PAINT.search(part["paint"]):
+                info["worn"][part["paint"]] += 1
+    paint_slots = []
+    for name, info in sorted(plain.items()):
+        if len(info["worn"]) < 2 or not set(info["by_look"]) & set(reachable):
+            continue
+        slot_id = "paint." + name.lower()
+        options = []
+        for mesh in sorted(set(info["by_look"].values())):
+            paints = [p for p in r.paints(mesh) if not NOT_A_PAINT.search(p)]
+            if len(paints) < 2:
+                continue
+            ident = short_id(slot_id + "|" + mesh)
+            wearing = sorted(k for k, m in info["by_look"].items() if m == mesh)
+            for key in wearing:
+                choice[(key, slot_id)] = ident
+                slot_parts[key][slot_id] = {"all": name}
+            usual = [p for p, _n in info["worn"].most_common() if p in paints]
+            options.append({"id": ident, "code": part_code([mesh]), "vehicle": None, "meshes": {"all": mesh}, "shadows": {},
+                            "classes": sorted(info["classes"]), "default_paint": usual[0] if usual else paints[0],
+                            "paints": paints, "looks": wearing})
+        if options:
+            options.sort(key=lambda o: (-len(o["looks"]), o["code"]))
+            paint_slots.append({"id": slot_id, "label": paint_label(name), "kind": "paint", "group": "paint", "corners": ["all"],
+                                "mounts": [info["slot"] or "Base"], "positions": [[0.0, 0.0, 0.0]], "rotations": [[0.0, 0.0, 0.0, 1.0]],
+                                "roles": [name], "paint_only": True, "options": options})
+
     # --- styles ---
+    # The game's own names for looks, where a record wears them: the shortest, so the Racer isn't called after its copies.
+    named = {}
+    for x in entry["records"]:
+        look, display = x.get("look"), x.get("display")
+        if look in reachable and display and (look not in named or len(display) < len(named[look])):
+            named[look] = display
+    prefix = os.path.commonprefix(sorted(reachable))
+    prefix = len(prefix[:prefix.rfind("_") + 1]) if len(reachable) > 1 else 0
+
+    def given_name(look):
+        quoted = re.search(r'"([^"]+)"', named[look])
+        return quoted.group(1) if quoted else named[look]
+
+    def tidy(look):
+        name = short(look)
+        if name == look:
+            name = look[prefix:] or look
+        name = re.sub(r"_0?1$", "", name).replace("_", " ")
+        return {"player": "V's own", "6th street": "6th Street", "combatcab": "Combat cab"}.get(name, name[:1].upper() + name[1:])
+
+    def look_name(look):
+        return given_name(look) if look in named else tidy(look)
+
     stem = lambda n: re.sub(r"(_\d+)+$|_new$", "", short(n))  # noqa: E731
     wrecks = sorted(n for n in reachable if WRECK.search(n))
     groups = collections.defaultdict(list)
@@ -824,14 +907,24 @@ def build_catalog(r, ent, family_ents, names_by_folder, entry):
     styles = []
     for (sig, kit_sig), members in groups.items():
         common = collections.Counter(stem(m) for m in members).most_common(1)[0][0]
-        members.sort(key=lambda n: (stem(n) != common, len(short(n)), short(n)))
+        # A look the game names leads its style, so the Racer is bought as the Racer and not as a blue bike repainted.
+        members.sort(key=lambda n: (n not in named, stem(n) != common, len(short(n)), short(n)))
         base = members[0]
-        label = re.sub(r"_0?1$", "", short(base)).replace("_", " ")
-        label = {"player": "V's own", "6th street": "6th Street", "combatcab": "Combat cab"}.get(
-            label, label[:1].upper() + label[1:])
-        styles.append({"id": short(base), "code": short(base), "label": label, "base_look": base,
-                       "looks": members, "options": {s["id"]: o for s, o in zip(slots, sig) if o},
+        styles.append({"id": short(base), "code": short(base), "label": look_name(base), "base_look": base,
+                       "looks": members, "look_labels": {m: look_name(m) for m in members}, "options": {s["id"]: o for s, o in zip(slots, sig) if o},
                        "kits": list(kit_sig)})
+    # Records sharing a name would make styles that read the same; those keep their looks' own words.
+    same = collections.Counter(s["label"] for s in styles)
+    for s in styles:
+        if same[s["label"]] > 1:
+            s["label"] = tidy(s["base_look"])
+    for s in styles:
+        for slot in paint_slots:
+            # Only where the whole style has one mesh there, so what's offered is what the part really has.
+            found = {choice.get((look, slot["id"])) for look in s["looks"]}
+            if len(found) == 1 and None not in found:
+                s["options"][slot["id"]] = found.pop()
+    slots += paint_slots
     styles.sort(key=lambda s: (s["label"], s["id"]))
     seen_ids = collections.Counter()
     for s in styles:
@@ -1013,6 +1106,7 @@ def yaml_flats(cat):
         out += [f"{p}.code: {s(st['code'])}", f"{p}.label: {s(st['label'])}", f"{p}.base: {n(st['base_look'])}",
                 f"{p}.looks: {arr(st['looks'], n)}", f"{p}.kits: {arr(st['kits'], n)}",
                 f"{p}.options: {arr([f'{k}={v}' for k, v in st['options'].items()], n)}"]
+        out += [f"{root}.look.{look}.label: {s(label)}" for look, label in st["look_labels"].items()]
     for slot in cat["slots"]:
         p = f"{root}.slot.{slot['id']}"
         out += [f"{p}.label: {s(slot['label'])}", f"{p}.kind: {n(slot['kind'])}",
@@ -1021,6 +1115,8 @@ def yaml_flats(cat):
                 f"{p}.mounts: {arr(slot['mounts'], n)}",
                 f"{p}.positions: {arr(slot['positions'], lambda x: '{ x: %.4f, y: %.4f, z: %.4f }' % tuple(x))}",
                 f"{p}.rotations: {arr(slot['rotations'], lambda x: '{ i: %.6f, j: %.6f, k: %.6f, r: %.6f }' % tuple(x))}"]
+        if slot.get("paint_only"):
+            out.append(f"{p}.paintOnly: true")
         for o in slot["options"]:
             q = f"{root}.option.{o['id']}"
             corners = slot["corners"]

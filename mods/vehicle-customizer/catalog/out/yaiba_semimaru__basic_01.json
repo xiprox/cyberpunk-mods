@@ -16,7 +16,7 @@
   {
    "id": "yaiba_semimaru_basic_urban_01",
    "code": "yaiba_semimaru_basic_urban_01",
-   "label": "Yaiba semimaru basic urban",
+   "label": "ARV-Q340 Semimaru",
    "base_look": "yaiba_semimaru_basic_urban_01",
    "looks": [
     "yaiba_semimaru_basic_urban_01",
@@ -25,6 +25,13 @@
     "yaiba_semimaru_basic_urban_04",
     "yaiba_semimaru_basic_urban_05"
    ],
+   "look_labels": {
+    "yaiba_semimaru_basic_urban_01": "ARV-Q340 Semimaru",
+    "yaiba_semimaru_basic_urban_02": "Urban 02",
+    "yaiba_semimaru_basic_urban_03": "Urban 03",
+    "yaiba_semimaru_basic_urban_04": "Urban 04",
+    "yaiba_semimaru_basic_urban_05": "Urban 05"
+   },
    "options": {
     "bumper_front.bumper": "492060d9",
     "bumper_back.bumper": "5d6a57d7",
@@ -37,7 +44,8 @@
     "wheel.wheel": "fe227755",
     "door.door": "c03528fd",
     "door.door.door_mirror": "b34558c5",
-    "brake.wheel": "c25291a5"
+    "brake.wheel": "c25291a5",
+    "paint.fuel_cap": "4b2ab920"
    },
    "kits": []
   }
@@ -874,6 +882,70 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "4b2ab920",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_yaiba_semimaru\\entities\\meshes\\v_sport1_yaiba_semimaru__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "urban_02",
+     "paints": [
+      "urban_02",
+      "urban_03",
+      "urban_04",
+      "urban_05"
+     ],
+     "looks": [
+      "yaiba_semimaru_basic_burnt_01",
+      "yaiba_semimaru_basic_urban_01",
+      "yaiba_semimaru_basic_urban_02",
+      "yaiba_semimaru_basic_urban_03",
+      "yaiba_semimaru_basic_urban_04",
+      "yaiba_semimaru_basic_urban_05"
+     ],
+     "origins": [
+      "style:yaiba_semimaru_basic_urban_01",
+      "wreck:yaiba_semimaru_basic_burnt_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [],
@@ -945,6 +1017,9 @@
     },
     "trunk_a.window": {
      "all": "window_back"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -1015,6 +1090,9 @@
     },
     "trunk_a.window": {
      "all": "window_back"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -1085,6 +1163,9 @@
     },
     "trunk_a.window": {
      "all": "window_back"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -1155,6 +1236,9 @@
     },
     "trunk_a.window": {
      "all": "window_back"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -1225,6 +1309,9 @@
     },
     "trunk_a.window": {
      "all": "window_back"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -1248,6 +1335,9 @@
     },
     "base.seat.seats_fr": {
      "all": "seats_fr_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

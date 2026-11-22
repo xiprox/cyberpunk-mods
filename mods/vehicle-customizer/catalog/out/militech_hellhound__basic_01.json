@@ -25,6 +25,11 @@
     "militech_hellhound__basic_police_02",
     "militech_hellhound__basic_police_03"
    ],
+   "look_labels": {
+    "militech_hellhound__basic_police_01": "Police",
+    "militech_hellhound__basic_police_02": "Police 02",
+    "militech_hellhound__basic_police_03": "Police 03"
+   },
    "options": {
     "hood_a.hood": "0d79361c",
     "trunk_a.trunk": "f128c49a",
@@ -36,7 +41,13 @@
     "door.door": "d61914ed",
     "hatch_door.door": "01ae2c6e",
     "wheel_b.tire": "38d1d185",
-    "wheel_b.wheel": "3464ea1e"
+    "wheel_b.wheel": "3464ea1e",
+    "paint.door_bl_b": "3e0899ce",
+    "paint.door_br_b": "de2e37a6",
+    "paint.door_fl_b": "61fe06c6",
+    "paint.door_fr_b": "4e3abf96",
+    "paint.doorstep_l_01": "fa911c8a",
+    "paint.doorstep_r_01": "0224481a"
    },
    "kits": [
     "militech_9237",
@@ -1044,6 +1055,440 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.door_bl_b",
+   "label": "Door back left back",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "door_bl_b"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "3e0899ce",
+     "code": "door_bl_b_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_militech_hellhound\\entities\\meshes\\v_standard3_militech_hellhound__ext01_door_bl_b_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "police_01",
+     "paints": [
+      "max_tac_01",
+      "max_tac_02",
+      "max_tac_03",
+      "player_01",
+      "police_01"
+     ],
+     "looks": [
+      "militech_hellhound__basic:max_tac_01",
+      "militech_hellhound__basic:max_tac_02",
+      "militech_hellhound__basic:max_tac_03",
+      "militech_hellhound__basic:player_01",
+      "militech_hellhound__basic:q305_hologrom_red",
+      "militech_hellhound__basic_police_01",
+      "militech_hellhound__basic_police_02",
+      "militech_hellhound__basic_police_03"
+     ],
+     "origins": [
+      "look:max_tac_01",
+      "look:max_tac_02",
+      "look:max_tac_03",
+      "look:player_01",
+      "look:q305_hologrom_red",
+      "style:police_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.door_br_b",
+   "label": "Door back right back",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "door_br_b"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "de2e37a6",
+     "code": "door_br_b_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_militech_hellhound\\entities\\meshes\\v_standard3_militech_hellhound__ext01_door_br_b_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "police_01",
+     "paints": [
+      "max_tac_01",
+      "max_tac_02",
+      "max_tac_03",
+      "player_01",
+      "police_01"
+     ],
+     "looks": [
+      "militech_hellhound__basic:max_tac_01",
+      "militech_hellhound__basic:max_tac_02",
+      "militech_hellhound__basic:max_tac_03",
+      "militech_hellhound__basic:player_01",
+      "militech_hellhound__basic:q305_hologrom_red",
+      "militech_hellhound__basic_police_01",
+      "militech_hellhound__basic_police_02",
+      "militech_hellhound__basic_police_03"
+     ],
+     "origins": [
+      "look:max_tac_01",
+      "look:max_tac_02",
+      "look:max_tac_03",
+      "look:player_01",
+      "look:q305_hologrom_red",
+      "style:police_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.door_fl_b",
+   "label": "Door front left back",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "door_fl_b"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "61fe06c6",
+     "code": "door_fl_b_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_militech_hellhound\\entities\\meshes\\v_standard3_militech_hellhound__ext01_door_fl_b_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "police_01",
+     "paints": [
+      "max_tac_01",
+      "max_tac_02",
+      "max_tac_03",
+      "player_01",
+      "police_01"
+     ],
+     "looks": [
+      "militech_hellhound__basic:max_tac_01",
+      "militech_hellhound__basic:max_tac_02",
+      "militech_hellhound__basic:max_tac_03",
+      "militech_hellhound__basic:player_01",
+      "militech_hellhound__basic:q305_hologrom_red",
+      "militech_hellhound__basic_police_01",
+      "militech_hellhound__basic_police_02",
+      "militech_hellhound__basic_police_03"
+     ],
+     "origins": [
+      "look:max_tac_01",
+      "look:max_tac_02",
+      "look:max_tac_03",
+      "look:player_01",
+      "look:q305_hologrom_red",
+      "style:police_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.door_fr_b",
+   "label": "Door front right back",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "door_fr_b"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "4e3abf96",
+     "code": "door_fr_b_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_militech_hellhound\\entities\\meshes\\v_standard3_militech_hellhound__ext01_door_fr_b_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "police_01",
+     "paints": [
+      "max_tac_01",
+      "max_tac_02",
+      "max_tac_03",
+      "player_01",
+      "police_01"
+     ],
+     "looks": [
+      "militech_hellhound__basic:max_tac_01",
+      "militech_hellhound__basic:max_tac_02",
+      "militech_hellhound__basic:max_tac_03",
+      "militech_hellhound__basic:player_01",
+      "militech_hellhound__basic:q305_hologrom_red",
+      "militech_hellhound__basic_police_01",
+      "militech_hellhound__basic_police_02",
+      "militech_hellhound__basic_police_03"
+     ],
+     "origins": [
+      "look:max_tac_01",
+      "look:max_tac_02",
+      "look:max_tac_03",
+      "look:player_01",
+      "look:q305_hologrom_red",
+      "style:police_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.doorstep_l_01",
+   "label": "Doorstep left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "doorstep_l"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "doorstep_l_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "fa911c8a",
+     "code": "doorstep_l_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_militech_hellhound\\entities\\meshes\\v_standard3_militech_hellhound__ext01_doorstep_l_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "police_01",
+     "paints": [
+      "max_tac_01",
+      "max_tac_02",
+      "max_tac_03",
+      "player_01",
+      "police_01"
+     ],
+     "looks": [
+      "militech_hellhound__basic:burnt",
+      "militech_hellhound__basic:max_tac_01",
+      "militech_hellhound__basic:max_tac_02",
+      "militech_hellhound__basic:max_tac_03",
+      "militech_hellhound__basic:player_01",
+      "militech_hellhound__basic:q305_hologrom_red",
+      "militech_hellhound__basic_burnt_police",
+      "militech_hellhound__basic_police_01",
+      "militech_hellhound__basic_police_02",
+      "militech_hellhound__basic_police_03"
+     ],
+     "origins": [
+      "look:burnt",
+      "look:max_tac_01",
+      "look:max_tac_02",
+      "look:max_tac_03",
+      "look:player_01",
+      "look:q305_hologrom_red",
+      "style:police_01",
+      "wreck:burnt_police"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.doorstep_r_01",
+   "label": "Doorstep right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "doorstep_r"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "doorstep_r_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "0224481a",
+     "code": "doorstep_r_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_militech_hellhound\\entities\\meshes\\v_standard3_militech_hellhound__ext01_doorstep_r_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "police_01",
+     "paints": [
+      "max_tac_01",
+      "max_tac_02",
+      "max_tac_03",
+      "player_01",
+      "police_01"
+     ],
+     "looks": [
+      "militech_hellhound__basic:burnt",
+      "militech_hellhound__basic:max_tac_01",
+      "militech_hellhound__basic:max_tac_02",
+      "militech_hellhound__basic:max_tac_03",
+      "militech_hellhound__basic:player_01",
+      "militech_hellhound__basic:q305_hologrom_red",
+      "militech_hellhound__basic_burnt_police",
+      "militech_hellhound__basic_police_01",
+      "militech_hellhound__basic_police_02",
+      "militech_hellhound__basic_police_03"
+     ],
+     "origins": [
+      "look:burnt",
+      "look:max_tac_01",
+      "look:max_tac_02",
+      "look:max_tac_03",
+      "look:player_01",
+      "look:q305_hologrom_red",
+      "style:police_01",
+      "wreck:burnt_police"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -1589,6 +2034,24 @@
     "wheel_b.wheel": {
      "fl": "wheel_fl_b_01",
      "fr": "wheel_fr_b_01"
+    },
+    "paint.door_bl_b": {
+     "all": "door_bl_b"
+    },
+    "paint.door_br_b": {
+     "all": "door_br_b"
+    },
+    "paint.door_fl_b": {
+     "all": "door_fl_b"
+    },
+    "paint.door_fr_b": {
+     "all": "door_fr_b"
+    },
+    "paint.doorstep_l_01": {
+     "all": "doorstep_l_01"
+    },
+    "paint.doorstep_r_01": {
+     "all": "doorstep_r_01"
     }
    }
   },
@@ -1647,6 +2110,24 @@
     "wheel_b.wheel": {
      "fl": "wheel_fl_b_01",
      "fr": "wheel_fr_b_01"
+    },
+    "paint.door_bl_b": {
+     "all": "door_bl_b"
+    },
+    "paint.door_br_b": {
+     "all": "door_br_b"
+    },
+    "paint.door_fl_b": {
+     "all": "door_fl_b"
+    },
+    "paint.door_fr_b": {
+     "all": "door_fr_b"
+    },
+    "paint.doorstep_l_01": {
+     "all": "doorstep_l_01"
+    },
+    "paint.doorstep_r_01": {
+     "all": "doorstep_r_01"
     }
    }
   },
@@ -1705,6 +2186,24 @@
     "wheel_b.wheel": {
      "fl": "wheel_fl_b_01",
      "fr": "wheel_fr_b_01"
+    },
+    "paint.door_bl_b": {
+     "all": "door_bl_b"
+    },
+    "paint.door_br_b": {
+     "all": "door_br_b"
+    },
+    "paint.door_fl_b": {
+     "all": "door_fl_b"
+    },
+    "paint.door_fr_b": {
+     "all": "door_fr_b"
+    },
+    "paint.doorstep_l_01": {
+     "all": "doorstep_l_01"
+    },
+    "paint.doorstep_r_01": {
+     "all": "doorstep_r_01"
     }
    }
   },
@@ -1731,6 +2230,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.doorstep_l_01": {
+     "all": "doorstep_l_01"
+    },
+    "paint.doorstep_r_01": {
+     "all": "doorstep_r_01"
     }
    }
   }

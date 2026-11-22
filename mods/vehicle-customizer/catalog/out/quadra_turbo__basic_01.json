@@ -15,9 +15,72 @@
  ],
  "styles": [
   {
+   "id": "quadra_turbo_basic_player_02",
+   "code": "quadra_turbo_basic_player_02",
+   "label": "Turbo-R 740",
+   "base_look": "quadra_turbo_basic_player_02",
+   "looks": [
+    "quadra_turbo_basic_player_02",
+    "quadra_turbo_basic_urban_01",
+    "quadra_turbo_basic_urban_03",
+    "quadra_turbo_basic_urban_04",
+    "quadra_turbo_basic_urban_05",
+    "quadra_turbo_basic_urban_06",
+    "quadra_turbo_basic_urban_07",
+    "quadra_turbo_basic_urban_08",
+    "quadra_turbo_basic_urban_09",
+    "quadra_turbo_basic_urban_10",
+    "quadra_turbo_basic_default",
+    "quadra_turbo_basic_poor_01",
+    "quadra_turbo_basic_poor_02",
+    "quadra_turbo_basic_poor_03",
+    "quadra_turbo_basic_poor_04",
+    "quadra_turbo_basic_poor_05"
+   ],
+   "look_labels": {
+    "quadra_turbo_basic_player_02": "Turbo-R 740",
+    "quadra_turbo_basic_urban_01": "Urban",
+    "quadra_turbo_basic_urban_03": "Urban 03",
+    "quadra_turbo_basic_urban_04": "Urban 04",
+    "quadra_turbo_basic_urban_05": "Urban 05",
+    "quadra_turbo_basic_urban_06": "Urban 06",
+    "quadra_turbo_basic_urban_07": "Urban 07",
+    "quadra_turbo_basic_urban_08": "Urban 08",
+    "quadra_turbo_basic_urban_09": "Urban 09",
+    "quadra_turbo_basic_urban_10": "Urban 10",
+    "quadra_turbo_basic_default": "Default",
+    "quadra_turbo_basic_poor_01": "Poor",
+    "quadra_turbo_basic_poor_02": "Poor 02",
+    "quadra_turbo_basic_poor_03": "Poor 03",
+    "quadra_turbo_basic_poor_04": "Poor 04",
+    "quadra_turbo_basic_poor_05": "Poor 05"
+   },
+   "options": {
+    "bumper_front.bumper": "97c85322",
+    "bumper_back.bumper": "82bd22ec",
+    "hood_a.hood": "b6db50a8",
+    "trunk_a.trunk": "61313030",
+    "base.body": "76ff1d31",
+    "base.interior": "232987f8",
+    "base.window": "175f8af2",
+    "base.window.window_b": "ba4fdfcc",
+    "base.window.window_c": "8d49c83c",
+    "wheel.tire": "3b6fbedc",
+    "wheel.wheel": "9268eac3",
+    "door.door": "3c5a8aed",
+    "door.door.door_mirror": "a3014f5b",
+    "door_c.door": "74891517",
+    "window.door": "b9656b8d",
+    "paint.fuel_cap": "0460c08c"
+   },
+   "kits": [
+    "tyger_95b8"
+   ]
+  },
+  {
    "id": "quadra_turbo_basic_player",
    "code": "quadra_turbo_basic_player",
-   "label": "Quadra turbo basic player",
+   "label": "Turbo-R V-Tech",
    "base_look": "quadra_turbo_basic_player",
    "looks": [
     "quadra_turbo_basic_player",
@@ -26,6 +89,13 @@
     "quadra_turbo_basic_neokitsch",
     "quadra_turbo_basic_neomilitarism"
    ],
+   "look_labels": {
+    "quadra_turbo_basic_player": "Turbo-R V-Tech",
+    "quadra_turbo_basic_rebecca": "Rebecca",
+    "quadra_turbo_basic_entropism": "Entropism",
+    "quadra_turbo_basic_neokitsch": "Neokitsch",
+    "quadra_turbo_basic_neomilitarism": "Neomilitarism"
+   },
    "options": {
     "bumper_front.bumper": "4ffd4195",
     "bumper_back.bumper": "8fd40bb3",
@@ -41,7 +111,8 @@
     "door.door": "3c5a8aed",
     "door.door.door_mirror": "a3014f5b",
     "door_c.door": "74891517",
-    "window.door": "b9656b8d"
+    "window.door": "b9656b8d",
+    "paint.fuel_cap": "0460c08c"
    },
    "kits": [
     "player_c756"
@@ -50,11 +121,14 @@
   {
    "id": "quadra_turbo_basic_tygerclaws_01",
    "code": "quadra_turbo_basic_tygerclaws_01",
-   "label": "Quadra turbo basic tygerclaws",
+   "label": "Tygerclaws",
    "base_look": "quadra_turbo_basic_tygerclaws_01",
    "looks": [
     "quadra_turbo_basic_tygerclaws_01"
    ],
+   "look_labels": {
+    "quadra_turbo_basic_tygerclaws_01": "Tygerclaws"
+   },
    "options": {
     "bumper_front.bumper": "97c85322",
     "bumper_back.bumper": "82bd22ec",
@@ -70,7 +144,8 @@
     "door.door": "3c5a8aed",
     "door.door.door_mirror": "a3014f5b",
     "door_c.door": "74891517",
-    "window.door": "b9656b8d"
+    "window.door": "b9656b8d",
+    "paint.fuel_cap": "0460c08c"
    },
    "kits": [
     "tyger_08a2",
@@ -82,11 +157,14 @@
   {
    "id": "quadra_turbo_basic_tygerclaws_02",
    "code": "quadra_turbo_basic_tygerclaws_02",
-   "label": "Quadra turbo basic tygerclaws 02",
+   "label": "Tygerclaws 02",
    "base_look": "quadra_turbo_basic_tygerclaws_02",
    "looks": [
     "quadra_turbo_basic_tygerclaws_02"
    ],
+   "look_labels": {
+    "quadra_turbo_basic_tygerclaws_02": "Tygerclaws 02"
+   },
    "options": {
     "bumper_front.bumper": "97c85322",
     "bumper_back.bumper": "82bd22ec",
@@ -102,7 +180,8 @@
     "door.door": "3c5a8aed",
     "door.door.door_mirror": "a3014f5b",
     "door_c.door": "74891517",
-    "window.door": "b9656b8d"
+    "window.door": "b9656b8d",
+    "paint.fuel_cap": "0460c08c"
    },
    "kits": [
     "tyger_45db",
@@ -114,11 +193,14 @@
   {
    "id": "quadra_turbo_basic_tygerclaws_03",
    "code": "quadra_turbo_basic_tygerclaws_03",
-   "label": "Quadra turbo basic tygerclaws 03",
+   "label": "Tygerclaws 03",
    "base_look": "quadra_turbo_basic_tygerclaws_03",
    "looks": [
     "quadra_turbo_basic_tygerclaws_03"
    ],
+   "look_labels": {
+    "quadra_turbo_basic_tygerclaws_03": "Tygerclaws 03"
+   },
    "options": {
     "bumper_front.bumper": "97c85322",
     "bumper_back.bumper": "82bd22ec",
@@ -134,7 +216,8 @@
     "door.door": "3c5a8aed",
     "door.door.door_mirror": "a3014f5b",
     "door_c.door": "74891517",
-    "window.door": "b9656b8d"
+    "window.door": "b9656b8d",
+    "paint.fuel_cap": "0460c08c"
    },
    "kits": [
     "tyger_2f97",
@@ -147,11 +230,14 @@
   {
    "id": "quadra_turbo_basic_tygerclaws_04",
    "code": "quadra_turbo_basic_tygerclaws_04",
-   "label": "Quadra turbo basic tygerclaws 04",
+   "label": "Tygerclaws 04",
    "base_look": "quadra_turbo_basic_tygerclaws_04",
    "looks": [
     "quadra_turbo_basic_tygerclaws_04"
    ],
+   "look_labels": {
+    "quadra_turbo_basic_tygerclaws_04": "Tygerclaws 04"
+   },
    "options": {
     "bumper_front.bumper": "97c85322",
     "bumper_back.bumper": "82bd22ec",
@@ -167,7 +253,8 @@
     "door.door": "3c5a8aed",
     "door.door.door_mirror": "a3014f5b",
     "door_c.door": "74891517",
-    "window.door": "b9656b8d"
+    "window.door": "b9656b8d",
+    "paint.fuel_cap": "0460c08c"
    },
    "kits": [
     "tyger_3338",
@@ -179,11 +266,14 @@
   {
    "id": "quadra_turbo_basic_tygerclaws_05",
    "code": "quadra_turbo_basic_tygerclaws_05",
-   "label": "Quadra turbo basic tygerclaws 05",
+   "label": "Tygerclaws 05",
    "base_look": "quadra_turbo_basic_tygerclaws_05",
    "looks": [
     "quadra_turbo_basic_tygerclaws_05"
    ],
+   "look_labels": {
+    "quadra_turbo_basic_tygerclaws_05": "Tygerclaws 05"
+   },
    "options": {
     "bumper_front.bumper": "97c85322",
     "bumper_back.bumper": "82bd22ec",
@@ -199,7 +289,8 @@
     "door.door": "3c5a8aed",
     "door.door.door_mirror": "a3014f5b",
     "door_c.door": "74891517",
-    "window.door": "b9656b8d"
+    "window.door": "b9656b8d",
+    "paint.fuel_cap": "0460c08c"
    },
    "kits": [
     "tyger_1b39",
@@ -214,11 +305,14 @@
   {
    "id": "quadra_turbo_basic_tygerclaws_06",
    "code": "quadra_turbo_basic_tygerclaws_06",
-   "label": "Quadra turbo basic tygerclaws 06",
+   "label": "Tygerclaws 06",
    "base_look": "quadra_turbo_basic_tygerclaws_06",
    "looks": [
     "quadra_turbo_basic_tygerclaws_06"
    ],
+   "look_labels": {
+    "quadra_turbo_basic_tygerclaws_06": "Tygerclaws 06"
+   },
    "options": {
     "bumper_front.bumper": "97c85322",
     "bumper_back.bumper": "82bd22ec",
@@ -234,7 +328,8 @@
     "door.door": "3c5a8aed",
     "door.door.door_mirror": "a3014f5b",
     "door_c.door": "74891517",
-    "window.door": "b9656b8d"
+    "window.door": "b9656b8d",
+    "paint.fuel_cap": "0460c08c"
    },
    "kits": [
     "tyger_1b39",
@@ -242,50 +337,6 @@
     "tyger_8712",
     "tyger_95b8",
     "tyger_b53d"
-   ]
-  },
-  {
-   "id": "quadra_turbo_basic_urban_01",
-   "code": "quadra_turbo_basic_urban_01",
-   "label": "Quadra turbo basic urban",
-   "base_look": "quadra_turbo_basic_urban_01",
-   "looks": [
-    "quadra_turbo_basic_urban_01",
-    "quadra_turbo_basic_urban_03",
-    "quadra_turbo_basic_urban_04",
-    "quadra_turbo_basic_urban_05",
-    "quadra_turbo_basic_urban_06",
-    "quadra_turbo_basic_urban_07",
-    "quadra_turbo_basic_urban_08",
-    "quadra_turbo_basic_urban_09",
-    "quadra_turbo_basic_urban_10",
-    "quadra_turbo_basic_default",
-    "quadra_turbo_basic_poor_01",
-    "quadra_turbo_basic_poor_02",
-    "quadra_turbo_basic_poor_03",
-    "quadra_turbo_basic_poor_04",
-    "quadra_turbo_basic_poor_05",
-    "quadra_turbo_basic_player_02"
-   ],
-   "options": {
-    "bumper_front.bumper": "97c85322",
-    "bumper_back.bumper": "82bd22ec",
-    "hood_a.hood": "b6db50a8",
-    "trunk_a.trunk": "61313030",
-    "base.body": "76ff1d31",
-    "base.interior": "232987f8",
-    "base.window": "175f8af2",
-    "base.window.window_b": "ba4fdfcc",
-    "base.window.window_c": "8d49c83c",
-    "wheel.tire": "3b6fbedc",
-    "wheel.wheel": "9268eac3",
-    "door.door": "3c5a8aed",
-    "door.door.door_mirror": "a3014f5b",
-    "door_c.door": "74891517",
-    "window.door": "b9656b8d"
-   },
-   "kits": [
-    "tyger_95b8"
    ]
   }
  ],
@@ -390,13 +441,13 @@
       "quadra_turbo_basic_urban_10"
      ],
      "origins": [
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
-      "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01"
+      "style:quadra_turbo_basic_tygerclaws_06"
      ]
     },
     {
@@ -530,13 +581,13 @@
       "quadra_turbo_basic_urban_10"
      ],
      "origins": [
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
-      "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01"
+      "style:quadra_turbo_basic_tygerclaws_06"
      ]
     },
     {
@@ -670,13 +721,13 @@
       "quadra_turbo_basic_urban_10"
      ],
      "origins": [
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
-      "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01"
+      "style:quadra_turbo_basic_tygerclaws_06"
      ]
     },
     {
@@ -810,13 +861,13 @@
       "quadra_turbo_basic_urban_10"
      ],
      "origins": [
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
-      "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01"
+      "style:quadra_turbo_basic_tygerclaws_06"
      ]
     },
     {
@@ -950,13 +1001,13 @@
       "quadra_turbo_basic_urban_10"
      ],
      "origins": [
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
       "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01",
       "wreck:quadra_turbo_basic_burnt_01"
      ]
     },
@@ -1089,13 +1140,13 @@
      ],
      "origins": [
       "style:quadra_turbo_basic_player",
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
       "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01",
       "wreck:quadra_turbo_basic_burnt_01",
       "wreck:quadra_turbo_basic_burnt_player_01",
       "wreck:quadra_turbo_basic_player_q001_damaged"
@@ -1184,13 +1235,13 @@
      ],
      "origins": [
       "style:quadra_turbo_basic_player",
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
       "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01",
       "wreck:quadra_turbo_basic_burnt_01",
       "wreck:quadra_turbo_basic_burnt_player_01",
       "wreck:quadra_turbo_basic_player_q001_damaged"
@@ -1279,13 +1330,13 @@
      ],
      "origins": [
       "style:quadra_turbo_basic_player",
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
       "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01",
       "wreck:quadra_turbo_basic_burnt_01",
       "wreck:quadra_turbo_basic_burnt_player_01",
       "wreck:quadra_turbo_basic_player_q001_damaged"
@@ -1374,13 +1425,13 @@
      ],
      "origins": [
       "style:quadra_turbo_basic_player",
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
       "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01",
       "wreck:quadra_turbo_basic_burnt_01",
       "wreck:quadra_turbo_basic_burnt_player_01",
       "wreck:quadra_turbo_basic_player_q001_damaged"
@@ -1503,13 +1554,13 @@
       "quadra_turbo_basic_urban_10"
      ],
      "origins": [
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
-      "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01"
+      "style:quadra_turbo_basic_tygerclaws_06"
      ]
     },
     {
@@ -1674,13 +1725,13 @@
       "quadra_turbo_basic_urban_10"
      ],
      "origins": [
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
-      "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01"
+      "style:quadra_turbo_basic_tygerclaws_06"
      ]
     },
     {
@@ -1846,13 +1897,13 @@
      ],
      "origins": [
       "style:quadra_turbo_basic_player",
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
       "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01",
       "wreck:quadra_turbo_basic_player_q001_damaged"
      ]
     }
@@ -1978,13 +2029,13 @@
      ],
      "origins": [
       "style:quadra_turbo_basic_player",
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
       "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01",
       "wreck:quadra_turbo_basic_player_q001_damaged"
      ]
     }
@@ -2093,13 +2144,13 @@
      ],
      "origins": [
       "style:quadra_turbo_basic_player",
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
       "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01",
       "wreck:quadra_turbo_basic_player_q001_damaged"
      ]
     }
@@ -2198,13 +2249,133 @@
      ],
      "origins": [
       "style:quadra_turbo_basic_player",
+      "style:quadra_turbo_basic_player_02",
       "style:quadra_turbo_basic_tygerclaws_01",
       "style:quadra_turbo_basic_tygerclaws_02",
       "style:quadra_turbo_basic_tygerclaws_03",
       "style:quadra_turbo_basic_tygerclaws_04",
       "style:quadra_turbo_basic_tygerclaws_05",
       "style:quadra_turbo_basic_tygerclaws_06",
-      "style:quadra_turbo_basic_urban_01",
+      "wreck:quadra_turbo_basic_player_q001_damaged"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "0460c08c",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_quadra_turbo\\entities\\meshes\\v_sport1_quadra_turbo__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "player",
+     "paints": [
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "urban_10",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_09",
+      "urban_08",
+      "player",
+      "tygerclaws_01",
+      "tygerclaws_02",
+      "tygerclaws_03",
+      "tygerclaws_04",
+      "tygerclaws_05",
+      "tygerclaws_06",
+      "player_q001_damage",
+      "rebecca",
+      "neomilitarism",
+      "entropism",
+      "neokitsch"
+     ],
+     "looks": [
+      "quadra_turbo_basic_burnt_01",
+      "quadra_turbo_basic_burnt_player_01",
+      "quadra_turbo_basic_default",
+      "quadra_turbo_basic_entropism",
+      "quadra_turbo_basic_neokitsch",
+      "quadra_turbo_basic_neomilitarism",
+      "quadra_turbo_basic_player",
+      "quadra_turbo_basic_player_02",
+      "quadra_turbo_basic_player_q001_damaged",
+      "quadra_turbo_basic_poor_01",
+      "quadra_turbo_basic_poor_02",
+      "quadra_turbo_basic_poor_03",
+      "quadra_turbo_basic_poor_04",
+      "quadra_turbo_basic_poor_05",
+      "quadra_turbo_basic_rebecca",
+      "quadra_turbo_basic_tygerclaws_01",
+      "quadra_turbo_basic_tygerclaws_02",
+      "quadra_turbo_basic_tygerclaws_03",
+      "quadra_turbo_basic_tygerclaws_04",
+      "quadra_turbo_basic_tygerclaws_05",
+      "quadra_turbo_basic_tygerclaws_06",
+      "quadra_turbo_basic_urban_01",
+      "quadra_turbo_basic_urban_03",
+      "quadra_turbo_basic_urban_04",
+      "quadra_turbo_basic_urban_05",
+      "quadra_turbo_basic_urban_06",
+      "quadra_turbo_basic_urban_07",
+      "quadra_turbo_basic_urban_08",
+      "quadra_turbo_basic_urban_09",
+      "quadra_turbo_basic_urban_10"
+     ],
+     "origins": [
+      "style:quadra_turbo_basic_player",
+      "style:quadra_turbo_basic_player_02",
+      "style:quadra_turbo_basic_tygerclaws_01",
+      "style:quadra_turbo_basic_tygerclaws_02",
+      "style:quadra_turbo_basic_tygerclaws_03",
+      "style:quadra_turbo_basic_tygerclaws_04",
+      "style:quadra_turbo_basic_tygerclaws_05",
+      "style:quadra_turbo_basic_tygerclaws_06",
+      "wreck:quadra_turbo_basic_burnt_01",
+      "wreck:quadra_turbo_basic_burnt_player_01",
       "wreck:quadra_turbo_basic_player_q001_damaged"
      ]
     }
@@ -2529,13 +2700,13 @@
    "made_for": [],
    "needs": [],
    "origins": [
+    "style:quadra_turbo_basic_player_02",
     "style:quadra_turbo_basic_tygerclaws_01",
     "style:quadra_turbo_basic_tygerclaws_02",
     "style:quadra_turbo_basic_tygerclaws_03",
     "style:quadra_turbo_basic_tygerclaws_04",
     "style:quadra_turbo_basic_tygerclaws_05",
     "style:quadra_turbo_basic_tygerclaws_06",
-    "style:quadra_turbo_basic_urban_01",
     "wreck:quadra_turbo_basic_burnt_01"
    ]
   },
@@ -3083,7 +3254,7 @@
   "quadra_turbo_basic_poor_01": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "poor_01",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3150,13 +3321,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_urban_01": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "urban_01",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3223,13 +3397,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_urban_09": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "urban_09",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3296,13 +3473,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_urban_04": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "urban_04",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3369,13 +3549,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_urban_06": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "urban_06",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3442,13 +3625,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_poor_03": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "poor_03",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3515,13 +3701,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_urban_10": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "urban_10",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3588,13 +3777,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_poor_05": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "poor_05",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3661,13 +3853,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_urban_08": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "urban_08",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3734,13 +3929,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_urban_05": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "urban_05",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3807,13 +4005,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_poor_02": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "poor_02",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3880,13 +4081,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_urban_07": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "urban_07",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -3953,13 +4157,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_urban_03": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "urban_03",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -4026,13 +4233,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_poor_04": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "poor_04",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -4099,13 +4309,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_player_02": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "player_02",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -4172,6 +4385,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4245,6 +4461,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4328,6 +4547,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4411,6 +4633,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4494,6 +4719,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4567,6 +4795,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4650,6 +4881,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4733,6 +4967,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4816,6 +5053,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4839,6 +5079,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4862,6 +5105,9 @@
     },
     "base.interior": {
      "all": "interior_02"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4935,6 +5181,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -5008,6 +5257,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -5081,13 +5333,16 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_turbo_basic_default": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_turbo_basic.app",
    "app_look": "default",
-   "style": "quadra_turbo_basic_urban_01",
+   "style": "quadra_turbo_basic_player_02",
    "wreck": false,
    "parts": {
     "wheel.wheel": {
@@ -5154,6 +5409,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -5227,6 +5485,9 @@
     "door_b.door": {
      "fl": "door_hinge_fl",
      "fr": "door_hinge_fr"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

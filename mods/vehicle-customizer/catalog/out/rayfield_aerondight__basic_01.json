@@ -14,46 +14,24 @@
  ],
  "styles": [
   {
-   "id": "urban_01",
-   "code": "urban_01",
-   "label": "Urban",
-   "base_look": "rayfield_aerondight__basic_urban_01",
+   "id": "player_01",
+   "code": "player_01",
+   "label": "Guinevere",
+   "base_look": "rayfield_aerondight__basic_player_01",
    "looks": [
-    "rayfield_aerondight__basic_urban_01",
-    "rayfield_aerondight__basic_urban_03",
-    "rayfield_aerondight__basic_urban_04",
-    "rayfield_aerondight__basic_urban_06",
-    "rayfield_aerondight__basic_kerry",
-    "rayfield_aerondight__basic_q000_streetkid"
-   ],
-   "options": {
-    "bumper_front.bumper": "7982bfab",
-    "bumper_back.bumper": "158a6349",
-    "hood_a.hood": "fb8f9e51",
-    "trunk_a.trunk": "4133587d",
-    "base.body": "546936c4",
-    "base.interior": "ab3dbd5a",
-    "wheel.tire": "6fbb9de8",
-    "wheel.wheel": "28d1e1bd",
-    "door.door": "8509d7f1",
-    "door_b.door": "d9fc2da2",
-    "door_c.door": "874f1cab",
-    "hood_b.hood": "06ee4113"
-   },
-   "kits": []
-  },
-  {
-   "id": "urban_02",
-   "code": "urban_02",
-   "label": "Urban 02",
-   "base_look": "rayfield_aerondight__basic_urban_02",
-   "looks": [
+    "rayfield_aerondight__basic_player_01",
     "rayfield_aerondight__basic_urban_02",
     "rayfield_aerondight__basic_urban_05",
     "rayfield_aerondight__basic_urban_07",
-    "rayfield_aerondight__basic_player_01",
     "rayfield_aerondight__basic_player_01_customizable_01"
    ],
+   "look_labels": {
+    "rayfield_aerondight__basic_player_01": "Guinevere",
+    "rayfield_aerondight__basic_urban_02": "Urban 02",
+    "rayfield_aerondight__basic_urban_05": "Urban 05",
+    "rayfield_aerondight__basic_urban_07": "Urban 07",
+    "rayfield_aerondight__basic_player_01_customizable_01": "Player 01 customizable"
+   },
    "options": {
     "bumper_front.bumper": "7982bfab",
     "bumper_back.bumper": "158a6349",
@@ -66,7 +44,52 @@
     "door.door": "8509d7f1",
     "door_b.door": "d9fc2da2",
     "door_c.door": "874f1cab",
-    "hood_b.hood": "06ee4113"
+    "hood_b.hood": "06ee4113",
+    "paint.chassis": "371eeda1",
+    "paint.fuel_cap": "2e463dbe",
+    "paint.mirror_fl": "16093e75",
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": "f1518d91"
+   },
+   "kits": []
+  },
+  {
+   "id": "urban_01",
+   "code": "urban_01",
+   "label": "Urban",
+   "base_look": "rayfield_aerondight__basic_urban_01",
+   "looks": [
+    "rayfield_aerondight__basic_urban_01",
+    "rayfield_aerondight__basic_urban_03",
+    "rayfield_aerondight__basic_urban_04",
+    "rayfield_aerondight__basic_urban_06",
+    "rayfield_aerondight__basic_kerry",
+    "rayfield_aerondight__basic_q000_streetkid"
+   ],
+   "look_labels": {
+    "rayfield_aerondight__basic_urban_01": "Urban",
+    "rayfield_aerondight__basic_urban_03": "Urban 03",
+    "rayfield_aerondight__basic_urban_04": "Urban 04",
+    "rayfield_aerondight__basic_urban_06": "Urban 06",
+    "rayfield_aerondight__basic_kerry": "Kerry",
+    "rayfield_aerondight__basic_q000_streetkid": "Q000 streetkid"
+   },
+   "options": {
+    "bumper_front.bumper": "7982bfab",
+    "bumper_back.bumper": "158a6349",
+    "hood_a.hood": "fb8f9e51",
+    "trunk_a.trunk": "4133587d",
+    "base.body": "546936c4",
+    "base.interior": "ab3dbd5a",
+    "wheel.tire": "6fbb9de8",
+    "wheel.wheel": "28d1e1bd",
+    "door.door": "8509d7f1",
+    "door_b.door": "d9fc2da2",
+    "door_c.door": "874f1cab",
+    "hood_b.hood": "06ee4113",
+    "paint.chassis": "371eeda1",
+    "paint.fuel_cap": "2e463dbe",
+    "paint.mirror_fl": "16093e75",
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": "f1518d91"
    },
    "kits": []
   }
@@ -144,8 +167,8 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
-      "style:urban_01",
-      "style:urban_02"
+      "style:player_01",
+      "style:urban_01"
      ]
     }
    ]
@@ -219,8 +242,8 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
-      "style:urban_01",
-      "style:urban_02"
+      "style:player_01",
+      "style:urban_01"
      ]
     }
    ]
@@ -294,8 +317,8 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
-      "style:urban_01",
-      "style:urban_02"
+      "style:player_01",
+      "style:urban_01"
      ]
     }
    ]
@@ -369,8 +392,8 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
-      "style:urban_01",
-      "style:urban_02"
+      "style:player_01",
+      "style:urban_01"
      ]
     }
    ]
@@ -445,8 +468,8 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
+      "style:player_01",
       "style:urban_01",
-      "style:urban_02",
       "wreck:burnt"
      ]
     }
@@ -518,8 +541,8 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
+      "style:player_01",
       "style:urban_01",
-      "style:urban_02",
       "wreck:burnt"
      ]
     }
@@ -658,7 +681,7 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
-      "style:urban_02"
+      "style:player_01"
      ]
     }
    ]
@@ -786,7 +809,7 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
-      "style:urban_02"
+      "style:player_01"
      ]
     }
    ]
@@ -875,8 +898,8 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
-      "style:urban_01",
-      "style:urban_02"
+      "style:player_01",
+      "style:urban_01"
      ]
     }
    ]
@@ -965,8 +988,8 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
-      "style:urban_01",
-      "style:urban_02"
+      "style:player_01",
+      "style:urban_01"
      ]
     }
    ]
@@ -1050,8 +1073,8 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
-      "style:urban_01",
-      "style:urban_02"
+      "style:player_01",
+      "style:urban_01"
      ]
     }
    ]
@@ -1125,8 +1148,300 @@
       "rayfield_aerondight__basic_urban_07"
      ],
      "origins": [
+      "style:player_01",
+      "style:urban_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chassis",
+   "label": "Chassis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chassis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "371eeda1",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_rayfield_aerondight\\entities\\meshes\\v_sport1_rayfield_aerondight__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "red_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "rayfield_aerondight__basic_burnt",
+      "rayfield_aerondight__basic_kerry",
+      "rayfield_aerondight__basic_player_01",
+      "rayfield_aerondight__basic_player_01_customizable_01",
+      "rayfield_aerondight__basic_q000_streetkid",
+      "rayfield_aerondight__basic_urban_01",
+      "rayfield_aerondight__basic_urban_02",
+      "rayfield_aerondight__basic_urban_03",
+      "rayfield_aerondight__basic_urban_04",
+      "rayfield_aerondight__basic_urban_05",
+      "rayfield_aerondight__basic_urban_06",
+      "rayfield_aerondight__basic_urban_07"
+     ],
+     "origins": [
+      "style:player_01",
       "style:urban_01",
-      "style:urban_02"
+      "wreck:burnt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "2e463dbe",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_rayfield_aerondight\\entities\\meshes\\v_sport1_rayfield_aerondight__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "kerry",
+     "paints": [
+      "urban_7",
+      "urban_6",
+      "urban_5",
+      "urban_4",
+      "urban_3",
+      "urban_2",
+      "urban_1",
+      "kerry",
+      "customizable"
+     ],
+     "looks": [
+      "rayfield_aerondight__basic_burnt",
+      "rayfield_aerondight__basic_kerry",
+      "rayfield_aerondight__basic_player_01",
+      "rayfield_aerondight__basic_player_01_customizable_01",
+      "rayfield_aerondight__basic_q000_streetkid",
+      "rayfield_aerondight__basic_urban_01",
+      "rayfield_aerondight__basic_urban_02",
+      "rayfield_aerondight__basic_urban_03",
+      "rayfield_aerondight__basic_urban_04",
+      "rayfield_aerondight__basic_urban_05",
+      "rayfield_aerondight__basic_urban_06",
+      "rayfield_aerondight__basic_urban_07"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:urban_01",
+      "wreck:burnt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "16093e75",
+     "code": "mirror_fl_a_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_rayfield_aerondight\\entities\\meshes\\v_sport1_rayfield_aerondight__ext01_mirror_fl_a_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "urban_1",
+     "paints": [
+      "urban_7",
+      "urban_6",
+      "urban_5",
+      "urban_4",
+      "urban_3",
+      "urban_2",
+      "urban_1",
+      "kerry"
+     ],
+     "looks": [
+      "rayfield_aerondight__basic_kerry",
+      "rayfield_aerondight__basic_player_01",
+      "rayfield_aerondight__basic_player_01_customizable_01",
+      "rayfield_aerondight__basic_q000_streetkid",
+      "rayfield_aerondight__basic_urban_01",
+      "rayfield_aerondight__basic_urban_02",
+      "rayfield_aerondight__basic_urban_03",
+      "rayfield_aerondight__basic_urban_04",
+      "rayfield_aerondight__basic_urban_05",
+      "rayfield_aerondight__basic_urban_06",
+      "rayfield_aerondight__basic_urban_07"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:urban_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01",
+   "label": "Mirror front right a",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "f1518d91",
+     "code": "mirror_fr_a_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_rayfield_aerondight\\entities\\meshes\\v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "urban_1",
+     "paints": [
+      "urban_7",
+      "urban_6",
+      "urban_5",
+      "urban_4",
+      "urban_3",
+      "urban_2",
+      "urban_1",
+      "kerry"
+     ],
+     "looks": [
+      "rayfield_aerondight__basic_kerry",
+      "rayfield_aerondight__basic_player_01",
+      "rayfield_aerondight__basic_player_01_customizable_01",
+      "rayfield_aerondight__basic_q000_streetkid",
+      "rayfield_aerondight__basic_urban_01",
+      "rayfield_aerondight__basic_urban_02",
+      "rayfield_aerondight__basic_urban_03",
+      "rayfield_aerondight__basic_urban_04",
+      "rayfield_aerondight__basic_urban_05",
+      "rayfield_aerondight__basic_urban_06",
+      "rayfield_aerondight__basic_urban_07"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:urban_01"
      ]
     }
    ]
@@ -1212,6 +1527,18 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   },
@@ -1293,6 +1620,18 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   },
@@ -1374,6 +1713,18 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   },
@@ -1455,13 +1806,25 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   },
   "rayfield_aerondight__basic_urban_07": {
    "app": "base\\vehicles\\appearances\\sport\\rayfield_aerondight__basic.app",
    "app_look": "urban_07",
-   "style": "urban_02",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1536,13 +1899,25 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   },
   "rayfield_aerondight__basic_urban_05": {
    "app": "base\\vehicles\\appearances\\sport\\rayfield_aerondight__basic.app",
    "app_look": "urban_05",
-   "style": "urban_02",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1617,13 +1992,25 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   },
   "rayfield_aerondight__basic_urban_02": {
    "app": "base\\vehicles\\appearances\\sport\\rayfield_aerondight__basic.app",
    "app_look": "urban_02",
-   "style": "urban_02",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1698,6 +2085,18 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   },
@@ -1779,13 +2178,25 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   },
   "rayfield_aerondight__basic_player_01": {
    "app": "base\\vehicles\\appearances\\sport\\rayfield_aerondight__basic.app",
    "app_look": "player_01",
-   "style": "urban_02",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1860,6 +2271,18 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   },
@@ -1941,6 +2364,18 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   },
@@ -1967,13 +2402,19 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "rayfield_aerondight__basic_player_01_customizable_01": {
    "app": "base\\vehicles\\appearances\\sport\\rayfield_aerondight__basic.app",
    "app_look": "player_01_customizable_01",
-   "style": "urban_02",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -2048,6 +2489,18 @@
     },
     "base.window.crystal_dome_f": {
      "all": "v_sport1_rayfield_aerondight__int01_crystal_dome_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01": {
+     "all": "v_sport1_rayfield_aerondight__ext01_mirror_fr_a_01"
     }
    }
   }

@@ -3,11 +3,11 @@ records: Vehicle.v_utility4_chevalier_centurion, Vehicle.v_utility4_chevalier_ce
 generated 2026-11-08
 
 STYLES (1; a style's other looks are its factory paints)
-  chevalier_centurion_basic_dumptruck_poor_01 Chevalier centurion basic dumptruck poor 11 looks
+  chevalier_centurion_basic_dumptruck_poor_01 Poor             11 looks
                                             paints: chevalier_centurion_basic_dumptruck_poor_02, chevalier_centurion_basic_dumptruck_poor_03, chevalier_centurion_basic_dumptruck_poor_04, chevalier_centurion_basic_dumptruck_poor_05, chevalier_centurion_basic_dumptruck_poor_06, chevalier_centurion_basic_dumptruck_suburban_01, chevalier_centurion_basic_dumptruck_suburban_02, chevalier_centurion_basic_dumptruck_suburban_03, chevalier_centurion_basic_dumptruck_suburban_04, chevalier_centurion_basic_dumptruck_suburban_05
 WRECKS: chevalier_centurion_basic_dumptruck_01_burnt
 
-SLOTS (19)
+SLOTS (21)
   Front bumper [bumper_front.bumper] (bumper_front): 1 options
     bumper_f_01                                    14 paints  26 looks  [car: v_utilty4_chevalier_centurion] [look: dumptruck_cargo_01] [look: dumptruck_cargo_02] [look: dumptruck_cargo_03] [look: dumptruck_cargo_04] ...
   Rear bumper [bumper_back.bumper] (bumper_back): 1 options
@@ -49,5 +49,9 @@ SLOTS (19)
     tire_03                                         3 paints  15 looks  [car: v_utilty4_chevalier_centurion] [look: dumptruck_cargo_01] [look: dumptruck_cargo_02] [look: dumptruck_cargo_03] [look: dumptruck_cargo_04] ...
   Rims (b) [wheel_b.wheel] (wheel_back_left_b, wheel_back_right_b): 1 options
     wheel_01                                        5 paints  15 looks  [car: v_utilty4_chevalier_centurion] [look: dumptruck_cargo_01] [look: dumptruck_cargo_02] [look: dumptruck_cargo_03] [look: dumptruck_cargo_04] ...
+  Dumpster [paint.dumpster_01] (Base): 1 options
+    dumpster_01                                    14 paints  16 looks  [look: dumptruck_cargo_01] [look: dumptruck_cargo_02] [look: dumptruck_cargo_03] [look: dumptruck_cargo_04] [style: Poor] ...
+  Engine [paint.engine] (Base): 1 options
+    engine_01                                       2 paints  28 looks  [look: dumptruck_cargo_01] [look: dumptruck_cargo_02] [look: dumptruck_cargo_03] [look: dumptruck_cargo_04] [look: flatbed_01_burnt] ...
 
 KITS (0)

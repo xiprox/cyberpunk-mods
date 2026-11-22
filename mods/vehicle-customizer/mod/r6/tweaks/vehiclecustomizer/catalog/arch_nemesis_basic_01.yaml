@@ -2,44 +2,72 @@
 VehicleCustomizer.arch_nemesis_basic_01.label: "Nazaré"
 VehicleCustomizer.arch_nemesis_basic_01.entity: r"base\vehicles\sportbike\v_sportbike2_arch_nemesis_basic_01.ent"
 VehicleCustomizer.arch_nemesis_basic_01.apps: [ r"base\vehicles\appearances\sportbike\arch_nemesis_basic.app" ]
-VehicleCustomizer.arch_nemesis_basic_01.styles: [ n"arch_nemesis_basic_jackie", n"arch_nemesis_basic_jackie_tuned_up", n"arch_nemesis_basic_sport_blue_01", n"arch_nemesis_basic_standard_silver_01", n"arch_nemesis_basic_tygerclaws_boss_01", n"arch_nemesis_basic_tygerclaws_green_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.slots: [ n"base.body", n"base.body.body_cables", n"base.exhaust", n"wheel.tire", n"wheel.wheel", n"steering_wheel.fairing" ]
+VehicleCustomizer.arch_nemesis_basic_01.styles: [ n"arch_nemesis_basic_tygerclaws_boss_01", n"arch_nemesis_basic_jackie", n"arch_nemesis_basic_jackie_tuned_up", n"arch_nemesis_basic_player_03", n"arch_nemesis_basic_player_01", n"arch_nemesis_basic_player_02" ]
+VehicleCustomizer.arch_nemesis_basic_01.slots: [ n"base.body", n"base.body.body_cables", n"base.exhaust", n"wheel.tire", n"wheel.wheel", n"steering_wheel.fairing", n"paint.axle_f_01", n"paint.body_a_01", n"paint.fuelcap_01", n"paint.handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.kits: [ n"sticker_9c48", n"sticker_0710", n"sticker_8c56" ]
 VehicleCustomizer.arch_nemesis_basic_01.wrecks: [ n"arch_nemesis_basic_burnt_sport_01", n"arch_nemesis_basic_burnt_standard_01", n"arch_nemesis_basic_burnt_tygerclaws_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.code: "arch_nemesis_basic_jackie"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.label: "Arch nemesis basic jackie"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.base: n"arch_nemesis_basic_jackie"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.looks: [ n"arch_nemesis_basic_jackie" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.kits: [ n"sticker_9c48" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.options: [ n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=71535e74" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.code: "arch_nemesis_basic_jackie_tuned_up"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.label: "Arch nemesis basic jackie tuned up"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.base: n"arch_nemesis_basic_jackie_tuned_up"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.looks: [ n"arch_nemesis_basic_jackie_tuned_up" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.kits: [ n"sticker_0710", n"sticker_9c48" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.options: [ n"base.body.body_cables=8c926fc3", n"base.exhaust=bbb8517b", n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=71535e74" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_sport_blue_01.code: "arch_nemesis_basic_sport_blue_01"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_sport_blue_01.label: "Arch nemesis basic sport blue"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_sport_blue_01.base: n"arch_nemesis_basic_sport_blue_01"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_sport_blue_01.looks: [ n"arch_nemesis_basic_sport_blue_01", n"arch_nemesis_basic_player_02", n"arch_nemesis_basic_q101_troy_01", n"arch_nemesis_basic_sport_red_01", n"arch_nemesis_basic_sport_gray_02", n"arch_nemesis_basic_sport_neon_01", n"arch_nemesis_basic_sport_black_02", n"arch_nemesis_basic_sport_white_01", n"arch_nemesis_basic_sport_orange_01", n"arch_nemesis_basic_sport_yellow_02", n"arch_nemesis_basic_sport_blue_03_neon", n"arch_nemesis_basic_sport_green_02_neon" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_sport_blue_01.options: [ n"base.body=a23a39de", n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=8d3238b5" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_standard_silver_01.code: "arch_nemesis_basic_standard_silver_01"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_standard_silver_01.label: "Arch nemesis basic standard silver"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_standard_silver_01.base: n"arch_nemesis_basic_standard_silver_01"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_standard_silver_01.looks: [ n"arch_nemesis_basic_standard_silver_01", n"arch_nemesis_basic_player_01", n"arch_nemesis_basic_standard_blue_04", n"arch_nemesis_basic_standard_camo_01", n"arch_nemesis_basic_standard_gray_01", n"arch_nemesis_basic_standard_black_03", n"arch_nemesis_basic_standard_green_03", n"arch_nemesis_basic_standard_camo_02_dark" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_standard_silver_01.options: [ n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=71535e74" ]
 VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_boss_01.code: "arch_nemesis_basic_tygerclaws_boss_01"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_boss_01.label: "Arch nemesis basic tygerclaws boss"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_boss_01.label: "Itsumade"
 VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_boss_01.base: n"arch_nemesis_basic_tygerclaws_boss_01"
 VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_boss_01.looks: [ n"arch_nemesis_basic_tygerclaws_boss_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_boss_01.kits: [ n"sticker_0710", n"sticker_8c56" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_boss_01.options: [ n"base.body=da419289", n"base.body.body_cables=8c926fc3", n"base.exhaust=bbb8517b", n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=f5950a0a" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_green_01.code: "arch_nemesis_basic_tygerclaws_green_01"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_green_01.label: "Arch nemesis basic tygerclaws green"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_green_01.base: n"arch_nemesis_basic_tygerclaws_green_01"
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_green_01.looks: [ n"arch_nemesis_basic_tygerclaws_green_01", n"arch_nemesis_basic_player_03", n"arch_nemesis_basic_tygerclaws_red_02", n"arch_nemesis_basic_tygerclaws_pink_01", n"arch_nemesis_basic_tygerclaws_violet_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_green_01.kits: [ n"sticker_8c56" ]
-VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_green_01.options: [ n"base.body=da419289", n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=f5950a0a" ]
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_tygerclaws_boss_01.options: [ n"base.body=da419289", n"base.body.body_cables=8c926fc3", n"base.exhaust=bbb8517b", n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=f5950a0a", n"paint.axle_f_01=e6f168fe", n"paint.body_a_01=75845050", n"paint.fuelcap_01=20b369bc", n"paint.handlebar_01=83d89c4d", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01=a33bea93" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_boss_01.label: "Itsumade"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.code: "arch_nemesis_basic_jackie"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.label: "Jackie's ARCH"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.base: n"arch_nemesis_basic_jackie"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.looks: [ n"arch_nemesis_basic_jackie" ]
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.kits: [ n"sticker_9c48" ]
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie.options: [ n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=71535e74", n"paint.axle_f_01=e6f168fe", n"paint.body_a_01=75845050", n"paint.fuelcap_01=20b369bc", n"paint.handlebar_01=83d89c4d", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01=a33bea93" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_jackie.label: "Jackie's ARCH"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.code: "arch_nemesis_basic_jackie_tuned_up"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.label: "Jackie's Tuned ARCH"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.base: n"arch_nemesis_basic_jackie_tuned_up"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.looks: [ n"arch_nemesis_basic_jackie_tuned_up" ]
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.kits: [ n"sticker_0710", n"sticker_9c48" ]
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_jackie_tuned_up.options: [ n"base.body.body_cables=8c926fc3", n"base.exhaust=bbb8517b", n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=71535e74", n"paint.axle_f_01=e6f168fe", n"paint.body_a_01=75845050", n"paint.fuelcap_01=20b369bc", n"paint.handlebar_01=83d89c4d", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01=a33bea93" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_jackie_tuned_up.label: "Jackie's Tuned ARCH"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_03.code: "arch_nemesis_basic_player_03"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_03.label: "Kobold"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_03.base: n"arch_nemesis_basic_player_03"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_03.looks: [ n"arch_nemesis_basic_player_03", n"arch_nemesis_basic_tygerclaws_green_01", n"arch_nemesis_basic_tygerclaws_red_02", n"arch_nemesis_basic_tygerclaws_pink_01", n"arch_nemesis_basic_tygerclaws_violet_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_03.kits: [ n"sticker_8c56" ]
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_03.options: [ n"base.body=da419289", n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=f5950a0a", n"paint.axle_f_01=e6f168fe", n"paint.body_a_01=75845050", n"paint.fuelcap_01=20b369bc", n"paint.handlebar_01=83d89c4d", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01=a33bea93" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_player_03.label: "Kobold"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_green_01.label: "Tygerclaws green"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_red_02.label: "Tygerclaws red 02"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_pink_01.label: "Tygerclaws pink"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_violet_01.label: "Tygerclaws violet"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_01.code: "arch_nemesis_basic_player_01"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_01.label: "Nazaré"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_01.base: n"arch_nemesis_basic_player_01"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_01.looks: [ n"arch_nemesis_basic_player_01", n"arch_nemesis_basic_standard_silver_01", n"arch_nemesis_basic_standard_blue_04", n"arch_nemesis_basic_standard_camo_01", n"arch_nemesis_basic_standard_gray_01", n"arch_nemesis_basic_standard_black_03", n"arch_nemesis_basic_standard_green_03", n"arch_nemesis_basic_standard_camo_02_dark" ]
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_01.options: [ n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=71535e74", n"paint.axle_f_01=e6f168fe", n"paint.body_a_01=75845050", n"paint.fuelcap_01=20b369bc", n"paint.handlebar_01=83d89c4d", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01=a33bea93" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_player_01.label: "Nazaré"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_silver_01.label: "Standard silver"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_blue_04.label: "Standard blue 04"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_camo_01.label: "Standard camo"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_gray_01.label: "Standard gray"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_black_03.label: "Standard black 03"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_green_03.label: "Standard green 03"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_camo_02_dark.label: "Standard camo 02 dark"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_02.code: "arch_nemesis_basic_player_02"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_02.label: "Racer"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_02.base: n"arch_nemesis_basic_player_02"
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_02.looks: [ n"arch_nemesis_basic_player_02", n"arch_nemesis_basic_sport_blue_01", n"arch_nemesis_basic_q101_troy_01", n"arch_nemesis_basic_sport_red_01", n"arch_nemesis_basic_sport_gray_02", n"arch_nemesis_basic_sport_neon_01", n"arch_nemesis_basic_sport_black_02", n"arch_nemesis_basic_sport_white_01", n"arch_nemesis_basic_sport_orange_01", n"arch_nemesis_basic_sport_yellow_02", n"arch_nemesis_basic_sport_blue_03_neon", n"arch_nemesis_basic_sport_green_02_neon" ]
+VehicleCustomizer.arch_nemesis_basic_01.style.arch_nemesis_basic_player_02.options: [ n"base.body=a23a39de", n"wheel.tire=77133d2c", n"wheel.wheel=2d5d76d5", n"steering_wheel.fairing=8d3238b5", n"paint.axle_f_01=e6f168fe", n"paint.body_a_01=75845050", n"paint.fuelcap_01=20b369bc", n"paint.handlebar_01=83d89c4d", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01=a33bea93" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_player_02.label: "Racer"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_blue_01.label: "Sport blue"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_q101_troy_01.label: "Q101 troy"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_red_01.label: "Sport red"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_gray_02.label: "Sport gray 02"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_neon_01.label: "Sport neon"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_black_02.label: "Sport black 02"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_white_01.label: "Sport white"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_orange_01.label: "Sport orange"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_yellow_02.label: "Sport yellow 02"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_blue_03_neon.label: "Sport blue 03 neon"
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_green_02_neon.label: "Sport green 02 neon"
 VehicleCustomizer.arch_nemesis_basic_01.slot.base.body.label: "Body: back"
 VehicleCustomizer.arch_nemesis_basic_01.slot.base.body.kind: n"body"
 VehicleCustomizer.arch_nemesis_basic_01.slot.base.body.corners: [ n"all" ]
@@ -50,15 +78,13 @@ VehicleCustomizer.arch_nemesis_basic_01.slot.base.body.rotations: [ { i: 0.00000
 VehicleCustomizer.arch_nemesis_basic_01.option.a23a39de.code: "body_b_01"
 VehicleCustomizer.arch_nemesis_basic_01.option.a23a39de.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_body_b_01.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.a23a39de.defaultPaint: n"troy_01"
-VehicleCustomizer.arch_nemesis_basic_01.option.a23a39de.origins: [ n"style:arch_nemesis_basic_sport_blue_01", n"wreck:arch_nemesis_basic_burnt_sport_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.option.a23a39de.vehicle: "v_sportbike2_arch_nemesis"
+VehicleCustomizer.arch_nemesis_basic_01.option.a23a39de.origins: [ n"style:arch_nemesis_basic_player_02", n"wreck:arch_nemesis_basic_burnt_sport_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.a23a39de.shadows: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_body_b_01_shadow.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.a23a39de.paints: [ n"white", n"blue", n"camo_01", n"blue_03_neon", n"orange_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"chrome_01", n"pink_01", n"red_02", n"troy_01", n"lina_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.da419289.code: "body_c_01"
 VehicleCustomizer.arch_nemesis_basic_01.option.da419289.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_body_c_01.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.da419289.defaultPaint: n"pink_01"
-VehicleCustomizer.arch_nemesis_basic_01.option.da419289.origins: [ n"style:arch_nemesis_basic_tygerclaws_boss_01", n"style:arch_nemesis_basic_tygerclaws_green_01", n"wreck:arch_nemesis_basic_burnt_tygerclaws_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.option.da419289.vehicle: "v_sportbike2_arch_nemesis"
+VehicleCustomizer.arch_nemesis_basic_01.option.da419289.origins: [ n"style:arch_nemesis_basic_player_03", n"style:arch_nemesis_basic_tygerclaws_boss_01", n"wreck:arch_nemesis_basic_burnt_tygerclaws_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.da419289.shadows: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_body_c_01_shadow.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.da419289.paints: [ n"violet", n"tygerclaws_boss_01", n"green", n"camo_01", n"blue_03_neon", n"orange_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"chrome_01", n"pink_01", n"red_02", n"lina_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.slot.base.body.body_cables.label: "Body: cables"
@@ -72,7 +98,6 @@ VehicleCustomizer.arch_nemesis_basic_01.option.8c926fc3.code: "body_a_cables_01"
 VehicleCustomizer.arch_nemesis_basic_01.option.8c926fc3.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_body_a_cables_01.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.8c926fc3.defaultPaint: n"default"
 VehicleCustomizer.arch_nemesis_basic_01.option.8c926fc3.origins: [ n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_tygerclaws_boss_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.option.8c926fc3.vehicle: "v_sportbike2_arch_nemesis"
 VehicleCustomizer.arch_nemesis_basic_01.option.8c926fc3.paints: [ n"red", n"camo_01", n"blue_03_neon", n"orange_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"chrome_01", n"pink_01", n"red_02" ]
 VehicleCustomizer.arch_nemesis_basic_01.slot.base.exhaust.label: "Exhaust"
 VehicleCustomizer.arch_nemesis_basic_01.slot.base.exhaust.kind: n"exhaust"
@@ -85,7 +110,6 @@ VehicleCustomizer.arch_nemesis_basic_01.option.bbb8517b.code: "exhaust_01"
 VehicleCustomizer.arch_nemesis_basic_01.option.bbb8517b.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_exhaust_01.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.bbb8517b.defaultPaint: n"jackie"
 VehicleCustomizer.arch_nemesis_basic_01.option.bbb8517b.origins: [ n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_tygerclaws_boss_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.option.bbb8517b.vehicle: "v_sportbike2_arch_nemesis"
 VehicleCustomizer.arch_nemesis_basic_01.option.bbb8517b.shadows: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_exhaust_01_shadow.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.bbb8517b.paints: [ n"jackie", n"tygerclaws_boss_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.slot.wheel.tire.label: "Tires"
@@ -98,8 +122,7 @@ VehicleCustomizer.arch_nemesis_basic_01.slot.wheel.tire.rotations: [ { i: 0.0000
 VehicleCustomizer.arch_nemesis_basic_01.option.77133d2c.code: "tire_01"
 VehicleCustomizer.arch_nemesis_basic_01.option.77133d2c.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_tire_f_01.mesh", r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_tire_b_01.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.77133d2c.defaultPaint: n"black"
-VehicleCustomizer.arch_nemesis_basic_01.option.77133d2c.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_sport_blue_01", n"style:arch_nemesis_basic_standard_silver_01", n"style:arch_nemesis_basic_tygerclaws_boss_01", n"style:arch_nemesis_basic_tygerclaws_green_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.option.77133d2c.vehicle: "v_sportbike2_arch_nemesis"
+VehicleCustomizer.arch_nemesis_basic_01.option.77133d2c.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_player_01", n"style:arch_nemesis_basic_player_02", n"style:arch_nemesis_basic_player_03", n"style:arch_nemesis_basic_tygerclaws_boss_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.77133d2c.shadows: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_tire_f_01_shadow.mesh", r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_tire_b_01_shadow.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.77133d2c.paints: [ n"red", n"violet", n"black", n"jackie", n"fluo_red", n"fluo_blue", n"white", n"fluo_green" ]
 VehicleCustomizer.arch_nemesis_basic_01.slot.wheel.wheel.label: "Rims"
@@ -112,8 +135,7 @@ VehicleCustomizer.arch_nemesis_basic_01.slot.wheel.wheel.rotations: [ { i: 0.000
 VehicleCustomizer.arch_nemesis_basic_01.option.2d5d76d5.code: "wheel_01"
 VehicleCustomizer.arch_nemesis_basic_01.option.2d5d76d5.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_wheel_f_01.mesh", r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_wheel_b_01.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.2d5d76d5.defaultPaint: n"black"
-VehicleCustomizer.arch_nemesis_basic_01.option.2d5d76d5.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_sport_blue_01", n"style:arch_nemesis_basic_standard_silver_01", n"style:arch_nemesis_basic_tygerclaws_boss_01", n"style:arch_nemesis_basic_tygerclaws_green_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.option.2d5d76d5.vehicle: "v_sportbike2_arch_nemesis"
+VehicleCustomizer.arch_nemesis_basic_01.option.2d5d76d5.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_player_01", n"style:arch_nemesis_basic_player_02", n"style:arch_nemesis_basic_player_03", n"style:arch_nemesis_basic_tygerclaws_boss_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.2d5d76d5.paints: [ n"black", n"violet", n"camo_01", n"blue_03_neon", n"chrome_01", n"orange_01", n"gray_02", n"silver_01", n"green_02_neon", n"blue_04", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"gray_01", n"pink_01", n"red_02" ]
 VehicleCustomizer.arch_nemesis_basic_01.slot.steering_wheel.fairing.label: "Fairing"
 VehicleCustomizer.arch_nemesis_basic_01.slot.steering_wheel.fairing.kind: n"fairing"
@@ -125,24 +147,86 @@ VehicleCustomizer.arch_nemesis_basic_01.slot.steering_wheel.fairing.rotations: [
 VehicleCustomizer.arch_nemesis_basic_01.option.8d3238b5.code: "fairing_f_b_01"
 VehicleCustomizer.arch_nemesis_basic_01.option.8d3238b5.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_fairing_f_b_01.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.8d3238b5.defaultPaint: n"troy_01"
-VehicleCustomizer.arch_nemesis_basic_01.option.8d3238b5.origins: [ n"style:arch_nemesis_basic_sport_blue_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.option.8d3238b5.vehicle: "v_sportbike2_arch_nemesis"
+VehicleCustomizer.arch_nemesis_basic_01.option.8d3238b5.origins: [ n"style:arch_nemesis_basic_player_02" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.8d3238b5.shadows: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_fairing_f_b_01_shadow.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.8d3238b5.paints: [ n"white", n"blue", n"camo_01", n"blue_03_neon", n"orange_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"chrome_01", n"pink_01", n"red_02", n"troy_01", n"lina_02" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.71535e74.code: "fairing_f_a_01"
 VehicleCustomizer.arch_nemesis_basic_01.option.71535e74.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_fairing_f_a_01.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.71535e74.defaultPaint: n"jackie_tuned_up"
-VehicleCustomizer.arch_nemesis_basic_01.option.71535e74.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_standard_silver_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.option.71535e74.vehicle: "v_sportbike2_arch_nemesis"
+VehicleCustomizer.arch_nemesis_basic_01.option.71535e74.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_player_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.71535e74.shadows: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_fairing_f_a_01_shadow.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.71535e74.paints: [ n"silver", n"jackie_tuned_up", n"yellow", n"camo_01", n"blue_03_neon", n"orange_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"chrome_01", n"pink_01", n"red_02" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.f5950a0a.code: "fairing_f_c_01"
 VehicleCustomizer.arch_nemesis_basic_01.option.f5950a0a.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_fairing_f_c_01.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.f5950a0a.defaultPaint: n"pink_01"
-VehicleCustomizer.arch_nemesis_basic_01.option.f5950a0a.origins: [ n"style:arch_nemesis_basic_tygerclaws_boss_01", n"style:arch_nemesis_basic_tygerclaws_green_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.option.f5950a0a.vehicle: "v_sportbike2_arch_nemesis"
+VehicleCustomizer.arch_nemesis_basic_01.option.f5950a0a.origins: [ n"style:arch_nemesis_basic_player_03", n"style:arch_nemesis_basic_tygerclaws_boss_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.f5950a0a.shadows: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_fairing_f_c_01_shadow.mesh" ]
 VehicleCustomizer.arch_nemesis_basic_01.option.f5950a0a.paints: [ n"violet", n"tygerclaws_boss_01", n"green", n"camo_01", n"blue_03_neon", n"chrome_01", n"orange_01", n"pink_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_02", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.axle_f_01.label: "Axle front"
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.axle_f_01.kind: n"paint"
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.axle_f_01.corners: [ n"all" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.axle_f_01.options: [ n"e6f168fe" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.axle_f_01.mounts: [ n"Base" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.axle_f_01.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.axle_f_01.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.axle_f_01.paintOnly: true
+VehicleCustomizer.arch_nemesis_basic_01.option.e6f168fe.code: "axle_f_a_01"
+VehicleCustomizer.arch_nemesis_basic_01.option.e6f168fe.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_axle_f_a_01.mesh" ]
+VehicleCustomizer.arch_nemesis_basic_01.option.e6f168fe.defaultPaint: n"jackie_tuned_up"
+VehicleCustomizer.arch_nemesis_basic_01.option.e6f168fe.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_player_01", n"style:arch_nemesis_basic_player_02", n"style:arch_nemesis_basic_player_03", n"style:arch_nemesis_basic_tygerclaws_boss_01", n"wreck:arch_nemesis_basic_burnt_sport_01", n"wreck:arch_nemesis_basic_burnt_standard_01", n"wreck:arch_nemesis_basic_burnt_tygerclaws_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.option.e6f168fe.paints: [ n"black", n"white", n"jackie_tuned_up", n"tygerclaws_boss_01", n"yellow", n"green", n"camo_01", n"blue_03_neon", n"orange_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"chrome_01", n"pink_01", n"red_02", n"troy_01", n"lina_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.body_a_01.label: "Body a"
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.body_a_01.kind: n"paint"
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.body_a_01.corners: [ n"all" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.body_a_01.options: [ n"75845050" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.body_a_01.mounts: [ n"Base" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.body_a_01.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.body_a_01.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.body_a_01.paintOnly: true
+VehicleCustomizer.arch_nemesis_basic_01.option.75845050.code: "body_a_01"
+VehicleCustomizer.arch_nemesis_basic_01.option.75845050.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_body_a_01.mesh" ]
+VehicleCustomizer.arch_nemesis_basic_01.option.75845050.defaultPaint: n"pink_01"
+VehicleCustomizer.arch_nemesis_basic_01.option.75845050.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_player_01", n"style:arch_nemesis_basic_player_02", n"style:arch_nemesis_basic_player_03", n"style:arch_nemesis_basic_tygerclaws_boss_01", n"wreck:arch_nemesis_basic_burnt_sport_01", n"wreck:arch_nemesis_basic_burnt_standard_01", n"wreck:arch_nemesis_basic_burnt_tygerclaws_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.option.75845050.paints: [ n"violet", n"white", n"jackie_tuned_up", n"jackie", n"tygerclaws_boss_01", n"blue", n"yellow", n"green", n"camo_01", n"blue_03_neon", n"orange_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_01", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"yellow_02", n"chrome_01", n"pink_01", n"red_02", n"troy_01", n"lina_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.fuelcap_01.label: "Fuel cap"
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.fuelcap_01.kind: n"paint"
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.fuelcap_01.corners: [ n"all" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.fuelcap_01.options: [ n"20b369bc" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.fuelcap_01.mounts: [ n"fuel_cap" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.fuelcap_01.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.fuelcap_01.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.fuelcap_01.paintOnly: true
+VehicleCustomizer.arch_nemesis_basic_01.option.20b369bc.code: "fuelcap_01"
+VehicleCustomizer.arch_nemesis_basic_01.option.20b369bc.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_fuelcap_01.mesh" ]
+VehicleCustomizer.arch_nemesis_basic_01.option.20b369bc.defaultPaint: n"jackie"
+VehicleCustomizer.arch_nemesis_basic_01.option.20b369bc.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_player_01", n"style:arch_nemesis_basic_player_02", n"style:arch_nemesis_basic_player_03", n"style:arch_nemesis_basic_tygerclaws_boss_01", n"wreck:arch_nemesis_basic_burnt_sport_01", n"wreck:arch_nemesis_basic_burnt_standard_01", n"wreck:arch_nemesis_basic_burnt_tygerclaws_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.option.20b369bc.paints: [ n"red", n"violet_01", n"white", n"tygerclaws_boss_01", n"black", n"jackie", n"cameleon", n"camo_01", n"blue_03_neon", n"orange_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"chrome_01", n"pink_01", n"red_02", n"troy_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.handlebar_01.label: "Handlebar"
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.handlebar_01.kind: n"paint"
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.handlebar_01.corners: [ n"all" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.handlebar_01.options: [ n"83d89c4d" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.handlebar_01.mounts: [ n"Base" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.handlebar_01.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.handlebar_01.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.handlebar_01.paintOnly: true
+VehicleCustomizer.arch_nemesis_basic_01.option.83d89c4d.code: "axle_f_b_01"
+VehicleCustomizer.arch_nemesis_basic_01.option.83d89c4d.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_axle_f_b_01.mesh" ]
+VehicleCustomizer.arch_nemesis_basic_01.option.83d89c4d.defaultPaint: n"carbon_red"
+VehicleCustomizer.arch_nemesis_basic_01.option.83d89c4d.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_player_01", n"style:arch_nemesis_basic_player_02", n"style:arch_nemesis_basic_player_03", n"style:arch_nemesis_basic_tygerclaws_boss_01", n"wreck:arch_nemesis_basic_burnt_sport_01", n"wreck:arch_nemesis_basic_burnt_standard_01", n"wreck:arch_nemesis_basic_burnt_tygerclaws_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.option.83d89c4d.paints: [ n"carbon_red", n"carbon_black", n"jackie_tuned_up", n"carbon_black_clearcoat", n"white_black", n"black_yellow", n"camo_01", n"blue_03_neon", n"orange_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"chrome_01", n"pink_01", n"red_02", n"troy_01", n"lina_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.v_sportbike2_arch_nemesis__ext01_axle_b_01.label: "Axle back"
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.v_sportbike2_arch_nemesis__ext01_axle_b_01.kind: n"paint"
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.v_sportbike2_arch_nemesis__ext01_axle_b_01.corners: [ n"all" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.v_sportbike2_arch_nemesis__ext01_axle_b_01.options: [ n"a33bea93" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.v_sportbike2_arch_nemesis__ext01_axle_b_01.mounts: [ n"Base" ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.v_sportbike2_arch_nemesis__ext01_axle_b_01.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.v_sportbike2_arch_nemesis__ext01_axle_b_01.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.arch_nemesis_basic_01.slot.paint.v_sportbike2_arch_nemesis__ext01_axle_b_01.paintOnly: true
+VehicleCustomizer.arch_nemesis_basic_01.option.a33bea93.code: "axle_b_01"
+VehicleCustomizer.arch_nemesis_basic_01.option.a33bea93.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_axle_b_01.mesh" ]
+VehicleCustomizer.arch_nemesis_basic_01.option.a33bea93.defaultPaint: n"red"
+VehicleCustomizer.arch_nemesis_basic_01.option.a33bea93.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up", n"style:arch_nemesis_basic_player_01", n"style:arch_nemesis_basic_player_02", n"style:arch_nemesis_basic_player_03", n"style:arch_nemesis_basic_tygerclaws_boss_01", n"wreck:arch_nemesis_basic_burnt_sport_01", n"wreck:arch_nemesis_basic_burnt_standard_01", n"wreck:arch_nemesis_basic_burnt_tygerclaws_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.option.a33bea93.paints: [ n"red", n"jackie_tuned_up", n"camo_01", n"blue_03_neon", n"orange_01", n"gray_02", n"gray_01", n"green_02_neon", n"blue_04", n"red_01", n"yellow_02", n"neon_01", n"green_03", n"camo_02_dark", n"black_02", n"black_03", n"chrome_01", n"pink_01", n"red_02", n"troy_01", n"lina_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_9c48.code: "body_a_stickers_01"
 VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_9c48.origins: [ n"style:arch_nemesis_basic_jackie", n"style:arch_nemesis_basic_jackie_tuned_up" ]
 VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_9c48.parts: [ n"body_stickers_02" ]
@@ -164,7 +248,7 @@ VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_0710.parents: [ n"vehicle_sl
 VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_0710.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
 VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_0710.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
 VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_8c56.code: "body_lightstripe_01"
-VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_8c56.origins: [ n"style:arch_nemesis_basic_tygerclaws_boss_01", n"style:arch_nemesis_basic_tygerclaws_green_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_8c56.origins: [ n"style:arch_nemesis_basic_player_03", n"style:arch_nemesis_basic_tygerclaws_boss_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_8c56.parts: [ n"body_a_sticker_jackie_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_8c56.codes: [ "body_lightstripe_01" ]
 VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_8c56.meshes: [ r"base\vehicles\sportbike\v_sportbike2_arch_nemesis\entities\meshes\v_sportbike2_arch_nemesis__ext01_body_lightstripe_01.mesh" ]
@@ -176,33 +260,34 @@ VehicleCustomizer.arch_nemesis_basic_01.kit.sticker_8c56.rotations: [ { i: 0.000
 VehicleCustomizer.arch_nemesis_basic_01.wheelKind: n"bike"
 VehicleCustomizer.arch_nemesis_basic_01.wheelFit: [ { x: 0.3009, y: 0.1325, z: 0.2295 }, { x: 0.3355, y: 0.2509, z: 0.2275 } ]
 VehicleCustomizer.arch_nemesis_basic_01.wheelCenter: { x: 0.0000, y: 0.0000, z: 0.0000 }
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_blue_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_silver_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_white_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_green_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_c_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_boss_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.exhaust|all|exhaust_01", n"base.body|all|body_c_01", n"base.body.body_cables|all|body_cables_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_jackie_tuned_up.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.exhaust|all|exhaust_01", n"base.body.body_cables|all|body_cables_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_player_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_violet_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_c_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_jackie.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_gray_02.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_black_03.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_orange_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_blue_03_neon.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_green_03.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_pink_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_c_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_yellow_02.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_green_02_neon.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_camo_02_dark.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_red_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_neon_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_camo_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_blue_04.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_gray_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_black_02.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_red_02.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_c_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_burnt_sport_01.parts: [ n"base.body|all|body_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_burnt_tygerclaws_01.parts: [ n"base.body|all|body_c_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_q101_troy_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_player_02.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
-VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_player_03.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_c_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_blue_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_silver_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_white_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_green_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_c_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_boss_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.exhaust|all|exhaust_01", n"base.body|all|body_c_01", n"base.body.body_cables|all|body_cables_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_jackie_tuned_up.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.exhaust|all|exhaust_01", n"base.body.body_cables|all|body_cables_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_player_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_violet_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_c_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_jackie.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_gray_02.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_black_03.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_orange_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_blue_03_neon.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_green_03.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_pink_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_c_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_yellow_02.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_green_02_neon.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_camo_02_dark.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_red_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_neon_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_camo_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_blue_04.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_standard_gray_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_sport_black_02.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_tygerclaws_red_02.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_c_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_burnt_standard_01.parts: [ n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_burnt_sport_01.parts: [ n"base.body|all|body_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_burnt_tygerclaws_01.parts: [ n"base.body|all|body_c_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_q101_troy_01.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_player_02.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_b_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]
+VehicleCustomizer.arch_nemesis_basic_01.look.arch_nemesis_basic_player_03.parts: [ n"steering_wheel.fairing|all|fairing_a_01", n"base.body|all|body_c_01", n"wheel.wheel|f|wheel_f_01", n"wheel.wheel|b|wheel_b_01", n"wheel.tire|f|tire_f_01", n"wheel.tire|b|tire_b_01", n"paint.axle_f_01|all|axle_f_01", n"paint.body_a_01|all|body_a_01", n"paint.fuelcap_01|all|fuelcap_01", n"paint.handlebar_01|all|handlebar_01", n"paint.v_sportbike2_arch_nemesis__ext01_axle_b_01|all|v_sportbike2_arch_nemesis__ext01_axle_b_01" ]

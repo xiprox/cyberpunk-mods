@@ -1,8 +1,9 @@
 // Vehicle Customizer: the customization screen (vehicle-customizer/UX.md; state and actions in Shop.reds).
 // A panel down the right of the screen in the game's own popup layer (Codeware's InGamePopup), with the mouse
-// cursor, no blur and no slow motion, so the car stays in full view on the left and changes as you click. Tabs:
-// style, parts, wheels, paint, add-ons, service, garage. Lists show parts by part number with where they come
-// from, as UX.md asks; there are no pictures yet. Buttons along the bottom left step V round the car.
+// cursor and no vignette, so the car stays in full view on the left and changes as you click. Changing a car is the
+// tools' job (Tool.reds, PaintTool.reds), so the tabs are what the tools can't do (RECORD.md, 2026-11-08): the
+// workshop (the tools, the colour stand, repairs), the garage, a style's finishes, extra parts, wheels' fit
+// in fine steps, and moving add-ons by hand. Buttons along the bottom left step V round the car.
 module VehicleCustomizer
 import Codeware.UI.*
 
@@ -98,6 +99,7 @@ public class VCScreen extends InGamePopup {
     private let m_b: ref<VCList>;
     private let m_message: ref<inkText>;
     private let m_views: array<ref<inkCanvas>>;
+    private let m_viewBar: ref<inkCanvas>;
     private let m_wheelList: String;
     private let m_lastTab: Int32;
     private let m_lastRecord: TweakDBID;
@@ -134,15 +136,7 @@ public class VCScreen extends InGamePopup {
     // modal context and visual state, and the car stays live behind it. Blocking stays on: without it the cursor
     // never came and the mouse turned the camera (user).
     public func GetQueueName() -> CName {
-        return this.Mode() == 4 ? n"game_popup" : n"VehicleVisualCustomization";
-    }
-
-    // Which setup this opening uses (Service tab, VCShop.popupMode): 1 the CrystalCoat picker's exactly, 2 the
-    // picker's without blur, 3 blocking with no slow motion or blur, 4 Codeware's own in-game popup. Kept until we
-    // know which keeps the world live behind the panel. All are blocking: a setup that wasn't (with the picker's
-    // cursor event) left the panel impossible to use until a restart (user, 2026-11-06).
-    private func Mode() -> Int32 {
-        return IsDefined(this.m_shop) ? this.m_shop.popupMode : 1;
+        return n"VehicleVisualCustomization";
     }
 
     protected func CreateVignette() {}
@@ -155,32 +149,6 @@ public class VCScreen extends InGamePopup {
         this.m_container = container;
         this.SetContainerWidget(container);
     }
-
-    // The picker's slow motion ("radialMenu", as Codeware's), in setups 1, 2 and 4; NightCoop turns it off in co-op.
-    protected func SetTimeDilation() {
-        let mode = this.Mode();
-        if mode == 1 || mode == 2 || mode == 4 {
-            super.SetTimeDilation();
-        }
-    }
-
-    // Closing always clears slow motion and blur, whichever setup opened the panel: something else blurs the world
-    // behind a popup too, and setups that didn't clear it left the game blurry after closing (user, 2026-11-06).
-    protected func ResetTimeDilation() {
-        super.ResetTimeDilation();
-    }
-
-    protected func SetBackgroundBlur() {
-        let mode = this.Mode();
-        if mode == 1 || mode == 4 {
-            super.SetBackgroundBlur();
-        }
-    }
-
-    protected func ResetBackgroundBlur() {
-        super.ResetBackgroundBlur();
-    }
-
 
     protected cb func OnCreate() {
         super.OnCreate();
@@ -356,16 +324,17 @@ public class VCScreen extends InGamePopup {
         this.m_title = this.Text(panel, 44.0, 70.0, 1490.0, 100.0, 86, n"Bold", 0);
         this.m_subtitle = this.Text(panel, 46.0, 172.0, 1490.0, 44.0, 34, n"Medium", 1);
 
-        let tabs = ["Style", "Parts", "Wheels", "Paint", "Add-ons", "Service", "Garage"];
+        // The numbers shop.tab goes by; from 2 on they're about one car, and need it here.
+        let tabs = ["Workshop", "Garage", "Style", "Extra parts", "Wheel fit", "Add-ons"];
         let i = 0;
         while i < ArraySize(tabs) {
-            let tab = this.Canvas(panel, "tab_" + ToString(i), 44.0 + Cast<Float>(i) * 214.0, 240.0, 204.0, 72.0);
-            ArrayPush(this.m_tabBgs, this.Rect(tab, 0.0, 0.0, 204.0, 72.0, 1, 0.0));
-            let label = this.Text(tab, 0.0, 0.0, 204.0, 68.0, 36, n"Semi-Bold", 5);
+            let tab = this.Canvas(panel, "tab_" + ToString(i), 44.0 + Cast<Float>(i) * 250.0, 240.0, 240.0, 72.0);
+            ArrayPush(this.m_tabBgs, this.Rect(tab, 0.0, 0.0, 240.0, 72.0, 1, 0.0));
+            let label = this.Text(tab, 0.0, 0.0, 240.0, 68.0, 36, n"Semi-Bold", 5);
             label.SetHorizontalAlignment(textHorizontalAlignment.Center);
             label.SetText(tabs[i]);
             ArrayPush(this.m_tabTexts, label);
-            ArrayPush(this.m_tabLines, this.Rect(tab, 0.0, 68.0, 204.0, 4.0, 2, 0.0));
+            ArrayPush(this.m_tabLines, this.Rect(tab, 0.0, 68.0, 240.0, 4.0, 2, 0.0));
             this.Hook(tab);
             i += 1;
         }
@@ -421,6 +390,7 @@ public class VCScreen extends InGamePopup {
         views.SetMargin(inkMargin(90.0, 0.0, 0.0, 260.0));
         views.SetSize(Vector2(1640.0, 130.0));
         views.Reparent(root);
+        this.m_viewBar = views;
         let viewLabel = this.Text(views, 0.0, 0.0, 600.0, 40.0, 28, n"Semi-Bold", 2);
         viewLabel.SetText("View the car from");
         let names = ["Front 3/4", "Front", "Side", "Rear 3/4", "Rear", "Other side", "Closer", "Farther"];
@@ -733,24 +703,22 @@ public class VCScreen extends InGamePopup {
         this.m_bHint.SetText("");
         this.m_bTitle.SetLetterCase(textLetterCase.UpperCase);
 
-        if shop.tab == 6 {
+        if shop.tab == 1 {
             this.FillGarage();
-        } else if shop.tab == 5 {
-            this.FillService();
+        } else if shop.tab == 0 {
+            this.FillWorkshop();
         } else if !IsNameValid(this.m_cat) || !IsDefined(this.m_car) {
             this.FillNoCar();
-        } else if shop.tab == 0 {
-            this.FillStyle();
-        } else if shop.tab == 1 {
-            this.FillParts();
         } else if shop.tab == 2 {
-            this.FillWheels();
+            this.FillStyle();
         } else if shop.tab == 3 {
-            this.FillPaint();
+            this.FillParts();
         } else if shop.tab == 4 {
+            this.FillWheels();
+        } else if shop.tab == 5 {
             this.FillAddOns();
         }
-        if StrLen(this.m_coopNote) > 0 && shop.tab < 5 && StrLen(this.m_bHint.GetText()) == 0 {
+        if StrLen(this.m_coopNote) > 0 && shop.tab >= 2 && StrLen(this.m_bHint.GetText()) == 0 {
             this.m_bHint.SetText(this.m_coopNote);
         }
 
@@ -799,6 +767,7 @@ public class VCScreen extends InGamePopup {
         if IsDefined(player) && IsDefined(player.GetMountedVehicle()) {
             onFoot = false;
         }
+        this.m_viewBar.SetVisible(shop.tab >= 2);
         for view in this.m_views {
             view.SetOpacity(onFoot && IsDefined(this.m_car) ? 1.0 : 0.35);
         }
@@ -850,15 +819,6 @@ public class VCScreen extends InGamePopup {
 
     private func Code(path: String) -> String {
         return VCData.Text(this.m_cat, path + ".code");
-    }
-
-    // The option a slot has on the car now: the build's choice, else the style's own.
-    private func OptionInEffect(slot: CName) -> CName {
-        let i = this.m_build.SlotIndex(slot);
-        if i >= 0 {
-            return this.m_build.options[i];
-        }
-        return VCData.StyleOption(this.m_cat, this.m_style, slot);
     }
 
     private func Short(look: String) -> String {
@@ -936,8 +896,9 @@ public class VCScreen extends InGamePopup {
         this.m_bTitle.SetText("Finishes: " + this.Label(key));
         this.m_bHint.SetText("A style is the version of the car; its finishes are the factory's paint jobs for it. Click to put one on.");
         for look in VCData.Names(this.m_cat, key + ".looks") {
-            let item = VCItem.Make(look, 1, this.Short(NameToString(look)), "", "");
-            item.code = true;
+            let label = VCData.Text(this.m_cat, "look." + NameToString(look) + ".label");
+            let item = VCItem.Make(look, 1, StrLen(label) > 0 ? label : this.Short(NameToString(look)), "", "");
+            item.code = StrLen(label) == 0;
             item.used = Equals(NameToString(look), this.m_look);
             item.picked = item.used;
             if Equals(look, VCData.Name(this.m_cat, key + ".base")) {
@@ -947,47 +908,45 @@ public class VCScreen extends InGamePopup {
         }
     }
 
-    // --- parts ---
+    // --- extra parts ---
 
+    // Parts the style doesn't come with (73 of the 100 catalogs have some on a style). The wrench lists them too, on the
+    // whole car, since there's nothing to aim at until one's on.
     private func FillParts() {
         let shop = this.m_shop;
-        let slots = this.PartSlots();
+        let slots = this.ExtraSlots();
         if shop.slotIndex >= ArraySize(slots) {
             shop.slotIndex = 0;
         }
-        this.m_aTitle.SetText(s"Parts (\(ArraySize(slots)))");
+        this.m_aTitle.SetText(s"Extra parts (\(ArraySize(slots)))");
         let i = 0;
         while i < ArraySize(slots) {
-            let slot = slots[i];
-            let chosen = this.m_build.SlotIndex(slot) >= 0;
-            let inEffect = this.OptionInEffect(slot);
-            let sub = IsNameValid(inEffect) ? this.Code("option." + NameToString(inEffect)) : "None on this style";
-            let item = VCItem.Make(slot, 0, this.Label("slot." + NameToString(slot)), chosen ? "Changed" : "", sub);
-            item.used = chosen;
+            let k = this.m_build.SlotIndex(slots[i]);
+            let sub = k >= 0 ? this.Code("option." + NameToString(this.m_build.options[k])) : "Not on this style";
+            let item = VCItem.Make(slots[i], 0, this.Label("slot." + NameToString(slots[i])), k >= 0 ? "Fitted" : "", sub);
+            item.used = k >= 0;
             item.picked = i == shop.slotIndex;
             this.Add(this.m_a, item);
             i += 1;
         }
         if ArraySize(slots) == 0 {
-            this.m_a.empty.SetText("This car has no parts to swap.");
+            this.m_a.empty.SetText("None on this style: aim the wrench at what you want to change.");
             return;
         }
         let slot = slots[shop.slotIndex];
         let key = "slot." + NameToString(slot);
         let options = VCData.Names(this.m_cat, key + ".options");
-        let own = VCData.StyleOption(this.m_cat, this.m_style, slot);
         let chosenIndex = this.m_build.SlotIndex(slot);
         let chosen = chosenIndex >= 0 ? this.m_build.options[chosenIndex] : n"";
         this.m_bTitle.SetText(this.Label(key));
-        this.m_bHint.SetText(s"\(ArraySize(options)) to choose from. Click one to try it on; every part says where it comes from.");
-        let first = VCItem.Make(n"", 0, IsNameValid(own) ? "Style's own" : "None", "",
-            IsNameValid(own) ? this.Code("option." + NameToString(own)) : "This style has no part here");
+        this.m_bHint.SetText((ArraySize(options) == 1 ? "1 part fits here." : s"\(ArraySize(options)) parts fit here.") + " Click one to try it on; every part says where it comes from.");
+        let first = VCItem.Make(n"", 0, "Nothing", "", "Leave it off");
         first.used = !IsNameValid(chosen);
         first.picked = first.used;
         this.Add(this.m_b, first);
         for option in options {
             let okey = "option." + NameToString(option);
-            let item = VCItem.Make(option, 1, this.Code(okey), Equals(option, own) ? "Stock" : "", "");
+            let item = VCItem.Make(option, 1, this.Code(okey), "", "");
             item.code = true;
             this.OriginTags(item, okey);
             item.used = Equals(option, chosen);
@@ -998,7 +957,7 @@ public class VCScreen extends InGamePopup {
 
     // --- wheels ---
 
-    // The rim on an axle (its set's id), which the rims' paints come from.
+    // The rim on an axle (its set's id).
     private func AxleSet(front: Bool) -> CName {
         return front ? this.m_build.rimFront : this.m_build.rimBack;
     }
@@ -1011,12 +970,13 @@ public class VCScreen extends InGamePopup {
         return IsNameValid(set) ? TweakDBInterface.GetString(VCData.WheelKey(set, tire ? "tireLabel" : "rimLabel"), NameToString(set)) : "Car's own";
     }
 
-    // The slots the Parts and Paint tabs list: every slot but the rims' and tires' the Wheels tab stands for (one place
-    // per option, 2026-11-07).
-    private func PartSlots() -> array<CName> {
+    // The slots with parts to choose that this style has nothing in; rims and tires are the wrench's.
+    private func ExtraSlots() -> array<CName> {
         let out: array<CName>;
         for slot in VCData.Names(this.m_cat, "slots") {
-            if !VCEngine.IsWheelSlot(this.m_cat, slot) {
+            let options = VCData.Names(this.m_cat, "slot." + NameToString(slot) + ".options");
+            if !VCEngine.IsWheelSlot(this.m_cat, slot) && ArraySize(options) > 0 && !VCData.IsPaintOnly(this.m_cat, slot)
+                && !IsNameValid(VCData.StyleOption(this.m_cat, this.m_style, slot)) {
                 ArrayPush(out, slot);
             }
         }
@@ -1029,8 +989,8 @@ public class VCScreen extends InGamePopup {
         return FloatToStringPrec(size, 0) + "% / " + FloatToStringPrec(width, 0) + "%";
     }
 
-    // Rims and tires apart (2026-11-07): the left list picks rims or tires and the axle, the right one lists them,
-    // this car's own first, then every other vehicle's, each scaled to fit.
+    // The fit in steps of 1 (the wrench goes by 5): the left list picks rims or tires and the axle. Which rim and tire
+    // are on is the wrench's.
     private func FillWheels() {
         let shop = this.m_shop;
         let kind = NameToString(VCData.Name(this.m_cat, "wheelKind"));
@@ -1063,8 +1023,6 @@ public class VCScreen extends InGamePopup {
         let front = !Equals(shop.axle, n"b");
         let fit = front ? this.m_build.fitFront : this.m_build.fitBack;
         let ref = front ? own[0] : own[1];
-        let current = tireRows ? this.AxleTire(front) : this.AxleSet(front);
-        let other = tireRows ? this.AxleTire(!front) : this.AxleSet(!front);
         // With the tires, the wheel's size (the rim follows the tire's inside) and the tire's width; with the rims, the
         // rim's width. Each width is its part's alone, to match one to the other (user, 2026-11-07).
         if tireRows {
@@ -1080,143 +1038,10 @@ public class VCScreen extends InGamePopup {
             this.m_stepValues[0].SetText(FloatToStringPrec(fit.Z <= 0.0 ? 100.0 : fit.Z, 0) + "%");
             this.m_actIds[0] = n"ownrimwidth";
         }
-        this.m_actIds[1] = n"fine";
-        this.m_actOn[1] = shop.fine;
-        let list = VCWheels.List(this.m_cat, tireRows);
-        let label = tireRows ? "tireLabel" : "rimLabel";
-        this.m_bTitle.SetText(tireRows ? s"Tires (\(ArraySize(list) - 1))" : s"Rims (\(ArraySize(list) - 1))");
+        this.m_bTitle.SetText(tireRows ? "Tire fit" : "Rim width");
         this.m_bHint.SetText(tireRows
-            ? s"This car's own: \(FloatToStringPrec(ref.X * 200.0, 0)) x \(FloatToStringPrec(ref.Y * 100.0, 0)) cm. A new tire is fitted to it and to the rim automatically; adjust from there."
-            : "This car's own first, then every other vehicle's. A new rim is fitted to its tire automatically; adjust the width from there.");
-        let mine = VCData.Names(this.m_cat, tireRows ? "ownTires" : "ownRims");
-        for id in list {
-            let item: ref<VCItem>;
-            if !IsNameValid(id) {
-                item = VCItem.Make(n"", 0, "Car's own", "", tireRows ? "The car's own tires" : "The car's own rims");
-            } else {
-                item = VCItem.Make(id, 1, TweakDBInterface.GetString(VCData.WheelKey(id, label), NameToString(id)), "", "");
-                if ArrayContains(mine, id) {
-                    item.Tag("This car's", 4);
-                }
-                if !tireRows {
-                    let paintList = TweakDBInterface.GetCNameArray(VCData.WheelKey(id, "paints"));
-                    let paints = ArraySize(paintList);
-                    if paints > 0 {
-                        item.Tag(s"\(paints) paints", 1);
-                    }
-                }
-                if Equals(shop.axle, n"all") && Equals(id, other) && !Equals(id, current) {
-                    item.Tag("On the back", 4);
-                }
-            }
-            item.used = Equals(id, current);
-            item.picked = item.used;
-            this.Add(this.m_b, item);
-        }
-    }
-
-    // --- paint ---
-
-    private func PaintsOf(target: CName) -> array<CName> {
-        let t = NameToString(target);
-        if Equals(t, "car") {
-            let body = this.OptionInEffect(n"base.body");
-            if IsNameValid(body) {
-                return VCData.Names(this.m_cat, "option." + NameToString(body) + ".paints");
-            }
-            for slot in VCData.Names(this.m_cat, "slots") {
-                let option = this.OptionInEffect(slot);
-                let paints = VCData.Names(this.m_cat, "option." + NameToString(option) + ".paints");
-                if ArraySize(paints) > 0 {
-                    return paints;
-                }
-            }
-            let none: array<CName>;
-            return none;
-        }
-        if Equals(t, "rim_f") || Equals(t, "rim_b") {
-            let set = this.AxleSet(Equals(t, "rim_f"));
-            if IsNameValid(set) {
-                return TweakDBInterface.GetCNameArray(VCData.WheelKey(set, "paints"));
-            }
-            let rim = this.OptionInEffect(n"wheel.wheel");
-            return VCData.Names(this.m_cat, "option." + NameToString(rim) + ".paints");
-        }
-        return VCData.Names(this.m_cat, "option." + NameToString(this.OptionInEffect(target)) + ".paints");
-    }
-
-    private func PaintNow(target: CName) -> CName {
-        let t = NameToString(target);
-        if Equals(t, "car") {
-            return this.m_build.paint;
-        }
-        if Equals(t, "rim_f") {
-            return this.m_build.wheelPaintFront;
-        }
-        if Equals(t, "rim_b") {
-            return this.m_build.wheelPaintBack;
-        }
-        let i = this.m_build.SlotIndex(target);
-        return i >= 0 ? this.m_build.paints[i] : n"";
-    }
-
-    private func FillPaint() {
-        let shop = this.m_shop;
-        this.m_aTitle.SetText("What to paint");
-        let targets: array<CName>;
-        let labels: array<String>;
-        ArrayPush(targets, n"car");
-        ArrayPush(labels, "Whole car");
-        ArrayPush(targets, n"rim_f");
-        ArrayPush(labels, "Rims: front");
-        ArrayPush(targets, n"rim_b");
-        ArrayPush(labels, "Rims: back");
-        for slot in this.PartSlots() {
-            let option = this.OptionInEffect(slot);
-            let offered = VCData.Names(this.m_cat, "option." + NameToString(option) + ".paints");
-            if IsNameValid(option) && ArraySize(offered) > 0 {
-                ArrayPush(targets, slot);
-                ArrayPush(labels, this.Label("slot." + NameToString(slot)));
-            }
-        }
-        if !ArrayContains(targets, shop.paintTarget) {
-            shop.paintTarget = n"car";
-        }
-        let i = 0;
-        while i < ArraySize(targets) {
-            let now = this.PaintNow(targets[i]);
-            let item = VCItem.Make(targets[i], 0, labels[i], "", IsNameValid(now) ? NameToString(now) : "As it comes");
-            item.used = IsNameValid(now);
-            item.picked = Equals(targets[i], shop.paintTarget);
-            this.Add(this.m_a, item);
-            i += 1;
-        }
-        let target = shop.paintTarget;
-        let now = this.PaintNow(target);
-        let paints = this.PaintsOf(target);
-        let isCar = Equals(target, n"car");
-        this.m_bTitle.SetText(labels[ArrayFindFirst(targets, target)]);
-        this.m_bHint.SetText(isCar
-            ? "Goes on every panel that has this paint; panels painted on their own keep theirs."
-            : s"\(ArraySize(paints)) paints for this part. Click one to put it on.");
-        let first = VCItem.Make(n"", 0, isCar ? "The finish's own" : "As it comes", "", "");
-        first.used = !IsNameValid(now);
-        first.picked = first.used;
-        this.Add(this.m_b, first);
-        let defaultPaint = n"";
-        if !isCar && !StrBeginsWith(NameToString(target), "rim_") {
-            defaultPaint = VCData.Name(this.m_cat, "option." + NameToString(this.OptionInEffect(target)) + ".defaultPaint");
-        }
-        for paint in paints {
-            let item = VCItem.Make(paint, 1, NameToString(paint), Equals(paint, defaultPaint) ? "Default" : "", "");
-            item.code = true;
-            item.used = Equals(paint, now);
-            item.picked = item.used;
-            this.Add(this.m_b, item);
-        }
-        if ArraySize(paints) == 0 {
-            this.m_b.empty.SetText("No paints offered here.");
-        }
+            ? s"This car's own: \(FloatToStringPrec(ref.X * 200.0, 0)) x \(FloatToStringPrec(ref.Y * 100.0, 0)) cm. Steps of 1%; the wrench goes by 5."
+            : "Steps of 1%; the wrench goes by 5.");
     }
 
     // --- add-ons ---
@@ -1317,32 +1142,29 @@ public class VCScreen extends InGamePopup {
         }
     }
 
-    // --- service ---
+    // --- workshop ---
 
-    private func FillService() {
-        this.m_aTitle.SetText("Service");
+    private func FillWorkshop() {
+        let up = VCStand.Get(this.m_shop.GetGameInstance()).IsUp();
+        this.m_aTitle.SetText("Workshop");
+        // The tools (Tool.reds, PaintTool.reds), and the colour stand for the paint tool to copy from.
+        this.Add(this.m_a, VCItem.Make(n"tool", 0, "Take the wrench", "", "Aim it at a car; arrow keys on its screen"));
+        this.Add(this.m_a, VCItem.Make(n"painttool", 0, "Take the paint tool", "", "Load a colour, then click a part"));
+        this.Add(this.m_a, VCItem.Make(n"stand", 0, "Place the colour stand here", "",
+            up ? "Moves it in front of you, for everyone" : "In front of you, for everyone in the session"));
+        if up {
+            this.Add(this.m_a, VCItem.Make(n"standoff", 0, "Take the colour stand down", "", "For everyone in the session"));
+        }
+        let first = ArraySize(this.m_a.items);
         this.Add(this.m_a, VCItem.Make(n"quickfix", 0, "Quick fix", "", "Dents out, glass in, where it stands"));
         this.Add(this.m_a, VCItem.Make(n"refresh", 0, "Full refresh", "", "Brought round fresh, lost parts back"));
         this.Add(this.m_a, VCItem.Make(n"stock", 0, "Back to stock", "", "The style's own parts and paint"));
         this.Add(this.m_a, VCItem.Make(n"visit", 0, "Undo this visit", "", "As it was when you opened it"));
         this.Add(this.m_a, VCItem.Make(n"check", 0, "Check the build", "", "Every part checked on the car"));
-        for item in this.m_a.items {
-            item.dim = !IsDefined(this.m_car);
-        }
-        // The tool (Tool.reds): aim it at a car and change it part by part on its own screen.
-        this.Add(this.m_a, VCItem.Make(n"tool", 0, "Take the tool", "", "Aim it at a car; arrow keys on its screen"));
-        this.Add(this.m_a, VCItem.Make(n"painttool", 0, "Take the paint tool", "", "Load a colour, then click a part"));
-        // How the screen opens, while we find what freezes the world behind it; each applies at the next opening.
-        let setups = ["Picker, exactly", "Picker, no blur", "No slow motion", "Codeware's own"];
-        let notes = ["Slow motion and blur, the picker's queue", "Slow motion, the picker's queue", "Blocking, nothing else",
-            "Its queue, slow motion and blur"];
-        let s = 0;
-        while s < 4 {
-            let row = VCItem.Make(StringToName("mode_" + ToString(s + 1)), 1, s"Setup \(s + 1): " + setups[s],
-                this.m_shop.popupMode == s + 1 ? "In use" : "", notes[s]);
-            row.used = this.m_shop.popupMode == s + 1;
-            this.Add(this.m_a, row);
-            s += 1;
+        let i = first;
+        while i < ArraySize(this.m_a.items) {
+            this.m_a.items[i].dim = !IsDefined(this.m_car);
+            i += 1;
         }
         this.m_bTitle.SetText("Workshop log");
         this.m_bHint.SetText("What the engine did, newest first.");
@@ -1454,7 +1276,7 @@ public class VCScreen extends InGamePopup {
                 if open {
                     for style in styles {
                         let key = "style." + NameToString(style);
-                        let row = VCItem.Make(style, 4, VCData.Text(cat, key + ".label"), NameToString(style), "");
+                        let row = VCItem.Make(style, 4, VCData.Text(cat, key + ".label"), "", "");
                         row.id2 = cat;
                         row.indent = 1;
                         row.picked = Equals(style, shop.garageStyle);
@@ -1481,27 +1303,24 @@ public class VCScreen extends InGamePopup {
         let shop = this.m_shop;
         let item = this.m_a.items[i];
         let tab = shop.tab;
-        if tab == 0 {
+        if tab == 2 {
             shop.styleShown = item.id;
             if !Equals(item.id, this.m_style) {
                 let key = "style." + NameToString(item.id);
                 shop.ChooseLook(VCData.Name(this.m_cat, key + ".base"), this.Label(key));
             }
-        } else if tab == 1 {
+        } else if tab == 3 {
             shop.slotIndex = i;
             this.m_b.offset = 0;
             this.m_lastTab = -1;
-        } else if tab == 2 {
+        } else if tab == 4 {
             // rim_all, rim_f, rim_b, tire_all, tire_f, tire_b
             let what = NameToString(item.id);
             shop.wheelPart = StrBeginsWith(what, "rim") ? n"rim" : n"tire";
             shop.axle = StringToName(StrAfterFirst(what, "_"));
             this.m_b.offset = 0;
             this.m_lastTab = -1;
-        } else if tab == 3 {
-            shop.paintTarget = item.id;
-            this.m_lastTab = -1;
-        } else if tab == 4 {
+        } else if tab == 5 {
             let kits = VCData.Names(this.m_cat, "kits");
             // A first click picks a kit (and fits it if it's off); clicking the picked one again takes it off.
             let on = this.m_build.KitIndex(item.id) >= 0;
@@ -1517,8 +1336,9 @@ public class VCScreen extends InGamePopup {
             if i >= ArraySize(kits) {
                 shop.kitIndex = 0;
             }
-        } else if tab == 5 {
+        } else if tab == 0 {
             let what = NameToString(item.id);
+            let game = shop.GetGameInstance();
             if Equals(what, "quickfix") {
                 shop.QuickFix();
             } else if Equals(what, "refresh") {
@@ -1530,24 +1350,26 @@ public class VCScreen extends InGamePopup {
             } else if Equals(what, "check") {
                 shop.Check();
             } else if Equals(what, "tool") {
-                if VCTool.Get(shop.GetGameInstance()).Give() {
-                    shop.Say("The tool is in your hands: aim it at a car.");
+                if VCTool.Get(game).Give() {
+                    shop.Say("The wrench is in your hands: aim it at a car.");
                     this.Close();
                 } else {
-                    shop.Say("The tool couldn't be handed over.");
+                    shop.Say("The wrench couldn't be handed over.");
                 }
             } else if Equals(what, "painttool") {
-                if VCPaintTool.Get(shop.GetGameInstance()).Give() {
+                if VCPaintTool.Get(game).Give() {
                     shop.Say("The paint tool is in your hands: load a colour.");
                     this.Close();
                 } else {
                     shop.Say("The paint tool couldn't be handed over.");
                 }
-            } else if StrBeginsWith(what, "mode_") {
-                shop.popupMode = StringToInt(StrAfterFirst(what, "_"));
-                shop.Say(s"Setup \(shop.popupMode) is used from the next opening: close and press F7 again.");
+            } else if Equals(what, "stand") {
+                shop.Say(VCStand.Get(game).PlaceHere() ? "The colour stand is up in front of you." : "Get out of the car first: the stand goes in front of you.");
+            } else if Equals(what, "standoff") {
+                VCStand.Get(game).TakeDown();
+                shop.Say("The colour stand is down.");
             }
-        } else if tab == 6 {
+        } else if tab == 1 {
             shop.garagePick = item.id;
             shop.garageStyle = n"";
             this.m_lastTab = -1;
@@ -1561,7 +1383,7 @@ public class VCScreen extends InGamePopup {
         let shop = this.m_shop;
         let item = this.m_b.items[i];
         let tab = shop.tab;
-        if tab == 6 {
+        if tab == 1 {
             if item.kind == 2 {
                 shop.garageCar = item.id;
                 shop.SetTarget(TDBID.Create(NameToString(item.id)));
@@ -1574,19 +1396,19 @@ public class VCScreen extends InGamePopup {
             }
             return;
         }
-        if tab == 4 {
+        if tab == 5 {
             if item.kind >= -1 {
                 shop.kitPart = item.kind;
             }
             return;
         }
-        if tab == 5 || item.used {
+        if tab == 0 || item.used {
             return;
         }
-        if tab == 0 {
+        if tab == 2 {
             shop.ChooseLook(item.id, item.main);
-        } else if tab == 1 {
-            let slots = this.PartSlots();
+        } else if tab == 3 {
+            let slots = this.ExtraSlots();
             if shop.slotIndex >= ArraySize(slots) {
                 return;
             }
@@ -1595,25 +1417,6 @@ public class VCScreen extends InGamePopup {
                 shop.ClearSlot(slot);
             } else {
                 shop.ChooseOption(slot, item.id, item.main);
-            }
-        } else if tab == 2 {
-            if Equals(shop.wheelPart, n"rim") {
-                shop.ChooseRims(item.id, item.main);
-            } else {
-                shop.ChooseTires(item.id, item.main);
-            }
-        } else if tab == 3 {
-            let target = NameToString(shop.paintTarget);
-            if Equals(target, "car") {
-                shop.ChooseCarPaint(item.id);
-            } else if Equals(target, "rim_f") {
-                shop.ChooseRimPaint(n"f", item.id);
-            } else if Equals(target, "rim_b") {
-                shop.ChooseRimPaint(n"b", item.id);
-            } else if item.kind == 0 {
-                shop.ClearPartPaint(shop.paintTarget);
-            } else {
-                shop.ChoosePartPaint(shop.paintTarget, item.id);
             }
         }
     }
@@ -1687,14 +1490,13 @@ public class VCScreen extends InGamePopup {
     // A stepper's minus or plus: wheel size and width, or a kit's place.
     private func Step(i: Int32, sign: Float) {
         let shop = this.m_shop;
-        if shop.tab == 2 {
-            let step = shop.fine ? 1.0 : 5.0;
+        if shop.tab == 4 {
             if Equals(shop.wheelPart, n"rim") {
-                shop.StepRimWidth(sign * step);
+                shop.StepRimWidth(sign);
             } else {
-                shop.StepFit(i == 0 ? sign * step : 0.0, i == 1 ? sign * step : 0.0);
+                shop.StepFit(i == 0 ? sign : 0.0, i == 1 ? sign : 0.0);
             }
-        } else if shop.tab == 4 {
+        } else if shop.tab == 5 {
             let kits = VCData.Names(this.m_cat, "kits");
             if shop.kitIndex >= ArraySize(kits) {
                 return;

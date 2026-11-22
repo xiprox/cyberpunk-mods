@@ -26,11 +26,17 @@
     "kaukaz_zeya__basic_zeya_container_02",
     "kaukaz_zeya__basic_zeya_container_03"
    ],
+   "look_labels": {
+    "kaukaz_zeya__basic_zeya_container_01": "Zeya container",
+    "kaukaz_zeya__basic_zeya_container_02": "Zeya container 02",
+    "kaukaz_zeya__basic_zeya_container_03": "Zeya container 03"
+   },
    "options": {
     "base.body": "a7384cca",
     "base.body.bed": "a7dc52a8",
     "wheel.tire": "f797b9b8",
-    "door.door": "b74ad589"
+    "door.door": "b74ad589",
+    "paint.container_a": "c85a0aa8"
    },
    "kits": [
     "sticker_282d"
@@ -603,6 +609,66 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.container_a",
+   "label": "Container a",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "container_a"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "c85a0aa8",
+     "code": "payload_container_a",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\utility\\v_utility4_kaukaz_zeya\\entities\\meshes\\v_utility4_kakauz_zeya__ext01_payload_container_a.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "blue",
+     "paints": [
+      "blue",
+      "green"
+     ],
+     "looks": [
+      "kaukaz_zeya__basic_zeya_burnt_container_01",
+      "kaukaz_zeya__basic_zeya_container_01",
+      "kaukaz_zeya__basic_zeya_container_02",
+      "kaukaz_zeya__basic_zeya_container_03"
+     ],
+     "origins": [
+      "style:zeya_container_01",
+      "wreck:zeya_burnt_container_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -998,6 +1064,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.container_a": {
+     "all": "container_a"
     }
    }
   },
@@ -1065,6 +1134,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.container_a": {
+     "all": "container_a"
     }
    }
   },
@@ -1132,6 +1204,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.container_a": {
+     "all": "container_a"
     }
    }
   },
@@ -1179,6 +1254,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.container_a": {
+     "all": "container_a"
     }
    }
   }

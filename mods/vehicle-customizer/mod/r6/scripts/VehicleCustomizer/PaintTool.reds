@@ -2,8 +2,9 @@
 // Empty, its screen is the menu: the top row is Factory and Swatches (Custom is left out for now, user), Down goes in. Swatches: Up
 // and Down between groups, Left and Right along one. Factory: the aimed part's own paints, the list locked when you go in. Enter or
 // a right click in a list loads. Loaded, it shows the colour and left click paints: the part under the crosshair, that corner alone,
-// or the whole car (R changes the brush). Up empties it. On the top row or loaded, a right click copies the colour off the part or
-// stand chip under the crosshair, so parts can be matched.
+// or the whole car (R changes the brush). Left and Right change a shop colour's finish, and it stays for the next colour you load.
+// Up empties it. On the top row or loaded, a right click copies the colour and finish off the part or stand chip under the crosshair,
+// so parts can be matched.
 // The rules that stop it acting like a gun are ToolRules.reds, and what it can aim at on a car is the wrench's (VCTool.PartsAt).
 module VehicleCustomizer
 
@@ -30,6 +31,43 @@ public abstract class VCPalette {
 
     public static func Colours(group: CName) -> array<Vector3> {
         return TweakDBInterface.GetVector3Array(VCPalette.Key(group, "colours"));
+    }
+
+    // The finishes (catalog/shop-palette.json): the first is a colour's plain name, the others its name, "__" and their id.
+    public static func Finishes() -> array<CName> {
+        return TweakDBInterface.GetCNameArray(t"VehicleCustomizer.shop.finishes");
+    }
+
+    public static func FinishLabels() -> array<String> {
+        return TweakDBInterface.GetStringArray(t"VehicleCustomizer.shop.finishLabels");
+    }
+
+    public static func IsShop(paint: CName) -> Bool {
+        return StrBeginsWith(NameToString(paint), "vcs_");
+    }
+
+    // A shop colour (its plain name) in a finish.
+    public static func InFinish(colour: CName, finish: Int32) -> CName {
+        let ids = VCPalette.Finishes();
+        if finish <= 0 || finish >= ArraySize(ids) {
+            return colour;
+        }
+        return StringToName(NameToString(colour) + "__" + NameToString(ids[finish]));
+    }
+
+    // A shop paint's plain colour and which finish it's in; anything else is itself, in the first.
+    public static func Split(paint: CName, out colour: CName, out finish: Int32) {
+        colour = paint;
+        finish = 0;
+        let text = NameToString(paint);
+        let cut = StrFindFirst(text, "__");
+        if !VCPalette.IsShop(paint) || cut < 0 {
+            return;
+        }
+        colour = StringToName(StrLeft(text, cut));
+        let ids = VCPalette.Finishes();
+        let id = StringToName(StrRight(text, StrLen(text) - cut - 2));
+        finish = Max(0, ArrayFindFirst(ids, id));
     }
 
     // Where a shop colour is in the palette; false if it isn't one.
@@ -82,6 +120,11 @@ public class VCPaintTool extends ScriptableSystem {
     private let m_chips: array<wref<inkRectangle>>;
     private let m_frame: wref<inkRectangle>;
     private let m_big: wref<inkRectangle>;
+    private let m_topRow: wref<inkHorizontalPanel>;
+    private let m_topKey: String;
+    private let m_marker: wref<inkRectangle>;
+    private let m_finishRow: wref<inkHorizontalPanel>;
+    private let m_finishKey: String;
 
     // The menu: 0 the top row, 1 inside a list. m_source: 0 Factory, 1 Swatches.
     private let m_row: Int32;
@@ -97,6 +140,7 @@ public class VCPaintTool extends ScriptableSystem {
     private let m_loaded: CName;
     private let m_loadedName: String;
     private let m_loadedColour: Vector3;
+    private let m_finish: Int32; // kept between colours, so a whole matte scheme needs choosing once
     private let m_whole: Bool; // the brush: the part aimed at, or the whole car
 
     // What's under the crosshair: a part of a car, or a chip on the colour stand.
@@ -231,6 +275,7 @@ public class VCPaintTool extends ScriptableSystem {
         this.m_loaded = n"";
         this.m_row = 0;
         this.m_whole = false;
+        this.m_finish = 0;
         this.m_car = null;
         this.m_aim = null;
         this.m_chip = n"";
@@ -346,6 +391,12 @@ public class VCPaintTool extends ScriptableSystem {
         }
         panel.Reparent(root);
         this.m_title = VCPaintTool.MakeText(panel, n"title", 17, n"Medium", 22.0, 8.0);
+        // The top row as the wrench draws its rows, in the same place.
+        this.m_topRow = VCTool.HudRow(panel, n"top", 22.0, 32.0);
+        this.m_topKey = "";
+        let marker = VCPaintTool.MakeRect(panel, n"marker", 9.0, 35.0, 4.0, 22.0);
+        marker.SetTintColor(VCPaintTool.Cyan());
+        this.m_marker = marker;
         let count = VCPaintTool.MakeText(panel, n"count", 17, n"Medium", 0.0, 0.0);
         count.SetAnchor(inkEAnchor.TopRight);
         count.SetAnchorPoint(new Vector2(1.0, 0.0));
@@ -363,6 +414,8 @@ public class VCPaintTool extends ScriptableSystem {
         }
         this.m_big = VCPaintTool.MakeRect(panel, n"big", 22.0, 30.0, 396.0, 38.0);
         this.m_name = VCPaintTool.MakeText(panel, n"name", 27, n"Semi-Bold", 22.0, 72.0);
+        this.m_finishRow = VCTool.HudRow(panel, n"finishes", 22.0, 108.0);
+        this.m_finishKey = "";
         this.m_hint = VCPaintTool.MakeText(panel, n"hint", 15, n"Medium", 22.0, 106.0);
         this.m_panel = panel;
         return true;
@@ -390,7 +443,14 @@ public class VCPaintTool extends ScriptableSystem {
         this.m_title.SetText(this.m_whole ? "Whole car" : this.m_aimText);
         this.m_count.SetText(this.m_whole ? "Whole car" : "Part");
         this.m_name.SetText(this.m_loadedName);
-        return "Left click paints   R brush   Up empties";
+        // A factory paint comes with its own finish.
+        if !VCPalette.IsShop(this.m_loaded) {
+            return "Left click paints   R brush   Up empties";
+        }
+        let labels = VCPalette.FinishLabels();
+        this.m_finishKey = VCTool.FillRow(this.m_finishRow, labels, this.m_finish, true, this.m_finishKey);
+        this.m_finishRow.SetVisible(true);
+        return "Left / Right finish   Left click paints   R brush   Up empties";
     }
 
     private func RenderTop() -> String {
@@ -399,7 +459,9 @@ public class VCPaintTool extends ScriptableSystem {
         this.HideChips();
         this.m_title.SetText(this.m_aimText);
         this.m_count.SetText("");
-        this.m_name.SetText(this.m_source == 0 ? "[Factory]   Swatches" : "Factory   [Swatches]");
+        this.m_name.SetText("");
+        let sources = ["Factory", "Swatches"];
+        this.m_topKey = VCTool.FillRow(this.m_topRow, sources, this.m_source, true, this.m_topKey);
         return "Down goes in   Right click copies";
     }
 
@@ -451,6 +513,12 @@ public class VCPaintTool extends ScriptableSystem {
             return;
         }
         this.m_panel.SetVisible(true);
+        let onTop = !IsNameValid(this.m_loaded) && this.m_row == 0;
+        this.m_topRow.SetVisible(onTop);
+        this.m_marker.SetVisible(onTop);
+        this.m_finishRow.SetVisible(false);
+        // Below the finishes when they show, where the wrench has its hints.
+        this.m_hint.SetMargin(new inkMargin(22.0, IsNameValid(this.m_loaded) && VCPalette.IsShop(this.m_loaded) ? 140.0 : 106.0, 0.0, 0.0));
         let keys: String;
         if IsNameValid(this.m_loaded) {
             keys = this.RenderLoaded();
@@ -666,8 +734,11 @@ public class VCPaintTool extends ScriptableSystem {
     private func LoadPaint(paint: CName) {
         let group: Int32;
         let colour: Int32;
+        let plain: CName;
+        let finish: Int32;
+        VCPalette.Split(paint, plain, finish);
         this.m_loaded = paint;
-        if VCPalette.Find(paint, group, colour) {
+        if VCPalette.Find(plain, group, colour) {
             let groups = VCPalette.Groups();
             let g = groups[group];
             let names = VCPalette.Names(g);
@@ -676,6 +747,7 @@ public class VCPaintTool extends ScriptableSystem {
             this.m_loadedColour = colours[colour];
             this.m_group = group;
             this.m_colour = colour;
+            this.m_finish = finish;
         } else {
             this.m_loadedName = VCPaintTool.Pretty(paint);
             this.m_loadedColour = new Vector3(0.35, 0.38, 0.40);
@@ -688,12 +760,26 @@ public class VCPaintTool extends ScriptableSystem {
             if ArraySize(groups) > 0 {
                 let paints = VCPalette.Paints(groups[this.m_group]);
                 if this.m_colour < ArraySize(paints) {
-                    this.LoadPaint(paints[this.m_colour]);
+                    this.LoadPaint(VCPalette.InFinish(paints[this.m_colour], this.m_finish));
                 }
             }
         } else if this.m_factoryAt < ArraySize(this.m_factory) {
             this.LoadPaint(this.m_factory[this.m_factoryAt]);
         }
+    }
+
+    // Left and Right while a shop colour is loaded. Nothing changes on a car until the next click.
+    private func StepFinish(by: Int32) {
+        if !VCPalette.IsShop(this.m_loaded) {
+            this.Say("A factory paint has its own finish");
+            return;
+        }
+        let plain: CName;
+        let finish: Int32;
+        VCPalette.Split(this.m_loaded, plain, finish);
+        let ids = VCPalette.Finishes();
+        this.m_finish = VCPaintTool.Wrap(finish + by, ArraySize(ids));
+        this.m_loaded = VCPalette.InFinish(plain, this.m_finish);
     }
 
     // Down from the top row: Swatches always opens; Factory takes the aimed part's own paints and keeps them, wherever you look next.
@@ -730,12 +816,14 @@ public class VCPaintTool extends ScriptableSystem {
             this.Say("Aim at a part to copy it");
             return;
         }
-        let part = this.m_car.FindComponentByName(this.m_aim.part) as MeshComponent;
-        if !IsDefined(part) {
+        let component = this.m_car.FindComponentByName(this.m_aim.part);
+        let part = component as MeshComponent;
+        let skin = component as entSkinnedMeshComponent;
+        if !IsDefined(part) && !IsDefined(skin) {
             this.Say("Nothing to copy there");
             return;
         }
-        this.LoadPaint(part.meshAppearance);
+        this.LoadPaint(IsDefined(part) ? part.meshAppearance : skin.meshAppearance);
         this.Say("Copied " + this.m_loadedName);
     }
 
@@ -751,6 +839,8 @@ public class VCPaintTool extends ScriptableSystem {
             } else if Equals(key, n"brush") {
                 this.m_whole = !this.m_whole;
                 this.m_relightAt = 0.0;
+            } else if Equals(key, n"left") || Equals(key, n"right") {
+                this.StepFinish(Equals(key, n"left") ? -1 : 1);
             }
         } else if this.m_row == 0 {
             if Equals(key, n"left") || Equals(key, n"right") {

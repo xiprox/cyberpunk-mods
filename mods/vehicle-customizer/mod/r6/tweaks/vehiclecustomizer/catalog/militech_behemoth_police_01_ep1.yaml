@@ -7,11 +7,13 @@ VehicleCustomizer.militech_behemoth_police_01_ep1.slots: [ n"bumper_front.bumper
 VehicleCustomizer.militech_behemoth_police_01_ep1.kits: [ n"police_5ed2", n"police_4829", n"police_e024", n"police_bb40" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.wrecks: [ n"militech_behemoth_police_police_01_burnt" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.style.militech_behemoth_police_police_01.code: "militech_behemoth_police_police_01"
-VehicleCustomizer.militech_behemoth_police_01_ep1.style.militech_behemoth_police_police_01.label: "Militech behemoth police police"
+VehicleCustomizer.militech_behemoth_police_01_ep1.style.militech_behemoth_police_police_01.label: "Behemoth"
 VehicleCustomizer.militech_behemoth_police_01_ep1.style.militech_behemoth_police_police_01.base: n"militech_behemoth_police_police_01"
 VehicleCustomizer.militech_behemoth_police_01_ep1.style.militech_behemoth_police_police_01.looks: [ n"militech_behemoth_police_police_01", n"militech_behemoth_police_default" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.style.militech_behemoth_police_police_01.kits: [ n"police_4829", n"police_5ed2", n"police_bb40", n"police_e024" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.style.militech_behemoth_police_police_01.options: [ n"base.body=1d1d42b0", n"wheel.wheel=2099b1fd", n"door.door=da096385", n"wheel_b.wheel=dadec838" ]
+VehicleCustomizer.militech_behemoth_police_01_ep1.look.militech_behemoth_police_police_01.label: "Behemoth"
+VehicleCustomizer.militech_behemoth_police_01_ep1.look.militech_behemoth_police_default.label: "Default"
 VehicleCustomizer.militech_behemoth_police_01_ep1.slot.bumper_front.bumper.label: "Front bumper"
 VehicleCustomizer.militech_behemoth_police_01_ep1.slot.bumper_front.bumper.kind: n"bumper"
 VehicleCustomizer.militech_behemoth_police_01_ep1.slot.bumper_front.bumper.corners: [ n"all" ]
@@ -37,7 +39,6 @@ VehicleCustomizer.militech_behemoth_police_01_ep1.option.1d1d42b0.code: "body_01
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.1d1d42b0.meshes: [ r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_body_01.mesh" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.1d1d42b0.defaultPaint: n"police"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.1d1d42b0.origins: [ n"look:maxtac_01_damaged", n"look:maxtac_01_damaged_no_door", n"look:maxtac_01_damaged_scene_q305", n"look:militech_behemoth_police_q305_hologram", n"look:militech_behemoth_police_q305_hologram_red", n"look:netwatch_01_damaged", n"style:militech_behemoth_police_police_01" ]
-VehicleCustomizer.militech_behemoth_police_01_ep1.option.1d1d42b0.vehicle: "v_utilty4_militech_behemoth"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.1d1d42b0.shadows: [ r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_body_01_shadow.mesh" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.1d1d42b0.paints: [ n"camo_01", n"police", n"brown_01", n"border_patrol_01", n"netwatch", n"maxtac", n"kurtz" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.c7542498.code: "body_01"
@@ -51,7 +52,6 @@ VehicleCustomizer.militech_behemoth_police_01_ep1.option.ead5b516.code: "body_02
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.ead5b516.meshes: [ r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_body_02_police.mesh" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.ead5b516.defaultPaint: n"netwatch"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.ead5b516.origins: [ n"look:maxtac_01", n"look:netwatch_01" ]
-VehicleCustomizer.militech_behemoth_police_01_ep1.option.ead5b516.vehicle: "v_utilty4_militech_behemoth"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.ead5b516.shadows: [ r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_body_01_shadow.mesh" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.ead5b516.paints: [ n"police", n"netwatch", n"maxtac", n"kurtz", n"camo_01", n"brown_01", n"border_patrol_01" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.slot.base.interior.label: "Interior"
@@ -65,7 +65,6 @@ VehicleCustomizer.militech_behemoth_police_01_ep1.option.c4a033bd.code: "interio
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.c4a033bd.meshes: [ r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth_netwatch__int01_interior_01.mesh" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.c4a033bd.defaultPaint: n"default"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.c4a033bd.origins: [ n"look:maxtac_01_damaged", n"look:maxtac_01_damaged_no_door", n"look:maxtac_01_damaged_scene_q305", n"look:netwatch_01_damaged" ]
-VehicleCustomizer.militech_behemoth_police_01_ep1.option.c4a033bd.vehicle: "v_utilty4_militech_behemoth"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.c4a033bd.shadows: [ r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth_netwatch__int01_interior_01_shadow.mesh" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.4653f9ee.code: "interior_01"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.4653f9ee.meshes: [ r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__int01_interior_01.mesh" ]
@@ -83,7 +82,6 @@ VehicleCustomizer.militech_behemoth_police_01_ep1.option.2099b1fd.code: "wheel_p
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.2099b1fd.meshes: [ r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh", r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh", r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh", r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.2099b1fd.defaultPaint: n"default"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.2099b1fd.origins: [ n"look:maxtac_01", n"look:maxtac_01_damaged", n"look:maxtac_01_damaged_no_door", n"look:maxtac_01_damaged_scene_q305", n"look:militech_behemoth_police_q305_hologram", n"look:militech_behemoth_police_q305_hologram_red", n"look:netwatch_01", n"look:netwatch_01_damaged", n"style:militech_behemoth_police_police_01" ]
-VehicleCustomizer.militech_behemoth_police_01_ep1.option.2099b1fd.vehicle: "v_utilty4_militech_behemoth"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.2099b1fd.paints: [ n"camo_01", n"police", n"brown_01", n"border_patrol_01", n"netwatch", n"maxtac", n"kurtz" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.slot.door.door.label: "Doors"
 VehicleCustomizer.militech_behemoth_police_01_ep1.slot.door.door.kind: n"door"
@@ -96,7 +94,6 @@ VehicleCustomizer.militech_behemoth_police_01_ep1.option.da096385.code: "door_02
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.da096385.meshes: [ r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_door_fl_02_police.mesh", r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_door_fr_02_police.mesh" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.da096385.defaultPaint: n"police"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.da096385.origins: [ n"look:maxtac_01", n"look:maxtac_01_damaged", n"look:maxtac_01_damaged_no_door", n"look:maxtac_01_damaged_scene_q305", n"look:militech_behemoth_police_q305_hologram", n"look:militech_behemoth_police_q305_hologram_red", n"look:netwatch_01", n"look:netwatch_01_burnt", n"look:netwatch_01_damaged", n"style:militech_behemoth_police_police_01", n"wreck:militech_behemoth_police_police_01_burnt" ]
-VehicleCustomizer.militech_behemoth_police_01_ep1.option.da096385.vehicle: "v_utilty4_militech_behemoth"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.da096385.shadows: [ r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_door_fl_01_shadow.mesh", r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_door_fr_01_shadow.mesh" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.da096385.paints: [ n"netwatch", n"police", n"maxtac", n"camo_01", n"brown_01", n"border_patrol_01", n"kurtz" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.slot.wheel_b.wheel.label: "Rims (b)"
@@ -110,7 +107,6 @@ VehicleCustomizer.militech_behemoth_police_01_ep1.option.dadec838.code: "wheel_p
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.dadec838.meshes: [ r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh", r"ep1\vehicles\utility\v_utilty4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.dadec838.defaultPaint: n"default"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.dadec838.origins: [ n"look:maxtac_01", n"look:maxtac_01_damaged", n"look:maxtac_01_damaged_no_door", n"look:maxtac_01_damaged_scene_q305", n"look:militech_behemoth_police_q305_hologram", n"look:militech_behemoth_police_q305_hologram_red", n"look:netwatch_01", n"look:netwatch_01_damaged", n"style:militech_behemoth_police_police_01" ]
-VehicleCustomizer.militech_behemoth_police_01_ep1.option.dadec838.vehicle: "v_utilty4_militech_behemoth"
 VehicleCustomizer.militech_behemoth_police_01_ep1.option.dadec838.paints: [ n"camo_01", n"police", n"brown_01", n"border_patrol_01", n"netwatch", n"maxtac", n"kurtz" ]
 VehicleCustomizer.militech_behemoth_police_01_ep1.kit.police_5ed2.code: "container_02_police"
 VehicleCustomizer.militech_behemoth_police_01_ep1.kit.police_5ed2.origins: [ n"look:militech_behemoth_police_q305_hologram", n"look:militech_behemoth_police_q305_hologram_red", n"style:militech_behemoth_police_police_01" ]

@@ -21,6 +21,9 @@
    "looks": [
     "makigai_maimai__basic_gt_01"
    ],
+   "look_labels": {
+    "makigai_maimai__basic_gt_01": "Gt"
+   },
    "options": {
     "bumper_front.bumper": "3e39e93a",
     "bumper_back.bumper": "c2637724",
@@ -33,11 +36,50 @@
     "door.door": "c3e55093",
     "door.mirror": "87360596",
     "door_b.door": "b3baea5e",
-    "door_c.door": "31f8e709"
+    "door_c.door": "31f8e709",
+    "paint.chasis": "98252dfb",
+    "paint.fuel_cap": "2134ff23"
    },
    "kits": [
     "sticker_f456"
    ]
+  },
+  {
+   "id": "player_01",
+   "code": "player_01",
+   "label": "MaiMai P126",
+   "base_look": "makigai_maimai__basic_player_01",
+   "looks": [
+    "makigai_maimai__basic_player_01",
+    "makigai_maimai__basic_urban_01",
+    "makigai_maimai__basic_urban_02",
+    "makigai_maimai__basic_urban_03",
+    "makigai_maimai__basic_urban_05"
+   ],
+   "look_labels": {
+    "makigai_maimai__basic_player_01": "MaiMai P126",
+    "makigai_maimai__basic_urban_01": "Urban",
+    "makigai_maimai__basic_urban_02": "Urban 02",
+    "makigai_maimai__basic_urban_03": "Urban 03",
+    "makigai_maimai__basic_urban_05": "Urban 05"
+   },
+   "options": {
+    "bumper_front.bumper": "3e39e93a",
+    "bumper_back.bumper": "c2637724",
+    "hood_a.hood": "16a544a0",
+    "trunk_a.trunk": "26569a58",
+    "base.body": "1c4d727f",
+    "base.interior": "c51a7171",
+    "wheel.tire": "3546ca88",
+    "wheel.wheel": "c689f515",
+    "door.door": "c3e55093",
+    "door.mirror": "87360596",
+    "door_b.door": "b3baea5e",
+    "door_c.door": "31f8e709",
+    "paint.chasis": "98252dfb",
+    "paint.fuel_cap": "2134ff23"
+   },
+   "kits": []
   },
   {
    "id": "poor_01",
@@ -50,6 +92,12 @@
     "makigai_maimai__basic_poor_05",
     "makigai_maimai__basic_poor_07"
    ],
+   "look_labels": {
+    "makigai_maimai__basic_poor_01": "Poor",
+    "makigai_maimai__basic_poor_03": "Poor 03",
+    "makigai_maimai__basic_poor_05": "Poor 05",
+    "makigai_maimai__basic_poor_07": "Poor 07"
+   },
    "options": {
     "bumper_front.bumper": "f7b02e7b",
     "bumper_back.bumper": "3ff40849",
@@ -62,7 +110,10 @@
     "door.door": "c3e55093",
     "door.mirror": "87360596",
     "door_b.door": "b3baea5e",
-    "door_c.door": "31f8e709"
+    "door_c.door": "31f8e709",
+    "paint.chasis": "98252dfb",
+    "paint.fuel_cap": "2134ff23",
+    "paint.junk_solar_01": "37e69d06"
    },
    "kits": []
   },
@@ -76,6 +127,11 @@
     "makigai_maimai__basic_poor_04",
     "makigai_maimai__basic_poor_06"
    ],
+   "look_labels": {
+    "makigai_maimai__basic_poor_02": "Poor 02",
+    "makigai_maimai__basic_poor_04": "Poor 04",
+    "makigai_maimai__basic_poor_06": "Poor 06"
+   },
    "options": {
     "bumper_front.bumper": "f7b02e7b",
     "bumper_back.bumper": "3ff40849",
@@ -87,7 +143,11 @@
     "door.door": "c3e55093",
     "door.mirror": "87360596",
     "door_b.door": "b3baea5e",
-    "door_c.door": "f7615451"
+    "door_c.door": "f7615451",
+    "paint.chasis": "98252dfb",
+    "paint.fuel_cap": "2134ff23",
+    "paint.junk_enginebay_01": "81c6df7e",
+    "paint.junk_fuelcell_01": "c7eebc98"
    },
    "kits": []
   },
@@ -105,6 +165,15 @@
     "makigai_maimai__basic_suburban_06",
     "makigai_maimai__basic_suburban_07"
    ],
+   "look_labels": {
+    "makigai_maimai__basic_suburban_01": "Suburban",
+    "makigai_maimai__basic_suburban_02": "Suburban 02",
+    "makigai_maimai__basic_suburban_03": "Suburban 03",
+    "makigai_maimai__basic_suburban_04": "Suburban 04",
+    "makigai_maimai__basic_suburban_05": "Suburban 05",
+    "makigai_maimai__basic_suburban_06": "Suburban 06",
+    "makigai_maimai__basic_suburban_07": "Suburban 07"
+   },
    "options": {
     "bumper_front.bumper": "abb8ddc6",
     "bumper_back.bumper": "26a6d560",
@@ -117,35 +186,9 @@
     "door.door": "c3e55093",
     "door.mirror": "87360596",
     "door_b.door": "b3baea5e",
-    "door_c.door": "31f8e709"
-   },
-   "kits": []
-  },
-  {
-   "id": "urban_01",
-   "code": "urban_01",
-   "label": "Urban",
-   "base_look": "makigai_maimai__basic_urban_01",
-   "looks": [
-    "makigai_maimai__basic_urban_01",
-    "makigai_maimai__basic_urban_02",
-    "makigai_maimai__basic_urban_03",
-    "makigai_maimai__basic_urban_05",
-    "makigai_maimai__basic_player_01"
-   ],
-   "options": {
-    "bumper_front.bumper": "3e39e93a",
-    "bumper_back.bumper": "c2637724",
-    "hood_a.hood": "16a544a0",
-    "trunk_a.trunk": "26569a58",
-    "base.body": "1c4d727f",
-    "base.interior": "c51a7171",
-    "wheel.tire": "3546ca88",
-    "wheel.wheel": "c689f515",
-    "door.door": "c3e55093",
-    "door.mirror": "87360596",
-    "door_b.door": "b3baea5e",
-    "door_c.door": "31f8e709"
+    "door_c.door": "31f8e709",
+    "paint.chasis": "98252dfb",
+    "paint.fuel_cap": "2134ff23"
    },
    "kits": []
   }
@@ -187,7 +230,7 @@
     {
      "id": "abb8ddc6",
      "code": "bumper_f_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_bumper_f_01.mesh"
      },
@@ -237,7 +280,7 @@
     {
      "id": "f7b02e7b",
      "code": "junk_bumper_f_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_junk_bumper_f_01.mesh"
      },
@@ -267,7 +310,7 @@
     {
      "id": "3e39e93a",
      "code": "bumper_f_02",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext02_bumper_f_02.mesh"
      },
@@ -309,7 +352,7 @@
      ],
      "origins": [
       "style:gt_01",
-      "style:urban_01"
+      "style:player_01"
      ]
     }
    ]
@@ -347,7 +390,7 @@
     {
      "id": "26a6d560",
      "code": "bumper_b_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_bumper_b_01.mesh"
      },
@@ -397,7 +440,7 @@
     {
      "id": "3ff40849",
      "code": "junk_bumper_b_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_junk_bumper_b_01.mesh"
      },
@@ -427,7 +470,7 @@
     {
      "id": "c2637724",
      "code": "bumper_b_02",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext02_bumper_b_02.mesh"
      },
@@ -469,7 +512,7 @@
      ],
      "origins": [
       "style:gt_01",
-      "style:urban_01"
+      "style:player_01"
      ]
     }
    ]
@@ -507,7 +550,7 @@
     {
      "id": "d5e254d8",
      "code": "hood_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_hood_01.mesh"
      },
@@ -562,7 +605,7 @@
     {
      "id": "16a544a0",
      "code": "hood_02",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext02_hood_02.mesh"
      },
@@ -604,7 +647,7 @@
      ],
      "origins": [
       "style:gt_01",
-      "style:urban_01"
+      "style:player_01"
      ]
     }
    ]
@@ -642,7 +685,7 @@
     {
      "id": "e8e3301e",
      "code": "trunk_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_trunk_01.mesh"
      },
@@ -697,7 +740,7 @@
     {
      "id": "26569a58",
      "code": "trunk_02",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext02_trunk_02.mesh"
      },
@@ -742,8 +785,8 @@
      ],
      "origins": [
       "style:gt_01",
-      "style:poor_02",
-      "style:urban_01"
+      "style:player_01",
+      "style:poor_02"
      ]
     }
    ]
@@ -781,7 +824,7 @@
     {
      "id": "1c4d727f",
      "code": "body_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_body_01.mesh"
      },
@@ -838,10 +881,10 @@
      "origins": [
       "look:default",
       "style:gt_01",
+      "style:player_01",
       "style:poor_01",
       "style:poor_02",
       "style:suburban_01",
-      "style:urban_01",
       "wreck:burnt_01"
      ]
     }
@@ -880,7 +923,7 @@
     {
      "id": "c51a7171",
      "code": "interior_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__int01_interior_01.mesh"
      },
@@ -926,10 +969,10 @@
      "origins": [
       "look:default",
       "style:gt_01",
+      "style:player_01",
       "style:poor_01",
       "style:poor_02",
       "style:suburban_01",
-      "style:urban_01",
       "wreck:burnt_01"
      ]
     }
@@ -1007,7 +1050,7 @@
     {
      "id": "ac9a4888",
      "code": "tire_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_tire_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_tire_fl_01.mesh",
@@ -1086,7 +1129,7 @@
      ],
      "origins": [
       "style:gt_01",
-      "style:urban_01"
+      "style:player_01"
      ]
     }
    ]
@@ -1164,7 +1207,7 @@
     {
      "id": "9b0d2e7d",
      "code": "wheel_a_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_wheel_fl_a_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_wheel_fl_a_01.mesh",
@@ -1237,13 +1280,13 @@
      ],
      "origins": [
       "style:gt_01",
-      "style:urban_01"
+      "style:player_01"
      ]
     },
     {
      "id": "2d3964d5",
      "code": "wheel_02",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_wheel_fl_02.mesh",
       "fr": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_wheel_fl_02.mesh",
@@ -1320,7 +1363,7 @@
     {
      "id": "c3e55093",
      "code": "door_a_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_door_fl_a_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_door_fr_a_01.mesh"
@@ -1380,10 +1423,10 @@
      "origins": [
       "look:default",
       "style:gt_01",
+      "style:player_01",
       "style:poor_01",
       "style:poor_02",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_01"
      ]
     }
    ]
@@ -1435,7 +1478,7 @@
     {
      "id": "87360596",
      "code": "mirror_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_mirror_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_mirror_fr_01.mesh"
@@ -1495,10 +1538,10 @@
      "origins": [
       "look:default",
       "style:gt_01",
+      "style:player_01",
       "style:poor_01",
       "style:poor_02",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_01"
      ]
     }
    ]
@@ -1549,7 +1592,7 @@
     {
      "id": "b3baea5e",
      "code": "door_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_door_fl_b_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_door_fr_b_01.mesh"
@@ -1609,10 +1652,10 @@
      "origins": [
       "look:default",
       "style:gt_01",
+      "style:player_01",
       "style:poor_01",
       "style:poor_02",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_01"
      ]
     }
    ]
@@ -1663,7 +1706,7 @@
     {
      "id": "31f8e709",
      "code": "door_c_01",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_door_fl_c_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_door_fr_c_01.mesh"
@@ -1720,15 +1763,15 @@
      "origins": [
       "look:default",
       "style:gt_01",
+      "style:player_01",
       "style:poor_01",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_01"
      ]
     },
     {
      "id": "f7615451",
      "code": "door_c_02",
-     "vehicle": "v_standard2_makigai_maimai",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext02_door_fl_c_02.mesh",
       "fr": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext02_door_fr_c_02.mesh"
@@ -1769,6 +1812,369 @@
      ],
      "origins": [
       "style:poor_02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "98252dfb",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "blue_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "makigai_maimai__basic:default",
+      "makigai_maimai__basic_burnt_01",
+      "makigai_maimai__basic_gt_01",
+      "makigai_maimai__basic_player_01",
+      "makigai_maimai__basic_poor_01",
+      "makigai_maimai__basic_poor_02",
+      "makigai_maimai__basic_poor_03",
+      "makigai_maimai__basic_poor_04",
+      "makigai_maimai__basic_poor_05",
+      "makigai_maimai__basic_poor_06",
+      "makigai_maimai__basic_poor_07",
+      "makigai_maimai__basic_suburban_01",
+      "makigai_maimai__basic_suburban_02",
+      "makigai_maimai__basic_suburban_03",
+      "makigai_maimai__basic_suburban_04",
+      "makigai_maimai__basic_suburban_05",
+      "makigai_maimai__basic_suburban_06",
+      "makigai_maimai__basic_suburban_07",
+      "makigai_maimai__basic_urban_01",
+      "makigai_maimai__basic_urban_02",
+      "makigai_maimai__basic_urban_03",
+      "makigai_maimai__basic_urban_05"
+     ],
+     "origins": [
+      "look:default",
+      "style:gt_01",
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_02",
+      "style:suburban_01",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "2134ff23",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "poor_01",
+     "paints": [
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_01",
+      "urban_03",
+      "urban_02"
+     ],
+     "looks": [
+      "makigai_maimai__basic:default",
+      "makigai_maimai__basic_burnt_01",
+      "makigai_maimai__basic_gt_01",
+      "makigai_maimai__basic_player_01",
+      "makigai_maimai__basic_poor_01",
+      "makigai_maimai__basic_poor_02",
+      "makigai_maimai__basic_poor_03",
+      "makigai_maimai__basic_poor_04",
+      "makigai_maimai__basic_poor_05",
+      "makigai_maimai__basic_poor_06",
+      "makigai_maimai__basic_poor_07",
+      "makigai_maimai__basic_suburban_01",
+      "makigai_maimai__basic_suburban_02",
+      "makigai_maimai__basic_suburban_03",
+      "makigai_maimai__basic_suburban_04",
+      "makigai_maimai__basic_suburban_05",
+      "makigai_maimai__basic_suburban_06",
+      "makigai_maimai__basic_suburban_07",
+      "makigai_maimai__basic_urban_01",
+      "makigai_maimai__basic_urban_02",
+      "makigai_maimai__basic_urban_03",
+      "makigai_maimai__basic_urban_05"
+     ],
+     "origins": [
+      "look:default",
+      "style:gt_01",
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_02",
+      "style:suburban_01",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.junk_enginebay_01",
+   "label": "Junk enginebay",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "junk_enginebay_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "81c6df7e",
+     "code": "junk_enginebay_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_junk_enginebay_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "color_03",
+     "paints": [
+      "color_02",
+      "color_03"
+     ],
+     "looks": [
+      "makigai_maimai__basic_poor_02",
+      "makigai_maimai__basic_poor_04",
+      "makigai_maimai__basic_poor_06"
+     ],
+     "origins": [
+      "style:poor_02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.junk_fuelcell_01",
+   "label": "Junk fuelcell",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "junk_fuelcell_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "c7eebc98",
+     "code": "junk_fuelcell_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_junk_fuelcell_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "color_02",
+     "paints": [
+      "color_02",
+      "color_03"
+     ],
+     "looks": [
+      "makigai_maimai__basic_poor_02",
+      "makigai_maimai__basic_poor_04",
+      "makigai_maimai__basic_poor_06"
+     ],
+     "origins": [
+      "style:poor_02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.junk_solar_01",
+   "label": "Junk solar",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "junk_solar_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "37e69d06",
+     "code": "junk_solar_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_makigai_maimai\\entities\\meshes\\v_standard2_makigai_maimai__ext01_junk_solar_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "color_03",
+     "paints": [
+      "color_02",
+      "color_03"
+     ],
+     "looks": [
+      "makigai_maimai__basic_poor_01",
+      "makigai_maimai__basic_poor_03",
+      "makigai_maimai__basic_poor_05",
+      "makigai_maimai__basic_poor_07",
+      "makigai_maimai__basic_suburban_05",
+      "makigai_maimai__basic_suburban_06",
+      "makigai_maimai__basic_suburban_07"
+     ],
+     "origins": [
+      "style:poor_01",
+      "style:suburban_01"
      ]
     }
    ]
@@ -1989,6 +2395,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2063,6 +2475,15 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar_01": {
+     "all": "junk_solar_01"
     }
    }
   },
@@ -2137,6 +2558,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2211,6 +2638,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2282,6 +2715,18 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_enginebay_01": {
+     "all": "junk_enginebay_01"
+    },
+    "paint.junk_fuelcell_01": {
+     "all": "junk_fuelcell_01"
     }
    }
   },
@@ -2356,6 +2801,15 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar_01": {
+     "all": "junk_solar_01"
     }
    }
   },
@@ -2430,6 +2884,15 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar_01": {
+     "all": "junk_solar_01"
     }
    }
   },
@@ -2504,6 +2967,15 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar_01": {
+     "all": "junk_solar_01"
     }
    }
   },
@@ -2578,13 +3050,22 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar_01": {
+     "all": "junk_solar_01"
     }
    }
   },
   "makigai_maimai__basic_urban_02": {
    "app": "base\\vehicles\\appearances\\standard\\makigai_maimai__basic.app",
    "app_look": "urban_02",
-   "style": "urban_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -2652,6 +3133,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2726,6 +3213,15 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar_01": {
+     "all": "junk_solar_01"
     }
    }
   },
@@ -2800,6 +3296,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2874,13 +3376,22 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar_01": {
+     "all": "junk_solar_01"
     }
    }
   },
   "makigai_maimai__basic_urban_05": {
    "app": "base\\vehicles\\appearances\\standard\\makigai_maimai__basic.app",
    "app_look": "urban_05",
-   "style": "urban_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -2948,6 +3459,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3019,13 +3536,25 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_enginebay_01": {
+     "all": "junk_enginebay_01"
+    },
+    "paint.junk_fuelcell_01": {
+     "all": "junk_fuelcell_01"
     }
    }
   },
   "makigai_maimai__basic_urban_01": {
    "app": "base\\vehicles\\appearances\\standard\\makigai_maimai__basic.app",
    "app_look": "urban_01",
-   "style": "urban_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -3093,6 +3622,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3164,13 +3699,25 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_enginebay_01": {
+     "all": "junk_enginebay_01"
+    },
+    "paint.junk_fuelcell_01": {
+     "all": "junk_fuelcell_01"
     }
    }
   },
   "makigai_maimai__basic_urban_03": {
    "app": "base\\vehicles\\appearances\\standard\\makigai_maimai__basic.app",
    "app_look": "urban_03",
-   "style": "urban_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -3238,13 +3785,19 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "makigai_maimai__basic_player_01": {
    "app": "base\\vehicles\\appearances\\standard\\makigai_maimai__basic.app",
    "app_look": "player_01",
-   "style": "urban_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -3312,6 +3865,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3389,6 +3948,12 @@
     },
     "base.spoiler": {
      "all": "v_standard2_makigai_maimai__ext01_spoiler_gt_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3415,6 +3980,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

@@ -18,35 +18,16 @@
  ],
  "styles": [
   {
-   "id": "brennan_apollo_police_basic_kurtz_01",
-   "code": "brennan_apollo_police_basic_kurtz_01",
-   "label": "Brennan apollo police basic kurtz",
-   "base_look": "brennan_apollo_police_basic_kurtz_01",
-   "looks": [
-    "brennan_apollo_police_basic_kurtz_01"
-   ],
-   "options": {
-    "base.body": "f2a2aac7",
-    "base.exhaust": "d1d1f701",
-    "base.fairing": "3485f1c1",
-    "axle_back_wheel.tire": "1a634db8",
-    "axle_back_wheel.wheel": "e99dd476",
-    "wheel_front_rot_set.tire": "e2bbe852",
-    "wheel_front_rot_set.wheel": "20f169bc"
-   },
-   "kits": [
-    "kurtz_33be",
-    "kurtz_6906"
-   ]
-  },
-  {
    "id": "brennan_apollo_police_basic_militia_01",
    "code": "brennan_apollo_police_basic_militia_01",
-   "label": "Brennan apollo police basic militia",
+   "label": "Apollo BARGHEST",
    "base_look": "brennan_apollo_police_basic_militia_01",
    "looks": [
     "brennan_apollo_police_basic_militia_01"
    ],
+   "look_labels": {
+    "brennan_apollo_police_basic_militia_01": "Apollo BARGHEST"
+   },
    "options": {
     "base.body": "3d41b04f",
     "base.body.body_c": "0208bf12",
@@ -55,7 +36,10 @@
     "axle_back_wheel.tire": "1a634db8",
     "axle_back_wheel.wheel": "e99dd476",
     "wheel_front_rot_set.tire": "e2bbe852",
-    "wheel_front_rot_set.wheel": "20f169bc"
+    "wheel_front_rot_set.wheel": "20f169bc",
+    "paint.axle_a_01": "3ff2b295",
+    "paint.axle_b_01": "4ec61cbd",
+    "paint.handlebar_01": "0749e2e4"
    },
    "kits": [
     "kurtz_7535",
@@ -64,13 +48,44 @@
    ]
   },
   {
+   "id": "brennan_apollo_police_basic_kurtz_01",
+   "code": "brennan_apollo_police_basic_kurtz_01",
+   "label": "Kurtz",
+   "base_look": "brennan_apollo_police_basic_kurtz_01",
+   "looks": [
+    "brennan_apollo_police_basic_kurtz_01"
+   ],
+   "look_labels": {
+    "brennan_apollo_police_basic_kurtz_01": "Kurtz"
+   },
+   "options": {
+    "base.body": "f2a2aac7",
+    "base.exhaust": "d1d1f701",
+    "base.fairing": "3485f1c1",
+    "axle_back_wheel.tire": "1a634db8",
+    "axle_back_wheel.wheel": "e99dd476",
+    "wheel_front_rot_set.tire": "e2bbe852",
+    "wheel_front_rot_set.wheel": "20f169bc",
+    "paint.axle_a_01": "3ff2b295",
+    "paint.axle_b_01": "4ec61cbd",
+    "paint.handlebar_01": "0749e2e4"
+   },
+   "kits": [
+    "kurtz_33be",
+    "kurtz_6906"
+   ]
+  },
+  {
    "id": "brennan_apollo_police_basic_player_02",
    "code": "brennan_apollo_police_basic_player_02",
-   "label": "Brennan apollo police basic player 02",
+   "label": "Player 02",
    "base_look": "brennan_apollo_police_basic_player_02",
    "looks": [
     "brennan_apollo_police_basic_player_02"
    ],
+   "look_labels": {
+    "brennan_apollo_police_basic_player_02": "Player 02"
+   },
    "options": {
     "base.body": "b3ec3998",
     "base.body.body_c": "3e7e5fb7",
@@ -79,7 +94,11 @@
     "axle_back_wheel.tire": "1a634db8",
     "axle_back_wheel.wheel": "3a8c41f6",
     "wheel_front_rot_set.tire": "e2bbe852",
-    "wheel_front_rot_set.wheel": "1dcc6a68"
+    "wheel_front_rot_set.wheel": "1dcc6a68",
+    "paint.axle_a_01": "18d67c9c",
+    "paint.axle_b_01": "4ec61cbd",
+    "paint.fuelcap_01": "7a0f115c",
+    "paint.handlebar_01": "0749e2e4"
    },
    "kits": [
     "player_2bc7"
@@ -88,11 +107,14 @@
   {
    "id": "brennan_apollo_police_basic_police_01",
    "code": "brennan_apollo_police_basic_police_01",
-   "label": "Brennan apollo police basic police",
+   "label": "Police",
    "base_look": "brennan_apollo_police_basic_police_01",
    "looks": [
     "brennan_apollo_police_basic_police_01"
    ],
+   "look_labels": {
+    "brennan_apollo_police_basic_police_01": "Police"
+   },
    "options": {
     "base.body": "3d41b04f",
     "base.body.body_c": "4d7ecd08",
@@ -101,7 +123,11 @@
     "axle_back_wheel.tire": "1a634db8",
     "axle_back_wheel.wheel": "3a8c41f6",
     "wheel_front_rot_set.tire": "e2bbe852",
-    "wheel_front_rot_set.wheel": "1dcc6a68"
+    "wheel_front_rot_set.wheel": "1dcc6a68",
+    "paint.axle_a_01": "18d67c9c",
+    "paint.axle_b_01": "4ec61cbd",
+    "paint.fuelcap_01": "7a0f115c",
+    "paint.handlebar_01": "0749e2e4"
    },
    "kits": [
     "police_6b11",
@@ -152,7 +178,7 @@
     {
      "id": "66eb4673",
      "code": "body_a_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_body_a_01.mesh"
      },
@@ -226,7 +252,7 @@
     {
      "id": "3d41b04f",
      "code": "body_b_police_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_body_b_police_01.mesh"
      },
@@ -258,7 +284,7 @@
     {
      "id": "b3ec3998",
      "code": "body_b_player_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_body_b_player_01.mesh"
      },
@@ -282,7 +308,7 @@
     {
      "id": "f2a2aac7",
      "code": "body_kurtz_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_body_kurtz_01.mesh"
      },
@@ -340,7 +366,7 @@
     {
      "id": "b74b5069",
      "code": "body_c_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_body_c_01.mesh"
      },
@@ -374,7 +400,7 @@
     {
      "id": "391d443e",
      "code": "body_b_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_body_b_01.mesh"
      },
@@ -408,7 +434,7 @@
     {
      "id": "4d7ecd08",
      "code": "body_a_police_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_body_a_police_01.mesh"
      },
@@ -438,7 +464,7 @@
     {
      "id": "0208bf12",
      "code": "body_a_militia_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_body_a_militia_01.mesh"
      },
@@ -460,7 +486,7 @@
     {
      "id": "3e7e5fb7",
      "code": "body_a_player_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_body_a_player_01.mesh"
      },
@@ -519,7 +545,7 @@
     {
      "id": "ea15b07b",
      "code": "exhaust_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_exhaust_01.mesh"
      },
@@ -577,7 +603,7 @@
     {
      "id": "845d7f74",
      "code": "exhaust_02",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_exhaust_02.mesh"
      },
@@ -609,7 +635,7 @@
     {
      "id": "de28d04e",
      "code": "exhaust_04",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_exhaust_04.mesh"
      },
@@ -633,7 +659,7 @@
     {
      "id": "d1d1f701",
      "code": "exhaust_kurtz_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_exhaust_kurtz_01.mesh"
      },
@@ -696,7 +722,7 @@
     {
      "id": "64f378ef",
      "code": "fairing_a_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_fairing_a_01.mesh"
      },
@@ -733,7 +759,7 @@
     {
      "id": "4addf82a",
      "code": "fairing_b_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_fairing_b_01.mesh"
      },
@@ -766,7 +792,7 @@
     {
      "id": "3f577a3c",
      "code": "fairing_police_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_fairing_police_01.mesh"
      },
@@ -796,7 +822,7 @@
     {
      "id": "a9dfe655",
      "code": "fairing_c_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_fairing_c_01.mesh"
      },
@@ -825,7 +851,7 @@
     {
      "id": "e9319703",
      "code": "fairing_e_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_fairing_e_01.mesh"
      },
@@ -851,7 +877,7 @@
     {
      "id": "1a87f52e",
      "code": "fairing_f_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_fairing_f_01.mesh"
      },
@@ -875,7 +901,7 @@
     {
      "id": "3485f1c1",
      "code": "fairing_kurtz_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_fairing_kurtz_01.mesh"
      },
@@ -899,7 +925,7 @@
     {
      "id": "72d51983",
      "code": "fairing_player_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_fairing_player_01.mesh"
      },
@@ -923,7 +949,7 @@
     {
      "id": "275812b0",
      "code": "fairing_militia_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_fairing_militia_01.mesh"
      },
@@ -978,7 +1004,7 @@
     {
      "id": "ea369c5f",
      "code": "tire_b_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_tire_b_01.mesh"
      },
@@ -1038,7 +1064,7 @@
     {
      "id": "1a634db8",
      "code": "tire_b_02",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_tire_b_02.mesh"
      },
@@ -1104,7 +1130,7 @@
     {
      "id": "2ad8d229",
      "code": "wheel_b_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_wheel_b_01.mesh"
      },
@@ -1170,7 +1196,7 @@
     {
      "id": "3a8c41f6",
      "code": "wheel_b_02",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_wheel_b_02.mesh"
      },
@@ -1198,7 +1224,7 @@
     {
      "id": "e99dd476",
      "code": "wheel_b_kurtz_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_wheel_b_kurtz_01.mesh"
      },
@@ -1260,7 +1286,7 @@
     {
      "id": "86d60545",
      "code": "tire_f_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_tire_f_01.mesh"
      },
@@ -1322,7 +1348,7 @@
     {
      "id": "e2bbe852",
      "code": "tire_f_02",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_tire_f_02.mesh"
      },
@@ -1397,7 +1423,7 @@
     {
      "id": "d2bf2f4f",
      "code": "wheel_f_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_wheel_f_01.mesh"
      },
@@ -1465,7 +1491,7 @@
     {
      "id": "20f169bc",
      "code": "wheel_f_kurtz_01",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_wheel_f_kurtz_01.mesh"
      },
@@ -1499,7 +1525,7 @@
     {
      "id": "1dcc6a68",
      "code": "wheel_f_02",
-     "vehicle": "v_sportbike3_brennan_apollo",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_wheel_f_02.mesh"
      },
@@ -1524,6 +1550,519 @@
       "look:police_01",
       "style:brennan_apollo_police_basic_player_02",
       "style:brennan_apollo_police_basic_police_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.axle_a_01",
+   "label": "Axle a",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "axle_a_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "18d67c9c",
+     "code": "axle_a_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_axle_a_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent",
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "police_01",
+     "paints": [
+      "police_01",
+      "kurtz_01",
+      "player_01"
+     ],
+     "looks": [
+      "brennan_apollo_basic:adventure_01",
+      "brennan_apollo_basic:adventure_01_1",
+      "brennan_apollo_basic:adventure_01_2",
+      "brennan_apollo_basic:aldecados_01",
+      "brennan_apollo_basic:aldecados_02",
+      "brennan_apollo_basic:aldecados_03",
+      "brennan_apollo_basic:brennan_apollo_v2",
+      "brennan_apollo_basic:brennan_apollo_v2_1",
+      "brennan_apollo_basic:brennan_apollo_v2_2",
+      "brennan_apollo_basic:brennan_apollo_v3",
+      "brennan_apollo_basic:brennan_apollo_v3_1",
+      "brennan_apollo_basic:burnt_adventure_01",
+      "brennan_apollo_basic:burnt_v3",
+      "brennan_apollo_basic:burnt_v_2",
+      "brennan_apollo_basic:default1",
+      "brennan_apollo_basic:player_01",
+      "brennan_apollo_basic:q108_santiago",
+      "brennan_apollo_basic:scorpion",
+      "brennan_apollo_basic:stunt_bike",
+      "brennan_apollo_police_basic:burnt_player_02",
+      "brennan_apollo_police_basic:burnt_police_01",
+      "brennan_apollo_police_basic:police_01",
+      "brennan_apollo_police_basic_burnt_police_01",
+      "brennan_apollo_police_basic_player_02",
+      "brennan_apollo_police_basic_police_01"
+     ],
+     "origins": [
+      "look:adventure_01",
+      "look:adventure_01_1",
+      "look:adventure_01_2",
+      "look:aldecados_01",
+      "look:aldecados_02",
+      "look:aldecados_03",
+      "look:brennan_apollo_v2",
+      "look:brennan_apollo_v2_1",
+      "look:brennan_apollo_v2_2",
+      "look:brennan_apollo_v3",
+      "look:brennan_apollo_v3_1",
+      "look:burnt_adventure_01",
+      "look:burnt_player_02",
+      "look:burnt_police_01",
+      "look:burnt_v3",
+      "look:burnt_v_2",
+      "look:default1",
+      "look:player_01",
+      "look:police_01",
+      "look:q108_santiago",
+      "look:scorpion",
+      "look:stunt_bike",
+      "style:brennan_apollo_police_basic_player_02",
+      "style:brennan_apollo_police_basic_police_01",
+      "wreck:brennan_apollo_police_basic_burnt_police_01"
+     ]
+    },
+    {
+     "id": "3ff2b295",
+     "code": "axle_a_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_axle_a_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent",
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "police_01",
+     "paints": [
+      "police_01",
+      "kurtz_01"
+     ],
+     "looks": [
+      "brennan_apollo_police_basic_burnt_kurtz_01",
+      "brennan_apollo_police_basic_burnt_militia_01",
+      "brennan_apollo_police_basic_kurtz_01",
+      "brennan_apollo_police_basic_militia_01"
+     ],
+     "origins": [
+      "style:brennan_apollo_police_basic_kurtz_01",
+      "style:brennan_apollo_police_basic_militia_01",
+      "wreck:brennan_apollo_police_basic_burnt_kurtz_01",
+      "wreck:brennan_apollo_police_basic_burnt_militia_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.axle_b_01",
+   "label": "Axle back",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "axle_b_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "7330b20a",
+     "code": "axle_b_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_axle_b_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "black_red_01",
+     "paints": [
+      "red_red_01",
+      "black_white_01",
+      "black_red_01",
+      "black_violet_01",
+      "black_yellow_01",
+      "silver_blue_01",
+      "silver_yellow_01",
+      "carbon_01"
+     ],
+     "looks": [
+      "brennan_apollo_basic:adventure_01",
+      "brennan_apollo_basic:adventure_01_1",
+      "brennan_apollo_basic:adventure_01_2",
+      "brennan_apollo_basic:aldecados_01",
+      "brennan_apollo_basic:aldecados_02",
+      "brennan_apollo_basic:aldecados_03",
+      "brennan_apollo_basic:brennan_apollo_v2",
+      "brennan_apollo_basic:brennan_apollo_v2_1",
+      "brennan_apollo_basic:brennan_apollo_v2_2",
+      "brennan_apollo_basic:brennan_apollo_v3",
+      "brennan_apollo_basic:brennan_apollo_v3_1",
+      "brennan_apollo_basic:burnt_adventure_01",
+      "brennan_apollo_basic:burnt_v3",
+      "brennan_apollo_basic:burnt_v_2",
+      "brennan_apollo_basic:default1",
+      "brennan_apollo_basic:player_01",
+      "brennan_apollo_basic:q108_santiago",
+      "brennan_apollo_basic:scorpion",
+      "brennan_apollo_basic:stunt_bike"
+     ],
+     "origins": [
+      "look:adventure_01",
+      "look:adventure_01_1",
+      "look:adventure_01_2",
+      "look:aldecados_01",
+      "look:aldecados_02",
+      "look:aldecados_03",
+      "look:brennan_apollo_v2",
+      "look:brennan_apollo_v2_1",
+      "look:brennan_apollo_v2_2",
+      "look:brennan_apollo_v3",
+      "look:brennan_apollo_v3_1",
+      "look:burnt_adventure_01",
+      "look:burnt_v3",
+      "look:burnt_v_2",
+      "look:default1",
+      "look:player_01",
+      "look:q108_santiago",
+      "look:scorpion",
+      "look:stunt_bike"
+     ]
+    },
+    {
+     "id": "4ec61cbd",
+     "code": "axle_b_02",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_axle_b_02.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "player_01",
+     "paints": [
+      "police_01",
+      "kurtz_01",
+      "player_01"
+     ],
+     "looks": [
+      "brennan_apollo_police_basic:burnt_player_02",
+      "brennan_apollo_police_basic:burnt_police_01",
+      "brennan_apollo_police_basic:police_01",
+      "brennan_apollo_police_basic_burnt_kurtz_01",
+      "brennan_apollo_police_basic_burnt_militia_01",
+      "brennan_apollo_police_basic_burnt_police_01",
+      "brennan_apollo_police_basic_kurtz_01",
+      "brennan_apollo_police_basic_militia_01",
+      "brennan_apollo_police_basic_player_02",
+      "brennan_apollo_police_basic_police_01"
+     ],
+     "origins": [
+      "look:burnt_player_02",
+      "look:burnt_police_01",
+      "look:police_01",
+      "style:brennan_apollo_police_basic_kurtz_01",
+      "style:brennan_apollo_police_basic_militia_01",
+      "style:brennan_apollo_police_basic_player_02",
+      "style:brennan_apollo_police_basic_police_01",
+      "wreck:brennan_apollo_police_basic_burnt_kurtz_01",
+      "wreck:brennan_apollo_police_basic_burnt_militia_01",
+      "wreck:brennan_apollo_police_basic_burnt_police_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuelcap_01",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuelcap_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "7a0f115c",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent",
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "brennan_v2_2",
+     "paints": [
+      "player_01",
+      "brennan_v3",
+      "brennan_v2",
+      "stunt_bike",
+      "scorpion",
+      "police_01",
+      "adventure_01_1",
+      "adventure_01_2",
+      "brennan_v3_1",
+      "nomad_aldecaldos",
+      "brennan_v2_1",
+      "brennan_v2_2",
+      "adventure_01",
+      "adventure_02",
+      "nomad_aldecaldos_02",
+      "player_02"
+     ],
+     "looks": [
+      "brennan_apollo_basic:adventure_01",
+      "brennan_apollo_basic:adventure_01_1",
+      "brennan_apollo_basic:adventure_01_2",
+      "brennan_apollo_basic:aldecados_01",
+      "brennan_apollo_basic:aldecados_02",
+      "brennan_apollo_basic:aldecados_03",
+      "brennan_apollo_basic:brennan_apollo_v2",
+      "brennan_apollo_basic:brennan_apollo_v2_1",
+      "brennan_apollo_basic:brennan_apollo_v2_2",
+      "brennan_apollo_basic:brennan_apollo_v3",
+      "brennan_apollo_basic:brennan_apollo_v3_1",
+      "brennan_apollo_basic:burnt_adventure_01",
+      "brennan_apollo_basic:burnt_v3",
+      "brennan_apollo_basic:burnt_v_2",
+      "brennan_apollo_basic:default1",
+      "brennan_apollo_basic:player_01",
+      "brennan_apollo_basic:q108_santiago",
+      "brennan_apollo_basic:scorpion",
+      "brennan_apollo_basic:stunt_bike",
+      "brennan_apollo_police_basic:burnt_player_02",
+      "brennan_apollo_police_basic:burnt_police_01",
+      "brennan_apollo_police_basic:police_01",
+      "brennan_apollo_police_basic_burnt_police_01",
+      "brennan_apollo_police_basic_player_02",
+      "brennan_apollo_police_basic_police_01"
+     ],
+     "origins": [
+      "look:adventure_01",
+      "look:adventure_01_1",
+      "look:adventure_01_2",
+      "look:aldecados_01",
+      "look:aldecados_02",
+      "look:aldecados_03",
+      "look:brennan_apollo_v2",
+      "look:brennan_apollo_v2_1",
+      "look:brennan_apollo_v2_2",
+      "look:brennan_apollo_v3",
+      "look:brennan_apollo_v3_1",
+      "look:burnt_adventure_01",
+      "look:burnt_player_02",
+      "look:burnt_police_01",
+      "look:burnt_v3",
+      "look:burnt_v_2",
+      "look:default1",
+      "look:player_01",
+      "look:police_01",
+      "look:q108_santiago",
+      "look:scorpion",
+      "look:stunt_bike",
+      "style:brennan_apollo_police_basic_player_02",
+      "style:brennan_apollo_police_basic_police_01",
+      "wreck:brennan_apollo_police_basic_burnt_police_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.handlebar_01",
+   "label": "Handlebar",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "handlebar_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "0749e2e4",
+     "code": "steering_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike3_brennan_apollo\\entities\\meshes\\v_sportbike3_brennan_apollo__ext01_steering_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "black_01",
+     "paints": [
+      "black_violet_01",
+      "black_02",
+      "black_red_01",
+      "black_pink_01",
+      "player_01",
+      "black_01",
+      "stunt_bike_01",
+      "police_01",
+      "kurtz_01",
+      "player_02"
+     ],
+     "looks": [
+      "brennan_apollo_basic:adventure_01",
+      "brennan_apollo_basic:adventure_01_1",
+      "brennan_apollo_basic:adventure_01_2",
+      "brennan_apollo_basic:aldecados_01",
+      "brennan_apollo_basic:aldecados_02",
+      "brennan_apollo_basic:aldecados_03",
+      "brennan_apollo_basic:brennan_apollo_v2",
+      "brennan_apollo_basic:brennan_apollo_v2_1",
+      "brennan_apollo_basic:brennan_apollo_v2_2",
+      "brennan_apollo_basic:brennan_apollo_v3",
+      "brennan_apollo_basic:brennan_apollo_v3_1",
+      "brennan_apollo_basic:burnt_v3",
+      "brennan_apollo_basic:burnt_v_2",
+      "brennan_apollo_basic:default1",
+      "brennan_apollo_basic:player_01",
+      "brennan_apollo_basic:q108_santiago",
+      "brennan_apollo_basic:scorpion",
+      "brennan_apollo_basic:stunt_bike",
+      "brennan_apollo_police_basic:burnt_player_02",
+      "brennan_apollo_police_basic:burnt_police_01",
+      "brennan_apollo_police_basic:police_01",
+      "brennan_apollo_police_basic_burnt_kurtz_01",
+      "brennan_apollo_police_basic_burnt_militia_01",
+      "brennan_apollo_police_basic_burnt_police_01",
+      "brennan_apollo_police_basic_kurtz_01",
+      "brennan_apollo_police_basic_militia_01",
+      "brennan_apollo_police_basic_player_02",
+      "brennan_apollo_police_basic_police_01"
+     ],
+     "origins": [
+      "look:adventure_01",
+      "look:adventure_01_1",
+      "look:adventure_01_2",
+      "look:aldecados_01",
+      "look:aldecados_02",
+      "look:aldecados_03",
+      "look:brennan_apollo_v2",
+      "look:brennan_apollo_v2_1",
+      "look:brennan_apollo_v2_2",
+      "look:brennan_apollo_v3",
+      "look:brennan_apollo_v3_1",
+      "look:burnt_player_02",
+      "look:burnt_police_01",
+      "look:burnt_v3",
+      "look:burnt_v_2",
+      "look:default1",
+      "look:player_01",
+      "look:police_01",
+      "look:q108_santiago",
+      "look:scorpion",
+      "look:stunt_bike",
+      "style:brennan_apollo_police_basic_kurtz_01",
+      "style:brennan_apollo_police_basic_militia_01",
+      "style:brennan_apollo_police_basic_player_02",
+      "style:brennan_apollo_police_basic_police_01",
+      "wreck:brennan_apollo_police_basic_burnt_kurtz_01",
+      "wreck:brennan_apollo_police_basic_burnt_militia_01",
+      "wreck:brennan_apollo_police_basic_burnt_police_01"
      ]
     }
    ]
@@ -2140,6 +2679,18 @@
     },
     "axle_back_wheel.wheel": {
      "all": "wheel_b_02"
+    },
+    "paint.axle_a_01": {
+     "all": "axle_a_01"
+    },
+    "paint.axle_b_01": {
+     "all": "axle_b_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
     }
    }
   },
@@ -2166,6 +2717,18 @@
     },
     "wheel_front_rot_set.wheel": {
      "all": "wheel_f_kurtz_01"
+    },
+    "paint.axle_a_01": {
+     "all": "axle_a_01"
+    },
+    "paint.axle_b_01": {
+     "all": "axle_b_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
     }
    }
   },
@@ -2195,6 +2758,15 @@
     },
     "axle_back_wheel.wheel": {
      "all": "wheel_b_02"
+    },
+    "paint.axle_a_01": {
+     "all": "axle_a_01"
+    },
+    "paint.axle_b_01": {
+     "all": "axle_b_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
     }
    }
   },
@@ -2218,6 +2790,15 @@
     },
     "wheel_front_rot_set.wheel": {
      "all": "wheel_f_kurtz_01"
+    },
+    "paint.axle_a_01": {
+     "all": "axle_a_01"
+    },
+    "paint.axle_b_01": {
+     "all": "axle_b_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
     }
    }
   },
@@ -2241,6 +2822,15 @@
     },
     "wheel_front_rot_set.wheel": {
      "all": "wheel_f_kurtz_01"
+    },
+    "paint.axle_a_01": {
+     "all": "axle_a_01"
+    },
+    "paint.axle_b_01": {
+     "all": "axle_b_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
     }
    }
   },
@@ -2273,6 +2863,15 @@
     },
     "axle_back_wheel.wheel": {
      "all": "wheel_b_02"
+    },
+    "paint.axle_a_01": {
+     "all": "axle_a_01"
+    },
+    "paint.axle_b_01": {
+     "all": "axle_b_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
     }
    }
   },
@@ -2305,6 +2904,18 @@
     },
     "axle_back_wheel.wheel": {
      "all": "wheel_b_player_01"
+    },
+    "paint.axle_a_01": {
+     "all": "axle_a_01"
+    },
+    "paint.axle_b_01": {
+     "all": "axle_b_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
     }
    }
   }

@@ -18,12 +18,16 @@
   {
    "id": "quadra_type66_nomad_aldecados_01",
    "code": "quadra_type66_nomad_aldecados_01",
-   "label": "Quadra type66 nomad aldecados",
+   "label": "Aldecados",
    "base_look": "quadra_type66_nomad_aldecados_01",
    "looks": [
     "quadra_type66_nomad_aldecados_01",
     "quadra_type66_nomad_aldecados_05"
    ],
+   "look_labels": {
+    "quadra_type66_nomad_aldecados_01": "Aldecados",
+    "quadra_type66_nomad_aldecados_05": "Aldecados 05"
+   },
    "options": {
     "bumper_front.bumper": "39b16be7",
     "bumper_back.bumper": "e733669d",
@@ -35,7 +39,9 @@
     "base.window": "cb001109",
     "wheel.tire": "fa89ea81",
     "wheel.wheel": "d0fc6865",
-    "door.door": "802cf601"
+    "door.door": "802cf601",
+    "paint.chassis": "0a374fcd",
+    "paint.fuel_cap": "49e355b6"
    },
    "kits": [
     "nomad_19d2",
@@ -47,42 +53,16 @@
    ]
   },
   {
-   "id": "quadra_type66_nomad_aldecados_02",
-   "code": "quadra_type66_nomad_aldecados_02",
-   "label": "Quadra type66 nomad aldecados 02",
-   "base_look": "quadra_type66_nomad_aldecados_02",
-   "looks": [
-    "quadra_type66_nomad_aldecados_02",
-    "quadra_type66_nomad_player_03"
-   ],
-   "options": {
-    "bumper_front.bumper": "39b16be7",
-    "bumper_back.bumper": "e733669d",
-    "hood_a.hood": "0b11af31",
-    "trunk_a.trunk": "779bafa1",
-    "base.body": "05c1c47c",
-    "base.body.detachable_body_cable_a": "77f9486a",
-    "base.interior": "76a66222",
-    "base.window": "cb001109",
-    "wheel.wheel": "d0fc6865",
-    "door.door": "802cf601"
-   },
-   "kits": [
-    "nomad_3ab6",
-    "nomad_4080",
-    "nomad_8d91",
-    "nomad_a157",
-    "nomad_e8a5"
-   ]
-  },
-  {
    "id": "quadra_type66_nomad_aldecados_03",
    "code": "quadra_type66_nomad_aldecados_03",
-   "label": "Quadra type66 nomad aldecados 03",
+   "label": "Aldecados 03",
    "base_look": "quadra_type66_nomad_aldecados_03",
    "looks": [
     "quadra_type66_nomad_aldecados_03"
    ],
+   "look_labels": {
+    "quadra_type66_nomad_aldecados_03": "Aldecados 03"
+   },
    "options": {
     "bumper_front.bumper": "39b16be7",
     "bumper_back.bumper": "e733669d",
@@ -93,7 +73,9 @@
     "base.interior": "76a66222",
     "base.window": "cb001109",
     "wheel.wheel": "d0fc6865",
-    "door.door": "802cf601"
+    "door.door": "802cf601",
+    "paint.chassis": "0a374fcd",
+    "paint.fuel_cap": "49e355b6"
    },
    "kits": [
     "nomad_19d2",
@@ -106,11 +88,14 @@
   {
    "id": "quadra_type66_nomad_aldecados_04",
    "code": "quadra_type66_nomad_aldecados_04",
-   "label": "Quadra type66 nomad aldecados 04",
+   "label": "Aldecados 04",
    "base_look": "quadra_type66_nomad_aldecados_04",
    "looks": [
     "quadra_type66_nomad_aldecados_04"
    ],
+   "look_labels": {
+    "quadra_type66_nomad_aldecados_04": "Aldecados 04"
+   },
    "options": {
     "bumper_front.bumper": "39b16be7",
     "bumper_back.bumper": "e733669d",
@@ -121,7 +106,9 @@
     "base.interior": "76a66222",
     "base.window": "cb001109",
     "wheel.wheel": "d0fc6865",
-    "door.door": "802cf601"
+    "door.door": "802cf601",
+    "paint.chassis": "0a374fcd",
+    "paint.fuel_cap": "49e355b6"
    },
    "kits": [
     "nomad_19d2",
@@ -134,41 +121,16 @@
    ]
   },
   {
-   "id": "quadra_type66_nomad_player_01",
-   "code": "quadra_type66_nomad_player_01",
-   "label": "Quadra type66 nomad player",
-   "base_look": "quadra_type66_nomad_player_01",
-   "looks": [
-    "quadra_type66_nomad_player_01"
-   ],
-   "options": {
-    "bumper_front.bumper": "39b16be7",
-    "bumper_back.bumper": "e733669d",
-    "hood_a.hood": "0b11af31",
-    "trunk_a.trunk": "779bafa1",
-    "base.body": "05c1c47c",
-    "base.interior": "76a66222",
-    "base.window": "cb001109",
-    "wheel.tire": "fa89ea81",
-    "wheel.wheel": "d0fc6865",
-    "door.door": "802cf601"
-   },
-   "kits": [
-    "nomad_19d2",
-    "nomad_3ab6",
-    "nomad_4080",
-    "nomad_e8a5",
-    "police_2844"
-   ]
-  },
-  {
    "id": "quadra_type66_nomad_tribute_01",
    "code": "quadra_type66_nomad_tribute_01",
-   "label": "Quadra type66 nomad tribute",
+   "label": "Hoon",
    "base_look": "quadra_type66_nomad_tribute_01",
    "looks": [
     "quadra_type66_nomad_tribute_01"
    ],
+   "look_labels": {
+    "quadra_type66_nomad_tribute_01": "Hoon"
+   },
    "options": {
     "bumper_front.bumper": "39b16be7",
     "bumper_back.bumper": "e733669d",
@@ -179,7 +141,9 @@
     "base.interior": "76a66222",
     "base.window": "cb001109",
     "wheel.wheel": "d0fc6865",
-    "door.door": "802cf601"
+    "door.door": "802cf601",
+    "paint.chassis": "0a374fcd",
+    "paint.fuel_cap": "49e355b6"
    },
    "kits": [
     "nomad_3ab6",
@@ -191,13 +155,84 @@
    ]
   },
   {
+   "id": "quadra_type66_nomad_player_01",
+   "code": "quadra_type66_nomad_player_01",
+   "label": "Javelina",
+   "base_look": "quadra_type66_nomad_player_01",
+   "looks": [
+    "quadra_type66_nomad_player_01"
+   ],
+   "look_labels": {
+    "quadra_type66_nomad_player_01": "Javelina"
+   },
+   "options": {
+    "bumper_front.bumper": "39b16be7",
+    "bumper_back.bumper": "e733669d",
+    "hood_a.hood": "0b11af31",
+    "trunk_a.trunk": "779bafa1",
+    "base.body": "05c1c47c",
+    "base.interior": "76a66222",
+    "base.window": "cb001109",
+    "wheel.tire": "fa89ea81",
+    "wheel.wheel": "d0fc6865",
+    "door.door": "802cf601",
+    "paint.chassis": "0a374fcd",
+    "paint.fuel_cap": "49e355b6"
+   },
+   "kits": [
+    "nomad_19d2",
+    "nomad_3ab6",
+    "nomad_4080",
+    "nomad_e8a5",
+    "police_2844"
+   ]
+  },
+  {
+   "id": "quadra_type66_nomad_player_03",
+   "code": "quadra_type66_nomad_player_03",
+   "label": "Wingate",
+   "base_look": "quadra_type66_nomad_player_03",
+   "looks": [
+    "quadra_type66_nomad_player_03",
+    "quadra_type66_nomad_aldecados_02"
+   ],
+   "look_labels": {
+    "quadra_type66_nomad_player_03": "Wingate",
+    "quadra_type66_nomad_aldecados_02": "Aldecados 02"
+   },
+   "options": {
+    "bumper_front.bumper": "39b16be7",
+    "bumper_back.bumper": "e733669d",
+    "hood_a.hood": "0b11af31",
+    "trunk_a.trunk": "779bafa1",
+    "base.body": "05c1c47c",
+    "base.body.detachable_body_cable_a": "77f9486a",
+    "base.interior": "76a66222",
+    "base.window": "cb001109",
+    "wheel.wheel": "d0fc6865",
+    "door.door": "802cf601",
+    "paint.chassis": "0a374fcd",
+    "paint.fuel_cap": "49e355b6"
+   },
+   "kits": [
+    "nomad_3ab6",
+    "nomad_4080",
+    "nomad_8d91",
+    "nomad_a157",
+    "nomad_e8a5"
+   ]
+  },
+  {
    "id": "quadra_type66_nomad_wraiths_01",
    "code": "quadra_type66_nomad_wraiths_01",
-   "label": "Quadra type66 nomad wraiths",
+   "label": "Wraiths",
    "base_look": "quadra_type66_nomad_wraiths_01",
    "looks": [
     "quadra_type66_nomad_wraiths_01"
    ],
+   "look_labels": {
+    "quadra_type66_nomad_wraiths_01": "Wraiths"
+   },
    "options": {
     "bumper_front.bumper": "39b16be7",
     "bumper_back.bumper": "e733669d",
@@ -209,7 +244,9 @@
     "base.window": "cb001109",
     "wheel.tire": "fa89ea81",
     "wheel.wheel": "d0fc6865",
-    "door.door": "802cf601"
+    "door.door": "802cf601",
+    "paint.chassis": "0a374fcd",
+    "paint.fuel_cap": "49e355b6"
    },
    "kits": [
     "nomad_19d2",
@@ -223,11 +260,14 @@
   {
    "id": "quadra_type66_nomad_wraiths_02",
    "code": "quadra_type66_nomad_wraiths_02",
-   "label": "Quadra type66 nomad wraiths 02",
+   "label": "Wraiths 02",
    "base_look": "quadra_type66_nomad_wraiths_02",
    "looks": [
     "quadra_type66_nomad_wraiths_02"
    ],
+   "look_labels": {
+    "quadra_type66_nomad_wraiths_02": "Wraiths 02"
+   },
    "options": {
     "bumper_front.bumper": "39b16be7",
     "bumper_back.bumper": "e733669d",
@@ -238,7 +278,9 @@
     "base.interior": "76a66222",
     "base.window": "cb001109",
     "wheel.wheel": "d0fc6865",
-    "door.door": "802cf601"
+    "door.door": "802cf601",
+    "paint.chassis": "0a374fcd",
+    "paint.fuel_cap": "49e355b6"
    },
    "kits": [
     "nomad_19d2",
@@ -252,11 +294,14 @@
   {
    "id": "quadra_type66_nomad_wraiths_03",
    "code": "quadra_type66_nomad_wraiths_03",
-   "label": "Quadra type66 nomad wraiths 03",
+   "label": "Wraiths 03",
    "base_look": "quadra_type66_nomad_wraiths_03",
    "looks": [
     "quadra_type66_nomad_wraiths_03"
    ],
+   "look_labels": {
+    "quadra_type66_nomad_wraiths_03": "Wraiths 03"
+   },
    "options": {
     "bumper_front.bumper": "39b16be7",
     "bumper_back.bumper": "e733669d",
@@ -267,7 +312,9 @@
     "base.interior": "76a66222",
     "base.window": "cb001109",
     "wheel.wheel": "d0fc6865",
-    "door.door": "802cf601"
+    "door.door": "802cf601",
+    "paint.chassis": "0a374fcd",
+    "paint.fuel_cap": "49e355b6"
    },
    "kits": [
     "nomad_3ab6",
@@ -280,11 +327,14 @@
   {
    "id": "quadra_type66_nomad_wraiths_04",
    "code": "quadra_type66_nomad_wraiths_04",
-   "label": "Quadra type66 nomad wraiths 04",
+   "label": "Wraiths 04",
    "base_look": "quadra_type66_nomad_wraiths_04",
    "looks": [
     "quadra_type66_nomad_wraiths_04"
    ],
+   "look_labels": {
+    "quadra_type66_nomad_wraiths_04": "Wraiths 04"
+   },
    "options": {
     "bumper_front.bumper": "39b16be7",
     "bumper_back.bumper": "e733669d",
@@ -295,7 +345,9 @@
     "base.interior": "76a66222",
     "base.window": "cb001109",
     "wheel.wheel": "d0fc6865",
-    "door.door": "802cf601"
+    "door.door": "802cf601",
+    "paint.chassis": "0a374fcd",
+    "paint.fuel_cap": "49e355b6"
    },
    "kits": [
     "nomad_19d2",
@@ -379,10 +431,10 @@
      ],
      "origins": [
       "style:quadra_type66_nomad_aldecados_01",
-      "style:quadra_type66_nomad_aldecados_02",
       "style:quadra_type66_nomad_aldecados_03",
       "style:quadra_type66_nomad_aldecados_04",
       "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
       "style:quadra_type66_nomad_tribute_01",
       "style:quadra_type66_nomad_wraiths_01",
       "style:quadra_type66_nomad_wraiths_02",
@@ -457,10 +509,10 @@
      ],
      "origins": [
       "style:quadra_type66_nomad_aldecados_01",
-      "style:quadra_type66_nomad_aldecados_02",
       "style:quadra_type66_nomad_aldecados_03",
       "style:quadra_type66_nomad_aldecados_04",
       "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
       "style:quadra_type66_nomad_tribute_01",
       "style:quadra_type66_nomad_wraiths_01",
       "style:quadra_type66_nomad_wraiths_02",
@@ -543,10 +595,10 @@
      ],
      "origins": [
       "style:quadra_type66_nomad_aldecados_01",
-      "style:quadra_type66_nomad_aldecados_02",
       "style:quadra_type66_nomad_aldecados_03",
       "style:quadra_type66_nomad_aldecados_04",
       "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
       "style:quadra_type66_nomad_tribute_01",
       "style:quadra_type66_nomad_wraiths_01",
       "style:quadra_type66_nomad_wraiths_02",
@@ -622,10 +674,10 @@
      ],
      "origins": [
       "style:quadra_type66_nomad_aldecados_01",
-      "style:quadra_type66_nomad_aldecados_02",
       "style:quadra_type66_nomad_aldecados_03",
       "style:quadra_type66_nomad_aldecados_04",
       "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
       "style:quadra_type66_nomad_tribute_01",
       "style:quadra_type66_nomad_wraiths_01",
       "style:quadra_type66_nomad_wraiths_02",
@@ -710,10 +762,10 @@
      ],
      "origins": [
       "style:quadra_type66_nomad_aldecados_01",
-      "style:quadra_type66_nomad_aldecados_02",
       "style:quadra_type66_nomad_aldecados_03",
       "style:quadra_type66_nomad_aldecados_04",
       "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
       "style:quadra_type66_nomad_tribute_01",
       "style:quadra_type66_nomad_wraiths_01",
       "style:quadra_type66_nomad_wraiths_02",
@@ -785,9 +837,9 @@
      ],
      "origins": [
       "style:quadra_type66_nomad_aldecados_01",
-      "style:quadra_type66_nomad_aldecados_02",
       "style:quadra_type66_nomad_aldecados_03",
       "style:quadra_type66_nomad_aldecados_04",
+      "style:quadra_type66_nomad_player_03",
       "style:quadra_type66_nomad_tribute_01",
       "style:quadra_type66_nomad_wraiths_01",
       "style:quadra_type66_nomad_wraiths_02",
@@ -862,10 +914,10 @@
      ],
      "origins": [
       "style:quadra_type66_nomad_aldecados_01",
-      "style:quadra_type66_nomad_aldecados_02",
       "style:quadra_type66_nomad_aldecados_03",
       "style:quadra_type66_nomad_aldecados_04",
       "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
       "style:quadra_type66_nomad_tribute_01",
       "style:quadra_type66_nomad_wraiths_01",
       "style:quadra_type66_nomad_wraiths_02",
@@ -940,10 +992,10 @@
      ],
      "origins": [
       "style:quadra_type66_nomad_aldecados_01",
-      "style:quadra_type66_nomad_aldecados_02",
       "style:quadra_type66_nomad_aldecados_03",
       "style:quadra_type66_nomad_aldecados_04",
       "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
       "style:quadra_type66_nomad_tribute_01",
       "style:quadra_type66_nomad_wraiths_01",
       "style:quadra_type66_nomad_wraiths_02",
@@ -1159,10 +1211,10 @@
      ],
      "origins": [
       "style:quadra_type66_nomad_aldecados_01",
-      "style:quadra_type66_nomad_aldecados_02",
       "style:quadra_type66_nomad_aldecados_03",
       "style:quadra_type66_nomad_aldecados_04",
       "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
       "style:quadra_type66_nomad_tribute_01",
       "style:quadra_type66_nomad_wraiths_01",
       "style:quadra_type66_nomad_wraiths_02",
@@ -1261,15 +1313,182 @@
      ],
      "origins": [
       "style:quadra_type66_nomad_aldecados_01",
-      "style:quadra_type66_nomad_aldecados_02",
       "style:quadra_type66_nomad_aldecados_03",
       "style:quadra_type66_nomad_aldecados_04",
       "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
       "style:quadra_type66_nomad_tribute_01",
       "style:quadra_type66_nomad_wraiths_01",
       "style:quadra_type66_nomad_wraiths_02",
       "style:quadra_type66_nomad_wraiths_03",
       "style:quadra_type66_nomad_wraiths_04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chassis",
+   "label": "Chassis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chassis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "0a374fcd",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_quadra_type66_nomad\\entities\\meshes\\v_sport2_quadra_type66_nomad__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "wraiths_01",
+     "paints": [
+      "aldecados_01",
+      "wraiths_01",
+      "aldecados_02"
+     ],
+     "looks": [
+      "quadra_type66_nomad_aldecados_01",
+      "quadra_type66_nomad_aldecados_02",
+      "quadra_type66_nomad_aldecados_03",
+      "quadra_type66_nomad_aldecados_04",
+      "quadra_type66_nomad_aldecados_05",
+      "quadra_type66_nomad_burnt_01",
+      "quadra_type66_nomad_player_01",
+      "quadra_type66_nomad_player_03",
+      "quadra_type66_nomad_tribute_01",
+      "quadra_type66_nomad_wraiths_01",
+      "quadra_type66_nomad_wraiths_02",
+      "quadra_type66_nomad_wraiths_03",
+      "quadra_type66_nomad_wraiths_04"
+     ],
+     "origins": [
+      "style:quadra_type66_nomad_aldecados_01",
+      "style:quadra_type66_nomad_aldecados_03",
+      "style:quadra_type66_nomad_aldecados_04",
+      "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
+      "style:quadra_type66_nomad_tribute_01",
+      "style:quadra_type66_nomad_wraiths_01",
+      "style:quadra_type66_nomad_wraiths_02",
+      "style:quadra_type66_nomad_wraiths_03",
+      "style:quadra_type66_nomad_wraiths_04",
+      "wreck:quadra_type66_nomad_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "49e355b6",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_quadra_type66_nomad\\entities\\meshes\\v_sport2_quadra_type66_nomad__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "aldecados_02",
+     "paints": [
+      "aldecados_01",
+      "wraiths_01",
+      "player_01",
+      "aldecados_02",
+      "aldecados_03",
+      "aldecados_04",
+      "aldecados_05",
+      "wraiths_02",
+      "wraiths_03",
+      "wraiths_04",
+      "wraiths_05",
+      "player_02"
+     ],
+     "looks": [
+      "quadra_type66_nomad_aldecados_01",
+      "quadra_type66_nomad_aldecados_02",
+      "quadra_type66_nomad_aldecados_03",
+      "quadra_type66_nomad_aldecados_04",
+      "quadra_type66_nomad_aldecados_05",
+      "quadra_type66_nomad_burnt_01",
+      "quadra_type66_nomad_player_01",
+      "quadra_type66_nomad_player_03",
+      "quadra_type66_nomad_tribute_01",
+      "quadra_type66_nomad_wraiths_01",
+      "quadra_type66_nomad_wraiths_02",
+      "quadra_type66_nomad_wraiths_03",
+      "quadra_type66_nomad_wraiths_04"
+     ],
+     "origins": [
+      "style:quadra_type66_nomad_aldecados_01",
+      "style:quadra_type66_nomad_aldecados_03",
+      "style:quadra_type66_nomad_aldecados_04",
+      "style:quadra_type66_nomad_player_01",
+      "style:quadra_type66_nomad_player_03",
+      "style:quadra_type66_nomad_tribute_01",
+      "style:quadra_type66_nomad_wraiths_01",
+      "style:quadra_type66_nomad_wraiths_02",
+      "style:quadra_type66_nomad_wraiths_03",
+      "style:quadra_type66_nomad_wraiths_04",
+      "wreck:quadra_type66_nomad_burnt_01"
      ]
     }
    ]
@@ -1324,9 +1543,9 @@
    ],
    "needs": [],
    "origins": [
-    "style:quadra_type66_nomad_aldecados_02",
     "style:quadra_type66_nomad_aldecados_04",
     "style:quadra_type66_nomad_player_01",
+    "style:quadra_type66_nomad_player_03",
     "style:quadra_type66_nomad_tribute_01",
     "style:quadra_type66_nomad_wraiths_01",
     "style:quadra_type66_nomad_wraiths_02",
@@ -1809,10 +2028,10 @@
    "needs": [],
    "origins": [
     "style:quadra_type66_nomad_aldecados_01",
-    "style:quadra_type66_nomad_aldecados_02",
     "style:quadra_type66_nomad_aldecados_03",
     "style:quadra_type66_nomad_aldecados_04",
     "style:quadra_type66_nomad_player_01",
+    "style:quadra_type66_nomad_player_03",
     "style:quadra_type66_nomad_tribute_01",
     "style:quadra_type66_nomad_wraiths_01",
     "style:quadra_type66_nomad_wraiths_02",
@@ -2129,10 +2348,10 @@
    "needs": [],
    "origins": [
     "style:quadra_type66_nomad_aldecados_01",
-    "style:quadra_type66_nomad_aldecados_02",
     "style:quadra_type66_nomad_aldecados_03",
     "style:quadra_type66_nomad_aldecados_04",
     "style:quadra_type66_nomad_player_01",
+    "style:quadra_type66_nomad_player_03",
     "style:quadra_type66_nomad_tribute_01",
     "style:quadra_type66_nomad_wraiths_01",
     "style:quadra_type66_nomad_wraiths_02",
@@ -2234,9 +2453,9 @@
    "needs": [],
    "origins": [
     "style:quadra_type66_nomad_aldecados_01",
-    "style:quadra_type66_nomad_aldecados_02",
     "style:quadra_type66_nomad_aldecados_03",
     "style:quadra_type66_nomad_aldecados_04",
+    "style:quadra_type66_nomad_player_03",
     "style:quadra_type66_nomad_tribute_01"
    ]
   },
@@ -2379,9 +2598,9 @@
    "needs": [],
    "origins": [
     "style:quadra_type66_nomad_aldecados_01",
-    "style:quadra_type66_nomad_aldecados_02",
     "style:quadra_type66_nomad_aldecados_03",
     "style:quadra_type66_nomad_aldecados_04",
+    "style:quadra_type66_nomad_player_03",
     "style:quadra_type66_nomad_tribute_01",
     "style:quadra_type66_nomad_wraiths_01",
     "style:quadra_type66_nomad_wraiths_02",
@@ -2513,6 +2732,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2564,6 +2789,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2615,6 +2846,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2632,6 +2869,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2678,6 +2921,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2729,6 +2978,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2775,6 +3030,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2821,6 +3082,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2867,6 +3134,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2913,13 +3186,19 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66_nomad_aldecados_02": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66_nomad.app",
    "app_look": "aldecados_02",
-   "style": "quadra_type66_nomad_aldecados_02",
+   "style": "quadra_type66_nomad_player_03",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -2959,6 +3238,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3005,13 +3290,19 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66_nomad_player_03": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66_nomad.app",
    "app_look": "player_03",
-   "style": "quadra_type66_nomad_aldecados_02",
+   "style": "quadra_type66_nomad_player_03",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -3051,6 +3342,12 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

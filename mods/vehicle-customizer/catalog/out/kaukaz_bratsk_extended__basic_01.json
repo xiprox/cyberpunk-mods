@@ -17,11 +17,14 @@
   {
    "id": "kaukaz_bratsk_extended_sq027_basilsk_cargo_body",
    "code": "kaukaz_bratsk_extended_sq027_basilsk_cargo_body",
-   "label": "Kaukaz bratsk extended sq027 basilsk cargo body",
+   "label": "Body",
    "base_look": "kaukaz_bratsk_extended_sq027_basilsk_cargo_body",
    "looks": [
     "kaukaz_bratsk_extended_sq027_basilsk_cargo_body"
    ],
+   "look_labels": {
+    "kaukaz_bratsk_extended_sq027_basilsk_cargo_body": "Body"
+   },
    "options": {
     "bumper_front.bumper": "3f094b36",
     "base.body.av_militech_basilisk_ext01_body": "38f54b1e",
@@ -36,11 +39,14 @@
   {
    "id": "kaukaz_bratsk_extended_sq027_basilsk_cargo_wings",
    "code": "kaukaz_bratsk_extended_sq027_basilsk_cargo_wings",
-   "label": "Kaukaz bratsk extended sq027 basilsk cargo wings",
+   "label": "Bratsk U4020",
    "base_look": "kaukaz_bratsk_extended_sq027_basilsk_cargo_wings",
    "looks": [
     "kaukaz_bratsk_extended_sq027_basilsk_cargo_wings"
    ],
+   "look_labels": {
+    "kaukaz_bratsk_extended_sq027_basilsk_cargo_wings": "Bratsk U4020"
+   },
    "options": {
     "bumper_front.bumper": "3f094b36",
     "base.wing": "f6c9a972",
@@ -91,7 +97,7 @@
     {
      "id": "3f094b36",
      "code": "bumper_f_02",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_bumper_f_02.mesh"
      },

@@ -22,11 +22,14 @@
   {
    "id": "bulleat",
    "code": "bulleat",
-   "label": "Bulleat",
+   "label": "BULITT",
    "base_look": "quadra_type66__basic_bulleat",
    "looks": [
     "quadra_type66__basic_bulleat"
    ],
+   "look_labels": {
+    "quadra_type66__basic_bulleat": "BULITT"
+   },
    "options": {
     "bumper_front.bumper": "b0c354f3",
     "bumper_front.bumper.bumper_f": "8887a53e",
@@ -40,20 +43,55 @@
     "door.door": "3ff0b471",
     "door.mirror": "60951c40",
     "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
+    "window_b.window": "10b3dc42",
+    "paint.fuel_cap": "ef1672ee"
    },
    "kits": [
     "sticker_2164"
    ]
   },
   {
+   "id": "sampson",
+   "code": "sampson",
+   "label": "Cthulhu",
+   "base_look": "quadra_type66__basic_sampson",
+   "looks": [
+    "quadra_type66__basic_sampson"
+   ],
+   "look_labels": {
+    "quadra_type66__basic_sampson": "Cthulhu"
+   },
+   "options": {
+    "bumper_front.bumper": "fc2ef0cd",
+    "bumper_front.bumper.bumper_f": "df96d840",
+    "bumper_back.bumper": "6a737662",
+    "hood_a.hood": "d916abfd",
+    "hood_a.hood.hood_deathrace": "7fb5f4e0",
+    "trunk_a.trunk": "da8ee7a5",
+    "base.body": "912cc6b4",
+    "base.interior": "8835e85a",
+    "base.window": "41df3c81",
+    "wheel.tire": "85c316f0",
+    "wheel.wheel": "0e08a427",
+    "door.door": "3ff0b471",
+    "door.mirror": "60951c40",
+    "door_b.door": "b516105a",
+    "window_b.window": "10b3dc42",
+    "paint.fuel_cap": "ef1672ee"
+   },
+   "kits": []
+  },
+  {
    "id": "jen_rowley",
    "code": "jen_rowley",
-   "label": "Jen rowley",
+   "label": "Jen Rowley",
    "base_look": "quadra_type66__basic_jen_rowley",
    "looks": [
     "quadra_type66__basic_jen_rowley"
    ],
+   "look_labels": {
+    "quadra_type66__basic_jen_rowley": "Jen Rowley"
+   },
    "options": {
     "bumper_front.bumper": "fc2ef0cd",
     "bumper_front.bumper.bumper_f": "df96d840",
@@ -69,7 +107,8 @@
     "door.door": "3ff0b471",
     "door.mirror": "60951c40",
     "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
+    "window_b.window": "10b3dc42",
+    "paint.fuel_cap": "ef1672ee"
    },
    "kits": [
     "sticker_2164",
@@ -86,6 +125,11 @@
     "quadra_type66__basic_poor_03",
     "quadra_type66__basic_poor_04"
    ],
+   "look_labels": {
+    "quadra_type66__basic_poor_02": "Poor 02",
+    "quadra_type66__basic_poor_03": "Poor 03",
+    "quadra_type66__basic_poor_04": "Poor 04"
+   },
    "options": {
     "bumper_front.bumper": "b0c354f3",
     "bumper_front.bumper.bumper_f": "8887a53e",
@@ -100,7 +144,8 @@
     "door.door": "3ff0b471",
     "door.mirror": "60951c40",
     "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
+    "window_b.window": "10b3dc42",
+    "paint.fuel_cap": "ef1672ee"
    },
    "kits": []
   },
@@ -112,6 +157,9 @@
    "looks": [
     "quadra_type66__basic_poor_11"
    ],
+   "look_labels": {
+    "quadra_type66__basic_poor_11": "Poor 11"
+   },
    "options": {
     "bumper_front.bumper": "b0c354f3",
     "bumper_front.bumper.bumper_f": "8887a53e",
@@ -126,86 +174,8 @@
     "door.door": "3ff0b471",
     "door.mirror": "60951c40",
     "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
-   },
-   "kits": []
-  },
-  {
-   "id": "quadra_type66_vtech_avenger_04",
-   "code": "quadra_type66_vtech_avenger_04",
-   "label": "Quadra type66 vtech avenger 04",
-   "base_look": "quadra_type66_vtech_avenger_04",
-   "looks": [
-    "quadra_type66_vtech_avenger_04",
-    "quadra_type66_vtech_avenger_06",
-    "quadra_type66_vtech_vtech"
-   ],
-   "options": {
-    "bumper_front.bumper": "1dcf72f6",
-    "bumper_front.bumper.bumper_f": "4aaeb047",
-    "bumper_back.bumper": "cc709570",
-    "hood_a.hood": "184bfc38",
-    "trunk_a.trunk": "6b5cfe8e",
-    "base.body": "36dac829",
-    "base.interior": "8835e85a",
-    "base.window": "41df3c81",
-    "wheel.tire": "1d593208",
-    "wheel.wheel": "687c1235",
-    "door.door": "01d7a859",
-    "door.mirror": "60951c40",
-    "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
-   },
-   "kits": []
-  },
-  {
-   "id": "quadra_type66_vtech_khm_01",
-   "code": "quadra_type66_vtech_khm_01",
-   "label": "Quadra type66 vtech khm",
-   "base_look": "quadra_type66_vtech_khm_01",
-   "looks": [
-    "quadra_type66_vtech_khm_01"
-   ],
-   "options": {
-    "bumper_front.bumper": "1dcf72f6",
-    "bumper_front.bumper.bumper_f": "4aaeb047",
-    "bumper_back.bumper": "cc709570",
-    "hood_a.hood": "184bfc38",
-    "trunk_a.trunk": "6b5cfe8e",
-    "base.body": "36dac829",
-    "base.interior": "8835e85a",
-    "base.window": "41df3c81",
-    "wheel.tire": "3dba2b98",
-    "wheel.wheel": "033ec5dd",
-    "door.door": "01d7a859",
-    "door.mirror": "60951c40",
-    "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
-   },
-   "kits": []
-  },
-  {
-   "id": "quadra_type66_vtech_noralee",
-   "code": "quadra_type66_vtech_noralee",
-   "label": "Quadra type66 vtech noralee",
-   "base_look": "quadra_type66_vtech_noralee",
-   "looks": [
-    "quadra_type66_vtech_noralee"
-   ],
-   "options": {
-    "bumper_front.bumper": "1dcf72f6",
-    "bumper_front.bumper.bumper_f": "4aaeb047",
-    "bumper_back.bumper": "cc709570",
-    "hood_a.hood": "184bfc38",
-    "trunk_a.trunk": "6b5cfe8e",
-    "base.body": "36dac829",
-    "base.interior": "8835e85a",
-    "base.window": "41df3c81",
-    "wheel.wheel": "10f7b49d",
-    "door.door": "01d7a859",
-    "door.mirror": "60951c40",
-    "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
+    "window_b.window": "10b3dc42",
+    "paint.fuel_cap": "ef1672ee"
    },
    "kits": []
   },
@@ -217,6 +187,9 @@
    "looks": [
     "quadra_type66__basic_rogue_01"
    ],
+   "look_labels": {
+    "quadra_type66__basic_rogue_01": "Rogue"
+   },
    "options": {
     "bumper_front.bumper": "b0c354f3",
     "bumper_front.bumper.bumper_f": "8887a53e",
@@ -231,52 +204,34 @@
     "door.door": "3ff0b471",
     "door.mirror": "60951c40",
     "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
+    "window_b.window": "10b3dc42",
+    "paint.fuel_cap": "ef1672ee"
    },
    "kits": [
     "sticker_10a1"
    ]
   },
   {
-   "id": "sampson",
-   "code": "sampson",
-   "label": "Sampson",
-   "base_look": "quadra_type66__basic_sampson",
+   "id": "suburban_06",
+   "code": "suburban_06",
+   "label": "Type-66 640 TS",
+   "base_look": "quadra_type66__basic_suburban_06",
    "looks": [
-    "quadra_type66__basic_sampson"
-   ],
-   "options": {
-    "bumper_front.bumper": "fc2ef0cd",
-    "bumper_front.bumper.bumper_f": "df96d840",
-    "bumper_back.bumper": "6a737662",
-    "hood_a.hood": "d916abfd",
-    "hood_a.hood.hood_deathrace": "7fb5f4e0",
-    "trunk_a.trunk": "da8ee7a5",
-    "base.body": "912cc6b4",
-    "base.interior": "8835e85a",
-    "base.window": "41df3c81",
-    "wheel.tire": "85c316f0",
-    "wheel.wheel": "0e08a427",
-    "door.door": "3ff0b471",
-    "door.mirror": "60951c40",
-    "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
-   },
-   "kits": []
-  },
-  {
-   "id": "suburban_01",
-   "code": "suburban_01",
-   "label": "Suburban",
-   "base_look": "quadra_type66__basic_suburban_01",
-   "looks": [
+    "quadra_type66__basic_suburban_06",
     "quadra_type66__basic_suburban_01",
     "quadra_type66__basic_suburban_02",
     "quadra_type66__basic_suburban_03",
     "quadra_type66__basic_suburban_04",
-    "quadra_type66__basic_suburban_05",
-    "quadra_type66__basic_suburban_06"
+    "quadra_type66__basic_suburban_05"
    ],
+   "look_labels": {
+    "quadra_type66__basic_suburban_06": "Type-66 640 TS",
+    "quadra_type66__basic_suburban_01": "Suburban",
+    "quadra_type66__basic_suburban_02": "Suburban 02",
+    "quadra_type66__basic_suburban_03": "Suburban 03",
+    "quadra_type66__basic_suburban_04": "Suburban 04",
+    "quadra_type66__basic_suburban_05": "Suburban 05"
+   },
    "options": {
     "bumper_front.bumper": "b0c354f3",
     "bumper_front.bumper.bumper_f": "8887a53e",
@@ -291,23 +246,32 @@
     "door.door": "3ff0b471",
     "door.mirror": "60951c40",
     "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
+    "window_b.window": "10b3dc42",
+    "paint.fuel_cap": "ef1672ee"
    },
    "kits": []
   },
   {
-   "id": "urban_01",
-   "code": "urban_01",
-   "label": "Urban",
-   "base_look": "quadra_type66__basic_urban_01",
+   "id": "player_urban_03",
+   "code": "player_urban_03",
+   "label": "Type-66 680 TS",
+   "base_look": "quadra_type66__basic_player_urban_03",
    "looks": [
+    "quadra_type66__basic_player_urban_03",
     "quadra_type66__basic_urban_01",
     "quadra_type66__basic_urban_02",
     "quadra_type66__basic_urban_03",
     "quadra_type66__basic_urban_04",
-    "quadra_type66__basic_urban_05",
-    "quadra_type66__basic_player_urban_03"
+    "quadra_type66__basic_urban_05"
    ],
+   "look_labels": {
+    "quadra_type66__basic_player_urban_03": "Type-66 680 TS",
+    "quadra_type66__basic_urban_01": "Urban",
+    "quadra_type66__basic_urban_02": "Urban 02",
+    "quadra_type66__basic_urban_03": "Urban 03",
+    "quadra_type66__basic_urban_04": "Urban 04",
+    "quadra_type66__basic_urban_05": "Urban 05"
+   },
    "options": {
     "bumper_front.bumper": "b0c354f3",
     "bumper_front.bumper.bumper_f": "8887a53e",
@@ -323,7 +287,107 @@
     "door.door": "3ff0b471",
     "door.mirror": "60951c40",
     "door_b.door": "b516105a",
-    "window_b.window": "10b3dc42"
+    "window_b.window": "10b3dc42",
+    "paint.fuel_cap": "ef1672ee"
+   },
+   "kits": []
+  },
+  {
+   "id": "quadra_type66_vtech_noralee",
+   "code": "quadra_type66_vtech_noralee",
+   "label": "Type-66 Avenger",
+   "base_look": "quadra_type66_vtech_noralee",
+   "looks": [
+    "quadra_type66_vtech_noralee"
+   ],
+   "look_labels": {
+    "quadra_type66_vtech_noralee": "Type-66 Avenger"
+   },
+   "options": {
+    "bumper_front.bumper": "1dcf72f6",
+    "bumper_front.bumper.bumper_f": "4aaeb047",
+    "bumper_back.bumper": "cc709570",
+    "hood_a.hood": "184bfc38",
+    "trunk_a.trunk": "6b5cfe8e",
+    "base.body": "36dac829",
+    "base.interior": "8835e85a",
+    "base.window": "41df3c81",
+    "wheel.wheel": "10f7b49d",
+    "door.door": "01d7a859",
+    "door.mirror": "60951c40",
+    "door_b.door": "b516105a",
+    "window_b.window": "10b3dc42",
+    "paint.chassis": "2181d4e9",
+    "paint.engine_scoop": "cfcc93a1",
+    "paint.fuel_cap": "c1418ea9"
+   },
+   "kits": []
+  },
+  {
+   "id": "quadra_type66_vtech_avenger_04",
+   "code": "quadra_type66_vtech_avenger_04",
+   "label": "Vtech avenger 04",
+   "base_look": "quadra_type66_vtech_avenger_04",
+   "looks": [
+    "quadra_type66_vtech_avenger_04",
+    "quadra_type66_vtech_avenger_06",
+    "quadra_type66_vtech_vtech"
+   ],
+   "look_labels": {
+    "quadra_type66_vtech_avenger_04": "Vtech avenger 04",
+    "quadra_type66_vtech_avenger_06": "Vtech avenger 06",
+    "quadra_type66_vtech_vtech": "Vtech vtech"
+   },
+   "options": {
+    "bumper_front.bumper": "1dcf72f6",
+    "bumper_front.bumper.bumper_f": "4aaeb047",
+    "bumper_back.bumper": "cc709570",
+    "hood_a.hood": "184bfc38",
+    "trunk_a.trunk": "6b5cfe8e",
+    "base.body": "36dac829",
+    "base.interior": "8835e85a",
+    "base.window": "41df3c81",
+    "wheel.tire": "1d593208",
+    "wheel.wheel": "687c1235",
+    "door.door": "01d7a859",
+    "door.mirror": "60951c40",
+    "door_b.door": "b516105a",
+    "window_b.window": "10b3dc42",
+    "paint.chassis": "2181d4e9",
+    "paint.engine_scoop": "cfcc93a1",
+    "paint.fuel_cap": "c1418ea9"
+   },
+   "kits": []
+  },
+  {
+   "id": "quadra_type66_vtech_khm_01",
+   "code": "quadra_type66_vtech_khm_01",
+   "label": "Vtech khm",
+   "base_look": "quadra_type66_vtech_khm_01",
+   "looks": [
+    "quadra_type66_vtech_khm_01"
+   ],
+   "look_labels": {
+    "quadra_type66_vtech_khm_01": "Vtech khm"
+   },
+   "options": {
+    "bumper_front.bumper": "1dcf72f6",
+    "bumper_front.bumper.bumper_f": "4aaeb047",
+    "bumper_back.bumper": "cc709570",
+    "hood_a.hood": "184bfc38",
+    "trunk_a.trunk": "6b5cfe8e",
+    "base.body": "36dac829",
+    "base.interior": "8835e85a",
+    "base.window": "41df3c81",
+    "wheel.tire": "3dba2b98",
+    "wheel.wheel": "033ec5dd",
+    "door.door": "01d7a859",
+    "door.mirror": "60951c40",
+    "door_b.door": "b516105a",
+    "window_b.window": "10b3dc42",
+    "paint.chassis": "2181d4e9",
+    "paint.engine_scoop": "cfcc93a1",
+    "paint.fuel_cap": "c1418ea9"
    },
    "kits": []
   }
@@ -424,11 +488,11 @@
      "origins": [
       "look:default",
       "style:bulleat",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:rogue_01",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_06"
      ]
     },
     {
@@ -587,11 +651,11 @@
      "origins": [
       "look:default",
       "style:bulleat",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:rogue_01",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_06"
      ]
     },
     {
@@ -750,11 +814,11 @@
       "look:default",
       "style:bulleat",
       "style:jen_rowley",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:rogue_01",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_06"
      ]
     },
     {
@@ -910,11 +974,11 @@
       "look:default",
       "style:bulleat",
       "style:jen_rowley",
+      "style:player_urban_03",
       "style:poor_02",
       "style:rogue_01",
       "style:sampson",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_06"
      ]
     },
     {
@@ -1041,8 +1105,8 @@
      ],
      "origins": [
       "style:jen_rowley",
-      "style:sampson",
-      "style:urban_01"
+      "style:player_urban_03",
+      "style:sampson"
      ]
     }
    ]
@@ -1140,12 +1204,12 @@
       "look:default",
       "style:bulleat",
       "style:jen_rowley",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:rogue_01",
       "style:sampson",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_06"
      ]
     },
     {
@@ -1279,12 +1343,12 @@
       "look:default",
       "style:bulleat",
       "style:jen_rowley",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:rogue_01",
       "style:sampson",
-      "style:suburban_01",
-      "style:urban_01",
+      "style:suburban_06",
       "wreck:burnt_01"
      ]
     },
@@ -1411,6 +1475,7 @@
       "look:default",
       "style:bulleat",
       "style:jen_rowley",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:quadra_type66_vtech_avenger_04",
@@ -1418,8 +1483,7 @@
       "style:quadra_type66_vtech_noralee",
       "style:rogue_01",
       "style:sampson",
-      "style:suburban_01",
-      "style:urban_01",
+      "style:suburban_06",
       "wreck:burnt_01",
       "wreck:quadra_type66_vtech_burnt_01"
      ]
@@ -1506,6 +1570,7 @@
       "look:default",
       "style:bulleat",
       "style:jen_rowley",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:quadra_type66_vtech_avenger_04",
@@ -1513,8 +1578,7 @@
       "style:quadra_type66_vtech_noralee",
       "style:rogue_01",
       "style:sampson",
-      "style:suburban_01",
-      "style:urban_01",
+      "style:suburban_06",
       "wreck:burnt_01",
       "wreck:quadra_type66_vtech_burnt_01"
      ]
@@ -1637,10 +1701,10 @@
      ],
      "origins": [
       "look:default",
+      "style:player_urban_03",
       "style:poor_02",
       "style:rogue_01",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_06"
      ]
     },
     {
@@ -1890,8 +1954,8 @@
      ],
      "origins": [
       "look:default",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:player_urban_03",
+      "style:suburban_06"
      ]
     },
     {
@@ -2204,12 +2268,12 @@
       "look:default",
       "style:bulleat",
       "style:jen_rowley",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:rogue_01",
       "style:sampson",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_06"
      ]
     },
     {
@@ -2364,6 +2428,7 @@
       "look:default",
       "style:bulleat",
       "style:jen_rowley",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:quadra_type66_vtech_avenger_04",
@@ -2371,8 +2436,7 @@
       "style:quadra_type66_vtech_noralee",
       "style:rogue_01",
       "style:sampson",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_06"
      ]
     }
    ]
@@ -2471,6 +2535,7 @@
       "look:default",
       "style:bulleat",
       "style:jen_rowley",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:quadra_type66_vtech_avenger_04",
@@ -2478,8 +2543,7 @@
       "style:quadra_type66_vtech_noralee",
       "style:rogue_01",
       "style:sampson",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_06"
      ]
     }
    ]
@@ -2576,6 +2640,7 @@
       "look:default",
       "style:bulleat",
       "style:jen_rowley",
+      "style:player_urban_03",
       "style:poor_02",
       "style:poor_11",
       "style:quadra_type66_vtech_avenger_04",
@@ -2583,8 +2648,279 @@
       "style:quadra_type66_vtech_noralee",
       "style:rogue_01",
       "style:sampson",
-      "style:suburban_01",
-      "style:urban_01"
+      "style:suburban_06"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chassis",
+   "label": "Chassis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chassis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "2181d4e9",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_quadra_type66\\entities\\meshes\\v_sport2_quadra_type66__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "yellow_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "quadra_type66_vtech_avenger_04",
+      "quadra_type66_vtech_avenger_06",
+      "quadra_type66_vtech_burnt_01",
+      "quadra_type66_vtech_khm_01",
+      "quadra_type66_vtech_noralee",
+      "quadra_type66_vtech_vtech"
+     ],
+     "origins": [
+      "style:quadra_type66_vtech_avenger_04",
+      "style:quadra_type66_vtech_khm_01",
+      "style:quadra_type66_vtech_noralee",
+      "wreck:quadra_type66_vtech_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.engine_scoop",
+   "label": "Engine scoop",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "engine_scoop"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "cfcc93a1",
+     "code": "vtech_engine_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_quadra_type66\\entities\\meshes\\v_sport2_quadra_type66_vtech__ext01_engine_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "avenger_03",
+     "paints": [
+      "avenger_06",
+      "avenger_05",
+      "avenger_04",
+      "avenger_03",
+      "avenger_02",
+      "avenger_01"
+     ],
+     "looks": [
+      "quadra_type66_vtech_avenger_04",
+      "quadra_type66_vtech_avenger_06",
+      "quadra_type66_vtech_burnt_01",
+      "quadra_type66_vtech_khm_01",
+      "quadra_type66_vtech_noralee",
+      "quadra_type66_vtech_vtech"
+     ],
+     "origins": [
+      "style:quadra_type66_vtech_avenger_04",
+      "style:quadra_type66_vtech_khm_01",
+      "style:quadra_type66_vtech_noralee",
+      "wreck:quadra_type66_vtech_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "ef1672ee",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_quadra_type66\\entities\\meshes\\v_sport2_quadra_type66__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "suburban_03",
+     "paints": [
+      "sampson",
+      "poor_11",
+      "poor_03",
+      "poor_02",
+      "poor_04",
+      "special_02",
+      "special_01",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "rogue_01",
+      "urban_satin_black"
+     ],
+     "looks": [
+      "quadra_type66__basic:default",
+      "quadra_type66__basic_bulleat",
+      "quadra_type66__basic_burnt_01",
+      "quadra_type66__basic_jen_rowley",
+      "quadra_type66__basic_player_urban_03",
+      "quadra_type66__basic_poor_02",
+      "quadra_type66__basic_poor_03",
+      "quadra_type66__basic_poor_04",
+      "quadra_type66__basic_poor_11",
+      "quadra_type66__basic_rogue_01",
+      "quadra_type66__basic_sampson",
+      "quadra_type66__basic_suburban_01",
+      "quadra_type66__basic_suburban_02",
+      "quadra_type66__basic_suburban_03",
+      "quadra_type66__basic_suburban_04",
+      "quadra_type66__basic_suburban_05",
+      "quadra_type66__basic_suburban_06",
+      "quadra_type66__basic_urban_01",
+      "quadra_type66__basic_urban_02",
+      "quadra_type66__basic_urban_03",
+      "quadra_type66__basic_urban_04",
+      "quadra_type66__basic_urban_05"
+     ],
+     "origins": [
+      "look:default",
+      "style:bulleat",
+      "style:jen_rowley",
+      "style:player_urban_03",
+      "style:poor_02",
+      "style:poor_11",
+      "style:rogue_01",
+      "style:sampson",
+      "style:suburban_06",
+      "wreck:burnt_01"
+     ]
+    },
+    {
+     "id": "c1418ea9",
+     "code": "vtech_fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_quadra_type66\\entities\\meshes\\v_sport2_quadra_type66_vtech__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "avenger_03",
+     "paints": [
+      "avenger_06",
+      "avenger_05",
+      "avenger_04",
+      "avenger_03",
+      "avenger_02",
+      "avenger_01"
+     ],
+     "looks": [
+      "quadra_type66_vtech_avenger_04",
+      "quadra_type66_vtech_avenger_06",
+      "quadra_type66_vtech_burnt_01",
+      "quadra_type66_vtech_khm_01",
+      "quadra_type66_vtech_noralee",
+      "quadra_type66_vtech_vtech"
+     ],
+     "origins": [
+      "style:quadra_type66_vtech_avenger_04",
+      "style:quadra_type66_vtech_khm_01",
+      "style:quadra_type66_vtech_noralee",
+      "wreck:quadra_type66_vtech_burnt_01"
      ]
     }
    ]
@@ -2748,7 +3084,7 @@
   "quadra_type66__basic_urban_01": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "urban_01",
-   "style": "urban_01",
+   "style": "player_urban_03",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -2805,13 +3141,16 @@
     },
     "hood_a.hood.hood_deathrace": {
      "all": "hood_deathrace_02"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_suburban_06": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "suburban_06",
-   "style": "suburban_01",
+   "style": "suburban_06",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -2865,13 +3204,16 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_urban_05": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "urban_05",
-   "style": "urban_01",
+   "style": "player_urban_03",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -2928,13 +3270,16 @@
     },
     "hood_a.hood.hood_deathrace": {
      "all": "hood_deathrace_02"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_suburban_05": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "suburban_05",
-   "style": "suburban_01",
+   "style": "suburban_06",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -2988,13 +3333,16 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_urban_04": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "urban_04",
-   "style": "urban_01",
+   "style": "player_urban_03",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -3051,13 +3399,16 @@
     },
     "hood_a.hood.hood_deathrace": {
      "all": "hood_deathrace_02"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_suburban_04": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "suburban_04",
-   "style": "suburban_01",
+   "style": "suburban_06",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -3111,13 +3462,16 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_urban_03": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "urban_03",
-   "style": "urban_01",
+   "style": "player_urban_03",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -3174,13 +3528,16 @@
     },
     "hood_a.hood.hood_deathrace": {
      "all": "hood_deathrace_02"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_urban_02": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "urban_02",
-   "style": "urban_01",
+   "style": "player_urban_03",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -3237,6 +3594,9 @@
     },
     "hood_a.hood.hood_deathrace": {
      "all": "hood_deathrace_02"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3297,6 +3657,15 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.engine_scoop": {
+     "all": "engine_scoop"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3357,6 +3726,15 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.engine_scoop": {
+     "all": "engine_scoop"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3420,6 +3798,9 @@
     },
     "hood_a.hood.hood_deathrace": {
      "all": "hood_deathrace_02"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3480,6 +3861,9 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3540,6 +3924,9 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3600,6 +3987,9 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3654,6 +4044,9 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3714,6 +4107,15 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.engine_scoop": {
+     "all": "engine_scoop"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3774,13 +4176,16 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_suburban_01": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "suburban_01",
-   "style": "suburban_01",
+   "style": "suburban_06",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -3834,6 +4239,9 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3909,13 +4317,16 @@
     },
     "base.spoiler": {
      "all": "deathrace_spoiler_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_suburban_03": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "suburban_03",
-   "style": "suburban_01",
+   "style": "suburban_06",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -3969,6 +4380,9 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4029,13 +4443,16 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_suburban_02": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "suburban_02",
-   "style": "suburban_01",
+   "style": "suburban_06",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -4089,6 +4506,9 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4149,6 +4569,15 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.engine_scoop": {
+     "all": "engine_scoop"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4203,6 +4632,15 @@
     },
     "hood_a.hood": {
      "all": "hood_a"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.engine_scoop": {
+     "all": "engine_scoop"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4220,6 +4658,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4237,13 +4678,22 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.engine_scoop": {
+     "all": "engine_scoop"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "quadra_type66__basic_player_urban_03": {
    "app": "base\\vehicles\\appearances\\sport\\quadra_type66__basic.app",
    "app_look": "player_urban_03",
-   "style": "urban_01",
+   "style": "player_urban_03",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -4300,6 +4750,9 @@
     },
     "hood_a.hood.hood_deathrace": {
      "all": "hood_deathrace_02"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

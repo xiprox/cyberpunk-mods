@@ -19,7 +19,7 @@
   {
    "id": "mizutani_shion_nomad_aldecados_01",
    "code": "mizutani_shion_nomad_aldecados_01",
-   "label": "Mizutani shion nomad aldecados",
+   "label": "Aldecados",
    "base_look": "mizutani_shion_nomad_aldecados_01",
    "looks": [
     "mizutani_shion_nomad_aldecados_01",
@@ -31,6 +31,16 @@
     "mizutani_shion_nomad_deathrace_01",
     "mizutani_shion_nomad_aldecados_03_missiles"
    ],
+   "look_labels": {
+    "mizutani_shion_nomad_aldecados_01": "Aldecados",
+    "mizutani_shion_nomad_aldecados_03": "Aldecados 03",
+    "mizutani_shion_nomad_aldecados_04": "Aldecados 04",
+    "mizutani_shion_nomad_aldecados_05": "Aldecados 05",
+    "mizutani_shion_nomad_wraiths_01": "Wraiths",
+    "mizutani_shion_nomad_wraiths_05": "Wraiths 05",
+    "mizutani_shion_nomad_deathrace_01": "Deathrace",
+    "mizutani_shion_nomad_aldecados_03_missiles": "Aldecados 03 missiles"
+   },
    "options": {
     "bumper_front.bumper": "3706d92d",
     "bumper_back.bumper": "d40145c3",
@@ -46,39 +56,9 @@
     "door.door": "71c129f5",
     "door_c.door": "90df2563",
     "rotor_a.body": "0f7894ac",
-    "window.window": "1d744f29"
-   },
-   "kits": [
-    "nomad_3cb5",
-    "nomad_7baa",
-    "nomad_7bc4",
-    "nomad_ebe7"
-   ]
-  },
-  {
-   "id": "mizutani_shion_nomad_player_01",
-   "code": "mizutani_shion_nomad_player_01",
-   "label": "Mizutani shion nomad player",
-   "base_look": "mizutani_shion_nomad_player_01",
-   "looks": [
-    "mizutani_shion_nomad_player_01"
-   ],
-   "options": {
-    "bumper_front.bumper": "3706d92d",
-    "bumper_back.bumper": "d40145c3",
-    "hood_a.hood": "4b26821f",
-    "trunk_a.trunk": "47503fc7",
-    "base.body": "d16ffef6",
-    "base.interior": "46d4b6e0",
-    "base.spoiler": "c7d69889",
-    "base.window": "272fe803",
-    "wheel.tire": "e5843c98",
-    "wheel.wheel": "e7cc1925",
-    "wheel.wheel.wheel": "b43cf2be",
-    "door.door": "71c129f5",
-    "door_c.door": "90df2563",
-    "rotor_a.body": "0f7894ac",
-    "window.window": "1d744f29"
+    "window.window": "1d744f29",
+    "paint.chassis": "859e9a0f",
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": "eb325903"
    },
    "kits": [
     "nomad_3cb5",
@@ -90,13 +70,18 @@
   {
    "id": "mizutani_shion_nomad_player_02",
    "code": "mizutani_shion_nomad_player_02",
-   "label": "Mizutani shion nomad player 02",
+   "label": "Bonewrecker",
    "base_look": "mizutani_shion_nomad_player_02",
    "looks": [
     "mizutani_shion_nomad_player_02",
     "mizutani_shion_nomad_aldecados_02",
     "mizutani_shion_nomad_aldecados_02_missiles"
    ],
+   "look_labels": {
+    "mizutani_shion_nomad_player_02": "Bonewrecker",
+    "mizutani_shion_nomad_aldecados_02": "Aldecados 02",
+    "mizutani_shion_nomad_aldecados_02_missiles": "Aldecados 02 missiles"
+   },
    "options": {
     "bumper_front.bumper": "3706d92d",
     "bumper_back.bumper": "d40145c3",
@@ -111,7 +96,9 @@
     "door.door": "71c129f5",
     "door_c.door": "90df2563",
     "rotor_a.body": "0f7894ac",
-    "window.window": "1d744f29"
+    "window.window": "1d744f29",
+    "paint.chassis": "859e9a0f",
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": "eb325903"
    },
    "kits": [
     "nomad_3cb5",
@@ -121,16 +108,16 @@
    ]
   },
   {
-   "id": "mizutani_shion_nomad_wraiths_02",
-   "code": "mizutani_shion_nomad_wraiths_02",
-   "label": "Mizutani shion nomad wraiths 02",
-   "base_look": "mizutani_shion_nomad_wraiths_02",
+   "id": "mizutani_shion_nomad_player_01",
+   "code": "mizutani_shion_nomad_player_01",
+   "label": "Coyote",
+   "base_look": "mizutani_shion_nomad_player_01",
    "looks": [
-    "mizutani_shion_nomad_wraiths_02",
-    "mizutani_shion_nomad_wraiths_04",
-    "mizutani_shion_nomad_wraiths_02_missiles",
-    "mizutani_shion_nomad_aldecados_05_missiles"
+    "mizutani_shion_nomad_player_01"
    ],
+   "look_labels": {
+    "mizutani_shion_nomad_player_01": "Coyote"
+   },
    "options": {
     "bumper_front.bumper": "3706d92d",
     "bumper_back.bumper": "d40145c3",
@@ -138,14 +125,17 @@
     "trunk_a.trunk": "47503fc7",
     "base.body": "d16ffef6",
     "base.interior": "46d4b6e0",
+    "base.spoiler": "c7d69889",
     "base.window": "272fe803",
     "wheel.tire": "e5843c98",
     "wheel.wheel": "e7cc1925",
-    "wheel.wheel.wheel": "d1d66eee",
+    "wheel.wheel.wheel": "b43cf2be",
     "door.door": "71c129f5",
     "door_c.door": "90df2563",
     "rotor_a.body": "0f7894ac",
-    "window.window": "1d744f29"
+    "window.window": "1d744f29",
+    "paint.chassis": "859e9a0f",
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": "eb325903"
    },
    "kits": [
     "nomad_3cb5",
@@ -155,16 +145,22 @@
    ]
   },
   {
-   "id": "mizutani_shion_nomad_wraiths_03",
-   "code": "mizutani_shion_nomad_wraiths_03",
-   "label": "Mizutani shion nomad wraiths 03",
-   "base_look": "mizutani_shion_nomad_wraiths_03",
+   "id": "mizutani_shion_nomad_player_01_missiles",
+   "code": "mizutani_shion_nomad_player_01_missiles",
+   "label": "Samum",
+   "base_look": "mizutani_shion_nomad_player_01_missiles",
    "looks": [
-    "mizutani_shion_nomad_wraiths_03",
     "mizutani_shion_nomad_player_01_missiles",
+    "mizutani_shion_nomad_wraiths_03",
     "mizutani_shion_nomad_wraiths_03_missiles",
     "mizutani_shion_nomad_wraiths_05_missiles"
    ],
+   "look_labels": {
+    "mizutani_shion_nomad_player_01_missiles": "Samum",
+    "mizutani_shion_nomad_wraiths_03": "Wraiths 03",
+    "mizutani_shion_nomad_wraiths_03_missiles": "Wraiths 03 missiles",
+    "mizutani_shion_nomad_wraiths_05_missiles": "Wraiths 05 missiles"
+   },
    "options": {
     "bumper_front.bumper": "3706d92d",
     "bumper_back.bumper": "d40145c3",
@@ -180,7 +176,51 @@
     "door.door": "71c129f5",
     "door_c.door": "90df2563",
     "rotor_a.body": "0f7894ac",
-    "window.window": "1d744f29"
+    "window.window": "1d744f29",
+    "paint.chassis": "859e9a0f",
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": "eb325903"
+   },
+   "kits": [
+    "nomad_3cb5",
+    "nomad_7baa",
+    "nomad_7bc4",
+    "nomad_ebe7"
+   ]
+  },
+  {
+   "id": "mizutani_shion_nomad_wraiths_02",
+   "code": "mizutani_shion_nomad_wraiths_02",
+   "label": "Wraiths 02",
+   "base_look": "mizutani_shion_nomad_wraiths_02",
+   "looks": [
+    "mizutani_shion_nomad_wraiths_02",
+    "mizutani_shion_nomad_wraiths_04",
+    "mizutani_shion_nomad_wraiths_02_missiles",
+    "mizutani_shion_nomad_aldecados_05_missiles"
+   ],
+   "look_labels": {
+    "mizutani_shion_nomad_wraiths_02": "Wraiths 02",
+    "mizutani_shion_nomad_wraiths_04": "Wraiths 04",
+    "mizutani_shion_nomad_wraiths_02_missiles": "Wraiths 02 missiles",
+    "mizutani_shion_nomad_aldecados_05_missiles": "Aldecados 05 missiles"
+   },
+   "options": {
+    "bumper_front.bumper": "3706d92d",
+    "bumper_back.bumper": "d40145c3",
+    "hood_a.hood": "4b26821f",
+    "trunk_a.trunk": "47503fc7",
+    "base.body": "d16ffef6",
+    "base.interior": "46d4b6e0",
+    "base.window": "272fe803",
+    "wheel.tire": "e5843c98",
+    "wheel.wheel": "e7cc1925",
+    "wheel.wheel.wheel": "d1d66eee",
+    "door.door": "71c129f5",
+    "door_c.door": "90df2563",
+    "rotor_a.body": "0f7894ac",
+    "window.window": "1d744f29",
+    "paint.chassis": "859e9a0f",
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": "eb325903"
    },
    "kits": [
     "nomad_3cb5",
@@ -271,9 +311,9 @@
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
-      "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "style:mizutani_shion_nomad_wraiths_02"
      ]
     }
    ]
@@ -355,9 +395,9 @@
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
-      "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "style:mizutani_shion_nomad_wraiths_02"
      ]
     }
    ]
@@ -443,9 +483,9 @@
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
-      "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "style:mizutani_shion_nomad_wraiths_02"
      ]
     }
    ]
@@ -522,9 +562,9 @@
      "origins": [
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
-      "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "style:mizutani_shion_nomad_wraiths_02"
      ]
     }
    ]
@@ -616,9 +656,9 @@
       "look:burnt_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
       "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03",
       "wreck:mizutani_shion_nomad_burnt_01"
      ]
     },
@@ -725,9 +765,9 @@
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
       "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03",
       "wreck:mizutani_shion_nomad_burnt_01"
      ]
     }
@@ -866,7 +906,7 @@
      ],
      "origins": [
       "look:technical_01",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "style:mizutani_shion_nomad_player_01_missiles"
      ]
     }
    ]
@@ -951,9 +991,9 @@
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
       "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03",
       "wreck:mizutani_shion_nomad_burnt_01"
      ]
     }
@@ -1086,9 +1126,9 @@
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
-      "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "style:mizutani_shion_nomad_wraiths_02"
      ]
     }
    ]
@@ -1216,9 +1256,9 @@
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
-      "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "style:mizutani_shion_nomad_wraiths_02"
      ]
     }
    ]
@@ -1311,8 +1351,8 @@
      "origins": [
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
-      "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "style:mizutani_shion_nomad_player_01_missiles",
+      "style:mizutani_shion_nomad_wraiths_02"
      ]
     },
     {
@@ -1392,7 +1432,7 @@
     {
      "id": "71c129f5",
      "code": "door_a_01",
-     "vehicle": "Shion MZ1",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\sport\\v_sport2_mizutani_shion\\entities\\meshes\\v_sport2_mizutani_shion__ext01_door_fl_a_01.mesh",
       "fr": "base\\vehicles\\sport\\v_sport2_mizutani_shion\\entities\\meshes\\v_sport2_mizutani_shion__ext01_door_fr_a_01.mesh"
@@ -1478,9 +1518,9 @@
      "origins": [
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
-      "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "style:mizutani_shion_nomad_wraiths_02"
      ]
     },
     {
@@ -1557,7 +1597,7 @@
     {
      "id": "90df2563",
      "code": "door_c_01",
-     "vehicle": "Shion MZ1",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\sport\\v_sport2_mizutani_shion\\entities\\meshes\\v_sport2_mizutani_shion__ext01_door_fl_c_01.mesh",
       "fr": "base\\vehicles\\sport\\v_sport2_mizutani_shion\\entities\\meshes\\v_sport2_mizutani_shion__ext01_door_fr_c_01.mesh"
@@ -1626,9 +1666,9 @@
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
-      "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "style:mizutani_shion_nomad_wraiths_02"
      ]
     }
    ]
@@ -1711,9 +1751,9 @@
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
       "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03",
       "wreck:mizutani_shion_nomad_burnt_01"
      ]
     }
@@ -1811,9 +1851,206 @@
       "look:technical_01",
       "style:mizutani_shion_nomad_aldecados_01",
       "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
+      "style:mizutani_shion_nomad_player_02",
+      "style:mizutani_shion_nomad_wraiths_02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chassis",
+   "label": "Chassis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chassis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "859e9a0f",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_mizutani_shion_nomad\\entities\\meshes\\v_sport2_mizutani_shion_nomad__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "aldecados_02",
+     "paints": [
+      "aldecados_01",
+      "wraiths_01",
+      "deathrace_01",
+      "aldecados_02",
+      "aldecados_03",
+      "aldecados_04"
+     ],
+     "looks": [
+      "mizutani_shion_nomad__technical:burnt_01",
+      "mizutani_shion_nomad__technical:technical_01",
+      "mizutani_shion_nomad_aldecados_01",
+      "mizutani_shion_nomad_aldecados_02",
+      "mizutani_shion_nomad_aldecados_02_missiles",
+      "mizutani_shion_nomad_aldecados_03",
+      "mizutani_shion_nomad_aldecados_03_missiles",
+      "mizutani_shion_nomad_aldecados_04",
+      "mizutani_shion_nomad_aldecados_05",
+      "mizutani_shion_nomad_aldecados_05_missiles",
+      "mizutani_shion_nomad_burnt_01",
+      "mizutani_shion_nomad_deathrace_01",
+      "mizutani_shion_nomad_player_01",
+      "mizutani_shion_nomad_player_01_missiles",
+      "mizutani_shion_nomad_player_02",
+      "mizutani_shion_nomad_wraiths_01",
+      "mizutani_shion_nomad_wraiths_02",
+      "mizutani_shion_nomad_wraiths_02_missiles",
+      "mizutani_shion_nomad_wraiths_03",
+      "mizutani_shion_nomad_wraiths_03_missiles",
+      "mizutani_shion_nomad_wraiths_04",
+      "mizutani_shion_nomad_wraiths_05",
+      "mizutani_shion_nomad_wraiths_05_missiles"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:technical_01",
+      "style:mizutani_shion_nomad_aldecados_01",
+      "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
       "style:mizutani_shion_nomad_player_02",
       "style:mizutani_shion_nomad_wraiths_02",
-      "style:mizutani_shion_nomad_wraiths_03"
+      "wreck:mizutani_shion_nomad_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01",
+   "label": "Door mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "eb325903",
+     "code": "door_mirror_fl_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_mizutani_shion\\entities\\meshes\\v_sport2_mizutani_shion__ext01_door_mirror_fl_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "carbon",
+     "paints": [
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "tygerclaws_01",
+      "tygerclaws_02",
+      "tygerclaws_03",
+      "tygerclaws_04",
+      "tygerclaws_02_glass",
+      "urban_blackhole",
+      "carbon",
+      "targa_red",
+      "targa_black",
+      "targa_01",
+      "targa_blue",
+      "takemura_01"
+     ],
+     "looks": [
+      "mizutani_shion_nomad__technical:technical_01",
+      "mizutani_shion_nomad_aldecados_01",
+      "mizutani_shion_nomad_aldecados_02",
+      "mizutani_shion_nomad_aldecados_02_missiles",
+      "mizutani_shion_nomad_aldecados_03",
+      "mizutani_shion_nomad_aldecados_03_missiles",
+      "mizutani_shion_nomad_aldecados_04",
+      "mizutani_shion_nomad_aldecados_05",
+      "mizutani_shion_nomad_aldecados_05_missiles",
+      "mizutani_shion_nomad_deathrace_01",
+      "mizutani_shion_nomad_player_01",
+      "mizutani_shion_nomad_player_01_missiles",
+      "mizutani_shion_nomad_player_02",
+      "mizutani_shion_nomad_wraiths_01",
+      "mizutani_shion_nomad_wraiths_02",
+      "mizutani_shion_nomad_wraiths_02_missiles",
+      "mizutani_shion_nomad_wraiths_03",
+      "mizutani_shion_nomad_wraiths_03_missiles",
+      "mizutani_shion_nomad_wraiths_04",
+      "mizutani_shion_nomad_wraiths_05",
+      "mizutani_shion_nomad_wraiths_05_missiles"
+     ],
+     "origins": [
+      "look:technical_01",
+      "style:mizutani_shion_nomad_aldecados_01",
+      "style:mizutani_shion_nomad_player_01",
+      "style:mizutani_shion_nomad_player_01_missiles",
+      "style:mizutani_shion_nomad_player_02",
+      "style:mizutani_shion_nomad_wraiths_02"
      ]
     }
    ]
@@ -2275,9 +2512,9 @@
     "look:technical_01",
     "style:mizutani_shion_nomad_aldecados_01",
     "style:mizutani_shion_nomad_player_01",
+    "style:mizutani_shion_nomad_player_01_missiles",
     "style:mizutani_shion_nomad_player_02",
     "style:mizutani_shion_nomad_wraiths_02",
-    "style:mizutani_shion_nomad_wraiths_03",
     "wreck:mizutani_shion_nomad_burnt_01"
    ]
   },
@@ -2366,9 +2603,9 @@
     "look:burnt_01",
     "style:mizutani_shion_nomad_aldecados_01",
     "style:mizutani_shion_nomad_player_01",
+    "style:mizutani_shion_nomad_player_01_missiles",
     "style:mizutani_shion_nomad_player_02",
     "style:mizutani_shion_nomad_wraiths_02",
-    "style:mizutani_shion_nomad_wraiths_03",
     "wreck:mizutani_shion_nomad_burnt_01"
    ]
   },
@@ -2694,9 +2931,9 @@
     "look:technical_01",
     "style:mizutani_shion_nomad_aldecados_01",
     "style:mizutani_shion_nomad_player_01",
+    "style:mizutani_shion_nomad_player_01_missiles",
     "style:mizutani_shion_nomad_player_02",
-    "style:mizutani_shion_nomad_wraiths_02",
-    "style:mizutani_shion_nomad_wraiths_03"
+    "style:mizutani_shion_nomad_wraiths_02"
    ]
   },
   {
@@ -2856,9 +3093,9 @@
    "origins": [
     "style:mizutani_shion_nomad_aldecados_01",
     "style:mizutani_shion_nomad_player_01",
+    "style:mizutani_shion_nomad_player_01_missiles",
     "style:mizutani_shion_nomad_player_02",
-    "style:mizutani_shion_nomad_wraiths_02",
-    "style:mizutani_shion_nomad_wraiths_03"
+    "style:mizutani_shion_nomad_wraiths_02"
    ]
   },
   {
@@ -3019,6 +3256,12 @@
     },
     "base.spoiler": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3089,6 +3332,12 @@
     },
     "base.spoiler": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3159,6 +3408,12 @@
     },
     "base.spoiler": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3229,6 +3484,12 @@
     },
     "base.spoiler": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3252,6 +3513,9 @@
     },
     "base.window": {
      "all": "window_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
     }
    }
   },
@@ -3319,6 +3583,12 @@
     },
     "trunk_a.trunk": {
      "all": "trunk_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3389,6 +3659,12 @@
     },
     "base.spoiler": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3459,6 +3735,12 @@
     },
     "base.spoiler": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3529,6 +3811,12 @@
     },
     "base.spoiler": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3596,6 +3884,12 @@
     },
     "trunk_a.trunk": {
      "all": "trunk_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3666,6 +3960,12 @@
     },
     "base.spoiler": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3733,13 +4033,19 @@
     },
     "trunk_a.trunk": {
      "all": "trunk_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
   "mizutani_shion_nomad_wraiths_03": {
    "app": "base\\vehicles\\appearances\\sport\\mizutani_shion_nomad.app",
    "app_look": "wraiths_03",
-   "style": "mizutani_shion_nomad_wraiths_03",
+   "style": "mizutani_shion_nomad_player_01_missiles",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -3803,6 +4109,12 @@
     },
     "base.trunk": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -3870,13 +4182,19 @@
     },
     "trunk_a.trunk": {
      "all": "trunk_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
   "mizutani_shion_nomad_wraiths_03_missiles": {
    "app": "base\\vehicles\\appearances\\sport\\mizutani_shion_nomad.app",
    "app_look": "wraiths_03_missiles",
-   "style": "mizutani_shion_nomad_wraiths_03",
+   "style": "mizutani_shion_nomad_player_01_missiles",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -3940,13 +4258,19 @@
     },
     "base.trunk": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
   "mizutani_shion_nomad_player_01_missiles": {
    "app": "base\\vehicles\\appearances\\sport\\mizutani_shion_nomad.app",
    "app_look": "player_01_missiles",
-   "style": "mizutani_shion_nomad_wraiths_03",
+   "style": "mizutani_shion_nomad_player_01_missiles",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -4010,6 +4334,12 @@
     },
     "base.trunk": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -4080,6 +4410,12 @@
     },
     "base.spoiler": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -4147,6 +4483,12 @@
     },
     "trunk_a.trunk": {
      "all": "trunk_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -4214,13 +4556,19 @@
     },
     "trunk_a.trunk": {
      "all": "trunk_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
   "mizutani_shion_nomad_wraiths_05_missiles": {
    "app": "base\\vehicles\\appearances\\sport\\mizutani_shion_nomad.app",
    "app_look": "wraiths_05_missiles",
-   "style": "mizutani_shion_nomad_wraiths_03",
+   "style": "mizutani_shion_nomad_player_01_missiles",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -4284,6 +4632,12 @@
     },
     "base.trunk": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   },
@@ -4351,6 +4705,12 @@
     },
     "trunk_a.trunk": {
      "all": "trunk_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   }

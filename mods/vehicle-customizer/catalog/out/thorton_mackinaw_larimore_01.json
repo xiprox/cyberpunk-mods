@@ -19,7 +19,7 @@
   {
    "id": "v_standard3_thorton_mackinaw_larimore_suburban_02",
    "code": "v_standard3_thorton_mackinaw_larimore_suburban_02",
-   "label": "V standard3 thorton mackinaw larimore suburban 02",
+   "label": "Suburban 02",
    "base_look": "v_standard3_thorton_mackinaw_larimore_suburban_02",
    "looks": [
     "v_standard3_thorton_mackinaw_larimore_suburban_02",
@@ -43,6 +43,28 @@
     "v_standard3_thorton_mackinaw_larimore_urban_06",
     "v_standard3_thorton_mackinaw_larimore_player_01"
    ],
+   "look_labels": {
+    "v_standard3_thorton_mackinaw_larimore_suburban_02": "Suburban 02",
+    "v_standard3_thorton_mackinaw_larimore_suburban_03": "Suburban 03",
+    "v_standard3_thorton_mackinaw_larimore_suburban_04": "Suburban 04",
+    "v_standard3_thorton_mackinaw_larimore_suburban_05": "Suburban 05",
+    "v_standard3_thorton_mackinaw_larimore_suburban_06": "Suburban 06",
+    "v_standard3_thorton_mackinaw_larimore_suburban_07": "Suburban 07",
+    "v_standard3_thorton_mackinaw_larimore_suburban_08": "Suburban 08",
+    "v_standard3_thorton_mackinaw_larimore_poor_01": "Poor",
+    "v_standard3_thorton_mackinaw_larimore_poor_02": "Poor 02",
+    "v_standard3_thorton_mackinaw_larimore_poor_03": "Poor 03",
+    "v_standard3_thorton_mackinaw_larimore_poor_04": "Poor 04",
+    "v_standard3_thorton_mackinaw_larimore_poor_05": "Poor 05",
+    "v_standard3_thorton_mackinaw_larimore_poor_06": "Poor 06",
+    "v_standard3_thorton_mackinaw_larimore_urban_01": "Urban",
+    "v_standard3_thorton_mackinaw_larimore_urban_02": "Urban 02",
+    "v_standard3_thorton_mackinaw_larimore_urban_03": "Urban 03",
+    "v_standard3_thorton_mackinaw_larimore_urban_04": "Urban 04",
+    "v_standard3_thorton_mackinaw_larimore_urban_05": "Urban 05",
+    "v_standard3_thorton_mackinaw_larimore_urban_06": "Urban 06",
+    "v_standard3_thorton_mackinaw_larimore_player_01": "V's own"
+   },
    "options": {
     "bumper_front.bumper": "56d555fe",
     "bumper_back.bumper": "cca5af2f",
@@ -53,7 +75,10 @@
     "base.trunk": "baf6c0cc",
     "door.door": "7be3fb75",
     "bumper_front_d.bumper": "701fbdd8",
-    "door_b.door": "d1afc286"
+    "door_b.door": "d1afc286",
+    "paint.fuel_cap": "172030db",
+    "paint.mirror_fl_01": "e31655d7",
+    "paint.mirror_fr_01": "d0bdb04b"
    },
    "kits": []
   }
@@ -1088,6 +1113,299 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "172030db",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_thorton_mackinaw_suv\\entities\\meshes\\v_standard3_thorton_mackinaw_suv__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "poor_01",
+     "paints": [
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "primer_black",
+      "primer_grey"
+     ],
+     "looks": [
+      "v_standard3_thorton_mackinaw_larimore:default",
+      "v_standard3_thorton_mackinaw_larimore_burnt_01",
+      "v_standard3_thorton_mackinaw_larimore_player_01",
+      "v_standard3_thorton_mackinaw_larimore_poor_01",
+      "v_standard3_thorton_mackinaw_larimore_poor_02",
+      "v_standard3_thorton_mackinaw_larimore_poor_03",
+      "v_standard3_thorton_mackinaw_larimore_poor_04",
+      "v_standard3_thorton_mackinaw_larimore_poor_05",
+      "v_standard3_thorton_mackinaw_larimore_poor_06",
+      "v_standard3_thorton_mackinaw_larimore_suburban_02",
+      "v_standard3_thorton_mackinaw_larimore_suburban_03",
+      "v_standard3_thorton_mackinaw_larimore_suburban_04",
+      "v_standard3_thorton_mackinaw_larimore_suburban_05",
+      "v_standard3_thorton_mackinaw_larimore_suburban_06",
+      "v_standard3_thorton_mackinaw_larimore_suburban_07",
+      "v_standard3_thorton_mackinaw_larimore_suburban_08",
+      "v_standard3_thorton_mackinaw_larimore_urban_01",
+      "v_standard3_thorton_mackinaw_larimore_urban_02",
+      "v_standard3_thorton_mackinaw_larimore_urban_03",
+      "v_standard3_thorton_mackinaw_larimore_urban_04",
+      "v_standard3_thorton_mackinaw_larimore_urban_05",
+      "v_standard3_thorton_mackinaw_larimore_urban_06"
+     ],
+     "origins": [
+      "look:default",
+      "style:v_standard3_thorton_mackinaw_larimore_suburban_02",
+      "wreck:v_standard3_thorton_mackinaw_larimore_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl_01",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "e31655d7",
+     "code": "door_mirror_fl_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_thorton_mackinaw_suv\\entities\\meshes\\v_standard3_thorton_mackinaw_suv__ext01_door_mirror_fl_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "Poor_01",
+     "paints": [
+      "Poor_01",
+      "Poor_03",
+      "Poor_02",
+      "Poor_04",
+      "poor_05",
+      "poor_06",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_01",
+      "urban_02",
+      "suburban_08",
+      "suburban_07",
+      "primer_black",
+      "primer_grey",
+      "urban_05",
+      "urban_04",
+      "urban_06",
+      "urban_03"
+     ],
+     "looks": [
+      "v_standard3_thorton_mackinaw_larimore:default",
+      "v_standard3_thorton_mackinaw_larimore_player_01",
+      "v_standard3_thorton_mackinaw_larimore_poor_01",
+      "v_standard3_thorton_mackinaw_larimore_poor_02",
+      "v_standard3_thorton_mackinaw_larimore_poor_03",
+      "v_standard3_thorton_mackinaw_larimore_poor_04",
+      "v_standard3_thorton_mackinaw_larimore_poor_05",
+      "v_standard3_thorton_mackinaw_larimore_poor_06",
+      "v_standard3_thorton_mackinaw_larimore_suburban_02",
+      "v_standard3_thorton_mackinaw_larimore_suburban_03",
+      "v_standard3_thorton_mackinaw_larimore_suburban_04",
+      "v_standard3_thorton_mackinaw_larimore_suburban_05",
+      "v_standard3_thorton_mackinaw_larimore_suburban_06",
+      "v_standard3_thorton_mackinaw_larimore_suburban_07",
+      "v_standard3_thorton_mackinaw_larimore_suburban_08",
+      "v_standard3_thorton_mackinaw_larimore_urban_01",
+      "v_standard3_thorton_mackinaw_larimore_urban_02",
+      "v_standard3_thorton_mackinaw_larimore_urban_03",
+      "v_standard3_thorton_mackinaw_larimore_urban_04",
+      "v_standard3_thorton_mackinaw_larimore_urban_05",
+      "v_standard3_thorton_mackinaw_larimore_urban_06"
+     ],
+     "origins": [
+      "look:default",
+      "style:v_standard3_thorton_mackinaw_larimore_suburban_02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fr_01",
+   "label": "Mirror front right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fr_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "d0bdb04b",
+     "code": "door_mirror_fr_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_thorton_mackinaw_suv\\entities\\meshes\\v_standard3_thorton_mackinaw_suv__ext01_door_mirror_fr_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "urban_05",
+     "paints": [
+      "Poor_01",
+      "Poor_03",
+      "Poor_02",
+      "Poor_04",
+      "poor_05",
+      "poor_06",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_01",
+      "urban_02",
+      "suburban_08",
+      "suburban_07",
+      "primer_black",
+      "primer_grey",
+      "urban_05",
+      "urban_04",
+      "urban_06",
+      "urban_03"
+     ],
+     "looks": [
+      "v_standard3_thorton_mackinaw_larimore:default",
+      "v_standard3_thorton_mackinaw_larimore_player_01",
+      "v_standard3_thorton_mackinaw_larimore_poor_01",
+      "v_standard3_thorton_mackinaw_larimore_poor_02",
+      "v_standard3_thorton_mackinaw_larimore_poor_03",
+      "v_standard3_thorton_mackinaw_larimore_poor_04",
+      "v_standard3_thorton_mackinaw_larimore_poor_05",
+      "v_standard3_thorton_mackinaw_larimore_poor_06",
+      "v_standard3_thorton_mackinaw_larimore_suburban_02",
+      "v_standard3_thorton_mackinaw_larimore_suburban_03",
+      "v_standard3_thorton_mackinaw_larimore_suburban_04",
+      "v_standard3_thorton_mackinaw_larimore_suburban_05",
+      "v_standard3_thorton_mackinaw_larimore_suburban_06",
+      "v_standard3_thorton_mackinaw_larimore_suburban_07",
+      "v_standard3_thorton_mackinaw_larimore_suburban_08",
+      "v_standard3_thorton_mackinaw_larimore_urban_01",
+      "v_standard3_thorton_mackinaw_larimore_urban_02",
+      "v_standard3_thorton_mackinaw_larimore_urban_03",
+      "v_standard3_thorton_mackinaw_larimore_urban_04",
+      "v_standard3_thorton_mackinaw_larimore_urban_05",
+      "v_standard3_thorton_mackinaw_larimore_urban_06"
+     ],
+     "origins": [
+      "look:default",
+      "style:v_standard3_thorton_mackinaw_larimore_suburban_02"
+     ]
+    }
+   ]
   }
  ],
  "kits": [],
@@ -1153,6 +1471,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1217,6 +1544,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1281,6 +1617,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1345,6 +1690,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1409,6 +1763,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1473,6 +1836,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1537,6 +1909,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1601,6 +1982,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1615,6 +2005,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -1679,6 +2072,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1743,6 +2145,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1807,6 +2218,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1871,6 +2291,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1935,6 +2364,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -1999,6 +2437,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -2063,6 +2510,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -2127,6 +2583,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -2191,6 +2656,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -2255,6 +2729,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -2319,6 +2802,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -2383,6 +2875,15 @@
     },
     "base.trunk": {
      "all": "trunk_b"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   }

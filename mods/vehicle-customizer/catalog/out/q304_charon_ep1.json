@@ -14,50 +14,20 @@
  ],
  "styles": [
   {
-   "id": "quadra_sport_r7_basic_netrunner_01_hacked",
-   "code": "quadra_sport_r7_basic_netrunner_01_hacked",
-   "label": "Quadra sport r7 basic netrunner 01 hacked",
-   "base_look": "quadra_sport_r7_basic_netrunner_01_hacked",
+   "id": "quadra_sport_r7_basic_netrunner_01_player",
+   "code": "quadra_sport_r7_basic_netrunner_01_player",
+   "label": "Charon",
+   "base_look": "quadra_sport_r7_basic_netrunner_01_player",
    "looks": [
-    "quadra_sport_r7_basic_netrunner_01_hacked"
-   ],
-   "options": {
-    "bumper_front.bumper": "bfd20ff3",
-    "bumper_back.bumper": "5c65375d",
-    "hood_a.hood": "ef9e22c1",
-    "trunk_a.spoiler": "b5033349",
-    "trunk_a.trunk": "eb950ea1",
-    "base.body": "c5b0e86c",
-    "base.exhaust": "6d904866",
-    "base.interior": "74799d5a",
-    "base.seat": "a89ee5ff",
-    "base.seat.seat_fr": "1c40fe8d",
-    "base.window": "e04c1ec5",
-    "base.window.window_bl": "626f6e42",
-    "base.window.window_br": "921c191e",
-    "base.window.window_f": "44c539fe",
-    "wheel.tire": "d2f32ce8",
-    "wheel.wheel": "7ddc3315",
-    "door.door": "ef3ba125",
-    "door.door.mirror": "26041e46",
-    "window.window": "c488a499"
-   },
-   "kits": [
-    "sticker_28e3",
-    "sticker_3626",
-    "sticker_bc74"
-   ]
-  },
-  {
-   "id": "quadra_sport_r7_basic_netrunner_q304_01",
-   "code": "quadra_sport_r7_basic_netrunner_q304_01",
-   "label": "Quadra sport r7 basic netrunner q304",
-   "base_look": "quadra_sport_r7_basic_netrunner_q304_01",
-   "looks": [
+    "quadra_sport_r7_basic_netrunner_01_player",
     "quadra_sport_r7_basic_netrunner_q304_01",
-    "quadra_sport_r7_basic_netrunner_01",
-    "quadra_sport_r7_basic_netrunner_01_player"
+    "quadra_sport_r7_basic_netrunner_01"
    ],
+   "look_labels": {
+    "quadra_sport_r7_basic_netrunner_01_player": "Charon",
+    "quadra_sport_r7_basic_netrunner_q304_01": "Netrunner q304",
+    "quadra_sport_r7_basic_netrunner_01": "Netrunner"
+   },
    "options": {
     "bumper_front.bumper": "bfd20ff3",
     "bumper_back.bumper": "5c65375d",
@@ -84,6 +54,44 @@
     "sticker_3626",
     "sticker_9c48",
     "sticker_a669",
+    "sticker_bc74"
+   ]
+  },
+  {
+   "id": "quadra_sport_r7_basic_netrunner_01_hacked",
+   "code": "quadra_sport_r7_basic_netrunner_01_hacked",
+   "label": "Netrunner 01 hacked",
+   "base_look": "quadra_sport_r7_basic_netrunner_01_hacked",
+   "looks": [
+    "quadra_sport_r7_basic_netrunner_01_hacked"
+   ],
+   "look_labels": {
+    "quadra_sport_r7_basic_netrunner_01_hacked": "Netrunner 01 hacked"
+   },
+   "options": {
+    "bumper_front.bumper": "bfd20ff3",
+    "bumper_back.bumper": "5c65375d",
+    "hood_a.hood": "ef9e22c1",
+    "trunk_a.spoiler": "b5033349",
+    "trunk_a.trunk": "eb950ea1",
+    "base.body": "c5b0e86c",
+    "base.exhaust": "6d904866",
+    "base.interior": "74799d5a",
+    "base.seat": "a89ee5ff",
+    "base.seat.seat_fr": "1c40fe8d",
+    "base.window": "e04c1ec5",
+    "base.window.window_bl": "626f6e42",
+    "base.window.window_br": "921c191e",
+    "base.window.window_f": "44c539fe",
+    "wheel.tire": "d2f32ce8",
+    "wheel.wheel": "7ddc3315",
+    "door.door": "ef3ba125",
+    "door.door.mirror": "26041e46",
+    "window.window": "c488a499"
+   },
+   "kits": [
+    "sticker_28e3",
+    "sticker_3626",
     "sticker_bc74"
    ]
   }
@@ -227,7 +235,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     },
     {
@@ -525,7 +533,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     },
     {
@@ -702,7 +710,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     }
    ]
@@ -877,7 +885,7 @@
       "look:poor_05",
       "look:urban_02",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     },
     {
@@ -1091,7 +1099,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     },
     {
@@ -1267,7 +1275,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01",
+      "style:quadra_sport_r7_basic_netrunner_01_player",
       "wreck:quadra_sport_r7_basic_burnt_01"
      ]
     },
@@ -1450,7 +1458,7 @@
       "look:urban_03",
       "look:urban_05",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     },
     {
@@ -1665,7 +1673,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01",
+      "style:quadra_sport_r7_basic_netrunner_01_player",
       "wreck:quadra_sport_r7_basic_burnt_01"
      ]
     }
@@ -1809,7 +1817,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01",
+      "style:quadra_sport_r7_basic_netrunner_01_player",
       "wreck:quadra_sport_r7_basic_burnt_01"
      ]
     }
@@ -1953,7 +1961,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01",
+      "style:quadra_sport_r7_basic_netrunner_01_player",
       "wreck:quadra_sport_r7_basic_burnt_01"
      ]
     }
@@ -2297,7 +2305,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01",
+      "style:quadra_sport_r7_basic_netrunner_01_player",
       "wreck:quadra_sport_r7_basic_burnt_01"
      ]
     }
@@ -2428,7 +2436,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01",
+      "style:quadra_sport_r7_basic_netrunner_01_player",
       "wreck:quadra_sport_r7_basic_burnt_01"
      ]
     }
@@ -2559,7 +2567,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01",
+      "style:quadra_sport_r7_basic_netrunner_01_player",
       "wreck:quadra_sport_r7_basic_burnt_01"
      ]
     }
@@ -2692,7 +2700,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01",
+      "style:quadra_sport_r7_basic_netrunner_01_player",
       "wreck:quadra_sport_r7_basic_burnt_01"
      ]
     }
@@ -2855,7 +2863,7 @@
       "look:urban_03",
       "look:urban_05",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     },
     {
@@ -3045,7 +3053,7 @@
       "look:urban_01_1",
       "look:urban_04",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     },
     {
@@ -3623,7 +3631,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     }
    ]
@@ -3796,7 +3804,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     }
    ]
@@ -3935,7 +3943,7 @@
       "look:urban_05",
       "look:web_01",
       "style:quadra_sport_r7_basic_netrunner_01_hacked",
-      "style:quadra_sport_r7_basic_netrunner_q304_01"
+      "style:quadra_sport_r7_basic_netrunner_01_player"
      ]
     }
    ]
@@ -4180,7 +4188,7 @@
     "look:urban_05",
     "look:web_01",
     "style:quadra_sport_r7_basic_netrunner_01_hacked",
-    "style:quadra_sport_r7_basic_netrunner_q304_01",
+    "style:quadra_sport_r7_basic_netrunner_01_player",
     "wreck:quadra_sport_r7_basic_burnt_01"
    ]
   },
@@ -4281,7 +4289,7 @@
     "look:urban_04",
     "look:urban_05",
     "look:web_01",
-    "style:quadra_sport_r7_basic_netrunner_q304_01",
+    "style:quadra_sport_r7_basic_netrunner_01_player",
     "wreck:quadra_sport_r7_basic_burnt_01"
    ]
   },
@@ -4430,7 +4438,7 @@
     "look:urban_04",
     "look:urban_05",
     "look:web_01",
-    "style:quadra_sport_r7_basic_netrunner_q304_01",
+    "style:quadra_sport_r7_basic_netrunner_01_player",
     "wreck:quadra_sport_r7_basic_burnt_01"
    ]
   },
@@ -4646,7 +4654,7 @@
     "look:urban_05",
     "look:web_01",
     "style:quadra_sport_r7_basic_netrunner_01_hacked",
-    "style:quadra_sport_r7_basic_netrunner_q304_01"
+    "style:quadra_sport_r7_basic_netrunner_01_player"
    ]
   },
   {
@@ -4776,7 +4784,7 @@
     "look:urban_05",
     "look:web_01",
     "style:quadra_sport_r7_basic_netrunner_01_hacked",
-    "style:quadra_sport_r7_basic_netrunner_q304_01"
+    "style:quadra_sport_r7_basic_netrunner_01_player"
    ]
   },
   {
@@ -4954,7 +4962,7 @@
   "quadra_sport_r7_basic_netrunner_q304_01": {
    "app": "ep1\\vehicles\\appearances\\sport\\quadra_sport_r7_basic.app",
    "app_look": "netrunner_q304_01",
-   "style": "quadra_sport_r7_basic_netrunner_q304_01",
+   "style": "quadra_sport_r7_basic_netrunner_01_player",
    "wreck": false,
    "parts": {
     "bumper_back.bumper": {
@@ -5028,7 +5036,7 @@
   "quadra_sport_r7_basic_netrunner_01_player": {
    "app": "ep1\\vehicles\\appearances\\sport\\quadra_sport_r7_basic.app",
    "app_look": "netrunner_01_player",
-   "style": "quadra_sport_r7_basic_netrunner_q304_01",
+   "style": "quadra_sport_r7_basic_netrunner_01_player",
    "wreck": false,
    "parts": {
     "bumper_back.bumper": {
@@ -5102,7 +5110,7 @@
   "quadra_sport_r7_basic_netrunner_01": {
    "app": "ep1\\vehicles\\appearances\\sport\\quadra_sport_r7_basic.app",
    "app_look": "netrunner_01",
-   "style": "quadra_sport_r7_basic_netrunner_q304_01",
+   "style": "quadra_sport_r7_basic_netrunner_01_player",
    "wreck": false,
    "parts": {
     "bumper_back.bumper": {

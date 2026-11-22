@@ -7,6 +7,8 @@ STYLES (8; a style's other looks are its factory paints)
                                             paints: q304_combatcab_01
                                             kits: kit_6th_street_interior, hood_sticker_6th_street, kit_6th_street_body_doors_trunk, door_br_sticker_6th_street, kit_combatcab_body_doors_hood, door_br_sticker_combatcab_02, trunk_player_01
   ep_10                    Ep 10            1 looks
+  player_01                Hella EC-D i360  1 looks
+                                            kits: trunk_player_01, body_player_stripe_01, kit_player_body_bumper_doors
   poor_1                   Poor             9 looks
                                             paints: poor_1_1, poor_1_2, poor_1_3, poor_1_4, poor_1_5, poor_1_6, poor_1_7, 6th_street_01
                                             kits: kit_6th_street_interior, hood_sticker_6th_street, kit_6th_street_body_doors_trunk, door_br_sticker_6th_street, trunk_player_01
@@ -21,17 +23,15 @@ STYLES (8; a style's other looks are its factory paints)
                                             kits: kit_6th_street_interior, kit_6th_street_body_doors_trunk, door_br_sticker_6th_street, trunk_player_01
   suburban_1               Suburban         10 looks
                                             paints: suburban_2, suburban_1_1, suburban_1_2, suburban_1_3, suburban_1_4, suburban_2_1, suburban_2_2, suburban_2_3, suburban_2_4
-  player_01                V's own          1 looks
-                                            kits: trunk_player_01, body_player_stripe_01, kit_player_body_bumper_doors
 WRECKS: after_accident_01, burnt_01, player_burnt_01
 
-SLOTS (18)
+SLOTS (25)
   Front bumper [bumper_front.bumper] (bumper_front): 2 options
     bumper_f_01                                    20 paints  38 looks  [look: deathrace_01] [look: default] [look: kurtz_1] [look: kurtz_2] [look: kurtz_3] ...
     junk_bumper_f_01                                2 paints   8 looks  [style: Poor 3] [style: Poor 4]
   Rear bumper [bumper_back.bumper] (bumper_back): 2 options
     bumper_b_01                                    20 paints  34 looks  [look: deathrace_01] [look: default] [look: kurtz_1] [look: kurtz_2] [look: kurtz_3] ...
-    junk_bumper_b_01                                2 paints  11 looks  [look: player_damaged_01] [look: scavenger_2] [style: V's own] [style: Poor 2] [style: Poor 4]
+    junk_bumper_b_01                                2 paints  11 looks  [look: player_damaged_01] [look: scavenger_2] [style: Hella EC-D i360] [style: Poor 2] [style: Poor 4]
   Hood [hood_a.hood] (hood_a): 1 options
     hood_01                                        21 paints  37 looks  [look: deathrace_01] [look: default] [look: kurtz_1] [look: kurtz_2] [look: kurtz_3] ...
   Trunk [trunk_a.trunk] (trunk_a): 1 options
@@ -40,7 +40,7 @@ SLOTS (18)
     body_01                                        21 paints  50 looks  [look: deathrace_01] [look: deathrace_burnt_01] [look: default] [look: kurtz_1] [look: kurtz_2] ...
   Body: police [base.body.police_body] (Base): 2 options
     police_body_01                                  0 paints   7 looks  [look: deathrace_01] [look: deathrace_burnt_01] [look: kurtz_1] [look: kurtz_2] [look: kurtz_3] ...
-    body_player_01                                  0 paints   3 looks  [look: player_damaged_01] [style: V's own] [wreck: player_burnt_01]
+    body_player_01                                  0 paints   3 looks  [look: player_damaged_01] [style: Hella EC-D i360] [wreck: player_burnt_01]
   Interior: trunk [base.interior] (Base): 1 options
     interior_trunk_01                              15 paints  50 looks  [look: deathrace_01] [look: deathrace_burnt_01] [look: default] [look: kurtz_1] [look: kurtz_2] ...
   Interior: main [base.interior.interior] (Base): 2 options
@@ -61,19 +61,33 @@ SLOTS (18)
     tire_standard_01                                0 paints  11 looks  [look: kurtz_1] [look: scavenger_1] [style: Poor]
     tire_police_01                                  0 paints   5 looks  [car: Cortes V5000 Valor] [look: deathrace_01] [look: kurtz_2] [look: kurtz_3] [look: police_01] ...
     police_tire_01                                  0 paints   3 looks  [style: Poor 4]
-    tire_01                                         1 paints   2 looks  [car: Turbo-R 740] [look: player_damaged_01] [style: V's own]
+    tire_01                                         1 paints   2 looks  [car: Turbo-R 740] [look: player_damaged_01] [style: Hella EC-D i360]
   Rims [wheel.wheel] (wheel_front_left, wheel_front_right, wheel_back_left, wheel_back_right): 5 options
     wheel_01                                        0 paints  25 looks  [look: default] [style: Combat cab] [style: Ep 10] [style: Poor 2] [style: Poor 3] ...
     wheel_03                                        3 paints  11 looks  [look: kurtz_1] [look: scavenger_1] [style: Poor]
     wheel_police_02                                 6 paints   5 looks  [car: Cortes V5000 Valor] [look: deathrace_01] [look: kurtz_2] [look: kurtz_3] [look: police_01] ...
     police_wheel_01                                 0 paints   3 looks  [style: Poor 4]
-    wheel_01                                        3 paints   2 looks  [car: Turbo-R 740] [look: player_damaged_01] [style: V's own]
+    wheel_01                                        3 paints   2 looks  [car: Turbo-R 740] [look: player_damaged_01] [style: Hella EC-D i360]
   Doors [door.door] (door_front_left_a, door_front_right_a, door_back_left_a, door_back_right_a): 1 options
     door_01                                        21 paints  46 looks  [look: deathrace_01] [look: default] [look: kurtz_1] [look: kurtz_2] [look: kurtz_3] ...
   Seats [backrest_front_left.seat] (backrest_front_left): 1 options
     seat_fl_b_01                                   15 paints   1 looks  [style: Ep 10]
   Seats [backrest_front_right.seat] (backrest_front_right): 1 options
     seat_fr_b_01                                   15 paints   1 looks  [style: Ep 10]
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      3 paints  50 looks  [look: deathrace_01] [look: deathrace_burnt_01] [look: default] [look: kurtz_1] [look: kurtz_2] ...
+  Door mirror front left [paint.door_mirror_fl_01] (Base): 1 options
+    door_mirror_fl_01                              20 paints  46 looks  [look: deathrace_01] [look: default] [look: kurtz_1] [look: kurtz_2] [look: kurtz_3] ...
+  Door mirror front right [paint.door_mirror_fr_01] (Base): 1 options
+    door_mirror_fr_01                              20 paints  46 looks  [look: deathrace_01] [look: default] [look: kurtz_1] [look: kurtz_2] [look: kurtz_3] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuel_cap_01                                    20 paints  50 looks  [look: deathrace_01] [look: deathrace_burnt_01] [look: default] [look: kurtz_1] [look: kurtz_2] ...
+  Junk engine [paint.junk_engine] (Base): 1 options
+    junk_enginebay_01                               2 paints   9 looks  [look: scavenger_2] [style: Poor 2] [style: Poor 4]
+  Junk fuelcell [paint.junk_fuelcell] (Base): 1 options
+    junk_fuelcell_01                                2 paints  12 looks  [look: player_damaged_01] [look: scavenger_2] [style: Hella EC-D i360] [style: Poor 2] [style: Poor 4] ...
+  Junk solar [paint.junk_solar_01] (Base): 1 options
+    junk_solar_01                                   2 paints  13 looks  [style: Poor 3] [style: Poor 4] [style: Suburban]
 
 KITS (18)
   door_br_sticker_6th_street                     1 parts  27 looks  [look: kurtz_2] [look: scavenger_1] [look: scavenger_2] [style: Combat cab] [style: Poor] ...
@@ -90,11 +104,11 @@ KITS (18)
   body_stickers_kurtz_01                         1 parts   2 looks  [look: kurtz_1] [look: kurtz_3]
   light_device_medium_02                         1 parts   5 looks  [look: deathrace_01] [look: kurtz_1] [look: kurtz_2] [look: kurtz_3] [look: police_01]
                                                  made to sit on bumper_front.bumper.police_bumper_f
-  body_player_stripe_01                          1 parts   3 looks  [look: player_damaged_01] [style: V's own] [wreck: player_burnt_01]
+  body_player_stripe_01                          1 parts   3 looks  [look: player_damaged_01] [style: Hella EC-D i360] [wreck: player_burnt_01]
                                                  made to sit on Body: police
-  kit_player_body_bumper_doors                   6 parts   2 looks  [look: player_damaged_01] [style: V's own]
+  kit_player_body_bumper_doors                   6 parts   2 looks  [look: player_damaged_01] [style: Hella EC-D i360]
                                                  made to sit on Front bumper, Doors
-  trunk_player_01                                1 parts  28 looks  [look: player_damaged_01] [look: scavenger_1] [look: scavenger_2] [style: Combat cab] [style: V's own] ...
+  trunk_player_01                                1 parts  28 looks  [look: player_damaged_01] [look: scavenger_1] [look: scavenger_2] [style: Combat cab] [style: Hella EC-D i360] ...
                                                  made to sit on Trunk
   kit_police_body                                3 parts   3 looks  [look: deathrace_burnt_01] [look: police_01] [look: police_burnt_01]
                                                  made to sit on Body: police

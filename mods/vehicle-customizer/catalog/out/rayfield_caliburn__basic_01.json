@@ -16,41 +16,24 @@
  ],
  "styles": [
   {
-   "id": "mordred",
-   "code": "mordred",
-   "label": "Mordred",
-   "base_look": "rayfield_caliburn__basic_mordred",
+   "id": "player_01",
+   "code": "player_01",
+   "label": "Caliburn",
+   "base_look": "rayfield_caliburn__basic_player_01",
    "looks": [
-    "rayfield_caliburn__basic_mordred"
-   ],
-   "options": {
-    "bumper_front.bumper": "7a8b654a",
-    "bumper_back.bumper": "d6ff74a4",
-    "hood_a.trunk": "cb92d1ce",
-    "base.body": "6527b6f5",
-    "base.body.body_lights": "00517ef9",
-    "base.interior": "af28962c",
-    "wheel.wheel": "37091291",
-    "door.door": "7973878d",
-    "door.door.door_b": "47b116f0",
-    "wing_a.wing": "5e18cd9b",
-    "wing_b.wing": "9d494666",
-    "wing_c.wing": "a0e23cec"
-   },
-   "kits": []
-  },
-  {
-   "id": "premium_01",
-   "code": "premium_01",
-   "label": "Premium",
-   "base_look": "rayfield_caliburn__basic_premium_01",
-   "looks": [
-    "rayfield_caliburn__basic_premium_01",
-    "rayfield_caliburn__basic_premium_03",
     "rayfield_caliburn__basic_player_01",
     "rayfield_caliburn__basic_ma_bls_ina_se1_40",
+    "rayfield_caliburn__basic_premium_01",
+    "rayfield_caliburn__basic_premium_03",
     "rayfield_caliburn__basic_player_01_customizable"
    ],
+   "look_labels": {
+    "rayfield_caliburn__basic_player_01": "Caliburn",
+    "rayfield_caliburn__basic_ma_bls_ina_se1_40": "Murkmobile",
+    "rayfield_caliburn__basic_premium_01": "Premium",
+    "rayfield_caliburn__basic_premium_03": "Premium 03",
+    "rayfield_caliburn__basic_player_01_customizable": "Player 01 customizable"
+   },
    "options": {
     "bumper_front.bumper": "71054dfd",
     "bumper_back.bumper": "e875e1eb",
@@ -64,7 +47,43 @@
     "door.door.door_b": "47b116f0",
     "wing_a.wing": "8812c614",
     "wing_b.wing": "9d494666",
-    "wing_c.wing": "a0e23cec"
+    "wing_c.wing": "a0e23cec",
+    "paint.chasis": "8ca8921c",
+    "paint.engine": "fc21bdad",
+    "paint.fuel_cap": "d60f3438",
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": "2c53148c",
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": "d9ad7610"
+   },
+   "kits": []
+  },
+  {
+   "id": "mordred",
+   "code": "mordred",
+   "label": "Mordred",
+   "base_look": "rayfield_caliburn__basic_mordred",
+   "looks": [
+    "rayfield_caliburn__basic_mordred"
+   ],
+   "look_labels": {
+    "rayfield_caliburn__basic_mordred": "Mordred"
+   },
+   "options": {
+    "bumper_front.bumper": "7a8b654a",
+    "bumper_back.bumper": "d6ff74a4",
+    "hood_a.trunk": "cb92d1ce",
+    "base.body": "6527b6f5",
+    "base.body.body_lights": "00517ef9",
+    "base.interior": "af28962c",
+    "wheel.wheel": "37091291",
+    "door.door": "7973878d",
+    "door.door.door_b": "47b116f0",
+    "wing_a.wing": "5e18cd9b",
+    "wing_b.wing": "9d494666",
+    "wing_c.wing": "a0e23cec",
+    "paint.chasis": "8ca8921c",
+    "paint.engine": "fc21bdad",
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": "2c53148c",
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": "d9ad7610"
    },
    "kits": []
   },
@@ -77,6 +96,10 @@
     "rayfield_caliburn__basic_premium_00",
     "rayfield_caliburn__basic_premium_06"
    ],
+   "look_labels": {
+    "rayfield_caliburn__basic_premium_00": "Premium 00",
+    "rayfield_caliburn__basic_premium_06": "Premium 06"
+   },
    "options": {
     "bumper_front.bumper": "71054dfd",
     "bumper_back.bumper": "e875e1eb",
@@ -90,7 +113,12 @@
     "door.door.door_b": "47b116f0",
     "wing_a.wing": "8812c614",
     "wing_b.wing": "9d494666",
-    "wing_c.wing": "a0e23cec"
+    "wing_c.wing": "a0e23cec",
+    "paint.chasis": "8ca8921c",
+    "paint.engine": "fc21bdad",
+    "paint.fuel_cap": "d60f3438",
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": "2c53148c",
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": "d9ad7610"
    },
    "kits": []
   },
@@ -103,6 +131,10 @@
     "rayfield_caliburn__basic_premium_02",
     "rayfield_caliburn__basic_premium_04"
    ],
+   "look_labels": {
+    "rayfield_caliburn__basic_premium_02": "Premium 02",
+    "rayfield_caliburn__basic_premium_04": "Premium 04"
+   },
    "options": {
     "bumper_front.bumper": "71054dfd",
     "bumper_back.bumper": "e875e1eb",
@@ -116,7 +148,12 @@
     "door.door.door_b": "47b116f0",
     "wing_a.wing": "8812c614",
     "wing_b.wing": "9d494666",
-    "wing_c.wing": "a0e23cec"
+    "wing_c.wing": "a0e23cec",
+    "paint.chasis": "8ca8921c",
+    "paint.engine": "fc21bdad",
+    "paint.fuel_cap": "d60f3438",
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": "2c53148c",
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": "d9ad7610"
    },
    "kits": []
   },
@@ -128,6 +165,9 @@
    "looks": [
     "rayfield_caliburn__basic_premium_05"
    ],
+   "look_labels": {
+    "rayfield_caliburn__basic_premium_05": "Premium 05"
+   },
    "options": {
     "bumper_front.bumper": "71054dfd",
     "bumper_back.bumper": "e875e1eb",
@@ -141,7 +181,12 @@
     "door.door.door_b": "47b116f0",
     "wing_a.wing": "8812c614",
     "wing_b.wing": "9d494666",
-    "wing_c.wing": "a0e23cec"
+    "wing_c.wing": "a0e23cec",
+    "paint.chasis": "8ca8921c",
+    "paint.engine": "fc21bdad",
+    "paint.fuel_cap": "d60f3438",
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": "2c53148c",
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": "d9ad7610"
    },
    "kits": []
   }
@@ -220,8 +265,8 @@
      ],
      "origins": [
       "look:default",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05"
      ]
@@ -322,8 +367,8 @@
      ],
      "origins": [
       "look:default",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05"
      ]
@@ -424,8 +469,8 @@
      ],
      "origins": [
       "look:default",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05"
      ]
@@ -525,8 +570,8 @@
      ],
      "origins": [
       "look:default",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05"
      ]
@@ -604,8 +649,8 @@
      ],
      "origins": [
       "look:default",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05",
       "wreck:burnt_01"
@@ -704,8 +749,8 @@
      ],
      "origins": [
       "look:default",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05",
       "wreck:burnt_01"
@@ -803,8 +848,8 @@
      "origins": [
       "look:default",
       "style:mordred",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05",
       "wreck:burnt_01"
@@ -911,7 +956,7 @@
       "rayfield_caliburn__basic_premium_03"
      ],
      "origins": [
-      "style:premium_01"
+      "style:player_01"
      ]
     },
     {
@@ -1100,8 +1145,8 @@
      "origins": [
       "look:default",
       "style:mordred",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05"
      ]
@@ -1190,8 +1235,8 @@
      "origins": [
       "look:default",
       "style:mordred",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05"
      ]
@@ -1269,8 +1314,8 @@
      ],
      "origins": [
       "look:default",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05"
      ]
@@ -1373,8 +1418,8 @@
      "origins": [
       "look:default",
       "style:mordred",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
       "style:premium_02",
       "style:premium_05"
      ]
@@ -1455,8 +1500,396 @@
      "origins": [
       "look:default",
       "style:mordred",
+      "style:player_01",
       "style:premium_00",
-      "style:premium_01",
+      "style:premium_02",
+      "style:premium_05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "8ca8921c",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_rayfield_caliburn\\entities\\meshes\\v_sport1_rayfield_caliburn__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "red_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "rayfield_caliburn__basic:default",
+      "rayfield_caliburn__basic_burnt_01",
+      "rayfield_caliburn__basic_ma_bls_ina_se1_40",
+      "rayfield_caliburn__basic_mordred",
+      "rayfield_caliburn__basic_player_01",
+      "rayfield_caliburn__basic_player_01_customizable",
+      "rayfield_caliburn__basic_premium_00",
+      "rayfield_caliburn__basic_premium_01",
+      "rayfield_caliburn__basic_premium_02",
+      "rayfield_caliburn__basic_premium_03",
+      "rayfield_caliburn__basic_premium_04",
+      "rayfield_caliburn__basic_premium_05",
+      "rayfield_caliburn__basic_premium_06"
+     ],
+     "origins": [
+      "look:default",
+      "style:mordred",
+      "style:player_01",
+      "style:premium_00",
+      "style:premium_02",
+      "style:premium_05",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.engine",
+   "label": "Engine",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "engine"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "fc21bdad",
+     "code": "engine_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_rayfield_caliburn\\entities\\meshes\\v_sport1_rayfield_caliburn__ext01_engine_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "premium_01",
+     "paints": [
+      "premium_01",
+      "premium_02",
+      "premium_03",
+      "premium_04",
+      "premium_05",
+      "premium_07"
+     ],
+     "looks": [
+      "rayfield_caliburn__basic:default",
+      "rayfield_caliburn__basic_burnt_01",
+      "rayfield_caliburn__basic_ma_bls_ina_se1_40",
+      "rayfield_caliburn__basic_mordred",
+      "rayfield_caliburn__basic_player_01",
+      "rayfield_caliburn__basic_player_01_customizable",
+      "rayfield_caliburn__basic_premium_00",
+      "rayfield_caliburn__basic_premium_01",
+      "rayfield_caliburn__basic_premium_02",
+      "rayfield_caliburn__basic_premium_03",
+      "rayfield_caliburn__basic_premium_04",
+      "rayfield_caliburn__basic_premium_05",
+      "rayfield_caliburn__basic_premium_06"
+     ],
+     "origins": [
+      "look:default",
+      "style:mordred",
+      "style:player_01",
+      "style:premium_00",
+      "style:premium_02",
+      "style:premium_05",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "d60f3438",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_rayfield_caliburn\\entities\\meshes\\v_sport1_rayfield_caliburn__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "premium_01",
+     "paints": [
+      "premium_01",
+      "premium_02",
+      "premium_03",
+      "premium_04",
+      "premium_05",
+      "premium_06",
+      "premium_07",
+      "orbital_air_01",
+      "customizable"
+     ],
+     "looks": [
+      "rayfield_caliburn__basic:default",
+      "rayfield_caliburn__basic_burnt_01",
+      "rayfield_caliburn__basic_ma_bls_ina_se1_40",
+      "rayfield_caliburn__basic_player_01",
+      "rayfield_caliburn__basic_player_01_customizable",
+      "rayfield_caliburn__basic_premium_00",
+      "rayfield_caliburn__basic_premium_01",
+      "rayfield_caliburn__basic_premium_02",
+      "rayfield_caliburn__basic_premium_03",
+      "rayfield_caliburn__basic_premium_04",
+      "rayfield_caliburn__basic_premium_05",
+      "rayfield_caliburn__basic_premium_06"
+     ],
+     "origins": [
+      "look:default",
+      "style:player_01",
+      "style:premium_00",
+      "style:premium_02",
+      "style:premium_05",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01",
+   "label": "Door front left mirror",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "2c53148c",
+     "code": "door_fl_mirror_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_rayfield_caliburn\\entities\\meshes\\v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "premium_07",
+     "paints": [
+      "premium_01",
+      "premium_02",
+      "premium_03",
+      "premium_04",
+      "premium_05",
+      "premium_06",
+      "premium_07",
+      "orbital_air_01"
+     ],
+     "looks": [
+      "rayfield_caliburn__basic:default",
+      "rayfield_caliburn__basic_ma_bls_ina_se1_40",
+      "rayfield_caliburn__basic_mordred",
+      "rayfield_caliburn__basic_player_01",
+      "rayfield_caliburn__basic_player_01_customizable",
+      "rayfield_caliburn__basic_premium_00",
+      "rayfield_caliburn__basic_premium_01",
+      "rayfield_caliburn__basic_premium_02",
+      "rayfield_caliburn__basic_premium_03",
+      "rayfield_caliburn__basic_premium_04",
+      "rayfield_caliburn__basic_premium_05",
+      "rayfield_caliburn__basic_premium_06"
+     ],
+     "origins": [
+      "look:default",
+      "style:mordred",
+      "style:player_01",
+      "style:premium_00",
+      "style:premium_02",
+      "style:premium_05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01",
+   "label": "Door front right mirror",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "d9ad7610",
+     "code": "door_fr_mirror_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_rayfield_caliburn\\entities\\meshes\\v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "premium_07",
+     "paints": [
+      "premium_01",
+      "premium_02",
+      "premium_03",
+      "premium_04",
+      "premium_05",
+      "premium_06",
+      "premium_07",
+      "orbital_air_01"
+     ],
+     "looks": [
+      "rayfield_caliburn__basic:default",
+      "rayfield_caliburn__basic_ma_bls_ina_se1_40",
+      "rayfield_caliburn__basic_mordred",
+      "rayfield_caliburn__basic_player_01",
+      "rayfield_caliburn__basic_player_01_customizable",
+      "rayfield_caliburn__basic_premium_00",
+      "rayfield_caliburn__basic_premium_01",
+      "rayfield_caliburn__basic_premium_02",
+      "rayfield_caliburn__basic_premium_03",
+      "rayfield_caliburn__basic_premium_04",
+      "rayfield_caliburn__basic_premium_05",
+      "rayfield_caliburn__basic_premium_06"
+     ],
+     "origins": [
+      "look:default",
+      "style:mordred",
+      "style:player_01",
+      "style:premium_00",
       "style:premium_02",
       "style:premium_05"
      ]
@@ -1469,7 +1902,7 @@
   "rayfield_caliburn__basic_player_01": {
    "app": "base\\vehicles\\appearances\\sport\\rayfield_caliburn__basic.app",
    "app_look": "player_01",
-   "style": "premium_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1534,6 +1967,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   },
@@ -1605,13 +2053,28 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   },
   "rayfield_caliburn__basic_premium_03": {
    "app": "base\\vehicles\\appearances\\sport\\rayfield_caliburn__basic.app",
    "app_look": "premium_03",
-   "style": "premium_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1676,6 +2139,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   },
@@ -1747,6 +2225,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   },
@@ -1818,6 +2311,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   },
@@ -1889,6 +2397,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   },
@@ -1960,13 +2483,28 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   },
   "rayfield_caliburn__basic_ma_bls_ina_se1_40": {
    "app": "base\\vehicles\\appearances\\sport\\rayfield_caliburn__basic.app",
    "app_look": "ma_bls_ina_se1_40",
-   "style": "premium_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -2031,6 +2569,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   },
@@ -2054,13 +2607,22 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "rayfield_caliburn__basic_premium_01": {
    "app": "base\\vehicles\\appearances\\sport\\rayfield_caliburn__basic.app",
    "app_look": "premium_01",
-   "style": "premium_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -2125,13 +2687,28 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   },
   "rayfield_caliburn__basic_player_01_customizable": {
    "app": "base\\vehicles\\appearances\\sport\\rayfield_caliburn__basic.app",
    "app_look": "player_01_customizable",
-   "style": "premium_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -2196,6 +2773,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   },
@@ -2265,6 +2857,18 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fl_mirror_01"
+    },
+    "paint.v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01": {
+     "all": "v_sport1_rayfield_caliburn__ext01_door_fr_mirror_01"
     }
    }
   }

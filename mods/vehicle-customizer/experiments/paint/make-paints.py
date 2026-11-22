@@ -1,14 +1,16 @@
-"""Step 4 of the shop paints (RECORD.md, 2026-11-08): the shop's 89 colours on every painted part of every model, added to the
-game's meshes through ArchiveXL's dynamic materials, as the probe proved (make-probe-paints.py, job "paintscale").
+"""Step 4 of the shop paints (RECORD.md, 2026-11-08): the shop's 89 colours in each finish on every painted part of every model,
+added to the game's meshes through ArchiveXL's dynamic materials, as the probe proved (make-probe-paints.py, job "paintscale").
 
 From cache/plan.json (plan-paints.py): for each mesh the look to build on; for each of that look's paint files, which layers are
 the body's colour. For each paint file and colour, a copy with those layers in our car paint and that colour. For each mesh, a
-patch with a template material per body material (near and far alike) naming the paint by {material}, and 89 appearances named
-vcs_<colour>.
+patch with a template material per body material (near and far alike) naming the paint by {material}, and an appearance per
+paint: vcs_<colour> in the first finish, vcs_<colour>__<finish> in the others.
 
-Writes mod/archive/pc/mod/vehiclecustomizer/vehiclecustomizer_paint.archive and .xl, and
+Writes mod/archive/pc/mod/vehiclecustomizer/vehiclecustomizer_paint.archive and .xl, vehiclecustomizer_paint_surface.archive and
 mod/r6/tweaks/vehiclecustomizer/shop-paints.yaml (the colour list, and which catalog options can wear them).
-Run after extract.py, map-paints.py and plan-paints.py: python -I make-paints.py"""
+Run after extract.py, map-paints.py and plan-paints.py: python -I make-paints.py
+A finish's numbers (catalog/shop-palette.json) live in the surface alone, whose archive is apart so they can be tuned without
+making the rest again: python -I make-paints.py surface"""
 import concurrent.futures
 import copy
 import glob
@@ -17,6 +19,7 @@ import json
 import os
 import shutil
 import subprocess
+import sys
 
 WK = r"H:\WolvenKit\Console\WolvenKit.CLI.exe"
 CONTENT = r"C:\Program Files (x86)\Steam\steamapps\common\Cyberpunk 2077\archive\pc\content"
@@ -61,9 +64,13 @@ def sid(key):
 
 
 with open(os.path.join(ROOT, "catalog", "shop-palette.json"), encoding="utf-8") as f:
-    SHOP = [(name.lower().replace(" ", "_"), tuple(linear(int(hex_[i:i + 2], 16)) for i in (1, 3, 5)))
-            for group in json.load(f)["groups"] for name, hex_ in group["colours"]]
+    PALETTE = json.load(f)
+SHOP = [(name.lower().replace(" ", "_"), tuple(linear(int(hex_[i:i + 2], 16)) for i in (1, 3, 5)))
+        for group in PALETTE["groups"] for name, hex_ in group["colours"]]
 assert len(SHOP) == 89 and len({s for s, _ in SHOP}) == 89
+FINISHES = PALETTE["finishes"]
+# Every paint: (its name, the colour's slug, the finish's id). The first finish keeps the colours' plain names.
+PAINTS = [("vcs_" + slug + ("" if n == 0 else "__" + f["id"]), slug, f["id"]) for n, f in enumerate(FINISHES) for slug, _ in SHOP]
 PLAN = load(os.path.join(CACHE, "plan.json"))
 MAP = load(os.path.join(CACHE, "map.json"))
 MESHES = MAP["meshes"]
@@ -71,12 +78,13 @@ MESHES = MAP["meshes"]
 build = os.path.join(CACHE, "build")
 if os.path.isdir(build):
     shutil.rmtree(build)
-source, pack, sets, patches = (os.path.join(build, x) for x in ("src", "vehiclecustomizer_paint", "setups", "patches"))
-target = os.path.join(pack, DEPOT)
-for d in (source, target, sets, patches):
+source, pack, pack_surface, sets, patches = (os.path.join(build, x) for x in ("src", "vehiclecustomizer_paint", "vehiclecustomizer_paint_surface", "setups", "patches"))
+target, surface_target = os.path.join(pack, DEPOT), os.path.join(pack_surface, DEPOT)
+for d in (source, target, surface_target, sets, patches):
     os.makedirs(d)
 
-# Our surface: the game's car paint, with the shop's colours added to its palette.
+# Our surface: the game's car paint, with the shop's colours added to its palette and each finish's numbers. Both ends of a level
+# get the same number: its textures are plain white, so the number is the result whichever end that white lands on.
 print("surface", flush=True)
 wk("unbundle", *[os.path.join(CONTENT, a + ".archive") for a in ARCHIVES], "-o", source, "-r", r"car_paint_metallic_01\.mltemplate$")
 found = glob.glob(os.path.join(source, "**", "car_paint_metallic_01.mltemplate"), recursive=True)
@@ -89,9 +97,26 @@ for slug, rgb in SHOP:
     entry["n"]["$value"] = "vc_s_" + slug
     entry["v"]["Elements"] = list(rgb)
     palette.append(entry)
+overrides = surface["Data"]["RootChunk"]["overrides"]
+for finish in FINISHES:
+    for field, value in (("roughLevelsOut", finish["rough"]), ("metalLevelsOut", finish["metal"])):
+        entry = copy.deepcopy(overrides[field][0])
+        entry["n"]["$value"] = "vc_f_" + finish["id"]
+        entry["v"]["Elements"] = [value, value]
+        overrides[field].append(entry)
+    entry = copy.deepcopy(overrides["normalStrength"][0])
+    entry["n"]["$value"] = "vc_f_" + finish["id"]
+    entry["v"] = finish["normal"]
+    overrides["normalStrength"].append(entry)
 os.makedirs(os.path.join(build, "ours"))
 save(surface, os.path.join(build, "ours", "vc_car_paint.mltemplate.json"))
-wk("convert", "deserialize", os.path.join(build, "ours", "vc_car_paint.mltemplate.json"), "-o", target)
+wk("convert", "deserialize", os.path.join(build, "ours", "vc_car_paint.mltemplate.json"), "-o", surface_target)
+os.makedirs(OUT, exist_ok=True)
+wk("pack", pack_surface, "-o", OUT)
+if sys.argv[1:] == ["surface"]:
+    shutil.rmtree(build, ignore_errors=True)
+    print("surface packed")
+    sys.exit(0)
 
 # The layer every colour is written with: the Hella's Suburban body layer, the probe's, in our surface.
 canon = load(os.path.join(JS, CANON + ".json"))["Data"]["RootChunk"]["layers"][0]
@@ -101,30 +126,32 @@ canon["material"]["DepotPath"]["$value"] = SURFACE
 
 
 def make_setups(key):
-    """89 paint files for one of the game's on one model (a paint file shared between models can have its colour on different
+    """Every paint for one of the game's paint files on one model (a paint file shared between models can have its colour on different
     layers for each): its body-colour layers rewritten, everything else as it was."""
     layers = PLAN["setups"][key]["layers"]
     doc = load(os.path.join(JS, PLAN["setups"][key]["setup"] + ".json"))
     ident = sid(key)
     folder = os.path.join(sets, ident)
     os.makedirs(folder)
-    for slug, _rgb in SHOP:
+    for name, slug, finish in PAINTS:
         one = copy.deepcopy(doc)
         for i in layers:
             layer = copy.deepcopy(canon)
             layer["colorScale"]["$value"] = "vc_s_" + slug
+            for field in ("roughLevelsOut", "metalLevelsOut", "normalStrength"):
+                layer[field]["$value"] = "vc_f_" + finish
             one["Data"]["RootChunk"]["layers"][i] = layer
-        save(one, os.path.join(folder, f"vcs_{slug}.mlsetup.json"))
+        save(one, os.path.join(folder, name + ".mlsetup.json"))
     out = os.path.join(target, "s", ident)
     os.makedirs(out)
     wk("convert", "deserialize", folder, "-o", out)
     made = [n for n in os.listdir(out) if n.endswith(".mlsetup")]
-    assert len(made) == 89, (setup, len(made))
+    assert len(made) == len(PAINTS), (key, len(made))
     shutil.rmtree(folder)
     return ident
 
 
-print(len(PLAN["setups"]), "paint files, 89 colours each", flush=True)
+print(len(PLAN["setups"]), "paint files,", len(PAINTS), "paints each", flush=True)
 with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
     for n, _ in enumerate(pool.map(make_setups, sorted(PLAN["setups"]))):
         if (n + 1) % 20 == 0:
@@ -132,7 +159,7 @@ with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
 
 
 def patch(rel, look, body):
-    """A mesh's patch: no geometry, every material under a name of ours, 89 appearances."""
+    """A mesh's patch: no geometry, every material under a name of ours, an appearance per paint."""
     doc = load(os.path.join(JS, rel + ".json"))
     root = doc["Data"]["RootChunk"]
     buffer = root["localMaterialBuffer"]
@@ -168,11 +195,11 @@ def patch(rel, look, body):
     assert any(v.startswith("@") for v in entry_of.values()), rel
 
     appearances = []
-    first = "vcs_" + SHOP[0][0]
-    for n, (slug, _rgb) in enumerate(SHOP):
+    first = PAINTS[0][0]
+    for n, (paint, _slug, _finish) in enumerate(PAINTS):
         a = copy.deepcopy(base)
         a["HandleId"] = str(n)
-        a["Data"]["name"]["$value"] = "vcs_" + slug
+        a["Data"]["name"]["$value"] = paint
         if n == 0:
             chunks = []
             for c in base["Data"]["chunkMaterials"]:
@@ -224,7 +251,6 @@ wk("convert", "serialize", os.path.join(target, "s", ident, "vcs_alpine.mlsetup"
 layers = load(os.path.join(check, "vcs_alpine.mlsetup.json"))["Data"]["RootChunk"]["layers"]
 print("paint", ident, [(i, l["material"]["DepotPath"]["$value"].split("\\")[-1], l["colorScale"]["$value"]) for i, l in enumerate(layers[:3])])
 
-os.makedirs(OUT, exist_ok=True)
 with open(os.path.join(OUT, "vehiclecustomizer_paint.archive.xl"), "w", encoding="utf-8") as f:
     f.write("\n".join(xl) + "\n")
 print("packing", flush=True)

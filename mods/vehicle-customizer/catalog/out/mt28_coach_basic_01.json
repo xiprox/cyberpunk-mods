@@ -16,11 +16,14 @@
   {
    "id": "mahir_mt28_basic_cinematic_no_strut",
    "code": "mahir_mt28_basic_cinematic_no_strut",
-   "label": "Mahir mt28 basic cinematic no strut",
+   "label": "Cinematic no strut",
    "base_look": "mahir_mt28_basic_cinematic_no_strut",
    "looks": [
     "mahir_mt28_basic_cinematic_no_strut"
    ],
+   "look_labels": {
+    "mahir_mt28_basic_cinematic_no_strut": "Cinematic no strut"
+   },
    "options": {
     "base.window.window_strut": "d6dbafb1",
     "base.window.windowstatic_right_2": "095d3ad5",
@@ -31,12 +34,16 @@
   {
    "id": "mahir_mt28_basic_coach_01",
    "code": "mahir_mt28_basic_coach_01",
-   "label": "Mahir mt28 basic coach",
+   "label": "Coach",
    "base_look": "mahir_mt28_basic_coach_01",
    "looks": [
     "mahir_mt28_basic_coach_01",
     "mahir_mt28_basic_coach_closed_01"
    ],
+   "look_labels": {
+    "mahir_mt28_basic_coach_01": "Coach",
+    "mahir_mt28_basic_coach_closed_01": "Coach closed"
+   },
    "options": {
     "base.window.window_strut": "b55c6a49",
     "base.window.windowstatic_right_2": "095d3ad5",
@@ -81,7 +88,7 @@
     {
      "id": "b55c6a49",
      "code": "window_strut_01",
-     "vehicle": "v_mahir_mt28_coach",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\special\\v_mahir_mt28_coach\\entities\\meshes\\v_mahir_mt28_coach__int01_window_strut_01.mesh"
      },
@@ -106,7 +113,7 @@
     {
      "id": "d6dbafb1",
      "code": "window_no_strut_01",
-     "vehicle": "v_mahir_mt28_coach",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\special\\v_mahir_mt28_coach\\entities\\meshes\\v_mahir_mt28_coach__int01_window_no_strut_01.mesh"
      },
@@ -126,7 +133,7 @@
     {
      "id": "688304df",
      "code": "window_strut_01_q204",
-     "vehicle": "v_mahir_mt28_coach",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\special\\v_mahir_mt28_coach\\entities\\meshes\\v_mahir_mt28_coach__int01_window_strut_01_q204.mesh"
      },
@@ -178,7 +185,7 @@
     {
      "id": "095d3ad5",
      "code": "window_fr_04",
-     "vehicle": "v_mahir_mt28_coach",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\special\\v_mahir_mt28_coach\\entities\\meshes\\v_mahir_mt28_coach__ext01_window_fr_04.mesh"
      },
@@ -207,7 +214,7 @@
     {
      "id": "51e2b013",
      "code": "window_fr_04_q204",
-     "vehicle": "v_mahir_mt28_coach",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\special\\v_mahir_mt28_coach\\entities\\meshes\\v_mahir_mt28_coach__ext01_window_fr_04_q204.mesh"
      },
@@ -261,7 +268,7 @@
     {
      "id": "c6350e3b",
      "code": "window_sliding_fr_03",
-     "vehicle": "v_mahir_mt28_coach",
+     "vehicle": null,
      "meshes": {
       "fr": "base\\vehicles\\special\\v_mahir_mt28_coach\\entities\\meshes\\v_mahir_mt28_coach__ext01_window_sliding_fr_03.mesh"
      },
@@ -288,7 +295,7 @@
     {
      "id": "06fcba05",
      "code": "window_sliding_fr_03_q204",
-     "vehicle": "v_mahir_mt28_coach",
+     "vehicle": null,
      "meshes": {
       "fr": "base\\vehicles\\special\\v_mahir_mt28_coach\\entities\\meshes\\v_mahir_mt28_coach__ext01_window_sliding_fr_03_q204.mesh"
      },

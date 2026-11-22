@@ -24,6 +24,9 @@
    "looks": [
     "villefort_columbus__basic_medical_cargo_01"
    ],
+   "look_labels": {
+    "villefort_columbus__basic_medical_cargo_01": "Medical cargo"
+   },
    "options": {
     "bumper_front.bumper": "c1dc32c0",
     "bumper_back.bumper": "b9263b7a",
@@ -37,7 +40,11 @@
     "wheel.wheel": "677ccecd",
     "door.door": "7973bc55",
     "trunk_b.trunk": "c55e0b70",
-    "window.window": "5452c833"
+    "window.window": "5452c833",
+    "paint.chasis": "abcf64d5",
+    "paint.fuel_cap": "5b3b6225",
+    "paint.mirror_fl_01": "92ea771f",
+    "paint.mirror_fr_01": "9161f587"
    },
    "kits": [
     "6th_street_03c6",
@@ -52,6 +59,9 @@
    "looks": [
     "v_standard25_villefort_columbus_songbird_scavenger_01"
    ],
+   "look_labels": {
+    "v_standard25_villefort_columbus_songbird_scavenger_01": "V standard25 villefort columbus songbird scavenger"
+   },
    "options": {
     "hood_a.hood": "f3dd9e32",
     "trunk_a.trunk": "d3d45ad0",
@@ -63,7 +73,11 @@
     "wheel.wheel": "17a43005",
     "door.door": "7973bc55",
     "trunk_b.trunk": "c55e0b70",
-    "window.window": "5452c833"
+    "window.window": "5452c833",
+    "paint.chasis": "abcf64d5",
+    "paint.fuel_cap": "5b3b6225",
+    "paint.mirror_fl_01": "92ea771f",
+    "paint.mirror_fr_01": "9161f587"
    },
    "kits": [
     "6th_street_03c6",
@@ -80,6 +94,9 @@
    "looks": [
     "v_standard25_villefort_columbus_songbird_scavenger_02"
    ],
+   "look_labels": {
+    "v_standard25_villefort_columbus_songbird_scavenger_02": "V standard25 villefort columbus songbird scavenger 02"
+   },
    "options": {
     "bumper_front.bumper": "c1dc32c0",
     "hood_a.hood": "f3dd9e32",
@@ -92,7 +109,11 @@
     "wheel.wheel": "e0ecb38d",
     "door.door": "7973bc55",
     "trunk_b.trunk": "c55e0b70",
-    "window.window": "5452c833"
+    "window.window": "5452c833",
+    "paint.chasis": "abcf64d5",
+    "paint.fuel_cap": "5b3b6225",
+    "paint.mirror_fl_01": "92ea771f",
+    "paint.mirror_fr_01": "9161f587"
    },
    "kits": [
     "6th_street_03c6",
@@ -139,7 +160,7 @@
     {
      "id": "c1dc32c0",
      "code": "bumper_f_a_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_bumper_f_a_01.mesh"
      },
@@ -247,7 +268,7 @@
     {
      "id": "7c202d43",
      "code": "jammer_bumper_f_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_jammer_bumper_f_01.mesh"
      },
@@ -310,7 +331,7 @@
     {
      "id": "b9263b7a",
      "code": "bumper_b_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_bumper_b_01.mesh"
      },
@@ -414,7 +435,7 @@
     {
      "id": "d987da55",
      "code": "jammer_bumper_b_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_jammer_bumper_b_01.mesh"
      },
@@ -475,7 +496,7 @@
     {
      "id": "f3dd9e32",
      "code": "hood_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_hood_01.mesh"
      },
@@ -628,7 +649,7 @@
     {
      "id": "d3d45ad0",
      "code": "trunk_a_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_trunk_a_01.mesh"
      },
@@ -781,7 +802,7 @@
     {
      "id": "3a6cffad",
      "code": "body_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_body_01.mesh"
      },
@@ -937,7 +958,7 @@
     {
      "id": "a91b3edb",
      "code": "body_wheel_covers_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_body_wheel_covers_01.mesh"
      },
@@ -1003,7 +1024,7 @@
     {
      "id": "466d0d1b",
      "code": "body_undercarriage_lights_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_body_undercarriage_lights_01.mesh"
      },
@@ -1055,7 +1076,7 @@
     {
      "id": "e98f2923",
      "code": "bumper_f_b_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_bumper_f_b_01.mesh"
      },
@@ -1210,7 +1231,7 @@
     {
      "id": "20d5724b",
      "code": "interior_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__int01_interior_01.mesh"
      },
@@ -1375,7 +1396,7 @@
     {
      "id": "a6c9b13c",
      "code": "window_f_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_window_f_01.mesh"
      },
@@ -1566,7 +1587,7 @@
     {
      "id": "8f784978",
      "code": "tire_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_tire_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_tire_01.mesh",
@@ -1772,7 +1793,7 @@
     {
      "id": "e8f25dad",
      "code": "wheel_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_fl_01.mesh",
@@ -1834,7 +1855,7 @@
     {
      "id": "677ccecd",
      "code": "wheel_cortes_b2_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_cortes_b2_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_cortes_b2_fl_01.mesh",
@@ -1873,7 +1894,7 @@
     {
      "id": "c28b6855",
      "code": "wheel_bratsk_a_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_bratsk_fl_a_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_bratsk_fl_a_01.mesh",
@@ -1907,7 +1928,7 @@
     {
      "id": "d42d484d",
      "code": "wheel_quadra66_b2_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_quadra66_b2_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_quadra66_b2_fl_01.mesh",
@@ -1963,7 +1984,7 @@
     {
      "id": "e0ecb38d",
      "code": "wheel_01 + wheel_cortes_b2_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_fl_01.mesh",
@@ -1988,7 +2009,7 @@
     {
      "id": "17a43005",
      "code": "wheel_bratsk_a_01 + wheel_cortes_b2_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_bratsk_fl_a_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_bratsk_fl_a_01.mesh",
@@ -2013,7 +2034,7 @@
     {
      "id": "79d00c9d",
      "code": "wheel_quadra66_b2_01 + wheel_bratsk_a_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_quadra66_b2_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_wheel_quadra66_b2_fl_01.mesh",
@@ -2109,7 +2130,7 @@
     {
      "id": "7973bc55",
      "code": "door_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_door_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_door_fr_01.mesh",
@@ -2265,7 +2286,7 @@
     {
      "id": "c55e0b70",
      "code": "trunk_b_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_trunk_b_01.mesh"
      },
@@ -2432,7 +2453,7 @@
     {
      "id": "5452c833",
      "code": "window_01",
-     "vehicle": "Columbus V340-F Freight",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_window_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_window_fr_01.mesh"
@@ -2547,6 +2568,593 @@
      ],
      "origins": [
       "look:poor_05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "abcf64d5",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "aldecados_01",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes",
+      "aldecados_01"
+     ],
+     "looks": [
+      "v_standard25_villefort_columbus_songbird:default",
+      "v_standard25_villefort_columbus_songbird:poor_05",
+      "v_standard25_villefort_columbus_songbird:suburban_01",
+      "v_standard25_villefort_columbus_songbird:suburban_02",
+      "v_standard25_villefort_columbus_songbird:suburban_02_sts_ep1_10",
+      "v_standard25_villefort_columbus_songbird_scavenger_01",
+      "v_standard25_villefort_columbus_songbird_scavenger_02",
+      "villefort_columbus__basic:6th_street_01",
+      "villefort_columbus__basic:aldecaldos_01",
+      "villefort_columbus__basic:arasaka_01",
+      "villefort_columbus__basic:corpo_01",
+      "villefort_columbus__basic:default",
+      "villefort_columbus__basic:destroyed_01",
+      "villefort_columbus__basic:destroyed_02",
+      "villefort_columbus__basic:destroyed_03",
+      "villefort_columbus__basic:destroyed_04",
+      "villefort_columbus__basic:growl_fm",
+      "villefort_columbus__basic:jammer_truck",
+      "villefort_columbus__basic:judys_van",
+      "villefort_columbus__basic:kangtao_01",
+      "villefort_columbus__basic:netwatch_van",
+      "villefort_columbus__basic:player_01",
+      "villefort_columbus__basic:poor_01",
+      "villefort_columbus__basic:poor_02",
+      "villefort_columbus__basic:poor_03",
+      "villefort_columbus__basic:poor_04",
+      "villefort_columbus__basic:poor_05",
+      "villefort_columbus__basic:q_104_jammer_holo",
+      "villefort_columbus__basic:q_104_rescuevan_holo",
+      "villefort_columbus__basic:rcs_van",
+      "villefort_columbus__basic:sq004_saul_rescue_van",
+      "villefort_columbus__basic:suburban_01",
+      "villefort_columbus__basic:suburban_01_2",
+      "villefort_columbus__basic:suburban_02",
+      "villefort_columbus__basic:suburban_02_2",
+      "villefort_columbus__basic:suburban_02_3",
+      "villefort_columbus__basic:suburban_02_4",
+      "villefort_columbus__basic:suburban_02_5",
+      "villefort_columbus__basic:tygerclaws_01",
+      "villefort_columbus__basic_burnt_01",
+      "villefort_columbus__basic_medical_cargo_01"
+     ],
+     "origins": [
+      "look:6th_street_01",
+      "look:aldecaldos_01",
+      "look:arasaka_01",
+      "look:corpo_01",
+      "look:default",
+      "look:destroyed_01",
+      "look:destroyed_02",
+      "look:destroyed_03",
+      "look:destroyed_04",
+      "look:growl_fm",
+      "look:jammer_truck",
+      "look:judys_van",
+      "look:kangtao_01",
+      "look:netwatch_van",
+      "look:player_01",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:q_104_jammer_holo",
+      "look:q_104_rescuevan_holo",
+      "look:rcs_van",
+      "look:sq004_saul_rescue_van",
+      "look:suburban_01",
+      "look:suburban_01_2",
+      "look:suburban_02",
+      "look:suburban_02_2",
+      "look:suburban_02_3",
+      "look:suburban_02_4",
+      "look:suburban_02_5",
+      "look:suburban_02_sts_ep1_10",
+      "look:tygerclaws_01",
+      "style:medical_cargo_01",
+      "style:v_standard25_villefort_columbus_songbird_scavenger_01",
+      "style:v_standard25_villefort_columbus_songbird_scavenger_02",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "5b3b6225",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "poor_05",
+     "paints": [
+      "poor_primer_black",
+      "poor_primer_gray",
+      "judys_van",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "tygerclaws_01",
+      "kangtao_01",
+      "arasaka_01",
+      "6th_street_01",
+      "suburban_02",
+      "aldecaldos_01",
+      "aldecaldos_jammer",
+      "suburban_01",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "growl_fm"
+     ],
+     "looks": [
+      "v_standard25_villefort_columbus_songbird:default",
+      "v_standard25_villefort_columbus_songbird:poor_05",
+      "v_standard25_villefort_columbus_songbird:suburban_01",
+      "v_standard25_villefort_columbus_songbird:suburban_02",
+      "v_standard25_villefort_columbus_songbird:suburban_02_sts_ep1_10",
+      "v_standard25_villefort_columbus_songbird_scavenger_01",
+      "v_standard25_villefort_columbus_songbird_scavenger_02",
+      "villefort_columbus__basic:6th_street_01",
+      "villefort_columbus__basic:aldecaldos_01",
+      "villefort_columbus__basic:arasaka_01",
+      "villefort_columbus__basic:corpo_01",
+      "villefort_columbus__basic:default",
+      "villefort_columbus__basic:destroyed_01",
+      "villefort_columbus__basic:destroyed_02",
+      "villefort_columbus__basic:destroyed_03",
+      "villefort_columbus__basic:destroyed_04",
+      "villefort_columbus__basic:growl_fm",
+      "villefort_columbus__basic:jammer_truck",
+      "villefort_columbus__basic:judys_van",
+      "villefort_columbus__basic:kangtao_01",
+      "villefort_columbus__basic:netwatch_van",
+      "villefort_columbus__basic:player_01",
+      "villefort_columbus__basic:poor_01",
+      "villefort_columbus__basic:poor_02",
+      "villefort_columbus__basic:poor_03",
+      "villefort_columbus__basic:poor_04",
+      "villefort_columbus__basic:poor_05",
+      "villefort_columbus__basic:q_104_jammer_holo",
+      "villefort_columbus__basic:q_104_rescuevan_holo",
+      "villefort_columbus__basic:rcs_van",
+      "villefort_columbus__basic:sq004_saul_rescue_van",
+      "villefort_columbus__basic:suburban_01",
+      "villefort_columbus__basic:suburban_01_2",
+      "villefort_columbus__basic:suburban_02",
+      "villefort_columbus__basic:suburban_02_2",
+      "villefort_columbus__basic:suburban_02_3",
+      "villefort_columbus__basic:suburban_02_4",
+      "villefort_columbus__basic:suburban_02_5",
+      "villefort_columbus__basic:tygerclaws_01",
+      "villefort_columbus__basic_burnt_01",
+      "villefort_columbus__basic_medical_cargo_01"
+     ],
+     "origins": [
+      "look:6th_street_01",
+      "look:aldecaldos_01",
+      "look:arasaka_01",
+      "look:corpo_01",
+      "look:default",
+      "look:destroyed_01",
+      "look:destroyed_02",
+      "look:destroyed_03",
+      "look:destroyed_04",
+      "look:growl_fm",
+      "look:jammer_truck",
+      "look:judys_van",
+      "look:kangtao_01",
+      "look:netwatch_van",
+      "look:player_01",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:q_104_jammer_holo",
+      "look:q_104_rescuevan_holo",
+      "look:rcs_van",
+      "look:sq004_saul_rescue_van",
+      "look:suburban_01",
+      "look:suburban_01_2",
+      "look:suburban_02",
+      "look:suburban_02_2",
+      "look:suburban_02_3",
+      "look:suburban_02_4",
+      "look:suburban_02_5",
+      "look:suburban_02_sts_ep1_10",
+      "look:tygerclaws_01",
+      "style:medical_cargo_01",
+      "style:v_standard25_villefort_columbus_songbird_scavenger_01",
+      "style:v_standard25_villefort_columbus_songbird_scavenger_02",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl_01",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "92ea771f",
+     "code": "door_fl_mirror_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_door_fl_mirror_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent",
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "poor_05",
+     "paints": [
+      "poor_primer_black",
+      "poor_primer_gray",
+      "judys_van",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "tygerclaws_01",
+      "kangtao_01",
+      "arasaka_01",
+      "6th_street_01",
+      "suburban_02",
+      "suburban_01",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "growl_fm"
+     ],
+     "looks": [
+      "v_standard25_villefort_columbus_songbird:default",
+      "v_standard25_villefort_columbus_songbird:poor_05",
+      "v_standard25_villefort_columbus_songbird:suburban_01",
+      "v_standard25_villefort_columbus_songbird:suburban_02",
+      "v_standard25_villefort_columbus_songbird:suburban_02_sts_ep1_10",
+      "v_standard25_villefort_columbus_songbird_scavenger_01",
+      "v_standard25_villefort_columbus_songbird_scavenger_02",
+      "villefort_columbus__basic:6th_street_01",
+      "villefort_columbus__basic:aldecaldos_01",
+      "villefort_columbus__basic:arasaka_01",
+      "villefort_columbus__basic:corpo_01",
+      "villefort_columbus__basic:default",
+      "villefort_columbus__basic:destroyed_01",
+      "villefort_columbus__basic:destroyed_02",
+      "villefort_columbus__basic:destroyed_03",
+      "villefort_columbus__basic:destroyed_04",
+      "villefort_columbus__basic:growl_fm",
+      "villefort_columbus__basic:jammer_truck",
+      "villefort_columbus__basic:judys_van",
+      "villefort_columbus__basic:kangtao_01",
+      "villefort_columbus__basic:netwatch_van",
+      "villefort_columbus__basic:player_01",
+      "villefort_columbus__basic:poor_01",
+      "villefort_columbus__basic:poor_02",
+      "villefort_columbus__basic:poor_03",
+      "villefort_columbus__basic:poor_04",
+      "villefort_columbus__basic:poor_05",
+      "villefort_columbus__basic:q_104_jammer_holo",
+      "villefort_columbus__basic:q_104_rescuevan_holo",
+      "villefort_columbus__basic:rcs_van",
+      "villefort_columbus__basic:sq004_saul_rescue_van",
+      "villefort_columbus__basic:suburban_01",
+      "villefort_columbus__basic:suburban_01_2",
+      "villefort_columbus__basic:suburban_02",
+      "villefort_columbus__basic:suburban_02_2",
+      "villefort_columbus__basic:suburban_02_3",
+      "villefort_columbus__basic:suburban_02_4",
+      "villefort_columbus__basic:suburban_02_5",
+      "villefort_columbus__basic:tygerclaws_01",
+      "villefort_columbus__basic_medical_cargo_01"
+     ],
+     "origins": [
+      "look:6th_street_01",
+      "look:aldecaldos_01",
+      "look:arasaka_01",
+      "look:corpo_01",
+      "look:default",
+      "look:destroyed_01",
+      "look:destroyed_02",
+      "look:destroyed_03",
+      "look:destroyed_04",
+      "look:growl_fm",
+      "look:jammer_truck",
+      "look:judys_van",
+      "look:kangtao_01",
+      "look:netwatch_van",
+      "look:player_01",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:q_104_jammer_holo",
+      "look:q_104_rescuevan_holo",
+      "look:rcs_van",
+      "look:sq004_saul_rescue_van",
+      "look:suburban_01",
+      "look:suburban_01_2",
+      "look:suburban_02",
+      "look:suburban_02_2",
+      "look:suburban_02_3",
+      "look:suburban_02_4",
+      "look:suburban_02_5",
+      "look:suburban_02_sts_ep1_10",
+      "look:tygerclaws_01",
+      "style:medical_cargo_01",
+      "style:v_standard25_villefort_columbus_songbird_scavenger_01",
+      "style:v_standard25_villefort_columbus_songbird_scavenger_02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fr_01",
+   "label": "Mirror front right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fr_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "9161f587",
+     "code": "door_fr_mirror_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard25_villefort_columbus\\entities\\meshes\\v_standard25_villefort_columbus__ext01_door_fr_mirror_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent",
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "poor_05",
+     "paints": [
+      "poor_primer_black",
+      "poor_primer_gray",
+      "judys_van",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "tygerclaws_01",
+      "kangtao_01",
+      "arasaka_01",
+      "6th_street_01",
+      "suburban_02",
+      "suburban_01",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "growl_fm"
+     ],
+     "looks": [
+      "v_standard25_villefort_columbus_songbird:default",
+      "v_standard25_villefort_columbus_songbird:poor_05",
+      "v_standard25_villefort_columbus_songbird:suburban_01",
+      "v_standard25_villefort_columbus_songbird:suburban_02",
+      "v_standard25_villefort_columbus_songbird:suburban_02_sts_ep1_10",
+      "v_standard25_villefort_columbus_songbird_scavenger_01",
+      "v_standard25_villefort_columbus_songbird_scavenger_02",
+      "villefort_columbus__basic:6th_street_01",
+      "villefort_columbus__basic:aldecaldos_01",
+      "villefort_columbus__basic:arasaka_01",
+      "villefort_columbus__basic:corpo_01",
+      "villefort_columbus__basic:default",
+      "villefort_columbus__basic:destroyed_01",
+      "villefort_columbus__basic:destroyed_02",
+      "villefort_columbus__basic:destroyed_03",
+      "villefort_columbus__basic:destroyed_04",
+      "villefort_columbus__basic:growl_fm",
+      "villefort_columbus__basic:jammer_truck",
+      "villefort_columbus__basic:judys_van",
+      "villefort_columbus__basic:kangtao_01",
+      "villefort_columbus__basic:netwatch_van",
+      "villefort_columbus__basic:player_01",
+      "villefort_columbus__basic:poor_01",
+      "villefort_columbus__basic:poor_02",
+      "villefort_columbus__basic:poor_03",
+      "villefort_columbus__basic:poor_04",
+      "villefort_columbus__basic:poor_05",
+      "villefort_columbus__basic:q_104_jammer_holo",
+      "villefort_columbus__basic:q_104_rescuevan_holo",
+      "villefort_columbus__basic:rcs_van",
+      "villefort_columbus__basic:sq004_saul_rescue_van",
+      "villefort_columbus__basic:suburban_01",
+      "villefort_columbus__basic:suburban_01_2",
+      "villefort_columbus__basic:suburban_02",
+      "villefort_columbus__basic:suburban_02_2",
+      "villefort_columbus__basic:suburban_02_3",
+      "villefort_columbus__basic:suburban_02_4",
+      "villefort_columbus__basic:suburban_02_5",
+      "villefort_columbus__basic:tygerclaws_01",
+      "villefort_columbus__basic_medical_cargo_01"
+     ],
+     "origins": [
+      "look:6th_street_01",
+      "look:aldecaldos_01",
+      "look:arasaka_01",
+      "look:corpo_01",
+      "look:default",
+      "look:destroyed_01",
+      "look:destroyed_02",
+      "look:destroyed_03",
+      "look:destroyed_04",
+      "look:growl_fm",
+      "look:jammer_truck",
+      "look:judys_van",
+      "look:kangtao_01",
+      "look:netwatch_van",
+      "look:player_01",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:q_104_jammer_holo",
+      "look:q_104_rescuevan_holo",
+      "look:rcs_van",
+      "look:sq004_saul_rescue_van",
+      "look:suburban_01",
+      "look:suburban_01_2",
+      "look:suburban_02",
+      "look:suburban_02_2",
+      "look:suburban_02_3",
+      "look:suburban_02_4",
+      "look:suburban_02_5",
+      "look:suburban_02_sts_ep1_10",
+      "look:tygerclaws_01",
+      "style:medical_cargo_01",
+      "style:v_standard25_villefort_columbus_songbird_scavenger_01",
+      "style:v_standard25_villefort_columbus_songbird_scavenger_02"
      ]
     }
    ]
@@ -4538,6 +5146,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4592,6 +5206,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4643,6 +5269,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4700,6 +5338,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   }

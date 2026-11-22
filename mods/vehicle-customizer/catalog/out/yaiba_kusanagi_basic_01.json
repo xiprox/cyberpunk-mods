@@ -33,38 +33,55 @@
  ],
  "styles": [
   {
-   "id": "yaiba_kusanagi_basic_animals_01",
-   "code": "yaiba_kusanagi_basic_animals_01",
-   "label": "Yaiba kusanagi basic animals",
-   "base_look": "yaiba_kusanagi_basic_animals_01",
+   "id": "yaiba_kusanagi_basic_player_03",
+   "code": "yaiba_kusanagi_basic_player_03",
+   "label": "Akashita",
+   "base_look": "yaiba_kusanagi_basic_player_03",
    "looks": [
-    "yaiba_kusanagi_basic_animals_01",
-    "yaiba_kusanagi_basic_tyger_01"
+    "yaiba_kusanagi_basic_player_03"
    ],
+   "look_labels": {
+    "yaiba_kusanagi_basic_player_03": "Akashita"
+   },
    "options": {
     "base.body": "f5e4ef38",
-    "base.seat": "8c9e7c30",
+    "base.seat": "13ff4074",
     "wheel.tire": "9738ddac",
-    "wheel.wheel": "1af83cc5"
+    "wheel.wheel": "1af83cc5",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": "bd909228",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": "ce3bf221",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": "46345230",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": "43392421"
    },
    "kits": [
+    "player_5c3a",
+    "player_db08",
     "sticker_eb5f"
    ]
   },
   {
    "id": "yaiba_kusanagi_basic_animals_02",
    "code": "yaiba_kusanagi_basic_animals_02",
-   "label": "Yaiba kusanagi basic animals 02",
+   "label": "Animals 02",
    "base_look": "yaiba_kusanagi_basic_animals_02",
    "looks": [
     "yaiba_kusanagi_basic_animals_02",
     "yaiba_kusanagi_basic_animals_03"
    ],
+   "look_labels": {
+    "yaiba_kusanagi_basic_animals_02": "Animals 02",
+    "yaiba_kusanagi_basic_animals_03": "Animals 03"
+   },
    "options": {
     "base.body": "f5e4ef38",
     "base.seat": "cb4c9337",
     "wheel.tire": "9738ddac",
-    "wheel.wheel": "1af83cc5"
+    "wheel.wheel": "1af83cc5",
+    "paint.v_common__ext01_kit_01": "b0059d4b",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": "bd909228",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": "ce3bf221",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": "46345230",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": "43392421"
    },
    "kits": [
     "sticker_eb5f"
@@ -73,7 +90,7 @@
   {
    "id": "yaiba_kusanagi_basic_asm_r250_naked",
    "code": "yaiba_kusanagi_basic_asm_r250_naked",
-   "label": "Yaiba kusanagi basic asm r250 naked",
+   "label": "Asm r250 naked",
    "base_look": "yaiba_kusanagi_basic_asm_r250_naked",
    "looks": [
     "yaiba_kusanagi_basic_asm_r250_naked",
@@ -81,17 +98,24 @@
     "yaiba_kusanagi_basic_asm_r250_naked_ns",
     "yaiba_kusanagi_basic_asm_r250_regular_ns"
    ],
+   "look_labels": {
+    "yaiba_kusanagi_basic_asm_r250_naked": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_regular": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_naked_ns": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_regular_ns": "ASM-R250 Muramasa"
+   },
    "options": {
     "base.body": "6e2ba1b1",
     "wheel.tire": "75c98702",
-    "wheel.wheel": "49bad395"
+    "wheel.wheel": "49bad395",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": "43392421"
    },
    "kits": []
   },
   {
    "id": "yaiba_kusanagi_basic_asm_r250_naked_as_ns",
    "code": "yaiba_kusanagi_basic_asm_r250_naked_as_ns",
-   "label": "Yaiba kusanagi basic asm r250 naked as ns",
+   "label": "Asm r250 naked as ns",
    "base_look": "yaiba_kusanagi_basic_asm_r250_naked_as_ns",
    "looks": [
     "yaiba_kusanagi_basic_asm_r250_naked_as_ns",
@@ -99,18 +123,25 @@
     "yaiba_kusanagi_basic_asm_r250_regular_as",
     "yaiba_kusanagi_basic_asm_r250_regular_as_ns"
    ],
+   "look_labels": {
+    "yaiba_kusanagi_basic_asm_r250_naked_as_ns": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_naked_as": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_regular_as": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_regular_as_ns": "ASM-R250 Muramasa"
+   },
    "options": {
     "base.body": "6e2ba1b1",
     "base.seat": "398793df",
     "wheel.tire": "75c98702",
-    "wheel.wheel": "49bad395"
+    "wheel.wheel": "49bad395",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": "43392421"
    },
    "kits": []
   },
   {
    "id": "yaiba_kusanagi_basic_asm_r250_naked_as_ns_nr",
    "code": "yaiba_kusanagi_basic_asm_r250_naked_as_ns_nr",
-   "label": "Yaiba kusanagi basic asm r250 naked as ns nr",
+   "label": "Asm r250 naked as ns nr",
    "base_look": "yaiba_kusanagi_basic_asm_r250_naked_as_ns_nr",
    "looks": [
     "yaiba_kusanagi_basic_asm_r250_naked_as_ns_nr",
@@ -118,18 +149,25 @@
     "yaiba_kusanagi_basic_asm_r250_regular_as_nr",
     "yaiba_kusanagi_basic_asm_r250_regular_as_ns_nr"
    ],
+   "look_labels": {
+    "yaiba_kusanagi_basic_asm_r250_naked_as_ns_nr": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_naked_as_nr": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_regular_as_nr": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_regular_as_ns_nr": "ASM-R250 Muramasa"
+   },
    "options": {
     "base.body": "6e2ba1b1",
     "base.seat": "398793df",
     "wheel.tire": "75c98702",
-    "wheel.wheel": "074629ed"
+    "wheel.wheel": "074629ed",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": "43392421"
    },
    "kits": []
   },
   {
    "id": "yaiba_kusanagi_basic_asm_r250_naked_nr",
    "code": "yaiba_kusanagi_basic_asm_r250_naked_nr",
-   "label": "Yaiba kusanagi basic asm r250 naked nr",
+   "label": "Asm r250 naked nr",
    "base_look": "yaiba_kusanagi_basic_asm_r250_naked_nr",
    "looks": [
     "yaiba_kusanagi_basic_asm_r250_naked_nr",
@@ -137,77 +175,113 @@
     "yaiba_kusanagi_basic_asm_r250_naked_ns_nr",
     "yaiba_kusanagi_basic_asm_r250_regular_ns_nr"
    ],
+   "look_labels": {
+    "yaiba_kusanagi_basic_asm_r250_naked_nr": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_regular_nr": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_naked_ns_nr": "ASM-R250 Muramasa",
+    "yaiba_kusanagi_basic_asm_r250_regular_ns_nr": "ASM-R250 Muramasa"
+   },
    "options": {
     "base.body": "6e2ba1b1",
     "wheel.tire": "75c98702",
-    "wheel.wheel": "074629ed"
+    "wheel.wheel": "074629ed",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": "43392421"
    },
    "kits": []
   },
   {
-   "id": "yaiba_kusanagi_basic_player_02",
-   "code": "yaiba_kusanagi_basic_player_02",
-   "label": "Yaiba kusanagi basic player 02",
-   "base_look": "yaiba_kusanagi_basic_player_02",
+   "id": "yaiba_kusanagi_basic_player_01",
+   "code": "yaiba_kusanagi_basic_player_01",
+   "label": "Kusanagi CT-3X",
+   "base_look": "yaiba_kusanagi_basic_player_01",
    "looks": [
-    "yaiba_kusanagi_basic_player_02"
-   ],
-   "options": {
-    "base.body": "f5e4ef38",
-    "base.seat": "79b7717b",
-    "wheel.tire": "9738ddac",
-    "wheel.wheel": "1af83cc5"
-   },
-   "kits": [
-    "player_5c3a",
-    "player_db08",
-    "sticker_eb5f"
-   ]
-  },
-  {
-   "id": "yaiba_kusanagi_basic_player_03",
-   "code": "yaiba_kusanagi_basic_player_03",
-   "label": "Yaiba kusanagi basic player 03",
-   "base_look": "yaiba_kusanagi_basic_player_03",
-   "looks": [
-    "yaiba_kusanagi_basic_player_03"
-   ],
-   "options": {
-    "base.body": "f5e4ef38",
-    "base.seat": "13ff4074",
-    "wheel.tire": "9738ddac",
-    "wheel.wheel": "1af83cc5"
-   },
-   "kits": [
-    "player_5c3a",
-    "player_db08",
-    "sticker_eb5f"
-   ]
-  },
-  {
-   "id": "yaiba_kusanagi_basic_suburban_01",
-   "code": "yaiba_kusanagi_basic_suburban_01",
-   "label": "Yaiba kusanagi basic suburban",
-   "base_look": "yaiba_kusanagi_basic_suburban_01",
-   "looks": [
+    "yaiba_kusanagi_basic_player_01",
     "yaiba_kusanagi_basic_suburban_01",
     "yaiba_kusanagi_basic_suburban_02",
     "yaiba_kusanagi_basic_suburban_03",
     "yaiba_kusanagi_basic_suburban_04",
     "yaiba_kusanagi_basic_suburban_05",
     "yaiba_kusanagi_basic_mox_01",
-    "yaiba_kusanagi_basic_mox_02",
-    "yaiba_kusanagi_basic_player_01"
+    "yaiba_kusanagi_basic_mox_02"
    ],
+   "look_labels": {
+    "yaiba_kusanagi_basic_player_01": "Kusanagi CT-3X",
+    "yaiba_kusanagi_basic_suburban_01": "Suburban",
+    "yaiba_kusanagi_basic_suburban_02": "Suburban 02",
+    "yaiba_kusanagi_basic_suburban_03": "Suburban 03",
+    "yaiba_kusanagi_basic_suburban_04": "Suburban 04",
+    "yaiba_kusanagi_basic_suburban_05": "Suburban 05",
+    "yaiba_kusanagi_basic_mox_01": "Mox",
+    "yaiba_kusanagi_basic_mox_02": "Mox 02"
+   },
    "options": {
     "base.body": "c5b83ddf",
     "wheel.tire": "9738ddac",
     "wheel.wheel": "1af83cc5",
     "trunk.trunk": "386b9d28",
     "wing_left.wing": "bd4ac446",
-    "wing_right.wing": "ca783bdb"
+    "wing_right.wing": "ca783bdb",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": "bd909228",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": "ce3bf221",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": "84e26937",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": "43392421"
    },
    "kits": []
+  },
+  {
+   "id": "yaiba_kusanagi_basic_tyger_01",
+   "code": "yaiba_kusanagi_basic_tyger_01",
+   "label": "Mizuchi",
+   "base_look": "yaiba_kusanagi_basic_tyger_01",
+   "looks": [
+    "yaiba_kusanagi_basic_tyger_01",
+    "yaiba_kusanagi_basic_animals_01"
+   ],
+   "look_labels": {
+    "yaiba_kusanagi_basic_tyger_01": "Mizuchi",
+    "yaiba_kusanagi_basic_animals_01": "Animals"
+   },
+   "options": {
+    "base.body": "f5e4ef38",
+    "base.seat": "8c9e7c30",
+    "wheel.tire": "9738ddac",
+    "wheel.wheel": "1af83cc5",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": "bd909228",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": "ce3bf221",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": "46345230",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": "43392421"
+   },
+   "kits": [
+    "sticker_eb5f"
+   ]
+  },
+  {
+   "id": "yaiba_kusanagi_basic_player_02",
+   "code": "yaiba_kusanagi_basic_player_02",
+   "label": "Peacekeeper",
+   "base_look": "yaiba_kusanagi_basic_player_02",
+   "looks": [
+    "yaiba_kusanagi_basic_player_02"
+   ],
+   "look_labels": {
+    "yaiba_kusanagi_basic_player_02": "Peacekeeper"
+   },
+   "options": {
+    "base.body": "f5e4ef38",
+    "base.seat": "79b7717b",
+    "wheel.tire": "9738ddac",
+    "wheel.wheel": "1af83cc5",
+    "paint.v_common__ext01_kit_01": "b0059d4b",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": "bd909228",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": "ce3bf221",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": "46345230",
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": "43392421"
+   },
+   "kits": [
+    "player_5c3a",
+    "player_db08",
+    "sticker_eb5f"
+   ]
   }
  ],
  "wrecks": [
@@ -253,7 +327,7 @@
     {
      "id": "6e2ba1b1",
      "code": "asm_r250_body_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi_asm_r250__ext01_body_01.mesh"
      },
@@ -297,7 +371,7 @@
     {
      "id": "f5e4ef38",
      "code": "body_02",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_body_02.mesh"
      },
@@ -332,10 +406,10 @@
      ],
      "origins": [
       "look:q108_rogue",
-      "style:yaiba_kusanagi_basic_animals_01",
       "style:yaiba_kusanagi_basic_animals_02",
       "style:yaiba_kusanagi_basic_player_02",
       "style:yaiba_kusanagi_basic_player_03",
+      "style:yaiba_kusanagi_basic_tyger_01",
       "wreck:yaiba_kusanagi_basic_burnt_animals_01",
       "wreck:yaiba_kusanagi_basic_burnt_animals_02",
       "wreck:yaiba_kusanagi_basic_burnt_player_02",
@@ -345,7 +419,7 @@
     {
      "id": "c5b83ddf",
      "code": "body_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_body_01.mesh"
      },
@@ -383,7 +457,7 @@
      ],
      "origins": [
       "look:default",
-      "style:yaiba_kusanagi_basic_suburban_01",
+      "style:yaiba_kusanagi_basic_player_01",
       "wreck:yaiba_kusanagi_basic_burnt_default_01"
      ]
     }
@@ -424,7 +498,7 @@
     {
      "id": "398793df",
      "code": "asm_r250_seat_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi_asm_r250__ext01_seat_01.mesh"
      },
@@ -452,7 +526,7 @@
     {
      "id": "cb4c9337",
      "code": "seat_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_seat_01.mesh"
      },
@@ -483,7 +557,7 @@
     {
      "id": "8c9e7c30",
      "code": "seat_02",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_seat_02.mesh"
      },
@@ -506,14 +580,14 @@
       "yaiba_kusanagi_basic_tyger_01"
      ],
      "origins": [
-      "style:yaiba_kusanagi_basic_animals_01",
+      "style:yaiba_kusanagi_basic_tyger_01",
       "wreck:yaiba_kusanagi_basic_burnt_animals_01"
      ]
     },
     {
      "id": "79b7717b",
      "code": "seat_player_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_seat_player_01.mesh"
      },
@@ -537,7 +611,7 @@
     {
      "id": "13ff4074",
      "code": "seat_player_02",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_seat_player_02.mesh"
      },
@@ -609,7 +683,7 @@
     {
      "id": "75c98702",
      "code": "asm_r250_tire_01 + asm_r250_tire_r_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "f": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi_asm_r250__ext01_tire_f_01.mesh",
       "b": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi_asm_r250__ext01_tire_r_01.mesh"
@@ -651,7 +725,7 @@
     {
      "id": "9738ddac",
      "code": "tire_01 + tire_r_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "f": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_tire_f_01.mesh",
       "b": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_tire_r_01.mesh"
@@ -690,11 +764,11 @@
      "origins": [
       "look:default",
       "look:q108_rogue",
-      "style:yaiba_kusanagi_basic_animals_01",
       "style:yaiba_kusanagi_basic_animals_02",
+      "style:yaiba_kusanagi_basic_player_01",
       "style:yaiba_kusanagi_basic_player_02",
       "style:yaiba_kusanagi_basic_player_03",
-      "style:yaiba_kusanagi_basic_suburban_01"
+      "style:yaiba_kusanagi_basic_tyger_01"
      ]
     }
    ]
@@ -746,7 +820,7 @@
     {
      "id": "1af83cc5",
      "code": "wheel_01 + wheel_r_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "f": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_wheel_f_01.mesh",
       "b": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_wheel_r_01.mesh"
@@ -784,17 +858,17 @@
      "origins": [
       "look:default",
       "look:q108_rogue",
-      "style:yaiba_kusanagi_basic_animals_01",
       "style:yaiba_kusanagi_basic_animals_02",
+      "style:yaiba_kusanagi_basic_player_01",
       "style:yaiba_kusanagi_basic_player_02",
       "style:yaiba_kusanagi_basic_player_03",
-      "style:yaiba_kusanagi_basic_suburban_01"
+      "style:yaiba_kusanagi_basic_tyger_01"
      ]
     },
     {
      "id": "49bad395",
      "code": "asm_r250_wheel_01 + asm_r250_wheel_r_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "f": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi_asm_r250__ext01_wheel_f_01.mesh",
       "b": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi_asm_r250__ext01_wheel_r_01.mesh"
@@ -823,7 +897,7 @@
     {
      "id": "074629ed",
      "code": "asm_r250_wheel_02 + asm_r250_wheel_r_02",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "f": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi_asm_r250__ext01_wheel_f_02.mesh",
       "b": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi_asm_r250__ext01_wheel_r_02.mesh"
@@ -884,7 +958,7 @@
     {
      "id": "386b9d28",
      "code": "trunk_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_trunk_01.mesh"
      },
@@ -919,7 +993,7 @@
      ],
      "origins": [
       "look:default",
-      "style:yaiba_kusanagi_basic_suburban_01"
+      "style:yaiba_kusanagi_basic_player_01"
      ]
     }
    ]
@@ -957,7 +1031,7 @@
     {
      "id": "bd4ac446",
      "code": "wing_l_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_wing_l_01.mesh"
      },
@@ -989,7 +1063,7 @@
      ],
      "origins": [
       "look:default",
-      "style:yaiba_kusanagi_basic_suburban_01"
+      "style:yaiba_kusanagi_basic_player_01"
      ]
     }
    ]
@@ -1027,7 +1101,7 @@
     {
      "id": "ca783bdb",
      "code": "wing_r_01",
-     "vehicle": "v_sportbike1_yaiba_kusanagi",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_wing_r_01.mesh"
      },
@@ -1059,7 +1133,499 @@
      ],
      "origins": [
       "look:default",
-      "style:yaiba_kusanagi_basic_suburban_01"
+      "style:yaiba_kusanagi_basic_player_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_common__ext01_kit_01",
+   "label": "Kit",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_common__ext01_kit_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "b0059d4b",
+     "code": "kit_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_kit_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "red",
+     "paints": [
+      "blue",
+      "red",
+      "rogue_01",
+      "player_02"
+     ],
+     "looks": [
+      "yaiba_kusanagi_basic:q108_rogue",
+      "yaiba_kusanagi_basic_animals_02",
+      "yaiba_kusanagi_basic_animals_03",
+      "yaiba_kusanagi_basic_burnt_player_02",
+      "yaiba_kusanagi_basic_player_02",
+      "yaiba_kusanagi_basic_tyger_01"
+     ],
+     "origins": [
+      "look:q108_rogue",
+      "style:yaiba_kusanagi_basic_animals_02",
+      "style:yaiba_kusanagi_basic_player_02",
+      "style:yaiba_kusanagi_basic_tyger_01",
+      "wreck:yaiba_kusanagi_basic_burnt_player_02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048",
+   "label": "Axle back",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "axle_back"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "bd909228",
+     "code": "axle_b_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_axle_b_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "black",
+     "paints": [
+      "blue",
+      "black",
+      "green",
+      "mox_01",
+      "mox_02",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "rogue_01",
+      "player_02",
+      "player_03"
+     ],
+     "looks": [
+      "yaiba_kusanagi_basic:default",
+      "yaiba_kusanagi_basic:q108_rogue",
+      "yaiba_kusanagi_basic_animals_01",
+      "yaiba_kusanagi_basic_animals_02",
+      "yaiba_kusanagi_basic_animals_03",
+      "yaiba_kusanagi_basic_burnt_animals_01",
+      "yaiba_kusanagi_basic_burnt_animals_02",
+      "yaiba_kusanagi_basic_burnt_default_01",
+      "yaiba_kusanagi_basic_mox_01",
+      "yaiba_kusanagi_basic_mox_02",
+      "yaiba_kusanagi_basic_player_01",
+      "yaiba_kusanagi_basic_player_02",
+      "yaiba_kusanagi_basic_player_03",
+      "yaiba_kusanagi_basic_suburban_01",
+      "yaiba_kusanagi_basic_suburban_02",
+      "yaiba_kusanagi_basic_suburban_03",
+      "yaiba_kusanagi_basic_suburban_04",
+      "yaiba_kusanagi_basic_suburban_05",
+      "yaiba_kusanagi_basic_tyger_01"
+     ],
+     "origins": [
+      "look:default",
+      "look:q108_rogue",
+      "style:yaiba_kusanagi_basic_animals_02",
+      "style:yaiba_kusanagi_basic_player_01",
+      "style:yaiba_kusanagi_basic_player_02",
+      "style:yaiba_kusanagi_basic_player_03",
+      "style:yaiba_kusanagi_basic_tyger_01",
+      "wreck:yaiba_kusanagi_basic_burnt_animals_01",
+      "wreck:yaiba_kusanagi_basic_burnt_animals_02",
+      "wreck:yaiba_kusanagi_basic_burnt_default_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775",
+   "label": "Axle front",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "ce3bf221",
+     "code": "axle_f_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_axle_f_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "black_nodecals",
+     "paints": [
+      "blue",
+      "black",
+      "black_nodecals",
+      "blue_nodecals",
+      "green",
+      "mox_01",
+      "mox_02",
+      "suburban_01",
+      "suburban_02",
+      "suburban_03",
+      "suburban_04",
+      "rogue_01",
+      "player_02",
+      "player_03"
+     ],
+     "looks": [
+      "yaiba_kusanagi_basic:default",
+      "yaiba_kusanagi_basic:q108_rogue",
+      "yaiba_kusanagi_basic_animals_01",
+      "yaiba_kusanagi_basic_animals_02",
+      "yaiba_kusanagi_basic_animals_03",
+      "yaiba_kusanagi_basic_burnt_animals_01",
+      "yaiba_kusanagi_basic_burnt_animals_02",
+      "yaiba_kusanagi_basic_burnt_default_01",
+      "yaiba_kusanagi_basic_burnt_player_02",
+      "yaiba_kusanagi_basic_burnt_player_03",
+      "yaiba_kusanagi_basic_mox_01",
+      "yaiba_kusanagi_basic_mox_02",
+      "yaiba_kusanagi_basic_player_01",
+      "yaiba_kusanagi_basic_player_02",
+      "yaiba_kusanagi_basic_player_03",
+      "yaiba_kusanagi_basic_suburban_01",
+      "yaiba_kusanagi_basic_suburban_02",
+      "yaiba_kusanagi_basic_suburban_03",
+      "yaiba_kusanagi_basic_suburban_04",
+      "yaiba_kusanagi_basic_suburban_05",
+      "yaiba_kusanagi_basic_tyger_01"
+     ],
+     "origins": [
+      "look:default",
+      "look:q108_rogue",
+      "style:yaiba_kusanagi_basic_animals_02",
+      "style:yaiba_kusanagi_basic_player_01",
+      "style:yaiba_kusanagi_basic_player_02",
+      "style:yaiba_kusanagi_basic_player_03",
+      "style:yaiba_kusanagi_basic_tyger_01",
+      "wreck:yaiba_kusanagi_basic_burnt_animals_01",
+      "wreck:yaiba_kusanagi_basic_burnt_animals_02",
+      "wreck:yaiba_kusanagi_basic_burnt_default_01",
+      "wreck:yaiba_kusanagi_basic_burnt_player_02",
+      "wreck:yaiba_kusanagi_basic_burnt_player_03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "46345230",
+     "code": "fuel_cap_02",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_02.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "blue",
+     "paints": [
+      "blue",
+      "red_bright",
+      "green",
+      "yellow",
+      "rogue_01",
+      "player_02",
+      "player_03"
+     ],
+     "looks": [
+      "yaiba_kusanagi_basic:q108_rogue",
+      "yaiba_kusanagi_basic_animals_01",
+      "yaiba_kusanagi_basic_animals_02",
+      "yaiba_kusanagi_basic_animals_03",
+      "yaiba_kusanagi_basic_burnt_animals_01",
+      "yaiba_kusanagi_basic_burnt_animals_02",
+      "yaiba_kusanagi_basic_burnt_player_02",
+      "yaiba_kusanagi_basic_burnt_player_03",
+      "yaiba_kusanagi_basic_player_02",
+      "yaiba_kusanagi_basic_player_03",
+      "yaiba_kusanagi_basic_tyger_01"
+     ],
+     "origins": [
+      "look:q108_rogue",
+      "style:yaiba_kusanagi_basic_animals_02",
+      "style:yaiba_kusanagi_basic_player_02",
+      "style:yaiba_kusanagi_basic_player_03",
+      "style:yaiba_kusanagi_basic_tyger_01",
+      "wreck:yaiba_kusanagi_basic_burnt_animals_01",
+      "wreck:yaiba_kusanagi_basic_burnt_animals_02",
+      "wreck:yaiba_kusanagi_basic_burnt_player_02",
+      "wreck:yaiba_kusanagi_basic_burnt_player_03"
+     ]
+    },
+    {
+     "id": "84e26937",
+     "code": "fuel_cap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "blue",
+     "paints": [
+      "blue",
+      "green",
+      "mox_01",
+      "mox_02",
+      "suburban_01",
+      "suburban_02",
+      "suburban_03",
+      "suburban_04",
+      "rogue_01"
+     ],
+     "looks": [
+      "yaiba_kusanagi_basic:default",
+      "yaiba_kusanagi_basic_burnt_default_01",
+      "yaiba_kusanagi_basic_mox_01",
+      "yaiba_kusanagi_basic_mox_02",
+      "yaiba_kusanagi_basic_player_01",
+      "yaiba_kusanagi_basic_suburban_01",
+      "yaiba_kusanagi_basic_suburban_02",
+      "yaiba_kusanagi_basic_suburban_03",
+      "yaiba_kusanagi_basic_suburban_04",
+      "yaiba_kusanagi_basic_suburban_05"
+     ],
+     "origins": [
+      "look:default",
+      "style:yaiba_kusanagi_basic_player_01",
+      "wreck:yaiba_kusanagi_basic_burnt_default_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01",
+   "label": "Rod",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "43392421",
+     "code": "rod_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike1_yaiba_kusanagi\\entities\\meshes\\v_sportbike1_yaiba_kusanagi__ext01_rod_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "mox_01",
+     "paints": [
+      "blue",
+      "mox_01",
+      "mox_02",
+      "player_03"
+     ],
+     "looks": [
+      "yaiba_kusanagi_basic:default",
+      "yaiba_kusanagi_basic:q108_rogue",
+      "yaiba_kusanagi_basic_animals_01",
+      "yaiba_kusanagi_basic_animals_02",
+      "yaiba_kusanagi_basic_animals_03",
+      "yaiba_kusanagi_basic_asm_r250_naked",
+      "yaiba_kusanagi_basic_asm_r250_naked_as",
+      "yaiba_kusanagi_basic_asm_r250_naked_as_nr",
+      "yaiba_kusanagi_basic_asm_r250_naked_as_ns",
+      "yaiba_kusanagi_basic_asm_r250_naked_as_ns_nr",
+      "yaiba_kusanagi_basic_asm_r250_naked_nr",
+      "yaiba_kusanagi_basic_asm_r250_naked_ns",
+      "yaiba_kusanagi_basic_asm_r250_naked_ns_nr",
+      "yaiba_kusanagi_basic_asm_r250_regular",
+      "yaiba_kusanagi_basic_asm_r250_regular_as",
+      "yaiba_kusanagi_basic_asm_r250_regular_as_nr",
+      "yaiba_kusanagi_basic_asm_r250_regular_as_ns",
+      "yaiba_kusanagi_basic_asm_r250_regular_as_ns_nr",
+      "yaiba_kusanagi_basic_asm_r250_regular_nr",
+      "yaiba_kusanagi_basic_asm_r250_regular_ns",
+      "yaiba_kusanagi_basic_asm_r250_regular_ns_nr",
+      "yaiba_kusanagi_basic_burnt_animals_01",
+      "yaiba_kusanagi_basic_burnt_animals_02",
+      "yaiba_kusanagi_basic_burnt_asm_r250_naked",
+      "yaiba_kusanagi_basic_burnt_asm_r250_regular",
+      "yaiba_kusanagi_basic_burnt_default_01",
+      "yaiba_kusanagi_basic_burnt_player_02",
+      "yaiba_kusanagi_basic_burnt_player_03",
+      "yaiba_kusanagi_basic_mox_01",
+      "yaiba_kusanagi_basic_mox_02",
+      "yaiba_kusanagi_basic_player_01",
+      "yaiba_kusanagi_basic_player_02",
+      "yaiba_kusanagi_basic_player_03",
+      "yaiba_kusanagi_basic_suburban_01",
+      "yaiba_kusanagi_basic_suburban_02",
+      "yaiba_kusanagi_basic_suburban_03",
+      "yaiba_kusanagi_basic_suburban_04",
+      "yaiba_kusanagi_basic_suburban_05",
+      "yaiba_kusanagi_basic_tyger_01"
+     ],
+     "origins": [
+      "look:default",
+      "look:q108_rogue",
+      "style:yaiba_kusanagi_basic_animals_02",
+      "style:yaiba_kusanagi_basic_asm_r250_naked",
+      "style:yaiba_kusanagi_basic_asm_r250_naked_as_ns",
+      "style:yaiba_kusanagi_basic_asm_r250_naked_as_ns_nr",
+      "style:yaiba_kusanagi_basic_asm_r250_naked_nr",
+      "style:yaiba_kusanagi_basic_player_01",
+      "style:yaiba_kusanagi_basic_player_02",
+      "style:yaiba_kusanagi_basic_player_03",
+      "style:yaiba_kusanagi_basic_tyger_01",
+      "wreck:yaiba_kusanagi_basic_burnt_animals_01",
+      "wreck:yaiba_kusanagi_basic_burnt_animals_02",
+      "wreck:yaiba_kusanagi_basic_burnt_asm_r250_naked",
+      "wreck:yaiba_kusanagi_basic_burnt_asm_r250_regular",
+      "wreck:yaiba_kusanagi_basic_burnt_default_01",
+      "wreck:yaiba_kusanagi_basic_burnt_player_02",
+      "wreck:yaiba_kusanagi_basic_burnt_player_03"
      ]
     }
    ]
@@ -1275,10 +1841,10 @@
    "needs": [],
    "origins": [
     "look:q108_rogue",
-    "style:yaiba_kusanagi_basic_animals_01",
     "style:yaiba_kusanagi_basic_animals_02",
     "style:yaiba_kusanagi_basic_player_02",
     "style:yaiba_kusanagi_basic_player_03",
+    "style:yaiba_kusanagi_basic_tyger_01",
     "wreck:yaiba_kusanagi_basic_burnt_animals_01",
     "wreck:yaiba_kusanagi_basic_burnt_animals_02",
     "wreck:yaiba_kusanagi_basic_burnt_player_02",
@@ -1290,7 +1856,7 @@
   "yaiba_kusanagi_basic_mox_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\yaiba_kusanagi_basic.app",
    "app_look": "mox_01",
-   "style": "yaiba_kusanagi_basic_suburban_01",
+   "style": "yaiba_kusanagi_basic_player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1312,6 +1878,18 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1334,13 +1912,28 @@
     },
     "base.seat": {
      "all": "v_common__ext01_seat_01"
+    },
+    "paint.v_common__ext01_kit_01": {
+     "all": "v_common__ext01_kit_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
   "yaiba_kusanagi_basic_mox_02": {
    "app": "base\\vehicles\\appearances\\sportbike\\yaiba_kusanagi_basic.app",
    "app_look": "mox_02",
-   "style": "yaiba_kusanagi_basic_suburban_01",
+   "style": "yaiba_kusanagi_basic_player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1362,6 +1955,18 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1384,13 +1989,28 @@
     },
     "base.seat": {
      "all": "v_common__ext01_seat_01"
+    },
+    "paint.v_common__ext01_kit_01": {
+     "all": "v_common__ext01_kit_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
   "yaiba_kusanagi_basic_animals_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\yaiba_kusanagi_basic.app",
    "app_look": "animals_01",
-   "style": "yaiba_kusanagi_basic_animals_01",
+   "style": "yaiba_kusanagi_basic_tyger_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1406,13 +2026,25 @@
     },
     "base.seat": {
      "all": "v_common__ext01_seat_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
   "yaiba_kusanagi_basic_tyger_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\yaiba_kusanagi_basic.app",
    "app_look": "tyger_01",
-   "style": "yaiba_kusanagi_basic_animals_01",
+   "style": "yaiba_kusanagi_basic_tyger_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1428,13 +2060,28 @@
     },
     "base.seat": {
      "all": "v_common__ext01_seat_01"
+    },
+    "paint.v_common__ext01_kit_01": {
+     "all": "v_common__ext01_kit_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
   "yaiba_kusanagi_basic_player_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\yaiba_kusanagi_basic.app",
    "app_look": "player_01",
-   "style": "yaiba_kusanagi_basic_suburban_01",
+   "style": "yaiba_kusanagi_basic_player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1456,13 +2103,25 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
   "yaiba_kusanagi_basic_suburban_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\yaiba_kusanagi_basic.app",
    "app_look": "suburban_01",
-   "style": "yaiba_kusanagi_basic_suburban_01",
+   "style": "yaiba_kusanagi_basic_player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1484,6 +2143,18 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1498,6 +2169,18 @@
     },
     "base.seat": {
      "all": "v_common__ext01_seat_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1512,6 +2195,18 @@
     },
     "base.seat": {
      "all": "v_common__ext01_seat_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1523,13 +2218,25 @@
    "parts": {
     "base.body": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_body_011080"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
   "yaiba_kusanagi_basic_suburban_05": {
    "app": "base\\vehicles\\appearances\\sportbike\\yaiba_kusanagi_basic.app",
    "app_look": "suburban_05",
-   "style": "yaiba_kusanagi_basic_suburban_01",
+   "style": "yaiba_kusanagi_basic_player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1551,13 +2258,25 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
   "yaiba_kusanagi_basic_suburban_04": {
    "app": "base\\vehicles\\appearances\\sportbike\\yaiba_kusanagi_basic.app",
    "app_look": "suburban_04",
-   "style": "yaiba_kusanagi_basic_suburban_01",
+   "style": "yaiba_kusanagi_basic_player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1579,13 +2298,25 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
   "yaiba_kusanagi_basic_suburban_03": {
    "app": "base\\vehicles\\appearances\\sportbike\\yaiba_kusanagi_basic.app",
    "app_look": "suburban_03",
-   "style": "yaiba_kusanagi_basic_suburban_01",
+   "style": "yaiba_kusanagi_basic_player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1607,13 +2338,25 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
   "yaiba_kusanagi_basic_suburban_02": {
    "app": "base\\vehicles\\appearances\\sportbike\\yaiba_kusanagi_basic.app",
    "app_look": "suburban_02",
-   "style": "yaiba_kusanagi_basic_suburban_01",
+   "style": "yaiba_kusanagi_basic_player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1635,6 +2378,18 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1657,6 +2412,21 @@
     },
     "base.seat": {
      "all": "v_common__ext01_seat_01"
+    },
+    "paint.v_common__ext01_kit_01": {
+     "all": "v_common__ext01_kit_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1679,6 +2449,18 @@
     },
     "base.seat": {
      "all": "v_common__ext01_seat_player_03"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_017048"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1693,6 +2475,15 @@
     },
     "base.seat": {
      "all": "v_common__ext01_seat_player_03"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1707,6 +2498,18 @@
     },
     "base.seat": {
      "all": "v_common__ext01_seat_01"
+    },
+    "paint.v_common__ext01_kit_01": {
+     "all": "v_common__ext01_kit_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_f_013775"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_fuel_cap_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1735,6 +2538,9 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1763,6 +2569,9 @@
     },
     "base.seat": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_seat"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1791,6 +2600,9 @@
     },
     "base.seat": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_seat"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1819,6 +2631,9 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1850,6 +2665,9 @@
     },
     "axle_back.fender": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_fender"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1878,6 +2696,9 @@
     },
     "axle_back.fender": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_fender"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1906,6 +2727,9 @@
     },
     "base.seat": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_seat"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1934,6 +2758,9 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1962,6 +2789,9 @@
     },
     "base.seat": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_seat"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -1990,6 +2820,9 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_r_01"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -2021,6 +2854,9 @@
     },
     "axle_back.fender": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_fender"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -2049,6 +2885,9 @@
     },
     "axle_back.fender": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_fender"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -2080,6 +2919,9 @@
     },
     "axle_back.fender": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_fender"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -2111,6 +2953,9 @@
     },
     "axle_back.fender": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_fender"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -2139,6 +2984,9 @@
     },
     "axle_back.fender": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_fender"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -2167,6 +3015,9 @@
     },
     "axle_back.fender": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_fender"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -2187,6 +3038,9 @@
     },
     "base.body.body_cover": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_body_cover"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   },
@@ -2207,6 +3061,9 @@
     },
     "axle_back.fender": {
      "all": "v_sportbike1_yaiba_kusanagi__ext01_axle_b_fender"
+    },
+    "paint.v_sportbike1_yaiba_kusanagi__ext01_rod_01": {
+     "all": "v_sportbike1_yaiba_kusanagi__ext01_rod_01"
     }
    }
   }

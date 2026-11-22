@@ -30,6 +30,11 @@ public abstract class VCData {
         return TDBID.Create("VehicleCustomizer.wheel." + NameToString(set) + "." + path);
     }
 
+    // A slot for paint alone: a part the game only repaints, with nothing to swap it for.
+    public static func IsPaintOnly(cat: CName, slot: CName) -> Bool {
+        return TweakDBInterface.GetBool(VCData.Key(cat, "slot." + NameToString(slot) + ".paintOnly"), false);
+    }
+
     public static func Catalogs() -> array<CName> {
         return TweakDBInterface.GetCNameArray(t"VehicleCustomizer.catalogs");
     }

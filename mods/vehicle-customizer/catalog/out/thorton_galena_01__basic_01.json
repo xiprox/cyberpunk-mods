@@ -24,6 +24,10 @@
     "thorton_galena__basic_deathrace_galena",
     "thorton_galena__basic_deathrace_galena_02"
    ],
+   "look_labels": {
+    "thorton_galena__basic_deathrace_galena": "Deathrace galena",
+    "thorton_galena__basic_deathrace_galena_02": "Deathrace galena 02"
+   },
    "options": {
     "bumper_front.bumper": "0db730d1",
     "bumper_back.bumper": "b597d90f",
@@ -34,46 +38,62 @@
     "base.window": "c9ce5324",
     "wheel.tire": "e5843c98",
     "wheel.wheel": "e7cc1925",
-    "door.door": "1ae9e105"
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": [
     "nomad_2a77"
    ]
   },
   {
-   "id": "gt_01",
-   "code": "gt_01",
-   "label": "Gt",
-   "base_look": "thorton_galena__basic_gt_01",
+   "id": "player_01",
+   "code": "player_01",
+   "label": "Galena G240",
+   "base_look": "thorton_galena__basic_player_01",
    "looks": [
-    "thorton_galena__basic_gt_01",
-    "thorton_galena__basic_poor_08_gt"
+    "thorton_galena__basic_player_01"
    ],
+   "look_labels": {
+    "thorton_galena__basic_player_01": "Galena G240"
+   },
    "options": {
-    "bumper_front.bumper": "9c10f967",
+    "bumper_front.bumper": "4bcd4309",
     "bumper_front.bumper.bumper_f": "c31c618a",
-    "bumper_back.bumper": "2283a8aa",
-    "bumper_back.bumper.bumper_b": "fdced9bf",
+    "bumper_back.bumper": "e31b86bf",
     "hood_a.hood": "0666319f",
     "trunk_a.trunk": "27c711c0",
     "trunk_a.trunk.trunk_spoiler": "cea97f80",
     "base.body": "4d643935",
     "base.interior": "54dc8de3",
     "base.window": "c9ce5324",
-    "wheel.tire": "b3e2a5a8",
-    "wheel.wheel": "3c3ac7a5",
-    "door.door": "1ae9e105"
+    "wheel.tire": "3b6fbedc",
+    "wheel.wheel": "9268eac3",
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.junk_fuelcell": "51f231a8",
+    "paint.junk_solar": "513cea78",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": []
   },
   {
    "id": "gt_02",
    "code": "gt_02",
-   "label": "Gt 02",
+   "label": "Galena GA32t",
    "base_look": "thorton_galena__basic_gt_02",
    "looks": [
     "thorton_galena__basic_gt_02"
    ],
+   "look_labels": {
+    "thorton_galena__basic_gt_02": "Galena GA32t"
+   },
    "options": {
     "bumper_front.bumper": "9c10f967",
     "bumper_front.bumper.bumper_f": "c31c618a",
@@ -87,7 +107,47 @@
     "base.window": "c9ce5324",
     "wheel.tire": "b3e2a5a8",
     "wheel.wheel": "3ea293bd",
-    "door.door": "1ae9e105"
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
+   },
+   "kits": []
+  },
+  {
+   "id": "gt_01",
+   "code": "gt_01",
+   "label": "Gt",
+   "base_look": "thorton_galena__basic_gt_01",
+   "looks": [
+    "thorton_galena__basic_gt_01",
+    "thorton_galena__basic_poor_08_gt"
+   ],
+   "look_labels": {
+    "thorton_galena__basic_gt_01": "Gt",
+    "thorton_galena__basic_poor_08_gt": "Poor 08 gt"
+   },
+   "options": {
+    "bumper_front.bumper": "9c10f967",
+    "bumper_front.bumper.bumper_f": "c31c618a",
+    "bumper_back.bumper": "2283a8aa",
+    "bumper_back.bumper.bumper_b": "fdced9bf",
+    "hood_a.hood": "0666319f",
+    "trunk_a.trunk": "27c711c0",
+    "trunk_a.trunk.trunk_spoiler": "cea97f80",
+    "base.body": "4d643935",
+    "base.interior": "54dc8de3",
+    "base.window": "c9ce5324",
+    "wheel.tire": "b3e2a5a8",
+    "wheel.wheel": "3c3ac7a5",
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": []
   },
@@ -99,6 +159,9 @@
    "looks": [
     "thorton_galena__basic_maelstrom_01"
    ],
+   "look_labels": {
+    "thorton_galena__basic_maelstrom_01": "Maelstrom"
+   },
    "options": {
     "bumper_front.bumper": "9c10f967",
     "bumper_front.bumper.bumper_f": "c31c618a",
@@ -111,7 +174,12 @@
     "base.window": "c9ce5324",
     "wheel.tire": "a22bb0c2",
     "wheel.wheel": "9183ca49",
-    "door.door": "1ae9e105"
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": [
     "maelstrom_0530",
@@ -132,6 +200,15 @@
     "thorton_galena__basic_poor_06",
     "thorton_galena__basic_poor_07"
    ],
+   "look_labels": {
+    "thorton_galena__basic_poor_01": "Poor",
+    "thorton_galena__basic_poor_02": "Poor 02",
+    "thorton_galena__basic_poor_03": "Poor 03",
+    "thorton_galena__basic_poor_04": "Poor 04",
+    "thorton_galena__basic_poor_05": "Poor 05",
+    "thorton_galena__basic_poor_06": "Poor 06",
+    "thorton_galena__basic_poor_07": "Poor 07"
+   },
    "options": {
     "bumper_front.bumper": "9c10f967",
     "bumper_front.bumper.bumper_f": "c31c618a",
@@ -144,7 +221,12 @@
     "base.window": "c9ce5324",
     "wheel.tire": "b2efc610",
     "wheel.wheel": "259540ad",
-    "door.door": "1ae9e105"
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": []
   },
@@ -161,6 +243,14 @@
     "thorton_galena__basic_poor_13",
     "thorton_galena__basic_poor_14"
    ],
+   "look_labels": {
+    "thorton_galena__basic_poor_09": "Poor 09",
+    "thorton_galena__basic_poor_10": "Poor 10",
+    "thorton_galena__basic_poor_11": "Poor 11",
+    "thorton_galena__basic_poor_12": "Poor 12",
+    "thorton_galena__basic_poor_13": "Poor 13",
+    "thorton_galena__basic_poor_14": "Poor 14"
+   },
    "options": {
     "bumper_front.bumper": "4bcd4309",
     "bumper_front.bumper.bumper_f": "c31c618a",
@@ -172,19 +262,30 @@
     "base.window": "c9ce5324",
     "wheel.tire": "bee65cc8",
     "wheel.wheel": "b04164e5",
-    "door.door": "1ae9e105"
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.junk_fuelcell": "51f231a8",
+    "paint.junk_solar": "513cea78",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": []
   },
   {
-   "id": "q000_galena_bobas_garage",
-   "code": "q000_galena_bobas_garage",
-   "label": "Q000 galena bobas garage",
-   "base_look": "thorton_galena__basic_q000_galena_bobas_garage",
+   "id": "q000_galena_bobas",
+   "code": "q000_galena_bobas",
+   "label": "Rattler",
+   "base_look": "thorton_galena__basic_q000_galena_bobas",
    "looks": [
-    "thorton_galena__basic_q000_galena_bobas_garage",
-    "thorton_galena__basic_q000_galena_bobas"
+    "thorton_galena__basic_q000_galena_bobas",
+    "thorton_galena__basic_q000_galena_bobas_garage"
    ],
+   "look_labels": {
+    "thorton_galena__basic_q000_galena_bobas": "Rattler",
+    "thorton_galena__basic_q000_galena_bobas_garage": "Q000 galena bobas garage"
+   },
    "options": {
     "bumper_front.bumper": "0db730d1",
     "bumper_back.bumper": "b597d90f",
@@ -195,7 +296,12 @@
     "base.window": "c9ce5324",
     "wheel.tire": "e5843c98",
     "wheel.wheel": "e7cc1925",
-    "door.door": "1ae9e105"
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": [
     "nomad_2a77",
@@ -211,6 +317,9 @@
    "looks": [
     "thorton_galena__basic_sq011_nancys_car"
    ],
+   "look_labels": {
+    "thorton_galena__basic_sq011_nancys_car": "Sq011 nancys car"
+   },
    "options": {
     "bumper_front.bumper": "9c10f967",
     "bumper_front.bumper.bumper_f": "c31c618a",
@@ -223,7 +332,12 @@
     "base.window": "c9ce5324",
     "wheel.tire": "b3e2a5a8",
     "wheel.wheel": "3ea293bd",
-    "door.door": "1ae9e105"
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": [
     "maelstrom_0530",
@@ -238,6 +352,9 @@
    "looks": [
     "thorton_galena__basic_steves_car"
    ],
+   "look_labels": {
+    "thorton_galena__basic_steves_car": "Steves car"
+   },
    "options": {
     "bumper_front.bumper": "9c10f967",
     "bumper_front.bumper.bumper_f": "c31c618a",
@@ -250,7 +367,12 @@
     "base.window": "c9ce5324",
     "wheel.tire": "bee65cc8",
     "wheel.wheel": "ee916a45",
-    "door.door": "1ae9e105"
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": [
     "maelstrom_a0cc",
@@ -271,6 +393,15 @@
     "thorton_galena__basic_suburban_06",
     "thorton_galena__basic_suburban_07"
    ],
+   "look_labels": {
+    "thorton_galena__basic_suburban_01": "Suburban",
+    "thorton_galena__basic_suburban_02": "Suburban 02",
+    "thorton_galena__basic_suburban_03": "Suburban 03",
+    "thorton_galena__basic_suburban_04": "Suburban 04",
+    "thorton_galena__basic_suburban_05": "Suburban 05",
+    "thorton_galena__basic_suburban_06": "Suburban 06",
+    "thorton_galena__basic_suburban_07": "Suburban 07"
+   },
    "options": {
     "bumper_front.bumper": "9c10f967",
     "bumper_front.bumper.bumper_f": "c31c618a",
@@ -283,31 +414,12 @@
     "base.window": "c9ce5324",
     "wheel.tire": "bee65cc8",
     "wheel.wheel": "ee916a45",
-    "door.door": "1ae9e105"
-   },
-   "kits": []
-  },
-  {
-   "id": "player_01",
-   "code": "player_01",
-   "label": "V's own",
-   "base_look": "thorton_galena__basic_player_01",
-   "looks": [
-    "thorton_galena__basic_player_01"
-   ],
-   "options": {
-    "bumper_front.bumper": "4bcd4309",
-    "bumper_front.bumper.bumper_f": "c31c618a",
-    "bumper_back.bumper": "e31b86bf",
-    "hood_a.hood": "0666319f",
-    "trunk_a.trunk": "27c711c0",
-    "trunk_a.trunk.trunk_spoiler": "cea97f80",
-    "base.body": "4d643935",
-    "base.interior": "54dc8de3",
-    "base.window": "c9ce5324",
-    "wheel.tire": "3b6fbedc",
-    "wheel.wheel": "9268eac3",
-    "door.door": "1ae9e105"
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": []
   },
@@ -319,6 +431,9 @@
    "looks": [
     "thorton_galena__basic_voodoo_01"
    ],
+   "look_labels": {
+    "thorton_galena__basic_voodoo_01": "Voodoo"
+   },
    "options": {
     "bumper_front.bumper": "9c10f967",
     "bumper_front.bumper.bumper_f": "c31c618a",
@@ -332,7 +447,12 @@
     "base.window": "c9ce5324",
     "wheel.tire": "b3e2a5a8",
     "wheel.wheel": "3c3ac7a5",
-    "door.door": "1ae9e105"
+    "door.door": "1ae9e105",
+    "paint.chasis": "8256e8ed",
+    "paint.engine": "d8a239e0",
+    "paint.fuel_cap": "403bca6d",
+    "paint.mirror_fl_01": "7043ad48",
+    "paint.mirror_fr_01": "24b2c4c0"
    },
    "kits": []
   }
@@ -513,7 +633,7 @@
      ],
      "origins": [
       "style:deathrace_galena",
-      "style:q000_galena_bobas_garage"
+      "style:q000_galena_bobas"
      ]
     }
    ]
@@ -813,7 +933,7 @@
      ],
      "origins": [
       "style:deathrace_galena",
-      "style:q000_galena_bobas_garage"
+      "style:q000_galena_bobas"
      ]
     }
    ]
@@ -1136,7 +1256,7 @@
       "thorton_galena__basic_q000_galena_bobas_garage"
      ],
      "origins": [
-      "style:q000_galena_bobas_garage"
+      "style:q000_galena_bobas"
      ]
     }
    ]
@@ -1265,7 +1385,7 @@
       "style:player_01",
       "style:poor_01",
       "style:poor_09",
-      "style:q000_galena_bobas_garage",
+      "style:q000_galena_bobas",
       "style:sq011_nancys_car",
       "style:steves_car",
       "style:suburban_01",
@@ -1494,7 +1614,7 @@
       "style:player_01",
       "style:poor_01",
       "style:poor_09",
-      "style:q000_galena_bobas_garage",
+      "style:q000_galena_bobas",
       "style:sq011_nancys_car",
       "style:steves_car",
       "style:suburban_01",
@@ -1649,7 +1769,7 @@
       "thorton_galena__basic_q000_galena_bobas_garage"
      ],
      "origins": [
-      "style:q000_galena_bobas_garage",
+      "style:q000_galena_bobas",
       "wreck:q000_galena_bobas_burnt_01"
      ]
     }
@@ -1747,7 +1867,7 @@
       "style:player_01",
       "style:poor_01",
       "style:poor_09",
-      "style:q000_galena_bobas_garage",
+      "style:q000_galena_bobas",
       "style:sq011_nancys_car",
       "style:steves_car",
       "style:suburban_01",
@@ -1986,7 +2106,7 @@
      ],
      "origins": [
       "style:deathrace_galena",
-      "style:q000_galena_bobas_garage"
+      "style:q000_galena_bobas"
      ]
     },
     {
@@ -2252,7 +2372,7 @@
      ],
      "origins": [
       "style:deathrace_galena",
-      "style:q000_galena_bobas_garage"
+      "style:q000_galena_bobas"
      ]
     },
     {
@@ -2534,7 +2654,748 @@
       "style:player_01",
       "style:poor_01",
       "style:poor_09",
-      "style:q000_galena_bobas_garage",
+      "style:q000_galena_bobas",
+      "style:sq011_nancys_car",
+      "style:steves_car",
+      "style:suburban_01",
+      "style:voodoo_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "8256e8ed",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_galena\\entities\\meshes\\v_standard2_thorton_galena__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "yellow_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes",
+      "yellow_brakes_dusty"
+     ],
+     "looks": [
+      "thorton_galena__basic:default",
+      "thorton_galena__basic_burnt_01",
+      "thorton_galena__basic_deathrace_galena",
+      "thorton_galena__basic_deathrace_galena_02",
+      "thorton_galena__basic_gt_01",
+      "thorton_galena__basic_gt_02",
+      "thorton_galena__basic_maelstrom_01",
+      "thorton_galena__basic_player_01",
+      "thorton_galena__basic_poor_01",
+      "thorton_galena__basic_poor_02",
+      "thorton_galena__basic_poor_03",
+      "thorton_galena__basic_poor_04",
+      "thorton_galena__basic_poor_05",
+      "thorton_galena__basic_poor_06",
+      "thorton_galena__basic_poor_07",
+      "thorton_galena__basic_poor_08_gt",
+      "thorton_galena__basic_poor_09",
+      "thorton_galena__basic_poor_10",
+      "thorton_galena__basic_poor_11",
+      "thorton_galena__basic_poor_12",
+      "thorton_galena__basic_poor_13",
+      "thorton_galena__basic_poor_14",
+      "thorton_galena__basic_q000_galena_bobas",
+      "thorton_galena__basic_q000_galena_bobas_burnt_01",
+      "thorton_galena__basic_q000_galena_bobas_garage",
+      "thorton_galena__basic_sq011_nancys_car",
+      "thorton_galena__basic_steves_car",
+      "thorton_galena__basic_suburban_01",
+      "thorton_galena__basic_suburban_02",
+      "thorton_galena__basic_suburban_03",
+      "thorton_galena__basic_suburban_04",
+      "thorton_galena__basic_suburban_05",
+      "thorton_galena__basic_suburban_06",
+      "thorton_galena__basic_suburban_07",
+      "thorton_galena__basic_voodoo_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:deathrace_galena",
+      "style:gt_01",
+      "style:gt_02",
+      "style:maelstrom_01",
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_09",
+      "style:q000_galena_bobas",
+      "style:sq011_nancys_car",
+      "style:steves_car",
+      "style:suburban_01",
+      "style:voodoo_01",
+      "wreck:burnt_01",
+      "wreck:q000_galena_bobas_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.engine",
+   "label": "Engine",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "engine"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "d8a239e0",
+     "code": "engine_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_galena\\entities\\meshes\\v_standard2_thorton_galena__ext01_engine_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "poor_01",
+     "paints": [
+      "poor_01",
+      "q000"
+     ],
+     "looks": [
+      "thorton_galena__basic:default",
+      "thorton_galena__basic_burnt_01",
+      "thorton_galena__basic_deathrace_galena",
+      "thorton_galena__basic_deathrace_galena_02",
+      "thorton_galena__basic_gt_01",
+      "thorton_galena__basic_gt_02",
+      "thorton_galena__basic_maelstrom_01",
+      "thorton_galena__basic_player_01",
+      "thorton_galena__basic_poor_01",
+      "thorton_galena__basic_poor_02",
+      "thorton_galena__basic_poor_03",
+      "thorton_galena__basic_poor_04",
+      "thorton_galena__basic_poor_05",
+      "thorton_galena__basic_poor_06",
+      "thorton_galena__basic_poor_07",
+      "thorton_galena__basic_poor_08_gt",
+      "thorton_galena__basic_poor_09",
+      "thorton_galena__basic_poor_10",
+      "thorton_galena__basic_poor_11",
+      "thorton_galena__basic_poor_12",
+      "thorton_galena__basic_poor_13",
+      "thorton_galena__basic_poor_14",
+      "thorton_galena__basic_q000_galena_bobas",
+      "thorton_galena__basic_q000_galena_bobas_burnt_01",
+      "thorton_galena__basic_q000_galena_bobas_garage",
+      "thorton_galena__basic_sq011_nancys_car",
+      "thorton_galena__basic_steves_car",
+      "thorton_galena__basic_suburban_01",
+      "thorton_galena__basic_suburban_02",
+      "thorton_galena__basic_suburban_03",
+      "thorton_galena__basic_suburban_04",
+      "thorton_galena__basic_suburban_05",
+      "thorton_galena__basic_suburban_06",
+      "thorton_galena__basic_suburban_07",
+      "thorton_galena__basic_voodoo_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:deathrace_galena",
+      "style:gt_01",
+      "style:gt_02",
+      "style:maelstrom_01",
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_09",
+      "style:q000_galena_bobas",
+      "style:sq011_nancys_car",
+      "style:steves_car",
+      "style:suburban_01",
+      "style:voodoo_01",
+      "wreck:burnt_01",
+      "wreck:q000_galena_bobas_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "403bca6d",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_galena\\entities\\meshes\\v_standard2_thorton_galena__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "industrial_01",
+     "paints": [
+      "galena_gt_02",
+      "industrial_02",
+      "industrial_03",
+      "industrial_01",
+      "industrial_06",
+      "industrial_04",
+      "industrial_05",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "voodoo_01",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "q000",
+      "deathrace_01",
+      "steves_car_01",
+      "deathrace_02"
+     ],
+     "looks": [
+      "thorton_galena__basic:default",
+      "thorton_galena__basic_burnt_01",
+      "thorton_galena__basic_deathrace_galena",
+      "thorton_galena__basic_deathrace_galena_02",
+      "thorton_galena__basic_gt_01",
+      "thorton_galena__basic_gt_02",
+      "thorton_galena__basic_maelstrom_01",
+      "thorton_galena__basic_player_01",
+      "thorton_galena__basic_poor_01",
+      "thorton_galena__basic_poor_02",
+      "thorton_galena__basic_poor_03",
+      "thorton_galena__basic_poor_04",
+      "thorton_galena__basic_poor_05",
+      "thorton_galena__basic_poor_06",
+      "thorton_galena__basic_poor_07",
+      "thorton_galena__basic_poor_08_gt",
+      "thorton_galena__basic_poor_09",
+      "thorton_galena__basic_poor_10",
+      "thorton_galena__basic_poor_11",
+      "thorton_galena__basic_poor_12",
+      "thorton_galena__basic_poor_13",
+      "thorton_galena__basic_poor_14",
+      "thorton_galena__basic_q000_galena_bobas",
+      "thorton_galena__basic_q000_galena_bobas_burnt_01",
+      "thorton_galena__basic_q000_galena_bobas_garage",
+      "thorton_galena__basic_sq011_nancys_car",
+      "thorton_galena__basic_steves_car",
+      "thorton_galena__basic_suburban_01",
+      "thorton_galena__basic_suburban_02",
+      "thorton_galena__basic_suburban_03",
+      "thorton_galena__basic_suburban_04",
+      "thorton_galena__basic_suburban_05",
+      "thorton_galena__basic_suburban_06",
+      "thorton_galena__basic_suburban_07",
+      "thorton_galena__basic_voodoo_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:deathrace_galena",
+      "style:gt_01",
+      "style:gt_02",
+      "style:maelstrom_01",
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_09",
+      "style:q000_galena_bobas",
+      "style:sq011_nancys_car",
+      "style:steves_car",
+      "style:suburban_01",
+      "style:voodoo_01",
+      "wreck:burnt_01",
+      "wreck:q000_galena_bobas_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.junk_fuelcell",
+   "label": "Junk fuelcell",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "junk_fuelcell"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "51f231a8",
+     "code": "junk_fuelcell_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_galena\\entities\\meshes\\v_standard2_thorton_galena__ext01_junk_fuelcell_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "color_02",
+     "paints": [
+      "color_02",
+      "color_03"
+     ],
+     "looks": [
+      "thorton_galena__basic_player_01",
+      "thorton_galena__basic_poor_09",
+      "thorton_galena__basic_poor_10",
+      "thorton_galena__basic_poor_11",
+      "thorton_galena__basic_poor_12",
+      "thorton_galena__basic_poor_13",
+      "thorton_galena__basic_poor_14",
+      "thorton_galena__basic_suburban_01",
+      "thorton_galena__basic_suburban_02",
+      "thorton_galena__basic_suburban_04",
+      "thorton_galena__basic_suburban_07"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:poor_09",
+      "style:suburban_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.junk_solar",
+   "label": "Junk solar",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "junk_solar"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "513cea78",
+     "code": "junk_solar_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_galena\\entities\\meshes\\v_standard2_thorton_galena__ext01_junk_solar_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "color_03",
+     "paints": [
+      "color_02",
+      "color_03"
+     ],
+     "looks": [
+      "thorton_galena__basic_player_01",
+      "thorton_galena__basic_poor_09",
+      "thorton_galena__basic_poor_10",
+      "thorton_galena__basic_poor_11",
+      "thorton_galena__basic_poor_12",
+      "thorton_galena__basic_poor_13",
+      "thorton_galena__basic_poor_14",
+      "thorton_galena__basic_suburban_01",
+      "thorton_galena__basic_suburban_02",
+      "thorton_galena__basic_suburban_04",
+      "thorton_galena__basic_suburban_07"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:poor_09",
+      "style:suburban_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl_01",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "7043ad48",
+     "code": "door_fl_mirror_02",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_galena\\entities\\meshes\\v_standard2_thorton_galena__ext01_door_fl_mirror_02.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "deathrace_01",
+     "paints": [
+      "galena_gt_02",
+      "industrial_02",
+      "industrial_03",
+      "industrial_01",
+      "industrial_06",
+      "industrial_04",
+      "industrial_05",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "voodoo_01",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "q000",
+      "deathrace_01",
+      "steves_car_01"
+     ],
+     "looks": [
+      "thorton_galena__basic:default",
+      "thorton_galena__basic_deathrace_galena",
+      "thorton_galena__basic_deathrace_galena_02",
+      "thorton_galena__basic_gt_01",
+      "thorton_galena__basic_gt_02",
+      "thorton_galena__basic_maelstrom_01",
+      "thorton_galena__basic_player_01",
+      "thorton_galena__basic_poor_01",
+      "thorton_galena__basic_poor_02",
+      "thorton_galena__basic_poor_03",
+      "thorton_galena__basic_poor_04",
+      "thorton_galena__basic_poor_05",
+      "thorton_galena__basic_poor_06",
+      "thorton_galena__basic_poor_07",
+      "thorton_galena__basic_poor_08_gt",
+      "thorton_galena__basic_poor_09",
+      "thorton_galena__basic_poor_10",
+      "thorton_galena__basic_poor_11",
+      "thorton_galena__basic_poor_12",
+      "thorton_galena__basic_poor_13",
+      "thorton_galena__basic_poor_14",
+      "thorton_galena__basic_q000_galena_bobas",
+      "thorton_galena__basic_q000_galena_bobas_garage",
+      "thorton_galena__basic_sq011_nancys_car",
+      "thorton_galena__basic_steves_car",
+      "thorton_galena__basic_suburban_01",
+      "thorton_galena__basic_suburban_02",
+      "thorton_galena__basic_suburban_03",
+      "thorton_galena__basic_suburban_04",
+      "thorton_galena__basic_suburban_05",
+      "thorton_galena__basic_suburban_06",
+      "thorton_galena__basic_suburban_07",
+      "thorton_galena__basic_voodoo_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:deathrace_galena",
+      "style:gt_01",
+      "style:gt_02",
+      "style:maelstrom_01",
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_09",
+      "style:q000_galena_bobas",
+      "style:sq011_nancys_car",
+      "style:steves_car",
+      "style:suburban_01",
+      "style:voodoo_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fr_01",
+   "label": "Mirror front right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fr_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "24b2c4c0",
+     "code": "door_fr_mirror_02",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_galena\\entities\\meshes\\v_standard2_thorton_galena__ext01_door_fr_mirror_02.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "deathrace_01",
+     "paints": [
+      "galena_gt_02",
+      "industrial_02",
+      "industrial_03",
+      "industrial_01",
+      "industrial_06",
+      "industrial_04",
+      "industrial_05",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "voodoo_01",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "q000",
+      "deathrace_01",
+      "steves_car_01"
+     ],
+     "looks": [
+      "thorton_galena__basic:default",
+      "thorton_galena__basic_deathrace_galena",
+      "thorton_galena__basic_deathrace_galena_02",
+      "thorton_galena__basic_gt_01",
+      "thorton_galena__basic_gt_02",
+      "thorton_galena__basic_maelstrom_01",
+      "thorton_galena__basic_player_01",
+      "thorton_galena__basic_poor_01",
+      "thorton_galena__basic_poor_02",
+      "thorton_galena__basic_poor_03",
+      "thorton_galena__basic_poor_04",
+      "thorton_galena__basic_poor_05",
+      "thorton_galena__basic_poor_06",
+      "thorton_galena__basic_poor_07",
+      "thorton_galena__basic_poor_08_gt",
+      "thorton_galena__basic_poor_09",
+      "thorton_galena__basic_poor_10",
+      "thorton_galena__basic_poor_11",
+      "thorton_galena__basic_poor_12",
+      "thorton_galena__basic_poor_13",
+      "thorton_galena__basic_poor_14",
+      "thorton_galena__basic_q000_galena_bobas",
+      "thorton_galena__basic_q000_galena_bobas_garage",
+      "thorton_galena__basic_sq011_nancys_car",
+      "thorton_galena__basic_steves_car",
+      "thorton_galena__basic_suburban_01",
+      "thorton_galena__basic_suburban_02",
+      "thorton_galena__basic_suburban_03",
+      "thorton_galena__basic_suburban_04",
+      "thorton_galena__basic_suburban_05",
+      "thorton_galena__basic_suburban_06",
+      "thorton_galena__basic_suburban_07",
+      "thorton_galena__basic_voodoo_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:deathrace_galena",
+      "style:gt_01",
+      "style:gt_02",
+      "style:maelstrom_01",
+      "style:player_01",
+      "style:poor_01",
+      "style:poor_09",
+      "style:q000_galena_bobas",
       "style:sq011_nancys_car",
       "style:steves_car",
       "style:suburban_01",
@@ -2932,7 +3793,7 @@
    "made_for": [],
    "needs": [],
    "origins": [
-    "style:q000_galena_bobas_garage",
+    "style:q000_galena_bobas",
     "wreck:q000_galena_bobas_burnt_01"
    ]
   },
@@ -3003,7 +3864,7 @@
    "needs": [],
    "origins": [
     "style:deathrace_galena",
-    "style:q000_galena_bobas_garage"
+    "style:q000_galena_bobas"
    ]
   },
   {
@@ -3118,7 +3979,7 @@
    ],
    "needs": [],
    "origins": [
-    "style:q000_galena_bobas_garage"
+    "style:q000_galena_bobas"
    ]
   },
   {
@@ -3323,6 +4184,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -3388,13 +4264,28 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
   "thorton_galena__basic_q000_galena_bobas_garage": {
    "app": "base\\vehicles\\appearances\\standard\\thorton_galena__basic.app",
    "app_look": "q000_galena_bobas_garage",
-   "style": "q000_galena_bobas_garage",
+   "style": "q000_galena_bobas",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -3459,6 +4350,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -3524,6 +4430,27 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -3589,6 +4516,27 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -3654,13 +4602,34 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
   "thorton_galena__basic_q000_galena_bobas": {
    "app": "base\\vehicles\\appearances\\standard\\thorton_galena__basic.app",
    "app_look": "q000_galena_bobas",
-   "style": "q000_galena_bobas_garage",
+   "style": "q000_galena_bobas",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -3725,6 +4694,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -3790,6 +4774,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -3852,6 +4851,27 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -3914,6 +4934,27 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -3979,6 +5020,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4044,6 +5100,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4106,6 +5177,27 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4171,6 +5263,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4236,6 +5343,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4304,6 +5426,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4327,6 +5464,15 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4392,6 +5538,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4454,6 +5615,27 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4522,6 +5704,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4584,6 +5781,27 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4649,6 +5867,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4717,6 +5950,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4782,6 +6030,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4847,6 +6110,27 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4912,6 +6196,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4980,6 +6279,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -5042,6 +6356,27 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -5101,6 +6436,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -5166,6 +6516,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -5231,6 +6596,27 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -5290,6 +6676,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -5355,6 +6756,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -5390,6 +6806,15 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

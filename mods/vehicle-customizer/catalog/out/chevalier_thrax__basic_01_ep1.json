@@ -25,6 +25,9 @@
    "looks": [
     "chevalier_thrax__basic_mq304"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_mq304": "Mq304"
+   },
    "options": {
     "bumper_front.bumper": "8c29b058",
     "bumper_back.bumper": "4d7dcd52",
@@ -39,7 +42,8 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "1841557d",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "sticker_aef3"
@@ -53,6 +57,9 @@
    "looks": [
     "chevalier_thrax__basic_scavenger_01"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_scavenger_01": "Scavenger"
+   },
    "options": {
     "hood_a.hood": "74d2069a",
     "trunk_a.trunk": "0ee55df8",
@@ -65,7 +72,8 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "58830e45",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "scavengers_6428",
@@ -81,6 +89,9 @@
    "looks": [
     "chevalier_thrax__basic_scavenger_02"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_scavenger_02": "Scavenger 02"
+   },
    "options": {
     "trunk_a.trunk": "0ee55df8",
     "base.body": "efde60e5",
@@ -92,7 +103,9 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "58830e45",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd",
+    "paint.v_standard2_chevalier_thrax__ext01_cage_01": "6a85b86e"
    },
    "kits": [
     "scavengers_6b10",
@@ -2067,6 +2080,189 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "4b2d63dd",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_chevalier_thrax\\entities\\meshes\\v_standard2_chevalier_thrax__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "combat_cab_01",
+     "paints": [
+      "valentinos_01",
+      "valentinos_02",
+      "6th_street_black_01",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "rich_01",
+      "maelstrom_red_01",
+      "maelstrom_01",
+      "6th_street_grey_01",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_01",
+      "urban_02",
+      "combat_cab_01",
+      "deathrace_01"
+     ],
+     "looks": [
+      "chevalier_thrax__basic:6th_street_01",
+      "chevalier_thrax__basic:burnt_01",
+      "chevalier_thrax__basic:combat_cab_01",
+      "chevalier_thrax__basic:deathrace_01",
+      "chevalier_thrax__basic:default",
+      "chevalier_thrax__basic:maelstrom_01",
+      "chevalier_thrax__basic:mafia_01",
+      "chevalier_thrax__basic:player_01",
+      "chevalier_thrax__basic:poor_01",
+      "chevalier_thrax__basic:poor_02",
+      "chevalier_thrax__basic:poor_03",
+      "chevalier_thrax__basic:suburban_01",
+      "chevalier_thrax__basic:suburban_02",
+      "chevalier_thrax__basic:suburban_03",
+      "chevalier_thrax__basic:suburban_04",
+      "chevalier_thrax__basic:suburban_05",
+      "chevalier_thrax__basic:suburban_06",
+      "chevalier_thrax__basic:suburban_07",
+      "chevalier_thrax__basic:urban_01",
+      "chevalier_thrax__basic:valentinos_01",
+      "chevalier_thrax__basic:valentinos_02",
+      "chevalier_thrax__basic_burnt_01",
+      "chevalier_thrax__basic_mq304",
+      "chevalier_thrax__basic_scavenger_01",
+      "chevalier_thrax__basic_scavenger_02",
+      "chevalier_thrax__dex_limo:default",
+      "chevalier_thrax__dex_limo:q001_dex_limo"
+     ],
+     "origins": [
+      "look:6th_street_01",
+      "look:burnt_01",
+      "look:combat_cab_01",
+      "look:deathrace_01",
+      "look:default",
+      "look:maelstrom_01",
+      "look:mafia_01",
+      "look:player_01",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:q001_dex_limo",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:urban_01",
+      "look:valentinos_01",
+      "look:valentinos_02",
+      "style:mq304",
+      "style:scavenger_01",
+      "style:scavenger_02",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_standard2_chevalier_thrax__ext01_cage_01",
+   "label": "Cage",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_standard2_chevalier_thrax__ext01_cage_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "6a85b86e",
+     "code": "junk_enginebay_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_archer_quartz\\entities\\meshes\\v_standard2_archer_quartz__ext01_junk_enginebay_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent",
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "color_02",
+     "paints": [
+      "color_02",
+      "color_03"
+     ],
+     "looks": [
+      "chevalier_thrax__basic_scavenger_02"
+     ],
+     "origins": [
+      "style:scavenger_02"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -3409,6 +3605,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3474,6 +3673,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3530,6 +3732,12 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.v_standard2_chevalier_thrax__ext01_cage_01": {
+     "all": "v_standard2_chevalier_thrax__ext01_cage_01"
     }
    }
   },
@@ -3589,6 +3797,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

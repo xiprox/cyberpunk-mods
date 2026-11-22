@@ -6,7 +6,7 @@ STYLES (1; a style's other looks are its factory paints)
   concrete_truck_01        Concrete truck   1 looks
 WRECKS: concrete_truck_burnt_01
 
-SLOTS (7)
+SLOTS (8)
   Body [base.body] (Base): 1 options
     body_01                                        17 paints  26 looks  [look: burnt_01] [look: container_truck_01] [look: container_truck_02] [look: container_truck_03] [look: container_truck_04] ...
   Interior [base.interior] (Base): 1 options
@@ -21,5 +21,7 @@ SLOTS (7)
     bumper_f_01                                    17 paints   9 looks  [look: container_truck_01] [look: container_truck_02] [look: container_truck_03] [look: container_truck_04] [look: container_truck_05] ...
   Tires (b) [wheel_b.tire] (wheel_front_left_b, wheel_front_right_b): 1 options
     tire_01                                         4 paints  20 looks  [look: container_truck_01] [look: container_truck_02] [look: container_truck_03] [look: container_truck_04] [look: container_truck_05] ...
+  Bumper back [paint.bumper_b_01] (Base): 1 options
+    bumper_b_01                                    17 paints  26 looks  [look: burnt_01] [look: container_truck_01] [look: container_truck_02] [look: container_truck_03] [look: container_truck_04] ...
 
 KITS (0)

@@ -16,11 +16,14 @@
   {
    "id": "chevalier_legatus_basic_legatus_01",
    "code": "chevalier_legatus_basic_legatus_01",
-   "label": "Chevalier legatus basic legatus",
+   "label": "Legatus",
    "base_look": "chevalier_legatus_basic_legatus_01",
    "looks": [
     "chevalier_legatus_basic_legatus_01"
    ],
+   "look_labels": {
+    "chevalier_legatus_basic_legatus_01": "Legatus"
+   },
    "options": {
     "base.seat.seats_f": "a63076e1"
    },
@@ -29,11 +32,14 @@
   {
    "id": "chevalier_legatus_basic_legatus_aquila_01",
    "code": "chevalier_legatus_basic_legatus_aquila_01",
-   "label": "Chevalier legatus basic legatus aquila",
+   "label": "Legatus 450 Aquila",
    "base_look": "chevalier_legatus_basic_legatus_aquila_01",
    "looks": [
     "chevalier_legatus_basic_legatus_aquila_01"
    ],
+   "look_labels": {
+    "chevalier_legatus_basic_legatus_aquila_01": "Legatus 450 Aquila"
+   },
    "options": {
     "base.seat.seats_f": "e8093891"
    },
@@ -79,7 +85,7 @@
     {
      "id": "e8093891",
      "code": "seats_f_01",
-     "vehicle": "v_utility4_chevalier_legatus",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\utility\\v_utility4_chevalier_legatus\\entities\\meshes\\v_utility4_chevalier_legatus__int01_seats_f_01.mesh"
      },
@@ -103,7 +109,7 @@
     {
      "id": "a63076e1",
      "code": "seats_fl_01",
-     "vehicle": "v_utility4_chevalier_legatus",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\utility\\v_utility4_chevalier_legatus\\entities\\meshes\\v_utility4_chevalier_centurion__int01_seats_fl_01.mesh"
      },

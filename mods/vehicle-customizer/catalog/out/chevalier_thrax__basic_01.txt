@@ -17,8 +17,8 @@ STYLES (9; a style's other looks are its factory paints)
   suburban_01              Suburban         8 looks
                                             paints: suburban_02, suburban_03, suburban_04, suburban_05, suburban_06, suburban_07, mafia_01
                                             kits: stickers_sensors_01
-  urban_01                 Urban            2 looks
-                                            paints: player_01
+  player_01                Thrax 388 Jefferson 2 looks
+                                            paints: urban_01
                                             kits: stickers_sensors_01
   valentinos_01            Valentinos       1 looks
                                             kits: door_fl_6th_street_sticker_01, stickers_sensors_01, kit_valentinos_doors_trunk, kit_valentinos_body_doors
@@ -26,7 +26,7 @@ STYLES (9; a style's other looks are its factory paints)
                                             kits: stickers_sensors_01, kit_valentinos_doors_trunk, kit_valentinos_body_doors_hood_trunk
 WRECKS: burnt_01
 
-SLOTS (14)
+SLOTS (16)
   Front bumper [bumper_front.bumper] (bumper_front): 1 options
     bumper_f_01                                    21 paints  23 looks  [look: default] [look: mq304] [look: q001_dex_limo] [style: 6th Street] [style: Combat cab] ...
   Rear bumper [bumper_back.bumper] (bumper_back): 1 options
@@ -53,7 +53,7 @@ SLOTS (14)
     tire_generic_01                                 7 paints  25 looks  [look: default] [look: mq304] [look: q001_dex_limo] [look: scavenger_01] [look: scavenger_02] ...
   Rims [wheel.wheel] (wheel_front_left, wheel_front_right, wheel_back_left, wheel_back_right): 4 options
     wheel_01                                        7 paints  16 looks  [look: default] [look: mq304] [look: q001_dex_limo] [style: 6th Street] [style: Combat cab] ...
-    quartz_wheel_03                                 5 paints   4 looks  [style: Deathrace] [style: Urban] [style: Valentinos 02]
+    quartz_wheel_03                                 5 paints   4 looks  [style: Deathrace] [style: Thrax 388 Jefferson] [style: Valentinos 02]
     wheel_02                                        1 paints   3 looks  [style: Poor]
     wheel_02 + quartz_wheel_03                      1 paints   2 looks  [look: scavenger_01] [look: scavenger_02]
   Doors [door.door] (door_front_left_a, door_front_right_a, door_back_left_a, door_back_right_a): 2 options
@@ -61,6 +61,10 @@ SLOTS (14)
     door_01                                        21 paints   2 looks  [look: default] [look: q001_dex_limo]
   Side windows [window.window] (window_front_left_a, window_front_right_a, window_back_left_a, window_back_right_a): 1 options
     window_01                                       3 paints  25 looks  [look: default] [look: mq304] [look: q001_dex_limo] [look: scavenger_01] [look: scavenger_02] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                     21 paints  27 looks  [look: burnt_01] [look: default] [look: mq304] [look: q001_dex_limo] [look: scavenger_01] ...
+  Cage [paint.v_standard2_chevalier_thrax__ext01_cage_01] (Base): 1 options
+    junk_enginebay_01                               2 paints   1 looks  [look: scavenger_02]
 
 KITS (14)
   door_fl_6th_street_sticker_01                  1 parts   3 looks  [style: 6th Street] [style: Deathrace] [style: Valentinos]

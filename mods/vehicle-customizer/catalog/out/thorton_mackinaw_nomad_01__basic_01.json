@@ -15,46 +15,62 @@
  ],
  "styles": [
   {
-   "id": "thorton_mackinaw_nomad_deathrace_01",
-   "code": "thorton_mackinaw_nomad_deathrace_01",
-   "label": "Thorton mackinaw nomad deathrace",
-   "base_look": "thorton_mackinaw_nomad_deathrace_01",
-   "looks": [
-    "thorton_mackinaw_nomad_deathrace_01",
-    "thorton_mackinaw_nomad_saguaro_01"
-   ],
-   "options": {
-    "bumper_back.bumper": "45377cf5",
-    "trunk_a.trunk": "01ef1900",
-    "trunk_a.trunk.trunk_b": "25a22a54",
-    "base.body": "48844911",
-    "wheel.wheel": "7298bb6d",
-    "door.door": "94cbf000"
-   },
-   "kits": [
-    "nomad_31a7",
-    "nomad_d667"
-   ]
-  },
-  {
    "id": "thorton_mackinaw_nomad_panams_truck",
    "code": "thorton_mackinaw_nomad_panams_truck",
-   "label": "Thorton mackinaw nomad panams truck",
+   "label": "Panams truck",
    "base_look": "thorton_mackinaw_nomad_panams_truck",
    "looks": [
     "thorton_mackinaw_nomad_panams_truck",
     "thorton_mackinaw_nomad_panams_truck_q103"
    ],
+   "look_labels": {
+    "thorton_mackinaw_nomad_panams_truck": "Panams truck",
+    "thorton_mackinaw_nomad_panams_truck_q103": "Panams truck q103"
+   },
    "options": {
     "bumper_back.bumper": "45377cf5",
     "trunk_a.trunk": "01ef1900",
     "trunk_a.trunk.trunk_b": "25a22a54",
     "base.body": "48844911",
     "wheel.wheel": "3a2dfefd",
-    "door.door": "94cbf000"
+    "door.door": "94cbf000",
+    "paint.fuel_cap": "a0606fd5",
+    "paint.roof_hatch": "e1d1cd7d",
+    "paint.v_common_nomad_part__ext01_sensor_medium_02": "5a18f1a0",
+    "paint.v_common_nomad_part__ext01_sensor_medium_6448": "f7eb4c44"
    },
    "kits": [
     "nomad_a5f8",
+    "nomad_d667"
+   ]
+  },
+  {
+   "id": "thorton_mackinaw_nomad_saguaro_01",
+   "code": "thorton_mackinaw_nomad_saguaro_01",
+   "label": "Saguaro",
+   "base_look": "thorton_mackinaw_nomad_saguaro_01",
+   "looks": [
+    "thorton_mackinaw_nomad_saguaro_01",
+    "thorton_mackinaw_nomad_deathrace_01"
+   ],
+   "look_labels": {
+    "thorton_mackinaw_nomad_saguaro_01": "Saguaro",
+    "thorton_mackinaw_nomad_deathrace_01": "Deathrace"
+   },
+   "options": {
+    "bumper_back.bumper": "45377cf5",
+    "trunk_a.trunk": "01ef1900",
+    "trunk_a.trunk.trunk_b": "25a22a54",
+    "base.body": "48844911",
+    "wheel.wheel": "7298bb6d",
+    "door.door": "94cbf000",
+    "paint.fuel_cap": "a0606fd5",
+    "paint.roof_hatch": "e1d1cd7d",
+    "paint.v_common_nomad_part__ext01_sensor_medium_02": "5a18f1a0",
+    "paint.v_common_nomad_part__ext01_sensor_medium_6448": "f7eb4c44"
+   },
+   "kits": [
+    "nomad_31a7",
     "nomad_d667"
    ]
   }
@@ -120,8 +136,8 @@
      ],
      "origins": [
       "look:default",
-      "style:thorton_mackinaw_nomad_deathrace_01",
-      "style:thorton_mackinaw_nomad_panams_truck"
+      "style:thorton_mackinaw_nomad_panams_truck",
+      "style:thorton_mackinaw_nomad_saguaro_01"
      ]
     }
    ]
@@ -183,8 +199,8 @@
      ],
      "origins": [
       "look:default",
-      "style:thorton_mackinaw_nomad_deathrace_01",
-      "style:thorton_mackinaw_nomad_panams_truck"
+      "style:thorton_mackinaw_nomad_panams_truck",
+      "style:thorton_mackinaw_nomad_saguaro_01"
      ]
     }
    ]
@@ -244,8 +260,8 @@
      ],
      "origins": [
       "look:default",
-      "style:thorton_mackinaw_nomad_deathrace_01",
-      "style:thorton_mackinaw_nomad_panams_truck"
+      "style:thorton_mackinaw_nomad_panams_truck",
+      "style:thorton_mackinaw_nomad_saguaro_01"
      ]
     }
    ]
@@ -308,8 +324,8 @@
      ],
      "origins": [
       "look:default",
-      "style:thorton_mackinaw_nomad_deathrace_01",
       "style:thorton_mackinaw_nomad_panams_truck",
+      "style:thorton_mackinaw_nomad_saguaro_01",
       "wreck:thorton_mackinaw_nomad_burnt_01"
      ]
     }
@@ -417,7 +433,7 @@
     {
      "id": "7298bb6d",
      "code": "wheel_01",
-     "vehicle": "Mackinaw MTL1",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard3_thorton_mackinaw\\entities\\meshes\\v_standard3_thorton_mackinaw__ext01_wheel_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard3_thorton_mackinaw\\entities\\meshes\\v_standard3_thorton_mackinaw__ext01_wheel_fl_01.mesh",
@@ -441,7 +457,7 @@
       "thorton_mackinaw_nomad_saguaro_01"
      ],
      "origins": [
-      "style:thorton_mackinaw_nomad_deathrace_01"
+      "style:thorton_mackinaw_nomad_saguaro_01"
      ]
     }
    ]
@@ -534,8 +550,279 @@
      ],
      "origins": [
       "look:default",
-      "style:thorton_mackinaw_nomad_deathrace_01",
-      "style:thorton_mackinaw_nomad_panams_truck"
+      "style:thorton_mackinaw_nomad_panams_truck",
+      "style:thorton_mackinaw_nomad_saguaro_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "a0606fd5",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_thorton_mackinaw\\entities\\meshes\\v_standard3_thorton_mackinaw__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "panam",
+     "paints": [
+      "camo_01",
+      "valentinos_01",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_04",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "poor_08",
+      "deathrace",
+      "panam"
+     ],
+     "looks": [
+      "thorton_mackinaw_nomad:default",
+      "thorton_mackinaw_nomad_burnt_01",
+      "thorton_mackinaw_nomad_deathrace_01",
+      "thorton_mackinaw_nomad_panams_truck",
+      "thorton_mackinaw_nomad_panams_truck_q103",
+      "thorton_mackinaw_nomad_saguaro_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:thorton_mackinaw_nomad_panams_truck",
+      "style:thorton_mackinaw_nomad_saguaro_01",
+      "wreck:thorton_mackinaw_nomad_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.roof_hatch",
+   "label": "Roof hatch",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "roofhatch"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "roof_hatch"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "e1d1cd7d",
+     "code": "roofhatch_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_thorton_mackinaw_nomad\\entities\\meshes\\v_standard3_thorton_mackinaw_nomad__ext01_roofhatch_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "deathrace_01",
+     "paints": [
+      "deathrace_01",
+      "damage"
+     ],
+     "looks": [
+      "thorton_mackinaw_nomad:default",
+      "thorton_mackinaw_nomad_burnt_01",
+      "thorton_mackinaw_nomad_deathrace_01",
+      "thorton_mackinaw_nomad_panams_truck",
+      "thorton_mackinaw_nomad_panams_truck_q103",
+      "thorton_mackinaw_nomad_saguaro_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:thorton_mackinaw_nomad_panams_truck",
+      "style:thorton_mackinaw_nomad_saguaro_01",
+      "wreck:thorton_mackinaw_nomad_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_common_nomad_part__ext01_sensor_medium_02",
+   "label": "Sensor medium",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_common_nomad_part__ext01_sensor_medium_02"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "5a18f1a0",
+     "code": "sensor_medium_02",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\common\\parts\\v_common__nomad\\entities\\meshes\\v_common_nomad_part__ext01_sensor_medium_02.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "dusty_01",
+     "paints": [
+      "dirt",
+      "dusty_01"
+     ],
+     "looks": [
+      "thorton_mackinaw_nomad:default",
+      "thorton_mackinaw_nomad_deathrace_01",
+      "thorton_mackinaw_nomad_panams_truck",
+      "thorton_mackinaw_nomad_panams_truck_q103",
+      "thorton_mackinaw_nomad_saguaro_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:thorton_mackinaw_nomad_panams_truck",
+      "style:thorton_mackinaw_nomad_saguaro_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_common_nomad_part__ext01_sensor_medium_6448",
+   "label": "Sensor medium",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_common_nomad_part__ext01_sensor_medium_6448"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "f7eb4c44",
+     "code": "sensor_medium_02",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\common\\parts\\v_common__nomad\\entities\\meshes\\v_common_nomad_part__ext01_sensor_medium_02.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "dusty_01",
+     "paints": [
+      "dirt",
+      "dusty_01"
+     ],
+     "looks": [
+      "thorton_mackinaw_nomad:default",
+      "thorton_mackinaw_nomad_deathrace_01",
+      "thorton_mackinaw_nomad_panams_truck",
+      "thorton_mackinaw_nomad_panams_truck_q103",
+      "thorton_mackinaw_nomad_saguaro_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:thorton_mackinaw_nomad_panams_truck",
+      "style:thorton_mackinaw_nomad_saguaro_01"
      ]
     }
    ]
@@ -770,8 +1057,8 @@
    "needs": [],
    "origins": [
     "look:default",
-    "style:thorton_mackinaw_nomad_deathrace_01",
     "style:thorton_mackinaw_nomad_panams_truck",
+    "style:thorton_mackinaw_nomad_saguaro_01",
     "wreck:thorton_mackinaw_nomad_burnt_01"
    ]
   },
@@ -980,7 +1267,7 @@
    "needs": [],
    "origins": [
     "look:default",
-    "style:thorton_mackinaw_nomad_deathrace_01",
+    "style:thorton_mackinaw_nomad_saguaro_01",
     "wreck:thorton_mackinaw_nomad_burnt_01"
    ]
   }
@@ -989,7 +1276,7 @@
   "thorton_mackinaw_nomad_deathrace_01": {
    "app": "base\\vehicles\\appearances\\standard\\thorton_mackinaw_nomad.app",
    "app_look": "deathrace_01",
-   "style": "thorton_mackinaw_nomad_deathrace_01",
+   "style": "thorton_mackinaw_nomad_saguaro_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1038,6 +1325,18 @@
     },
     "base.interior": {
      "all": "v_standard3_thorton_mackinaw_nomad__int01_interior_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.roof_hatch": {
+     "all": "roof_hatch"
+    },
+    "paint.v_common_nomad_part__ext01_sensor_medium_02": {
+     "all": "v_common_nomad_part__ext01_sensor_medium_02"
+    },
+    "paint.v_common_nomad_part__ext01_sensor_medium_6448": {
+     "all": "v_common_nomad_part__ext01_sensor_medium_6448"
     }
    }
   },
@@ -1093,6 +1392,18 @@
     },
     "base.interior": {
      "all": "v_standard3_thorton_mackinaw_nomad__int01_interior_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.roof_hatch": {
+     "all": "roof_hatch"
+    },
+    "paint.v_common_nomad_part__ext01_sensor_medium_02": {
+     "all": "v_common_nomad_part__ext01_sensor_medium_02"
+    },
+    "paint.v_common_nomad_part__ext01_sensor_medium_6448": {
+     "all": "v_common_nomad_part__ext01_sensor_medium_6448"
     }
    }
   },
@@ -1107,6 +1418,12 @@
     },
     "base.interior": {
      "all": "v_standard3_thorton_mackinaw_nomad__int01_interior_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.roof_hatch": {
+     "all": "roof_hatch"
     }
    }
   },
@@ -1162,13 +1479,25 @@
     },
     "base.interior": {
      "all": "v_standard3_thorton_mackinaw_nomad__int01_interior_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.roof_hatch": {
+     "all": "roof_hatch"
+    },
+    "paint.v_common_nomad_part__ext01_sensor_medium_02": {
+     "all": "v_common_nomad_part__ext01_sensor_medium_02"
+    },
+    "paint.v_common_nomad_part__ext01_sensor_medium_6448": {
+     "all": "v_common_nomad_part__ext01_sensor_medium_6448"
     }
    }
   },
   "thorton_mackinaw_nomad_saguaro_01": {
    "app": "base\\vehicles\\appearances\\standard\\thorton_mackinaw_nomad.app",
    "app_look": "saguaro_01",
-   "style": "thorton_mackinaw_nomad_deathrace_01",
+   "style": "thorton_mackinaw_nomad_saguaro_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -1217,6 +1546,18 @@
     },
     "base.interior": {
      "all": "v_standard3_thorton_mackinaw_nomad__int01_interior_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.roof_hatch": {
+     "all": "roof_hatch"
+    },
+    "paint.v_common_nomad_part__ext01_sensor_medium_02": {
+     "all": "v_common_nomad_part__ext01_sensor_medium_02"
+    },
+    "paint.v_common_nomad_part__ext01_sensor_medium_6448": {
+     "all": "v_common_nomad_part__ext01_sensor_medium_6448"
     }
    }
   }

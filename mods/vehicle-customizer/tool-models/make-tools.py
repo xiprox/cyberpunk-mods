@@ -46,15 +46,15 @@ TEXTS = [
 # and its neighbours) all set Metalness 0 and keep the smooth default surface, so they behave like glass. Metalness left at 0.9
 # turned the screen into a white sheet in the sun, and RoughnessScale 0.85 into a flat grey board (user's screenshots, 2026-11-08).
 # Their default RoughnessScale of 0.1 still spread the sun into a soft blob and read as plastic (user, with path tracing on), so
-# ours is much smoother, for crisp reflections like hard glass. EmissiveEV is above their indoor 2.5 to 4 because the text has
-# to hold up in daylight. To tune by eye in the game.
+# ours is much smoother, for crisp reflections like hard glass. EmissiveEV is in stops (each +1 doubles it); their indoor screens
+# are 2.5 to 4, and the text has to hold up in daylight too. To tune by eye in the game.
 SCREEN_VALUES = [
     {"$type": "Vector4", "IntensityPerLayer": {"$type": "Vector4", "W": 0, "X": 1, "Y": 0, "Z": 0}},
     {"$type": "Float", "ScanlinesIntensity": 0.1},
     {"$type": "Float", "LayersSeparation": 0.0},
     {"$type": "Float", "Metalness": 0.0},
     {"$type": "Float", "RoughnessScale": 0.05},  # 0.02 was a mirror, a little too sharp (user)
-    {"$type": "Float", "EmissiveEV": 6.0},  # with nothing over the menu any more, 9 bloomed (user)
+    {"$type": "Float", "EmissiveEV": 3.0},  # with nothing over the menu any more, 9 bloomed and 6 still glowed too much (user)
 ]
 # The placeholder body's flat material, on the engine's plain metal.
 BODY_VALUES = [

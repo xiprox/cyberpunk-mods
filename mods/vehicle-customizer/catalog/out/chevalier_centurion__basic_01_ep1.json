@@ -19,7 +19,7 @@
   {
    "id": "chevalier_centurion_basic_dumptruck_poor_01",
    "code": "chevalier_centurion_basic_dumptruck_poor_01",
-   "label": "Chevalier centurion basic dumptruck poor",
+   "label": "Poor",
    "base_look": "chevalier_centurion_basic_dumptruck_poor_01",
    "looks": [
     "chevalier_centurion_basic_dumptruck_poor_01",
@@ -34,6 +34,19 @@
     "chevalier_centurion_basic_dumptruck_suburban_04",
     "chevalier_centurion_basic_dumptruck_suburban_05"
    ],
+   "look_labels": {
+    "chevalier_centurion_basic_dumptruck_poor_01": "Poor",
+    "chevalier_centurion_basic_dumptruck_poor_02": "Poor 02",
+    "chevalier_centurion_basic_dumptruck_poor_03": "Poor 03",
+    "chevalier_centurion_basic_dumptruck_poor_04": "Poor 04",
+    "chevalier_centurion_basic_dumptruck_poor_05": "Poor 05",
+    "chevalier_centurion_basic_dumptruck_poor_06": "Poor 06",
+    "chevalier_centurion_basic_dumptruck_suburban_01": "Suburban",
+    "chevalier_centurion_basic_dumptruck_suburban_02": "Suburban 02",
+    "chevalier_centurion_basic_dumptruck_suburban_03": "Suburban 03",
+    "chevalier_centurion_basic_dumptruck_suburban_04": "Suburban 04",
+    "chevalier_centurion_basic_dumptruck_suburban_05": "Suburban 05"
+   },
    "options": {
     "bumper_front.bumper": "b31cfd55",
     "bumper_back.bumper": "cd203ee7",
@@ -50,7 +63,9 @@
     "door.door.door_b": "d54e5f38",
     "door.mirror": "c23e469a",
     "wheel_b.tire": "5299e445",
-    "wheel_b.wheel": "e7d93364"
+    "wheel_b.wheel": "e7d93364",
+    "paint.dumpster_01": "13f6fd95",
+    "paint.engine": "045eaf75"
    },
    "kits": []
   }
@@ -2196,6 +2211,194 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.dumpster_01",
+   "label": "Dumpster",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "dumpster_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "13f6fd95",
+     "code": "dumpster_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\utility\\v_utilty4_chevalier_centurion\\entities\\meshes\\v_utility4_chevalier_centurion__ext01_dumpster_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "poor_04",
+     "paints": [
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "cargo_01",
+      "cargo_03",
+      "cargo_02"
+     ],
+     "looks": [
+      "chevalier_centurion_basic:dumptruck_cargo_01",
+      "chevalier_centurion_basic:dumptruck_cargo_02",
+      "chevalier_centurion_basic:dumptruck_cargo_03",
+      "chevalier_centurion_basic:dumptruck_cargo_04",
+      "chevalier_centurion_basic_dumptruck_01_burnt",
+      "chevalier_centurion_basic_dumptruck_poor_01",
+      "chevalier_centurion_basic_dumptruck_poor_02",
+      "chevalier_centurion_basic_dumptruck_poor_03",
+      "chevalier_centurion_basic_dumptruck_poor_04",
+      "chevalier_centurion_basic_dumptruck_poor_05",
+      "chevalier_centurion_basic_dumptruck_poor_06",
+      "chevalier_centurion_basic_dumptruck_suburban_01",
+      "chevalier_centurion_basic_dumptruck_suburban_02",
+      "chevalier_centurion_basic_dumptruck_suburban_03",
+      "chevalier_centurion_basic_dumptruck_suburban_04",
+      "chevalier_centurion_basic_dumptruck_suburban_05"
+     ],
+     "origins": [
+      "look:dumptruck_cargo_01",
+      "look:dumptruck_cargo_02",
+      "look:dumptruck_cargo_03",
+      "look:dumptruck_cargo_04",
+      "style:chevalier_centurion_basic_dumptruck_poor_01",
+      "wreck:chevalier_centurion_basic_dumptruck_01_burnt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.engine",
+   "label": "Engine",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "engine"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "045eaf75",
+     "code": "engine_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\utility\\v_utilty4_chevalier_centurion\\entities\\meshes\\v_utility4_chevalier_centurion__ext01_engine_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "clean_01",
+     "paints": [
+      "clean_01",
+      "poor_01"
+     ],
+     "looks": [
+      "chevalier_centurion_basic:dumptruck_cargo_01",
+      "chevalier_centurion_basic:dumptruck_cargo_02",
+      "chevalier_centurion_basic:dumptruck_cargo_03",
+      "chevalier_centurion_basic:dumptruck_cargo_04",
+      "chevalier_centurion_basic:flatbed_01_burnt",
+      "chevalier_centurion_basic:flatbed_poor_01",
+      "chevalier_centurion_basic:flatbed_poor_02",
+      "chevalier_centurion_basic:flatbed_poor_03",
+      "chevalier_centurion_basic:flatbed_poor_04",
+      "chevalier_centurion_basic:flatbed_poor_05",
+      "chevalier_centurion_basic:flatbed_poor_06",
+      "chevalier_centurion_basic:flatbed_suburban_01",
+      "chevalier_centurion_basic:flatbed_suburban_02",
+      "chevalier_centurion_basic:flatbed_suburban_03",
+      "chevalier_centurion_basic:flatbed_suburban_04",
+      "chevalier_centurion_basic:flatbed_suburban_05",
+      "chevalier_centurion_basic_dumptruck_01_burnt",
+      "chevalier_centurion_basic_dumptruck_poor_01",
+      "chevalier_centurion_basic_dumptruck_poor_02",
+      "chevalier_centurion_basic_dumptruck_poor_03",
+      "chevalier_centurion_basic_dumptruck_poor_04",
+      "chevalier_centurion_basic_dumptruck_poor_05",
+      "chevalier_centurion_basic_dumptruck_poor_06",
+      "chevalier_centurion_basic_dumptruck_suburban_01",
+      "chevalier_centurion_basic_dumptruck_suburban_02",
+      "chevalier_centurion_basic_dumptruck_suburban_03",
+      "chevalier_centurion_basic_dumptruck_suburban_04",
+      "chevalier_centurion_basic_dumptruck_suburban_05"
+     ],
+     "origins": [
+      "look:dumptruck_cargo_01",
+      "look:dumptruck_cargo_02",
+      "look:dumptruck_cargo_03",
+      "look:dumptruck_cargo_04",
+      "look:flatbed_01_burnt",
+      "look:flatbed_poor_01",
+      "look:flatbed_poor_02",
+      "look:flatbed_poor_03",
+      "look:flatbed_poor_04",
+      "look:flatbed_poor_05",
+      "look:flatbed_poor_06",
+      "look:flatbed_suburban_01",
+      "look:flatbed_suburban_02",
+      "look:flatbed_suburban_03",
+      "look:flatbed_suburban_04",
+      "look:flatbed_suburban_05",
+      "style:chevalier_centurion_basic_dumptruck_poor_01",
+      "wreck:chevalier_centurion_basic_dumptruck_01_burnt"
+     ]
+    }
+   ]
   }
  ],
  "kits": [],
@@ -2275,6 +2478,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -2353,6 +2562,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -2431,6 +2646,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -2509,6 +2730,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -2587,6 +2814,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -2616,6 +2849,12 @@
     },
     "base.bumper": {
      "all": "bumper_c_02"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -2694,6 +2933,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -2772,6 +3017,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -2850,6 +3101,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -2928,6 +3185,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -3006,6 +3269,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   },
@@ -3084,6 +3353,12 @@
     "wheel_b.tire": {
      "bl": "tire_01_bl_b",
      "br": "tire_01_br_b"
+    },
+    "paint.dumpster_01": {
+     "all": "dumpster_01"
+    },
+    "paint.engine": {
+     "all": "engine"
     }
    }
   }

@@ -5,11 +5,11 @@ generated 2026-11-08
 STYLES (2; a style's other looks are its factory paints)
   mox_cabrio_01            Mox cabrio       2 looks
                                             paints: premium_cabrio_01
-  valentinos_02            Valentinos 02    1 looks
+  valentinos_02            Vato             1 looks
                                             kits: kit_valentinos_body_doors_trunk, body_valentinos_stickers_02
 WRECKS: burnt_cabrio_1
 
-SLOTS (20)
+SLOTS (24)
   Front bumper [bumper_front.bumper] (bumper_front): 2 options
     bumper_f_01                                    25 paints  32 looks  [look: default] [look: mafia_01] [look: mq301_paco] [look: player_01] [look: poor_01] ...
     bumper_f_01                                    27 paints  27 looks  [car: v_sport1_villefort_alvarado] [look: poor_01] [look: poor_02] [look: poor_03] [look: poor_04] ...
@@ -75,10 +75,21 @@ SLOTS (20)
     window_01                                       2 paints  29 looks  [look: default] [look: mafia_01] [look: mq301_paco] [look: player_01] [look: poor_01] ...
   Side windows: main [window.window.window] (window_back_left_a, window_back_right_a): 1 options
     window_02                                       2 paints  29 looks  [look: default] [look: mafia_01] [look: mq301_paco] [look: player_01] [look: poor_01] ...
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      3 paints  62 looks  [look: burnt_01] [look: default] [look: mafia_01] [look: mq301_paco] [look: player_01] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 2 options
+    fuelcap_01                                     25 paints  34 looks  [look: burnt_01] [look: default] [look: mafia_01] [look: mq301_paco] [look: player_01] ...
+    fuelcap_01                                     27 paints  28 looks  [look: burnt_01] [look: poor_01] [look: poor_02] [look: poor_03] [look: poor_04] ...
+  Mirror front left [paint.mirror_fl] (Base): 2 options
+    door_mirror_fl_01                              25 paints  32 looks  [look: default] [look: mafia_01] [look: mq301_paco] [look: player_01] [look: poor_01] ...
+    door_mirror_fl_01                              27 paints  27 looks  [look: poor_01] [look: poor_02] [look: poor_03] [look: poor_04] [look: poor_05] ...
+  Mirror front right [paint.mirror_fr] (Base): 2 options
+    door_mirror_fr_01                              25 paints  32 looks  [look: default] [look: mafia_01] [look: mq301_paco] [look: player_01] [look: poor_01] ...
+    door_mirror_fr_01                              27 paints  27 looks  [look: poor_01] [look: poor_02] [look: poor_03] [look: poor_04] [look: poor_05] ...
 
 KITS (3)
-  body_valentinos_stickers_02                    1 parts   2 looks  [look: valentinos_01] [style: Valentinos 02]
-  kit_valentinos_body_doors_trunk                6 parts   1 looks  [style: Valentinos 02]
+  body_valentinos_stickers_02                    1 parts   2 looks  [look: valentinos_01] [style: Vato]
+  kit_valentinos_body_doors_trunk                6 parts   1 looks  [style: Vato]
                                                  made to sit on Doors, Trunk
   kit_valentinos_body_interior_trunk             3 parts   1 looks  [look: valentinos_01]
                                                  made to sit on Trunk

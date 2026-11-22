@@ -17,18 +17,23 @@
   {
    "id": "militech_behemoth_police_netwatch_01",
    "code": "militech_behemoth_police_netwatch_01",
-   "label": "Militech behemoth police netwatch",
+   "label": "Behemoth",
    "base_look": "militech_behemoth_police_netwatch_01",
    "looks": [
     "militech_behemoth_police_netwatch_01",
     "militech_behemoth_police_maxtac_01"
    ],
+   "look_labels": {
+    "militech_behemoth_police_netwatch_01": "Behemoth",
+    "militech_behemoth_police_maxtac_01": "Behemoth"
+   },
    "options": {
     "base.body": "ead5b516",
     "base.interior": "4653f9ee",
     "wheel.wheel": "2099b1fd",
     "door.door": "da096385",
-    "wheel_b.wheel": "dadec838"
+    "wheel_b.wheel": "dadec838",
+    "paint.netwatch_addon": "a76a40e5"
    },
    "kits": [
     "police_4829",
@@ -133,7 +138,7 @@
     {
      "id": "1d1d42b0",
      "code": "body_01",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_body_01.mesh"
      },
@@ -206,7 +211,7 @@
     {
      "id": "ead5b516",
      "code": "body_02_police",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_body_02_police.mesh"
      },
@@ -270,7 +275,7 @@
     {
      "id": "c4a033bd",
      "code": "interior_01",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_netwatch__int01_interior_01.mesh"
      },
@@ -392,7 +397,7 @@
     {
      "id": "2099b1fd",
      "code": "wheel_police_01",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh",
       "fr": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh",
@@ -485,7 +490,7 @@
     {
      "id": "da096385",
      "code": "door_02_police",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_door_fl_02_police.mesh",
       "fr": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_door_fr_02_police.mesh"
@@ -584,7 +589,7 @@
     {
      "id": "dadec838",
      "code": "wheel_police_01",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "bl": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh",
       "br": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh"
@@ -625,6 +630,73 @@
       "look:q305_hologram",
       "look:q305_hologram_red",
       "style:militech_behemoth_police_netwatch_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.netwatch_addon",
+   "label": "Netwatch addon",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "netwatch_addon"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "a76a40e5",
+     "code": "addon_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_netwatch__ext01_addon_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "netwatch",
+     "paints": [
+      "netwatch",
+      "maxtac"
+     ],
+     "looks": [
+      "militech_behemoth_police:maxtac_01_damaged",
+      "militech_behemoth_police:maxtac_01_damaged_no_door",
+      "militech_behemoth_police:maxtac_01_damaged_scene_q305",
+      "militech_behemoth_police:netwatch_01_damaged",
+      "militech_behemoth_police_maxtac_01",
+      "militech_behemoth_police_netwatch_01",
+      "militech_behemoth_police_netwatch_01_burnt"
+     ],
+     "origins": [
+      "look:maxtac_01_damaged",
+      "look:maxtac_01_damaged_no_door",
+      "look:maxtac_01_damaged_scene_q305",
+      "look:netwatch_01_damaged",
+      "style:militech_behemoth_police_netwatch_01",
+      "wreck:militech_behemoth_police_netwatch_01_burnt"
      ]
     }
    ]
@@ -1223,6 +1295,9 @@
     },
     "trunk_a.door": {
      "all": "netwatch_door_left"
+    },
+    "paint.netwatch_addon": {
+     "all": "netwatch_addon"
     }
    }
   },
@@ -1250,6 +1325,9 @@
     },
     "trunk_a.door": {
      "all": "netwatch_door_left"
+    },
+    "paint.netwatch_addon": {
+     "all": "netwatch_addon"
     }
    }
   },
@@ -1294,6 +1372,9 @@
     },
     "trunk_a.door": {
      "all": "netwatch_door_left"
+    },
+    "paint.netwatch_addon": {
+     "all": "netwatch_addon"
     }
    }
   }

@@ -26,11 +26,18 @@
     "kaukaz_zeya__basic_zeya_freight_03",
     "kaukaz_zeya__basic_zeya_freight_04"
    ],
+   "look_labels": {
+    "kaukaz_zeya__basic_zeya_freight_01": "Zeya freight",
+    "kaukaz_zeya__basic_zeya_freight_02": "Zeya freight 02",
+    "kaukaz_zeya__basic_zeya_freight_03": "Zeya freight 03",
+    "kaukaz_zeya__basic_zeya_freight_04": "Zeya freight 04"
+   },
    "options": {
     "base.body": "a7384cca",
     "base.body.bed": "a7dc52a8",
     "wheel.tire": "f797b9b8",
-    "door.door": "b74ad589"
+    "door.door": "b74ad589",
+    "paint.freight_c": "7c2de0cc"
    },
    "kits": [
     "sticker_282d"
@@ -599,6 +606,69 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.freight_c",
+   "label": "Freight c",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "freight_c"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "7c2de0cc",
+     "code": "payload_freight_c",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\utility\\v_utility4_kaukaz_zeya\\entities\\meshes\\v_utility4_kakauz_zeya__ext01_payload_freight_c.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "red",
+     "paints": [
+      "blue_light",
+      "green",
+      "red",
+      "yellow"
+     ],
+     "looks": [
+      "kaukaz_zeya__basic_zeya_burnt_freight_01",
+      "kaukaz_zeya__basic_zeya_freight_01",
+      "kaukaz_zeya__basic_zeya_freight_02",
+      "kaukaz_zeya__basic_zeya_freight_03",
+      "kaukaz_zeya__basic_zeya_freight_04"
+     ],
+     "origins": [
+      "style:zeya_freight_01",
+      "wreck:zeya_burnt_freight_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -993,6 +1063,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.freight_c": {
+     "all": "freight_c"
     }
    }
   },
@@ -1060,6 +1133,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.freight_c": {
+     "all": "freight_c"
     }
    }
   },
@@ -1127,6 +1203,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.freight_c": {
+     "all": "freight_c"
     }
    }
   },
@@ -1194,6 +1273,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.freight_c": {
+     "all": "freight_c"
     }
    }
   },
@@ -1241,6 +1323,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.freight_c": {
+     "all": "freight_c"
     }
    }
   }

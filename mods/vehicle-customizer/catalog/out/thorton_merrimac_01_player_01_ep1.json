@@ -16,11 +16,14 @@
   {
    "id": "thorton_merrimac_basic_player_01",
    "code": "thorton_merrimac_basic_player_01",
-   "label": "Thorton merrimac basic player",
+   "label": "Warlock",
    "base_look": "thorton_merrimac_basic_player_01",
    "looks": [
     "thorton_merrimac_basic_player_01"
    ],
+   "look_labels": {
+    "thorton_merrimac_basic_player_01": "Warlock"
+   },
    "options": {
     "bumper_front.bumper": "3088835a",
     "bumper_back.bumper": "4ca80be8",
@@ -40,7 +43,12 @@
     "door.door": "f083f365",
     "wheel_b.tire": "620ad445",
     "wheel_b.wheel": "e0ac228e",
-    "window.window": "d891963d"
+    "window.window": "d891963d",
+    "paint.chasis": "ce86a791",
+    "paint.engine": "2a9cb6ec",
+    "paint.fuel_cap": "056f05c1",
+    "paint.mirror_fl_01": "879e2049",
+    "paint.mirror_fr_01": "7f2cf639"
    },
    "kits": [
     "player_ef57",
@@ -87,7 +95,7 @@
     {
      "id": "efb3e70c",
      "code": "bumper_f_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_bumper_f_01.mesh"
      },
@@ -215,7 +223,7 @@
     {
      "id": "1a87bed3",
      "code": "bumper_f_02",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_bumper_f_02.mesh"
      },
@@ -241,7 +249,7 @@
     {
      "id": "3088835a",
      "code": "bumper_f_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_bumper_f_player_01.mesh"
      },
@@ -296,7 +304,7 @@
     {
      "id": "ed48914e",
      "code": "bumper_b_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_bumper_b_01.mesh"
      },
@@ -430,7 +438,7 @@
     {
      "id": "4ca80be8",
      "code": "bumper_b_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_bumper_b_player_01.mesh"
      },
@@ -486,7 +494,7 @@
     {
      "id": "e7d8c1de",
      "code": "hood_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_hood_01.mesh"
      },
@@ -616,7 +624,7 @@
     {
      "id": "8980c371",
      "code": "hood_02",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_hood_02.mesh"
      },
@@ -677,7 +685,7 @@
     {
      "id": "32549018",
      "code": "hood_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_hood_player_01.mesh"
      },
@@ -731,7 +739,7 @@
     {
      "id": "11bbe4e4",
      "code": "trunk_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_trunk_01.mesh"
      },
@@ -897,7 +905,7 @@
     {
      "id": "1047d781",
      "code": "body_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_body_01.mesh"
      },
@@ -1035,7 +1043,7 @@
     {
      "id": "f0be5389",
      "code": "body_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_body_player_01.mesh"
      },
@@ -1091,7 +1099,7 @@
     {
      "id": "2dad94fd",
      "code": "exhaust_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_exhaust_01.mesh"
      },
@@ -1190,7 +1198,7 @@
     {
      "id": "bcef65e5",
      "code": "exhaust_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_exhaust_player_01.mesh"
      },
@@ -1244,7 +1252,7 @@
     {
      "id": "3bf30a2f",
      "code": "interior_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__int01_interior_01.mesh"
      },
@@ -1378,7 +1386,7 @@
     {
      "id": "dbcfc453",
      "code": "interior_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__int01_interior_player_01.mesh"
      },
@@ -1433,7 +1441,7 @@
     {
      "id": "811d41d7",
      "code": "seats_fr_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__int01_seats_fr_01.mesh"
      },
@@ -1571,7 +1579,7 @@
     {
      "id": "02276450",
      "code": "seats_fr_02",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__int01_seats_fr_02.mesh"
      },
@@ -1640,7 +1648,7 @@
     {
      "id": "f14ac500",
      "code": "seats_b_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__int01_seats_b_01.mesh"
      },
@@ -1767,7 +1775,7 @@
     {
      "id": "4bcaafc7",
      "code": "seats_b_02",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__int01_seats_b_02.mesh"
      },
@@ -1842,7 +1850,7 @@
     {
      "id": "b6f0438a",
      "code": "seats_fl_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__int01_seats_fl_01.mesh"
      },
@@ -2012,7 +2020,7 @@
     {
      "id": "ae004529",
      "code": "window_bl_02",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_window_bl_02.mesh"
      },
@@ -2152,7 +2160,7 @@
     {
      "id": "98df05e9",
      "code": "window_bl_03",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_window_bl_03.mesh"
      },
@@ -2255,7 +2263,7 @@
     {
      "id": "510aaffb",
      "code": "window_b_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_window_b_player_01.mesh"
      },
@@ -2309,7 +2317,7 @@
     {
      "id": "4d801c08",
      "code": "window_br_02",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_window_br_02.mesh"
      },
@@ -2448,7 +2456,7 @@
     {
      "id": "218063bc",
      "code": "window_br_03",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_window_br_03.mesh"
      },
@@ -2583,7 +2591,7 @@
     {
      "id": "86df6b05",
      "code": "window_f_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_window_f_01.mesh"
      },
@@ -2763,7 +2771,7 @@
     {
      "id": "946d4608",
      "code": "tire_02",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_02.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_02.mesh",
@@ -2837,7 +2845,7 @@
     {
      "id": "28154650",
      "code": "tire_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_01.mesh",
@@ -2904,7 +2912,7 @@
     {
      "id": "27202ba8",
      "code": "tire_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_player_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_player_01.mesh",
@@ -3003,7 +3011,7 @@
     {
      "id": "25fe421d",
      "code": "wheel_02",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_02.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_02.mesh",
@@ -3054,7 +3062,7 @@
     {
      "id": "6e1b72e5",
      "code": "wheel_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_01.mesh",
@@ -3141,7 +3149,7 @@
     {
      "id": "76099805",
      "code": "wheel_bandit_04",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_bandit_fl_04.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_bandit_fl_04.mesh",
@@ -3170,7 +3178,7 @@
     {
      "id": "05ba42c5",
      "code": "wheel_03",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_03.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_03.mesh",
@@ -3199,7 +3207,7 @@
     {
      "id": "feef781d",
      "code": "wheel_outlaw_05",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_outlaw_fl_05.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_outlaw_fl_05.mesh",
@@ -3224,7 +3232,7 @@
     {
      "id": "51d3f8e5",
      "code": "wheel_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_player_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_player_01.mesh",
@@ -3318,7 +3326,7 @@
     {
      "id": "f083f365",
      "code": "door_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_door_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_door_fr_01.mesh",
@@ -3506,7 +3514,7 @@
     {
      "id": "6bb4caed",
      "code": "tire_02",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_02.mesh",
       "br": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_02.mesh"
@@ -3576,7 +3584,7 @@
     {
      "id": "2f72f29b",
      "code": "tire_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_01.mesh",
       "br": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_01.mesh"
@@ -3639,7 +3647,7 @@
     {
      "id": "620ad445",
      "code": "tire_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_player_01.mesh",
       "br": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_tire_fl_player_01.mesh"
@@ -3710,7 +3718,7 @@
     {
      "id": "1aef214e",
      "code": "wheel_02",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_02.mesh",
       "br": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_02.mesh"
@@ -3759,7 +3767,7 @@
     {
      "id": "0396b74a",
      "code": "wheel_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_01.mesh",
       "br": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_01.mesh"
@@ -3842,7 +3850,7 @@
     {
      "id": "898e5b7a",
      "code": "wheel_bandit_04",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_bandit_fl_04.mesh",
       "br": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_bandit_fl_04.mesh"
@@ -3869,7 +3877,7 @@
     {
      "id": "ce32e856",
      "code": "wheel_03",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_03.mesh",
       "br": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_03.mesh"
@@ -3896,7 +3904,7 @@
     {
      "id": "a4fb3d88",
      "code": "wheel_outlaw_05",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_outlaw_fl_05.mesh",
       "br": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_outlaw_fl_05.mesh"
@@ -3919,7 +3927,7 @@
     {
      "id": "e0ac228e",
      "code": "wheel_player_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_player_01.mesh",
       "br": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_wheel_fl_player_01.mesh"
@@ -4011,7 +4019,7 @@
     {
      "id": "d891963d",
      "code": "window_01",
-     "vehicle": "v_standard25_thorton_merrimac",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_window_fl_01.mesh",
       "fr": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_window_fr_01.mesh",
@@ -4028,6 +4036,721 @@
       "poor_01",
       "clean",
       "dirty"
+     ],
+     "looks": [
+      "thorton_merrimac_basic:maxtac_e307",
+      "thorton_merrimac_basic:maxtac_e422",
+      "thorton_merrimac_basic:maxtac_p054",
+      "thorton_merrimac_basic:poor_01",
+      "thorton_merrimac_basic:poor_02",
+      "thorton_merrimac_basic:poor_03",
+      "thorton_merrimac_basic:poor_04",
+      "thorton_merrimac_basic:poor_05",
+      "thorton_merrimac_basic:poor_06",
+      "thorton_merrimac_basic:poor_07",
+      "thorton_merrimac_basic:poor_08",
+      "thorton_merrimac_basic:poor_09",
+      "thorton_merrimac_basic:poor_10",
+      "thorton_merrimac_basic:poor_11",
+      "thorton_merrimac_basic:poor_12",
+      "thorton_merrimac_basic:q301_no_wheels_01",
+      "thorton_merrimac_basic:reed_01",
+      "thorton_merrimac_basic:suburban_01",
+      "thorton_merrimac_basic:suburban_02",
+      "thorton_merrimac_basic:suburban_03",
+      "thorton_merrimac_basic:suburban_04",
+      "thorton_merrimac_basic:suburban_05",
+      "thorton_merrimac_basic:suburban_06",
+      "thorton_merrimac_basic:suburban_07",
+      "thorton_merrimac_basic:suburban_08",
+      "thorton_merrimac_basic:suburban_09",
+      "thorton_merrimac_basic:suburban_10",
+      "thorton_merrimac_basic:urban_01",
+      "thorton_merrimac_basic:urban_02",
+      "thorton_merrimac_basic:urban_03",
+      "thorton_merrimac_basic:urban_04",
+      "thorton_merrimac_basic:urban_05",
+      "thorton_merrimac_basic:urban_06",
+      "thorton_merrimac_basic:urban_07",
+      "thorton_merrimac_basic:urban_08",
+      "thorton_merrimac_basic:urban_09",
+      "thorton_merrimac_basic:urban_10",
+      "thorton_merrimac_basic:web_01",
+      "thorton_merrimac_basic_player_01"
+     ],
+     "origins": [
+      "look:maxtac_e307",
+      "look:maxtac_e422",
+      "look:maxtac_p054",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:poor_06",
+      "look:poor_07",
+      "look:poor_08",
+      "look:poor_09",
+      "look:poor_10",
+      "look:poor_11",
+      "look:poor_12",
+      "look:q301_no_wheels_01",
+      "look:reed_01",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:suburban_09",
+      "look:suburban_10",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:urban_08",
+      "look:urban_09",
+      "look:urban_10",
+      "look:web_01",
+      "style:thorton_merrimac_basic_player_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "ce86a791",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "chassis_red",
+     "paints": [
+      "chassis_red",
+      "chassis_blue",
+      "chassis_yellow"
+     ],
+     "looks": [
+      "thorton_merrimac_basic:burnt_01",
+      "thorton_merrimac_basic:burnt_maxtac_01",
+      "thorton_merrimac_basic:maxtac_e307",
+      "thorton_merrimac_basic:maxtac_e422",
+      "thorton_merrimac_basic:maxtac_p054",
+      "thorton_merrimac_basic:poor_01",
+      "thorton_merrimac_basic:poor_02",
+      "thorton_merrimac_basic:poor_03",
+      "thorton_merrimac_basic:poor_04",
+      "thorton_merrimac_basic:poor_05",
+      "thorton_merrimac_basic:poor_06",
+      "thorton_merrimac_basic:poor_07",
+      "thorton_merrimac_basic:poor_08",
+      "thorton_merrimac_basic:poor_09",
+      "thorton_merrimac_basic:poor_10",
+      "thorton_merrimac_basic:poor_11",
+      "thorton_merrimac_basic:poor_12",
+      "thorton_merrimac_basic:q301_no_wheels_01",
+      "thorton_merrimac_basic:reed_01",
+      "thorton_merrimac_basic:suburban_01",
+      "thorton_merrimac_basic:suburban_02",
+      "thorton_merrimac_basic:suburban_03",
+      "thorton_merrimac_basic:suburban_04",
+      "thorton_merrimac_basic:suburban_05",
+      "thorton_merrimac_basic:suburban_06",
+      "thorton_merrimac_basic:suburban_07",
+      "thorton_merrimac_basic:suburban_08",
+      "thorton_merrimac_basic:suburban_09",
+      "thorton_merrimac_basic:suburban_10",
+      "thorton_merrimac_basic:urban_01",
+      "thorton_merrimac_basic:urban_02",
+      "thorton_merrimac_basic:urban_03",
+      "thorton_merrimac_basic:urban_04",
+      "thorton_merrimac_basic:urban_05",
+      "thorton_merrimac_basic:urban_06",
+      "thorton_merrimac_basic:urban_07",
+      "thorton_merrimac_basic:urban_08",
+      "thorton_merrimac_basic:urban_09",
+      "thorton_merrimac_basic:urban_10",
+      "thorton_merrimac_basic:web_01",
+      "thorton_merrimac_basic_burnt_player_01",
+      "thorton_merrimac_basic_player_01"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:burnt_maxtac_01",
+      "look:maxtac_e307",
+      "look:maxtac_e422",
+      "look:maxtac_p054",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:poor_06",
+      "look:poor_07",
+      "look:poor_08",
+      "look:poor_09",
+      "look:poor_10",
+      "look:poor_11",
+      "look:poor_12",
+      "look:q301_no_wheels_01",
+      "look:reed_01",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:suburban_09",
+      "look:suburban_10",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:urban_08",
+      "look:urban_09",
+      "look:urban_10",
+      "look:web_01",
+      "style:thorton_merrimac_basic_player_01",
+      "wreck:thorton_merrimac_basic_burnt_player_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.engine",
+   "label": "Engine",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "engine"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "2a9cb6ec",
+     "code": "engine_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_engine_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "engine_01",
+     "paints": [
+      "engine_01",
+      "engine_poor"
+     ],
+     "looks": [
+      "thorton_merrimac_basic:burnt_01",
+      "thorton_merrimac_basic:burnt_maxtac_01",
+      "thorton_merrimac_basic:maxtac_e307",
+      "thorton_merrimac_basic:maxtac_e422",
+      "thorton_merrimac_basic:maxtac_p054",
+      "thorton_merrimac_basic:poor_01",
+      "thorton_merrimac_basic:poor_02",
+      "thorton_merrimac_basic:poor_03",
+      "thorton_merrimac_basic:poor_04",
+      "thorton_merrimac_basic:poor_05",
+      "thorton_merrimac_basic:poor_06",
+      "thorton_merrimac_basic:poor_07",
+      "thorton_merrimac_basic:poor_08",
+      "thorton_merrimac_basic:poor_09",
+      "thorton_merrimac_basic:poor_10",
+      "thorton_merrimac_basic:poor_11",
+      "thorton_merrimac_basic:poor_12",
+      "thorton_merrimac_basic:q301_no_wheels_01",
+      "thorton_merrimac_basic:reed_01",
+      "thorton_merrimac_basic:suburban_01",
+      "thorton_merrimac_basic:suburban_02",
+      "thorton_merrimac_basic:suburban_03",
+      "thorton_merrimac_basic:suburban_04",
+      "thorton_merrimac_basic:suburban_05",
+      "thorton_merrimac_basic:suburban_06",
+      "thorton_merrimac_basic:suburban_07",
+      "thorton_merrimac_basic:suburban_08",
+      "thorton_merrimac_basic:suburban_09",
+      "thorton_merrimac_basic:suburban_10",
+      "thorton_merrimac_basic:urban_01",
+      "thorton_merrimac_basic:urban_02",
+      "thorton_merrimac_basic:urban_03",
+      "thorton_merrimac_basic:urban_04",
+      "thorton_merrimac_basic:urban_05",
+      "thorton_merrimac_basic:urban_06",
+      "thorton_merrimac_basic:urban_07",
+      "thorton_merrimac_basic:urban_08",
+      "thorton_merrimac_basic:urban_09",
+      "thorton_merrimac_basic:urban_10",
+      "thorton_merrimac_basic:web_01",
+      "thorton_merrimac_basic_burnt_player_01",
+      "thorton_merrimac_basic_player_01"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:burnt_maxtac_01",
+      "look:maxtac_e307",
+      "look:maxtac_e422",
+      "look:maxtac_p054",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:poor_06",
+      "look:poor_07",
+      "look:poor_08",
+      "look:poor_09",
+      "look:poor_10",
+      "look:poor_11",
+      "look:poor_12",
+      "look:q301_no_wheels_01",
+      "look:reed_01",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:suburban_09",
+      "look:suburban_10",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:urban_08",
+      "look:urban_09",
+      "look:urban_10",
+      "look:web_01",
+      "style:thorton_merrimac_basic_player_01",
+      "wreck:thorton_merrimac_basic_burnt_player_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "056f05c1",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "urban_01",
+     "paints": [
+      "max_tac_01",
+      "reed_01",
+      "max_tac_02",
+      "max_tac_03",
+      "player_01",
+      "poor_12",
+      "poor_10",
+      "poor_11",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_10",
+      "suburban_09",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_10",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_09",
+      "urban_08",
+      "police_01"
+     ],
+     "looks": [
+      "thorton_merrimac_basic:burnt_01",
+      "thorton_merrimac_basic:burnt_maxtac_01",
+      "thorton_merrimac_basic:maxtac_e307",
+      "thorton_merrimac_basic:maxtac_e422",
+      "thorton_merrimac_basic:maxtac_p054",
+      "thorton_merrimac_basic:poor_01",
+      "thorton_merrimac_basic:poor_02",
+      "thorton_merrimac_basic:poor_03",
+      "thorton_merrimac_basic:poor_04",
+      "thorton_merrimac_basic:poor_05",
+      "thorton_merrimac_basic:poor_06",
+      "thorton_merrimac_basic:poor_07",
+      "thorton_merrimac_basic:poor_08",
+      "thorton_merrimac_basic:poor_09",
+      "thorton_merrimac_basic:poor_10",
+      "thorton_merrimac_basic:poor_11",
+      "thorton_merrimac_basic:poor_12",
+      "thorton_merrimac_basic:q301_no_wheels_01",
+      "thorton_merrimac_basic:reed_01",
+      "thorton_merrimac_basic:suburban_01",
+      "thorton_merrimac_basic:suburban_02",
+      "thorton_merrimac_basic:suburban_03",
+      "thorton_merrimac_basic:suburban_04",
+      "thorton_merrimac_basic:suburban_05",
+      "thorton_merrimac_basic:suburban_06",
+      "thorton_merrimac_basic:suburban_07",
+      "thorton_merrimac_basic:suburban_08",
+      "thorton_merrimac_basic:suburban_09",
+      "thorton_merrimac_basic:suburban_10",
+      "thorton_merrimac_basic:urban_01",
+      "thorton_merrimac_basic:urban_02",
+      "thorton_merrimac_basic:urban_03",
+      "thorton_merrimac_basic:urban_04",
+      "thorton_merrimac_basic:urban_05",
+      "thorton_merrimac_basic:urban_06",
+      "thorton_merrimac_basic:urban_07",
+      "thorton_merrimac_basic:urban_08",
+      "thorton_merrimac_basic:urban_09",
+      "thorton_merrimac_basic:urban_10",
+      "thorton_merrimac_basic:web_01",
+      "thorton_merrimac_basic_burnt_player_01",
+      "thorton_merrimac_basic_player_01"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:burnt_maxtac_01",
+      "look:maxtac_e307",
+      "look:maxtac_e422",
+      "look:maxtac_p054",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:poor_06",
+      "look:poor_07",
+      "look:poor_08",
+      "look:poor_09",
+      "look:poor_10",
+      "look:poor_11",
+      "look:poor_12",
+      "look:q301_no_wheels_01",
+      "look:reed_01",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:suburban_09",
+      "look:suburban_10",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:urban_08",
+      "look:urban_09",
+      "look:urban_10",
+      "look:web_01",
+      "style:thorton_merrimac_basic_player_01",
+      "wreck:thorton_merrimac_basic_burnt_player_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl_01",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "879e2049",
+     "code": "door_mirror_fl_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_door_mirror_fl_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "black_01",
+     "paints": [
+      "silver_01",
+      "black_01"
+     ],
+     "looks": [
+      "thorton_merrimac_basic:maxtac_e307",
+      "thorton_merrimac_basic:maxtac_e422",
+      "thorton_merrimac_basic:maxtac_p054",
+      "thorton_merrimac_basic:poor_01",
+      "thorton_merrimac_basic:poor_02",
+      "thorton_merrimac_basic:poor_03",
+      "thorton_merrimac_basic:poor_04",
+      "thorton_merrimac_basic:poor_05",
+      "thorton_merrimac_basic:poor_06",
+      "thorton_merrimac_basic:poor_07",
+      "thorton_merrimac_basic:poor_08",
+      "thorton_merrimac_basic:poor_09",
+      "thorton_merrimac_basic:poor_10",
+      "thorton_merrimac_basic:poor_11",
+      "thorton_merrimac_basic:poor_12",
+      "thorton_merrimac_basic:q301_no_wheels_01",
+      "thorton_merrimac_basic:reed_01",
+      "thorton_merrimac_basic:suburban_01",
+      "thorton_merrimac_basic:suburban_02",
+      "thorton_merrimac_basic:suburban_03",
+      "thorton_merrimac_basic:suburban_04",
+      "thorton_merrimac_basic:suburban_05",
+      "thorton_merrimac_basic:suburban_06",
+      "thorton_merrimac_basic:suburban_07",
+      "thorton_merrimac_basic:suburban_08",
+      "thorton_merrimac_basic:suburban_09",
+      "thorton_merrimac_basic:suburban_10",
+      "thorton_merrimac_basic:urban_01",
+      "thorton_merrimac_basic:urban_02",
+      "thorton_merrimac_basic:urban_03",
+      "thorton_merrimac_basic:urban_04",
+      "thorton_merrimac_basic:urban_05",
+      "thorton_merrimac_basic:urban_06",
+      "thorton_merrimac_basic:urban_07",
+      "thorton_merrimac_basic:urban_08",
+      "thorton_merrimac_basic:urban_09",
+      "thorton_merrimac_basic:urban_10",
+      "thorton_merrimac_basic:web_01",
+      "thorton_merrimac_basic_player_01"
+     ],
+     "origins": [
+      "look:maxtac_e307",
+      "look:maxtac_e422",
+      "look:maxtac_p054",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:poor_06",
+      "look:poor_07",
+      "look:poor_08",
+      "look:poor_09",
+      "look:poor_10",
+      "look:poor_11",
+      "look:poor_12",
+      "look:q301_no_wheels_01",
+      "look:reed_01",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:suburban_09",
+      "look:suburban_10",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:urban_08",
+      "look:urban_09",
+      "look:urban_10",
+      "look:web_01",
+      "style:thorton_merrimac_basic_player_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fr_01",
+   "label": "Mirror front right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fr_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "7f2cf639",
+     "code": "door_mirror_fr_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard25_thorton_merrimac\\entities\\meshes\\v_standard25_thorton_merrimac__ext01_door_mirror_fr_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "silver_01",
+     "paints": [
+      "silver_01",
+      "black_01"
      ],
      "looks": [
       "thorton_merrimac_basic:maxtac_e307",
@@ -4737,6 +5460,21 @@
     },
     "base.tire": {
      "all": "tire_02_trunk"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
+    },
+    "paint.mirror_fr_01": {
+     "all": "mirror_fr_01"
     }
    }
   },
@@ -4781,6 +5519,15 @@
     },
     "base.tire": {
      "all": "tire_02_trunk"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

@@ -3,7 +3,7 @@ VehicleCustomizer.thorton_colby_ep1__basic_01.label: "Colby C125"
 VehicleCustomizer.thorton_colby_ep1__basic_01.entity: r"ep1\vehicles\standard\v_standard2_thorton_colby_ep1__basic_01.ent"
 VehicleCustomizer.thorton_colby_ep1__basic_01.apps: [ r"base\vehicles\appearances\standard\thorton_colby__basic.app", r"ep1\vehicles\appearances\standard\thorton_colby__basic.app" ]
 VehicleCustomizer.thorton_colby_ep1__basic_01.styles: [ n"scavenger_01", n"scavenger_02" ]
-VehicleCustomizer.thorton_colby_ep1__basic_01.slots: [ n"bumper_front.bumper", n"bumper_back.bumper", n"hood_a.hood", n"trunk_a.trunk", n"base.body", n"base.interior", n"base.window", n"base.window.window_br", n"wheel.tire", n"wheel.wheel", n"door.door", n"door.door.mirror" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slots: [ n"bumper_front.bumper", n"bumper_back.bumper", n"hood_a.hood", n"trunk_a.trunk", n"base.body", n"base.interior", n"base.window", n"base.window.window_br", n"wheel.tire", n"wheel.wheel", n"door.door", n"door.door.mirror", n"paint.chasis", n"paint.fuel_cap", n"paint.junk_fuelcell", n"paint.junk_solar" ]
 VehicleCustomizer.thorton_colby_ep1__basic_01.kits: [ n"scavengers_ff23", n"scavengers_16e6", n"scavengers_463d", n"sticker_0738", n"valentinos_d00e" ]
 VehicleCustomizer.thorton_colby_ep1__basic_01.wrecks: [ n"thorton_colby__basic_burnt_01" ]
 VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_01.code: "scavenger_01"
@@ -11,13 +11,15 @@ VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_01.label: "Scaveng
 VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_01.base: n"thorton_colby__basic_scavenger_01"
 VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_01.looks: [ n"thorton_colby__basic_scavenger_01" ]
 VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_01.kits: [ n"scavengers_16e6", n"scavengers_ff23" ]
-VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_01.options: [ n"bumper_front.bumper=971ce815", n"bumper_back.bumper=d52ebeb3", n"trunk_a.trunk=55039144", n"base.body=528b20c1", n"base.interior=19f0b30f", n"base.window=148caa96", n"base.window.window_br=8b74658f", n"wheel.tire=b2efc610", n"wheel.wheel=31338055", n"door.door=2297d30b", n"door.door.mirror=b9bc6332" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_01.options: [ n"bumper_front.bumper=971ce815", n"bumper_back.bumper=d52ebeb3", n"trunk_a.trunk=55039144", n"base.body=528b20c1", n"base.interior=19f0b30f", n"base.window=148caa96", n"base.window.window_br=8b74658f", n"wheel.tire=b2efc610", n"wheel.wheel=31338055", n"door.door=2297d30b", n"door.door.mirror=b9bc6332", n"paint.chasis=030e1e31", n"paint.fuel_cap=6d88f881", n"paint.junk_solar=689b0f84" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.look.thorton_colby__basic_scavenger_01.label: "Scavenger"
 VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_02.code: "scavenger_02"
 VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_02.label: "Scavenger 02"
 VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_02.base: n"thorton_colby__basic_scavenger_02"
 VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_02.looks: [ n"thorton_colby__basic_scavenger_02" ]
 VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_02.kits: [ n"scavengers_463d", n"scavengers_ff23" ]
-VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_02.options: [ n"trunk_a.trunk=55039144", n"base.body=528b20c1", n"base.interior=19f0b30f", n"base.window=148caa96", n"base.window.window_br=8b74658f", n"wheel.tire=b2efc610", n"wheel.wheel=31338055", n"door.door=2297d30b", n"door.door.mirror=b9bc6332" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.style.scavenger_02.options: [ n"trunk_a.trunk=55039144", n"base.body=528b20c1", n"base.interior=19f0b30f", n"base.window=148caa96", n"base.window.window_br=8b74658f", n"wheel.tire=b2efc610", n"wheel.wheel=31338055", n"door.door=2297d30b", n"door.door.mirror=b9bc6332", n"paint.chasis=030e1e31", n"paint.fuel_cap=6d88f881", n"paint.junk_fuelcell=dadd6bdc", n"paint.junk_solar=689b0f84" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.look.thorton_colby__basic_scavenger_02.label: "Scavenger 02"
 VehicleCustomizer.thorton_colby_ep1__basic_01.slot.bumper_front.bumper.label: "Front bumper"
 VehicleCustomizer.thorton_colby_ep1__basic_01.slot.bumper_front.bumper.kind: n"bumper"
 VehicleCustomizer.thorton_colby_ep1__basic_01.slot.bumper_front.bumper.corners: [ n"all" ]
@@ -205,6 +207,58 @@ VehicleCustomizer.thorton_colby_ep1__basic_01.option.b9bc6332.meshes: [ r"base\v
 VehicleCustomizer.thorton_colby_ep1__basic_01.option.b9bc6332.defaultPaint: n"primer_gray"
 VehicleCustomizer.thorton_colby_ep1__basic_01.option.b9bc6332.origins: [ n"look:default_01", n"look:family_car", n"look:player_01", n"look:poor_1", n"look:poor_1_1", n"look:poor_1_2", n"look:poor_1_3", n"look:poor_1_4", n"look:poor_2", n"look:poor_2_1", n"look:poor_2_2", n"look:poor_2_3", n"look:poor_2_4", n"look:suburban_1", n"look:suburban_1_1", n"look:suburban_1_2", n"look:suburban_1_3", n"look:suburban_1_4", n"look:suburban_2", n"look:suburban_2_1", n"look:suburban_2_2", n"look:suburban_2_3", n"look:suburban_2_4", n"look:urban_01", n"look:urban_01_1", n"look:valentinos_01", n"style:scavenger_01", n"style:scavenger_02" ]
 VehicleCustomizer.thorton_colby_ep1__basic_01.option.b9bc6332.paints: [ n"poor_01", n"family_car", n"poor_02", n"poor_03", n"poor_04", n"suburban_01", n"primer_black", n"primer_gray", n"urban_01", n"urban_02", n"primer_red", n"valentinos_01", n"valentinos_02" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.chasis.label: "Chasis"
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.chasis.kind: n"paint"
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.chasis.corners: [ n"all" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.chasis.options: [ n"030e1e31" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.chasis.mounts: [ n"Base" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.chasis.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.chasis.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.chasis.paintOnly: true
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.030e1e31.code: "chassis_01"
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.030e1e31.meshes: [ r"base\vehicles\standard\v_standard2_thorton_colby\entities\meshes\v_standard2_thorton_colby__ext01_chassis_01.mesh" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.030e1e31.defaultPaint: n"yellow_brakes"
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.030e1e31.origins: [ n"look:default_01", n"look:family_car", n"look:muamar_reyes_car", n"look:player_01", n"look:poor_1", n"look:poor_1_1", n"look:poor_1_2", n"look:poor_1_3", n"look:poor_1_4", n"look:poor_2", n"look:poor_2_1", n"look:poor_2_2", n"look:poor_2_3", n"look:poor_2_4", n"look:suburban_1", n"look:suburban_1_1", n"look:suburban_1_2", n"look:suburban_1_3", n"look:suburban_1_4", n"look:suburban_2", n"look:suburban_2_1", n"look:suburban_2_2", n"look:suburban_2_3", n"look:suburban_2_4", n"look:urban_01", n"look:urban_01_1", n"look:valentinos_01", n"style:scavenger_01", n"style:scavenger_02", n"wreck:burnt_01" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.030e1e31.paints: [ n"yellow_brakes", n"red_brakes", n"blue_brakes" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.fuel_cap.label: "Fuel cap"
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.fuel_cap.kind: n"paint"
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.fuel_cap.corners: [ n"all" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.fuel_cap.options: [ n"6d88f881" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.fuel_cap.mounts: [ n"fuel_cap" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.fuel_cap.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.fuel_cap.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.fuel_cap.paintOnly: true
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.6d88f881.code: "fuelcap_01"
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.6d88f881.meshes: [ r"base\vehicles\standard\v_standard2_thorton_colby\entities\meshes\v_standard2_thorton_colby__ext01_fuelcap_01.mesh" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.6d88f881.defaultPaint: n"suburban_04"
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.6d88f881.origins: [ n"look:default_01", n"look:family_car", n"look:muamar_reyes_car", n"look:player_01", n"look:poor_1", n"look:poor_1_1", n"look:poor_1_2", n"look:poor_1_3", n"look:poor_1_4", n"look:poor_2", n"look:poor_2_1", n"look:poor_2_2", n"look:poor_2_3", n"look:poor_2_4", n"look:suburban_1", n"look:suburban_1_1", n"look:suburban_1_2", n"look:suburban_1_3", n"look:suburban_1_4", n"look:suburban_2", n"look:suburban_2_1", n"look:suburban_2_2", n"look:suburban_2_3", n"look:suburban_2_4", n"look:urban_01", n"look:urban_01_1", n"look:valentinos_01", n"style:scavenger_01", n"style:scavenger_02", n"wreck:burnt_01" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.6d88f881.paints: [ n"primer_red", n"valentinos_01", n"valentinos_02", n"poor_01", n"poor_03", n"poor_02", n"poor_05", n"poor_04", n"suburban_05", n"suburban_04", n"suburban_03", n"suburban_02", n"suburban_01", n"urban_01", n"urban_02", n"primer_black", n"primer_gray", n"family_car", n"deafult" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_fuelcell.label: "Junk fuelcell"
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_fuelcell.kind: n"paint"
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_fuelcell.corners: [ n"all" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_fuelcell.options: [ n"dadd6bdc" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_fuelcell.mounts: [ n"Base" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_fuelcell.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_fuelcell.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_fuelcell.paintOnly: true
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.dadd6bdc.code: "junk_fuelcell_01"
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.dadd6bdc.meshes: [ r"base\vehicles\standard\v_standard2_thorton_colby\entities\meshes\v_standard2_thorton_colby__ext01_junk_fuelcell_01.mesh" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.dadd6bdc.defaultPaint: n"color_03"
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.dadd6bdc.origins: [ n"look:muamar_reyes_car", n"look:poor_2", n"look:poor_2_1", n"look:poor_2_2", n"look:poor_2_3", n"look:poor_2_4", n"style:scavenger_02" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.dadd6bdc.paints: [ n"color_02", n"color_03" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_solar.label: "Junk solar"
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_solar.kind: n"paint"
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_solar.corners: [ n"all" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_solar.options: [ n"689b0f84" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_solar.mounts: [ n"Base" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_solar.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_solar.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.slot.paint.junk_solar.paintOnly: true
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.689b0f84.code: "junk_solar_01"
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.689b0f84.meshes: [ r"base\vehicles\standard\v_standard2_thorton_colby\entities\meshes\v_standard2_thorton_colby__ext01_junk_solar_01.mesh" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.689b0f84.defaultPaint: n"color_02"
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.689b0f84.origins: [ n"look:muamar_reyes_car", n"look:poor_2", n"look:poor_2_1", n"look:poor_2_2", n"look:poor_2_3", n"look:poor_2_4", n"look:suburban_2", n"look:suburban_2_1", n"look:suburban_2_2", n"look:suburban_2_3", n"look:suburban_2_4", n"style:scavenger_01", n"style:scavenger_02" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.option.689b0f84.paints: [ n"color_02", n"color_03" ]
 VehicleCustomizer.thorton_colby_ep1__basic_01.kit.scavengers_ff23.code: "kit_scavengers_body"
 VehicleCustomizer.thorton_colby_ep1__basic_01.kit.scavengers_ff23.origins: [ n"style:scavenger_01", n"style:scavenger_02" ]
 VehicleCustomizer.thorton_colby_ep1__basic_01.kit.scavengers_ff23.parts: [ n"v_standard2_thorton_colby__ext01_body_sticker_scavengers_02", n"v_standard2_thorton_colby__ext01_body_sticker_scavengers_04" ]
@@ -261,6 +315,6 @@ VehicleCustomizer.thorton_colby_ep1__basic_01.kit.valentinos_d00e.rotations: [ {
 VehicleCustomizer.thorton_colby_ep1__basic_01.wheelKind: n"car"
 VehicleCustomizer.thorton_colby_ep1__basic_01.wheelFit: [ { x: 0.3569, y: 0.3064, z: 0.2573 }, { x: 0.3569, y: 0.3064, z: 0.2573 } ]
 VehicleCustomizer.thorton_colby_ep1__basic_01.wheelCenter: { x: 0.0121, y: 0.0121, z: 0.0000 }
-VehicleCustomizer.thorton_colby_ep1__basic_01.look.thorton_colby__basic_burnt_01.parts: [ n"base.body|all|body_01", n"base.window|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.interior|all|interior_01", n"base.exhaust|all|exhaust_01" ]
-VehicleCustomizer.thorton_colby_ep1__basic_01.look.thorton_colby__basic_scavenger_02.parts: [ n"base.body|all|body_01", n"base.window|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.interior|all|interior_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door.mirror|fl|mirror_fl", n"door.door.mirror|fr|mirror_fr", n"window.window|fl|window_fl", n"window.window|fr|window_fr", n"trunk_a.trunk|all|trunk_a", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_06", n"wheel.wheel|fr|wheel_fr_06", n"wheel.wheel|bl|wheel_bl_06", n"wheel.wheel|br|wheel_br_06", n"base.exhaust|all|exhaust_01" ]
-VehicleCustomizer.thorton_colby_ep1__basic_01.look.thorton_colby__basic_scavenger_01.parts: [ n"bumper_front.bumper|all|bumper_f_01", n"base.body|all|body_01", n"base.window|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.interior|all|interior_01", n"bumper_back.bumper|all|bumper_b_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door.mirror|fl|mirror_fl", n"door.door.mirror|fr|mirror_fr", n"window.window|fl|window_fl", n"window.window|fr|window_fr", n"trunk_a.trunk|all|trunk_a", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_06", n"wheel.wheel|fr|wheel_fr_06", n"wheel.wheel|bl|wheel_bl_06", n"wheel.wheel|br|wheel_br_06", n"base.exhaust|all|exhaust_01" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.look.thorton_colby__basic_burnt_01.parts: [ n"base.body|all|body_01", n"base.window|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.interior|all|interior_01", n"base.exhaust|all|exhaust_01", n"paint.chasis|all|chasis", n"paint.fuel_cap|all|fuel_cap" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.look.thorton_colby__basic_scavenger_02.parts: [ n"base.body|all|body_01", n"base.window|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.interior|all|interior_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door.mirror|fl|mirror_fl", n"door.door.mirror|fr|mirror_fr", n"window.window|fl|window_fl", n"window.window|fr|window_fr", n"trunk_a.trunk|all|trunk_a", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_06", n"wheel.wheel|fr|wheel_fr_06", n"wheel.wheel|bl|wheel_bl_06", n"wheel.wheel|br|wheel_br_06", n"base.exhaust|all|exhaust_01", n"paint.chasis|all|chasis", n"paint.fuel_cap|all|fuel_cap", n"paint.junk_fuelcell|all|junk_fuelcell", n"paint.junk_solar|all|junk_solar" ]
+VehicleCustomizer.thorton_colby_ep1__basic_01.look.thorton_colby__basic_scavenger_01.parts: [ n"bumper_front.bumper|all|bumper_f_01", n"base.body|all|body_01", n"base.window|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.interior|all|interior_01", n"bumper_back.bumper|all|bumper_b_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door.mirror|fl|mirror_fl", n"door.door.mirror|fr|mirror_fr", n"window.window|fl|window_fl", n"window.window|fr|window_fr", n"trunk_a.trunk|all|trunk_a", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_06", n"wheel.wheel|fr|wheel_fr_06", n"wheel.wheel|bl|wheel_bl_06", n"wheel.wheel|br|wheel_br_06", n"base.exhaust|all|exhaust_01", n"paint.chasis|all|chasis", n"paint.fuel_cap|all|fuel_cap", n"paint.junk_solar|all|junk_solar" ]

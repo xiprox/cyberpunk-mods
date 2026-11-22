@@ -21,17 +21,54 @@
  ],
  "styles": [
   {
+   "id": "arch_nemesis_basic_tygerclaws_boss_01",
+   "code": "arch_nemesis_basic_tygerclaws_boss_01",
+   "label": "Itsumade",
+   "base_look": "arch_nemesis_basic_tygerclaws_boss_01",
+   "looks": [
+    "arch_nemesis_basic_tygerclaws_boss_01"
+   ],
+   "look_labels": {
+    "arch_nemesis_basic_tygerclaws_boss_01": "Itsumade"
+   },
+   "options": {
+    "base.body": "da419289",
+    "base.body.body_cables": "8c926fc3",
+    "base.exhaust": "bbb8517b",
+    "wheel.tire": "77133d2c",
+    "wheel.wheel": "2d5d76d5",
+    "steering_wheel.fairing": "f5950a0a",
+    "paint.axle_f_01": "e6f168fe",
+    "paint.body_a_01": "75845050",
+    "paint.fuelcap_01": "20b369bc",
+    "paint.handlebar_01": "83d89c4d",
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": "a33bea93"
+   },
+   "kits": [
+    "sticker_0710",
+    "sticker_8c56"
+   ]
+  },
+  {
    "id": "arch_nemesis_basic_jackie",
    "code": "arch_nemesis_basic_jackie",
-   "label": "Arch nemesis basic jackie",
+   "label": "Jackie's ARCH",
    "base_look": "arch_nemesis_basic_jackie",
    "looks": [
     "arch_nemesis_basic_jackie"
    ],
+   "look_labels": {
+    "arch_nemesis_basic_jackie": "Jackie's ARCH"
+   },
    "options": {
     "wheel.tire": "77133d2c",
     "wheel.wheel": "2d5d76d5",
-    "steering_wheel.fairing": "71535e74"
+    "steering_wheel.fairing": "71535e74",
+    "paint.axle_f_01": "e6f168fe",
+    "paint.body_a_01": "75845050",
+    "paint.fuelcap_01": "20b369bc",
+    "paint.handlebar_01": "83d89c4d",
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": "a33bea93"
    },
    "kits": [
     "sticker_9c48"
@@ -40,17 +77,25 @@
   {
    "id": "arch_nemesis_basic_jackie_tuned_up",
    "code": "arch_nemesis_basic_jackie_tuned_up",
-   "label": "Arch nemesis basic jackie tuned up",
+   "label": "Jackie's Tuned ARCH",
    "base_look": "arch_nemesis_basic_jackie_tuned_up",
    "looks": [
     "arch_nemesis_basic_jackie_tuned_up"
    ],
+   "look_labels": {
+    "arch_nemesis_basic_jackie_tuned_up": "Jackie's Tuned ARCH"
+   },
    "options": {
     "base.body.body_cables": "8c926fc3",
     "base.exhaust": "bbb8517b",
     "wheel.tire": "77133d2c",
     "wheel.wheel": "2d5d76d5",
-    "steering_wheel.fairing": "71535e74"
+    "steering_wheel.fairing": "71535e74",
+    "paint.axle_f_01": "e6f168fe",
+    "paint.body_a_01": "75845050",
+    "paint.fuelcap_01": "20b369bc",
+    "paint.handlebar_01": "83d89c4d",
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": "a33bea93"
    },
    "kits": [
     "sticker_0710",
@@ -58,13 +103,84 @@
    ]
   },
   {
-   "id": "arch_nemesis_basic_sport_blue_01",
-   "code": "arch_nemesis_basic_sport_blue_01",
-   "label": "Arch nemesis basic sport blue",
-   "base_look": "arch_nemesis_basic_sport_blue_01",
+   "id": "arch_nemesis_basic_player_03",
+   "code": "arch_nemesis_basic_player_03",
+   "label": "Kobold",
+   "base_look": "arch_nemesis_basic_player_03",
    "looks": [
-    "arch_nemesis_basic_sport_blue_01",
+    "arch_nemesis_basic_player_03",
+    "arch_nemesis_basic_tygerclaws_green_01",
+    "arch_nemesis_basic_tygerclaws_red_02",
+    "arch_nemesis_basic_tygerclaws_pink_01",
+    "arch_nemesis_basic_tygerclaws_violet_01"
+   ],
+   "look_labels": {
+    "arch_nemesis_basic_player_03": "Kobold",
+    "arch_nemesis_basic_tygerclaws_green_01": "Tygerclaws green",
+    "arch_nemesis_basic_tygerclaws_red_02": "Tygerclaws red 02",
+    "arch_nemesis_basic_tygerclaws_pink_01": "Tygerclaws pink",
+    "arch_nemesis_basic_tygerclaws_violet_01": "Tygerclaws violet"
+   },
+   "options": {
+    "base.body": "da419289",
+    "wheel.tire": "77133d2c",
+    "wheel.wheel": "2d5d76d5",
+    "steering_wheel.fairing": "f5950a0a",
+    "paint.axle_f_01": "e6f168fe",
+    "paint.body_a_01": "75845050",
+    "paint.fuelcap_01": "20b369bc",
+    "paint.handlebar_01": "83d89c4d",
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": "a33bea93"
+   },
+   "kits": [
+    "sticker_8c56"
+   ]
+  },
+  {
+   "id": "arch_nemesis_basic_player_01",
+   "code": "arch_nemesis_basic_player_01",
+   "label": "Nazar\u00e9",
+   "base_look": "arch_nemesis_basic_player_01",
+   "looks": [
+    "arch_nemesis_basic_player_01",
+    "arch_nemesis_basic_standard_silver_01",
+    "arch_nemesis_basic_standard_blue_04",
+    "arch_nemesis_basic_standard_camo_01",
+    "arch_nemesis_basic_standard_gray_01",
+    "arch_nemesis_basic_standard_black_03",
+    "arch_nemesis_basic_standard_green_03",
+    "arch_nemesis_basic_standard_camo_02_dark"
+   ],
+   "look_labels": {
+    "arch_nemesis_basic_player_01": "Nazar\u00e9",
+    "arch_nemesis_basic_standard_silver_01": "Standard silver",
+    "arch_nemesis_basic_standard_blue_04": "Standard blue 04",
+    "arch_nemesis_basic_standard_camo_01": "Standard camo",
+    "arch_nemesis_basic_standard_gray_01": "Standard gray",
+    "arch_nemesis_basic_standard_black_03": "Standard black 03",
+    "arch_nemesis_basic_standard_green_03": "Standard green 03",
+    "arch_nemesis_basic_standard_camo_02_dark": "Standard camo 02 dark"
+   },
+   "options": {
+    "wheel.tire": "77133d2c",
+    "wheel.wheel": "2d5d76d5",
+    "steering_wheel.fairing": "71535e74",
+    "paint.axle_f_01": "e6f168fe",
+    "paint.body_a_01": "75845050",
+    "paint.fuelcap_01": "20b369bc",
+    "paint.handlebar_01": "83d89c4d",
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": "a33bea93"
+   },
+   "kits": []
+  },
+  {
+   "id": "arch_nemesis_basic_player_02",
+   "code": "arch_nemesis_basic_player_02",
+   "label": "Racer",
+   "base_look": "arch_nemesis_basic_player_02",
+   "looks": [
     "arch_nemesis_basic_player_02",
+    "arch_nemesis_basic_sport_blue_01",
     "arch_nemesis_basic_q101_troy_01",
     "arch_nemesis_basic_sport_red_01",
     "arch_nemesis_basic_sport_gray_02",
@@ -76,78 +192,32 @@
     "arch_nemesis_basic_sport_blue_03_neon",
     "arch_nemesis_basic_sport_green_02_neon"
    ],
+   "look_labels": {
+    "arch_nemesis_basic_player_02": "Racer",
+    "arch_nemesis_basic_sport_blue_01": "Sport blue",
+    "arch_nemesis_basic_q101_troy_01": "Q101 troy",
+    "arch_nemesis_basic_sport_red_01": "Sport red",
+    "arch_nemesis_basic_sport_gray_02": "Sport gray 02",
+    "arch_nemesis_basic_sport_neon_01": "Sport neon",
+    "arch_nemesis_basic_sport_black_02": "Sport black 02",
+    "arch_nemesis_basic_sport_white_01": "Sport white",
+    "arch_nemesis_basic_sport_orange_01": "Sport orange",
+    "arch_nemesis_basic_sport_yellow_02": "Sport yellow 02",
+    "arch_nemesis_basic_sport_blue_03_neon": "Sport blue 03 neon",
+    "arch_nemesis_basic_sport_green_02_neon": "Sport green 02 neon"
+   },
    "options": {
     "base.body": "a23a39de",
     "wheel.tire": "77133d2c",
     "wheel.wheel": "2d5d76d5",
-    "steering_wheel.fairing": "8d3238b5"
+    "steering_wheel.fairing": "8d3238b5",
+    "paint.axle_f_01": "e6f168fe",
+    "paint.body_a_01": "75845050",
+    "paint.fuelcap_01": "20b369bc",
+    "paint.handlebar_01": "83d89c4d",
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": "a33bea93"
    },
    "kits": []
-  },
-  {
-   "id": "arch_nemesis_basic_standard_silver_01",
-   "code": "arch_nemesis_basic_standard_silver_01",
-   "label": "Arch nemesis basic standard silver",
-   "base_look": "arch_nemesis_basic_standard_silver_01",
-   "looks": [
-    "arch_nemesis_basic_standard_silver_01",
-    "arch_nemesis_basic_player_01",
-    "arch_nemesis_basic_standard_blue_04",
-    "arch_nemesis_basic_standard_camo_01",
-    "arch_nemesis_basic_standard_gray_01",
-    "arch_nemesis_basic_standard_black_03",
-    "arch_nemesis_basic_standard_green_03",
-    "arch_nemesis_basic_standard_camo_02_dark"
-   ],
-   "options": {
-    "wheel.tire": "77133d2c",
-    "wheel.wheel": "2d5d76d5",
-    "steering_wheel.fairing": "71535e74"
-   },
-   "kits": []
-  },
-  {
-   "id": "arch_nemesis_basic_tygerclaws_boss_01",
-   "code": "arch_nemesis_basic_tygerclaws_boss_01",
-   "label": "Arch nemesis basic tygerclaws boss",
-   "base_look": "arch_nemesis_basic_tygerclaws_boss_01",
-   "looks": [
-    "arch_nemesis_basic_tygerclaws_boss_01"
-   ],
-   "options": {
-    "base.body": "da419289",
-    "base.body.body_cables": "8c926fc3",
-    "base.exhaust": "bbb8517b",
-    "wheel.tire": "77133d2c",
-    "wheel.wheel": "2d5d76d5",
-    "steering_wheel.fairing": "f5950a0a"
-   },
-   "kits": [
-    "sticker_0710",
-    "sticker_8c56"
-   ]
-  },
-  {
-   "id": "arch_nemesis_basic_tygerclaws_green_01",
-   "code": "arch_nemesis_basic_tygerclaws_green_01",
-   "label": "Arch nemesis basic tygerclaws green",
-   "base_look": "arch_nemesis_basic_tygerclaws_green_01",
-   "looks": [
-    "arch_nemesis_basic_tygerclaws_green_01",
-    "arch_nemesis_basic_player_03",
-    "arch_nemesis_basic_tygerclaws_red_02",
-    "arch_nemesis_basic_tygerclaws_pink_01",
-    "arch_nemesis_basic_tygerclaws_violet_01"
-   ],
-   "options": {
-    "base.body": "da419289",
-    "wheel.tire": "77133d2c",
-    "wheel.wheel": "2d5d76d5",
-    "steering_wheel.fairing": "f5950a0a"
-   },
-   "kits": [
-    "sticker_8c56"
-   ]
   }
  ],
  "wrecks": [
@@ -190,7 +260,7 @@
     {
      "id": "a23a39de",
      "code": "body_b_01",
-     "vehicle": "v_sportbike2_arch_nemesis",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_body_b_01.mesh"
      },
@@ -240,14 +310,14 @@
       "arch_nemesis_basic_sport_yellow_02"
      ],
      "origins": [
-      "style:arch_nemesis_basic_sport_blue_01",
+      "style:arch_nemesis_basic_player_02",
       "wreck:arch_nemesis_basic_burnt_sport_01"
      ]
     },
     {
      "id": "da419289",
      "code": "body_c_01",
-     "vehicle": "v_sportbike2_arch_nemesis",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_body_c_01.mesh"
      },
@@ -291,8 +361,8 @@
       "arch_nemesis_basic_tygerclaws_violet_01"
      ],
      "origins": [
+      "style:arch_nemesis_basic_player_03",
       "style:arch_nemesis_basic_tygerclaws_boss_01",
-      "style:arch_nemesis_basic_tygerclaws_green_01",
       "wreck:arch_nemesis_basic_burnt_tygerclaws_01"
      ]
     }
@@ -331,7 +401,7 @@
     {
      "id": "8c926fc3",
      "code": "body_a_cables_01",
-     "vehicle": "v_sportbike2_arch_nemesis",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_body_a_cables_01.mesh"
      },
@@ -404,7 +474,7 @@
     {
      "id": "bbb8517b",
      "code": "exhaust_01",
-     "vehicle": "v_sportbike2_arch_nemesis",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_exhaust_01.mesh"
      },
@@ -476,7 +546,7 @@
     {
      "id": "77133d2c",
      "code": "tire_01",
-     "vehicle": "v_sportbike2_arch_nemesis",
+     "vehicle": null,
      "meshes": {
       "f": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_tire_f_01.mesh",
       "b": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_tire_b_01.mesh"
@@ -532,10 +602,10 @@
      "origins": [
       "style:arch_nemesis_basic_jackie",
       "style:arch_nemesis_basic_jackie_tuned_up",
-      "style:arch_nemesis_basic_sport_blue_01",
-      "style:arch_nemesis_basic_standard_silver_01",
-      "style:arch_nemesis_basic_tygerclaws_boss_01",
-      "style:arch_nemesis_basic_tygerclaws_green_01"
+      "style:arch_nemesis_basic_player_01",
+      "style:arch_nemesis_basic_player_02",
+      "style:arch_nemesis_basic_player_03",
+      "style:arch_nemesis_basic_tygerclaws_boss_01"
      ]
     }
    ]
@@ -586,7 +656,7 @@
     {
      "id": "2d5d76d5",
      "code": "wheel_01",
-     "vehicle": "v_sportbike2_arch_nemesis",
+     "vehicle": null,
      "meshes": {
       "f": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_wheel_f_01.mesh",
       "b": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_wheel_b_01.mesh"
@@ -651,10 +721,10 @@
      "origins": [
       "style:arch_nemesis_basic_jackie",
       "style:arch_nemesis_basic_jackie_tuned_up",
-      "style:arch_nemesis_basic_sport_blue_01",
-      "style:arch_nemesis_basic_standard_silver_01",
-      "style:arch_nemesis_basic_tygerclaws_boss_01",
-      "style:arch_nemesis_basic_tygerclaws_green_01"
+      "style:arch_nemesis_basic_player_01",
+      "style:arch_nemesis_basic_player_02",
+      "style:arch_nemesis_basic_player_03",
+      "style:arch_nemesis_basic_tygerclaws_boss_01"
      ]
     }
    ]
@@ -692,7 +762,7 @@
     {
      "id": "8d3238b5",
      "code": "fairing_f_b_01",
-     "vehicle": "v_sportbike2_arch_nemesis",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_fairing_f_b_01.mesh"
      },
@@ -741,13 +811,13 @@
       "arch_nemesis_basic_sport_yellow_02"
      ],
      "origins": [
-      "style:arch_nemesis_basic_sport_blue_01"
+      "style:arch_nemesis_basic_player_02"
      ]
     },
     {
      "id": "71535e74",
      "code": "fairing_f_a_01",
-     "vehicle": "v_sportbike2_arch_nemesis",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_fairing_f_a_01.mesh"
      },
@@ -795,13 +865,13 @@
      "origins": [
       "style:arch_nemesis_basic_jackie",
       "style:arch_nemesis_basic_jackie_tuned_up",
-      "style:arch_nemesis_basic_standard_silver_01"
+      "style:arch_nemesis_basic_player_01"
      ]
     },
     {
      "id": "f5950a0a",
      "code": "fairing_f_c_01",
-     "vehicle": "v_sportbike2_arch_nemesis",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_fairing_f_c_01.mesh"
      },
@@ -843,8 +913,591 @@
       "arch_nemesis_basic_tygerclaws_violet_01"
      ],
      "origins": [
+      "style:arch_nemesis_basic_player_03",
+      "style:arch_nemesis_basic_tygerclaws_boss_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.axle_f_01",
+   "label": "Axle front",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "axle_f_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "e6f168fe",
+     "code": "axle_f_a_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_axle_f_a_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "jackie_tuned_up",
+     "paints": [
+      "black",
+      "white",
+      "jackie_tuned_up",
+      "tygerclaws_boss_01",
+      "yellow",
+      "green",
+      "camo_01",
+      "blue_03_neon",
+      "orange_01",
+      "gray_02",
+      "gray_01",
+      "green_02_neon",
+      "blue_04",
+      "red_01",
+      "yellow_02",
+      "neon_01",
+      "green_03",
+      "camo_02_dark",
+      "black_02",
+      "black_03",
+      "chrome_01",
+      "pink_01",
+      "red_02",
+      "troy_01",
+      "lina_01"
+     ],
+     "looks": [
+      "arch_nemesis_basic_burnt_sport_01",
+      "arch_nemesis_basic_burnt_standard_01",
+      "arch_nemesis_basic_burnt_tygerclaws_01",
+      "arch_nemesis_basic_jackie",
+      "arch_nemesis_basic_jackie_tuned_up",
+      "arch_nemesis_basic_player_01",
+      "arch_nemesis_basic_player_02",
+      "arch_nemesis_basic_player_03",
+      "arch_nemesis_basic_q101_troy_01",
+      "arch_nemesis_basic_sport_black_02",
+      "arch_nemesis_basic_sport_blue_01",
+      "arch_nemesis_basic_sport_blue_03_neon",
+      "arch_nemesis_basic_sport_gray_02",
+      "arch_nemesis_basic_sport_green_02_neon",
+      "arch_nemesis_basic_sport_neon_01",
+      "arch_nemesis_basic_sport_orange_01",
+      "arch_nemesis_basic_sport_red_01",
+      "arch_nemesis_basic_sport_white_01",
+      "arch_nemesis_basic_sport_yellow_02",
+      "arch_nemesis_basic_standard_black_03",
+      "arch_nemesis_basic_standard_blue_04",
+      "arch_nemesis_basic_standard_camo_01",
+      "arch_nemesis_basic_standard_camo_02_dark",
+      "arch_nemesis_basic_standard_gray_01",
+      "arch_nemesis_basic_standard_green_03",
+      "arch_nemesis_basic_standard_silver_01",
+      "arch_nemesis_basic_tygerclaws_boss_01",
+      "arch_nemesis_basic_tygerclaws_green_01",
+      "arch_nemesis_basic_tygerclaws_pink_01",
+      "arch_nemesis_basic_tygerclaws_red_02",
+      "arch_nemesis_basic_tygerclaws_violet_01"
+     ],
+     "origins": [
+      "style:arch_nemesis_basic_jackie",
+      "style:arch_nemesis_basic_jackie_tuned_up",
+      "style:arch_nemesis_basic_player_01",
+      "style:arch_nemesis_basic_player_02",
+      "style:arch_nemesis_basic_player_03",
       "style:arch_nemesis_basic_tygerclaws_boss_01",
-      "style:arch_nemesis_basic_tygerclaws_green_01"
+      "wreck:arch_nemesis_basic_burnt_sport_01",
+      "wreck:arch_nemesis_basic_burnt_standard_01",
+      "wreck:arch_nemesis_basic_burnt_tygerclaws_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.body_a_01",
+   "label": "Body a",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "body_a_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "75845050",
+     "code": "body_a_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_body_a_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "pink_01",
+     "paints": [
+      "violet",
+      "white",
+      "jackie_tuned_up",
+      "jackie",
+      "tygerclaws_boss_01",
+      "blue",
+      "yellow",
+      "green",
+      "camo_01",
+      "blue_03_neon",
+      "orange_01",
+      "gray_02",
+      "gray_01",
+      "green_02_neon",
+      "blue_04",
+      "red_01",
+      "neon_01",
+      "green_03",
+      "camo_02_dark",
+      "black_02",
+      "black_03",
+      "yellow_02",
+      "chrome_01",
+      "pink_01",
+      "red_02",
+      "troy_01",
+      "lina_01"
+     ],
+     "looks": [
+      "arch_nemesis_basic_burnt_sport_01",
+      "arch_nemesis_basic_burnt_standard_01",
+      "arch_nemesis_basic_burnt_tygerclaws_01",
+      "arch_nemesis_basic_jackie",
+      "arch_nemesis_basic_jackie_tuned_up",
+      "arch_nemesis_basic_player_01",
+      "arch_nemesis_basic_player_02",
+      "arch_nemesis_basic_player_03",
+      "arch_nemesis_basic_q101_troy_01",
+      "arch_nemesis_basic_sport_black_02",
+      "arch_nemesis_basic_sport_blue_01",
+      "arch_nemesis_basic_sport_blue_03_neon",
+      "arch_nemesis_basic_sport_gray_02",
+      "arch_nemesis_basic_sport_green_02_neon",
+      "arch_nemesis_basic_sport_neon_01",
+      "arch_nemesis_basic_sport_orange_01",
+      "arch_nemesis_basic_sport_red_01",
+      "arch_nemesis_basic_sport_white_01",
+      "arch_nemesis_basic_sport_yellow_02",
+      "arch_nemesis_basic_standard_black_03",
+      "arch_nemesis_basic_standard_blue_04",
+      "arch_nemesis_basic_standard_camo_01",
+      "arch_nemesis_basic_standard_camo_02_dark",
+      "arch_nemesis_basic_standard_gray_01",
+      "arch_nemesis_basic_standard_green_03",
+      "arch_nemesis_basic_standard_silver_01",
+      "arch_nemesis_basic_tygerclaws_boss_01",
+      "arch_nemesis_basic_tygerclaws_green_01",
+      "arch_nemesis_basic_tygerclaws_pink_01",
+      "arch_nemesis_basic_tygerclaws_red_02",
+      "arch_nemesis_basic_tygerclaws_violet_01"
+     ],
+     "origins": [
+      "style:arch_nemesis_basic_jackie",
+      "style:arch_nemesis_basic_jackie_tuned_up",
+      "style:arch_nemesis_basic_player_01",
+      "style:arch_nemesis_basic_player_02",
+      "style:arch_nemesis_basic_player_03",
+      "style:arch_nemesis_basic_tygerclaws_boss_01",
+      "wreck:arch_nemesis_basic_burnt_sport_01",
+      "wreck:arch_nemesis_basic_burnt_standard_01",
+      "wreck:arch_nemesis_basic_burnt_tygerclaws_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuelcap_01",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuelcap_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "20b369bc",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "jackie",
+     "paints": [
+      "red",
+      "violet_01",
+      "white",
+      "tygerclaws_boss_01",
+      "black",
+      "jackie",
+      "cameleon",
+      "camo_01",
+      "blue_03_neon",
+      "orange_01",
+      "gray_02",
+      "gray_01",
+      "green_02_neon",
+      "blue_04",
+      "red_01",
+      "yellow_02",
+      "neon_01",
+      "green_03",
+      "camo_02_dark",
+      "black_02",
+      "black_03",
+      "chrome_01",
+      "pink_01",
+      "red_02",
+      "troy_01"
+     ],
+     "looks": [
+      "arch_nemesis_basic_burnt_sport_01",
+      "arch_nemesis_basic_burnt_standard_01",
+      "arch_nemesis_basic_burnt_tygerclaws_01",
+      "arch_nemesis_basic_jackie",
+      "arch_nemesis_basic_jackie_tuned_up",
+      "arch_nemesis_basic_player_01",
+      "arch_nemesis_basic_player_02",
+      "arch_nemesis_basic_player_03",
+      "arch_nemesis_basic_q101_troy_01",
+      "arch_nemesis_basic_sport_black_02",
+      "arch_nemesis_basic_sport_blue_01",
+      "arch_nemesis_basic_sport_blue_03_neon",
+      "arch_nemesis_basic_sport_gray_02",
+      "arch_nemesis_basic_sport_green_02_neon",
+      "arch_nemesis_basic_sport_neon_01",
+      "arch_nemesis_basic_sport_orange_01",
+      "arch_nemesis_basic_sport_red_01",
+      "arch_nemesis_basic_sport_white_01",
+      "arch_nemesis_basic_sport_yellow_02",
+      "arch_nemesis_basic_standard_black_03",
+      "arch_nemesis_basic_standard_blue_04",
+      "arch_nemesis_basic_standard_camo_01",
+      "arch_nemesis_basic_standard_camo_02_dark",
+      "arch_nemesis_basic_standard_gray_01",
+      "arch_nemesis_basic_standard_green_03",
+      "arch_nemesis_basic_standard_silver_01",
+      "arch_nemesis_basic_tygerclaws_boss_01",
+      "arch_nemesis_basic_tygerclaws_green_01",
+      "arch_nemesis_basic_tygerclaws_pink_01",
+      "arch_nemesis_basic_tygerclaws_red_02",
+      "arch_nemesis_basic_tygerclaws_violet_01"
+     ],
+     "origins": [
+      "style:arch_nemesis_basic_jackie",
+      "style:arch_nemesis_basic_jackie_tuned_up",
+      "style:arch_nemesis_basic_player_01",
+      "style:arch_nemesis_basic_player_02",
+      "style:arch_nemesis_basic_player_03",
+      "style:arch_nemesis_basic_tygerclaws_boss_01",
+      "wreck:arch_nemesis_basic_burnt_sport_01",
+      "wreck:arch_nemesis_basic_burnt_standard_01",
+      "wreck:arch_nemesis_basic_burnt_tygerclaws_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.handlebar_01",
+   "label": "Handlebar",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "handlebar_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "83d89c4d",
+     "code": "axle_f_b_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_axle_f_b_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "carbon_red",
+     "paints": [
+      "carbon_red",
+      "carbon_black",
+      "jackie_tuned_up",
+      "carbon_black_clearcoat",
+      "white_black",
+      "black_yellow",
+      "camo_01",
+      "blue_03_neon",
+      "orange_01",
+      "gray_02",
+      "gray_01",
+      "green_02_neon",
+      "blue_04",
+      "red_01",
+      "yellow_02",
+      "neon_01",
+      "green_03",
+      "camo_02_dark",
+      "black_02",
+      "black_03",
+      "chrome_01",
+      "pink_01",
+      "red_02",
+      "troy_01",
+      "lina_01"
+     ],
+     "looks": [
+      "arch_nemesis_basic_burnt_sport_01",
+      "arch_nemesis_basic_burnt_standard_01",
+      "arch_nemesis_basic_burnt_tygerclaws_01",
+      "arch_nemesis_basic_jackie",
+      "arch_nemesis_basic_jackie_tuned_up",
+      "arch_nemesis_basic_player_01",
+      "arch_nemesis_basic_player_02",
+      "arch_nemesis_basic_player_03",
+      "arch_nemesis_basic_q101_troy_01",
+      "arch_nemesis_basic_sport_black_02",
+      "arch_nemesis_basic_sport_blue_01",
+      "arch_nemesis_basic_sport_blue_03_neon",
+      "arch_nemesis_basic_sport_gray_02",
+      "arch_nemesis_basic_sport_green_02_neon",
+      "arch_nemesis_basic_sport_neon_01",
+      "arch_nemesis_basic_sport_orange_01",
+      "arch_nemesis_basic_sport_red_01",
+      "arch_nemesis_basic_sport_white_01",
+      "arch_nemesis_basic_sport_yellow_02",
+      "arch_nemesis_basic_standard_black_03",
+      "arch_nemesis_basic_standard_blue_04",
+      "arch_nemesis_basic_standard_camo_01",
+      "arch_nemesis_basic_standard_camo_02_dark",
+      "arch_nemesis_basic_standard_gray_01",
+      "arch_nemesis_basic_standard_green_03",
+      "arch_nemesis_basic_standard_silver_01",
+      "arch_nemesis_basic_tygerclaws_boss_01",
+      "arch_nemesis_basic_tygerclaws_green_01",
+      "arch_nemesis_basic_tygerclaws_pink_01",
+      "arch_nemesis_basic_tygerclaws_red_02",
+      "arch_nemesis_basic_tygerclaws_violet_01"
+     ],
+     "origins": [
+      "style:arch_nemesis_basic_jackie",
+      "style:arch_nemesis_basic_jackie_tuned_up",
+      "style:arch_nemesis_basic_player_01",
+      "style:arch_nemesis_basic_player_02",
+      "style:arch_nemesis_basic_player_03",
+      "style:arch_nemesis_basic_tygerclaws_boss_01",
+      "wreck:arch_nemesis_basic_burnt_sport_01",
+      "wreck:arch_nemesis_basic_burnt_standard_01",
+      "wreck:arch_nemesis_basic_burnt_tygerclaws_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01",
+   "label": "Axle back",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_sportbike2_arch_nemesis__ext01_axle_b_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "a33bea93",
+     "code": "axle_b_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sportbike\\v_sportbike2_arch_nemesis\\entities\\meshes\\v_sportbike2_arch_nemesis__ext01_axle_b_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "red",
+     "paints": [
+      "red",
+      "jackie_tuned_up",
+      "camo_01",
+      "blue_03_neon",
+      "orange_01",
+      "gray_02",
+      "gray_01",
+      "green_02_neon",
+      "blue_04",
+      "red_01",
+      "yellow_02",
+      "neon_01",
+      "green_03",
+      "camo_02_dark",
+      "black_02",
+      "black_03",
+      "chrome_01",
+      "pink_01",
+      "red_02",
+      "troy_01",
+      "lina_01"
+     ],
+     "looks": [
+      "arch_nemesis_basic_burnt_sport_01",
+      "arch_nemesis_basic_burnt_standard_01",
+      "arch_nemesis_basic_burnt_tygerclaws_01",
+      "arch_nemesis_basic_jackie",
+      "arch_nemesis_basic_jackie_tuned_up",
+      "arch_nemesis_basic_player_01",
+      "arch_nemesis_basic_player_02",
+      "arch_nemesis_basic_player_03",
+      "arch_nemesis_basic_q101_troy_01",
+      "arch_nemesis_basic_sport_black_02",
+      "arch_nemesis_basic_sport_blue_01",
+      "arch_nemesis_basic_sport_blue_03_neon",
+      "arch_nemesis_basic_sport_gray_02",
+      "arch_nemesis_basic_sport_green_02_neon",
+      "arch_nemesis_basic_sport_neon_01",
+      "arch_nemesis_basic_sport_orange_01",
+      "arch_nemesis_basic_sport_red_01",
+      "arch_nemesis_basic_sport_white_01",
+      "arch_nemesis_basic_sport_yellow_02",
+      "arch_nemesis_basic_standard_black_03",
+      "arch_nemesis_basic_standard_blue_04",
+      "arch_nemesis_basic_standard_camo_01",
+      "arch_nemesis_basic_standard_camo_02_dark",
+      "arch_nemesis_basic_standard_gray_01",
+      "arch_nemesis_basic_standard_green_03",
+      "arch_nemesis_basic_standard_silver_01",
+      "arch_nemesis_basic_tygerclaws_boss_01",
+      "arch_nemesis_basic_tygerclaws_green_01",
+      "arch_nemesis_basic_tygerclaws_pink_01",
+      "arch_nemesis_basic_tygerclaws_red_02",
+      "arch_nemesis_basic_tygerclaws_violet_01"
+     ],
+     "origins": [
+      "style:arch_nemesis_basic_jackie",
+      "style:arch_nemesis_basic_jackie_tuned_up",
+      "style:arch_nemesis_basic_player_01",
+      "style:arch_nemesis_basic_player_02",
+      "style:arch_nemesis_basic_player_03",
+      "style:arch_nemesis_basic_tygerclaws_boss_01",
+      "wreck:arch_nemesis_basic_burnt_sport_01",
+      "wreck:arch_nemesis_basic_burnt_standard_01",
+      "wreck:arch_nemesis_basic_burnt_tygerclaws_01"
      ]
     }
    ]
@@ -980,8 +1633,8 @@
    "made_for": [],
    "needs": [],
    "origins": [
-    "style:arch_nemesis_basic_tygerclaws_boss_01",
-    "style:arch_nemesis_basic_tygerclaws_green_01"
+    "style:arch_nemesis_basic_player_03",
+    "style:arch_nemesis_basic_tygerclaws_boss_01"
    ]
   }
  ],
@@ -989,7 +1642,7 @@
   "arch_nemesis_basic_sport_blue_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "sport_blue_01",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1005,13 +1658,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_standard_silver_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "standard_silver_01",
-   "style": "arch_nemesis_basic_standard_silver_01",
+   "style": "arch_nemesis_basic_player_01",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1024,13 +1692,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_sport_white_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "sport_white_01",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1046,13 +1729,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_tygerclaws_green_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "tygerclaws_green_01",
-   "style": "arch_nemesis_basic_tygerclaws_green_01",
+   "style": "arch_nemesis_basic_player_03",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1068,6 +1766,21 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
@@ -1096,6 +1809,21 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
@@ -1121,13 +1849,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_player_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "player_01",
-   "style": "arch_nemesis_basic_standard_silver_01",
+   "style": "arch_nemesis_basic_player_01",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1140,13 +1883,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_tygerclaws_violet_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "tygerclaws_violet_01",
-   "style": "arch_nemesis_basic_tygerclaws_green_01",
+   "style": "arch_nemesis_basic_player_03",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1162,6 +1920,21 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
@@ -1181,13 +1954,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_sport_gray_02": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "sport_gray_02",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1203,13 +1991,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_standard_black_03": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "standard_black_03",
-   "style": "arch_nemesis_basic_standard_silver_01",
+   "style": "arch_nemesis_basic_player_01",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1222,13 +2025,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_sport_orange_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "sport_orange_01",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1244,13 +2062,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_sport_blue_03_neon": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "sport_blue_03_neon",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1266,13 +2099,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_standard_green_03": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "standard_green_03",
-   "style": "arch_nemesis_basic_standard_silver_01",
+   "style": "arch_nemesis_basic_player_01",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1285,13 +2133,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_tygerclaws_pink_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "tygerclaws_pink_01",
-   "style": "arch_nemesis_basic_tygerclaws_green_01",
+   "style": "arch_nemesis_basic_player_03",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1307,13 +2170,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_sport_yellow_02": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "sport_yellow_02",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1329,13 +2207,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_sport_green_02_neon": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "sport_green_02_neon",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1351,13 +2244,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_standard_camo_02_dark": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "standard_camo_02_dark",
-   "style": "arch_nemesis_basic_standard_silver_01",
+   "style": "arch_nemesis_basic_player_01",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1370,13 +2278,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_sport_red_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "sport_red_01",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1392,13 +2315,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_sport_neon_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "sport_neon_01",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1414,13 +2352,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_standard_camo_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "standard_camo_01",
-   "style": "arch_nemesis_basic_standard_silver_01",
+   "style": "arch_nemesis_basic_player_01",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1433,13 +2386,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_standard_blue_04": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "standard_blue_04",
-   "style": "arch_nemesis_basic_standard_silver_01",
+   "style": "arch_nemesis_basic_player_01",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1452,13 +2420,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_standard_gray_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "standard_gray_01",
-   "style": "arch_nemesis_basic_standard_silver_01",
+   "style": "arch_nemesis_basic_player_01",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1471,13 +2454,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_sport_black_02": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "sport_black_02",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1493,13 +2491,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_tygerclaws_red_02": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "tygerclaws_red_02",
-   "style": "arch_nemesis_basic_tygerclaws_green_01",
+   "style": "arch_nemesis_basic_player_03",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1515,6 +2528,21 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
@@ -1523,7 +2551,23 @@
    "app_look": "burnt_standard_01",
    "style": null,
    "wreck": true,
-   "parts": {}
+   "parts": {
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
+    }
+   }
   },
   "arch_nemesis_basic_burnt_sport_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
@@ -1533,6 +2577,21 @@
    "parts": {
     "base.body": {
      "all": "body_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
@@ -1544,13 +2603,28 @@
    "parts": {
     "base.body": {
      "all": "body_c_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_q101_troy_01": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "q101_troy_01",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1566,13 +2640,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_player_02": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "player_02",
-   "style": "arch_nemesis_basic_sport_blue_01",
+   "style": "arch_nemesis_basic_player_02",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1588,13 +2677,28 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   },
   "arch_nemesis_basic_player_03": {
    "app": "base\\vehicles\\appearances\\sportbike\\arch_nemesis_basic.app",
    "app_look": "player_03",
-   "style": "arch_nemesis_basic_tygerclaws_green_01",
+   "style": "arch_nemesis_basic_player_03",
    "wreck": false,
    "parts": {
     "steering_wheel.fairing": {
@@ -1610,6 +2714,21 @@
     "wheel.tire": {
      "f": "tire_f_01",
      "b": "tire_b_01"
+    },
+    "paint.axle_f_01": {
+     "all": "axle_f_01"
+    },
+    "paint.body_a_01": {
+     "all": "body_a_01"
+    },
+    "paint.fuelcap_01": {
+     "all": "fuelcap_01"
+    },
+    "paint.handlebar_01": {
+     "all": "handlebar_01"
+    },
+    "paint.v_sportbike2_arch_nemesis__ext01_axle_b_01": {
+     "all": "v_sportbike2_arch_nemesis__ext01_axle_b_01"
     }
    }
   }

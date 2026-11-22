@@ -20,6 +20,7 @@ public class VCEngine extends ScriptableSystem {
     private let m_records: array<TweakDBID>;
     private let m_recordCatalogs: array<CName>;
     private let m_poolRecords: array<TweakDBID>;
+    private let m_garageClock: Int32;
     // Rebuilds the engine asked for: the look being built, and the record and entity it's for.
     private let m_pendingLooks: array<CName>;
     private let m_pendingRecords: array<TweakDBID>;
@@ -339,10 +340,16 @@ public class VCEngine extends ScriptableSystem {
         }
     }
 
-    // Once a second from NightCoop's frame, in a session: the partners' names, and which cars of ours partners lead.
+    // Once a second from NightCoop's frame, in a session: the partners' names, and which cars of ours partners lead;
+    // every tenth, the garage (SyncGarage), since NightCoop sets a guest's garage up a while after the world loads.
     public func OnCoopSecond(peers: array<Int32>, names: array<String>) {
         this.m_peerNumbers = peers;
         this.m_peerNames = names;
+        this.m_garageClock += 1;
+        if this.m_garageClock >= 10 {
+            this.m_garageClock = 0;
+            this.SyncGarage("in a session");
+        }
         let led: array<EntityID>;
         for entity in this.m_seenEntities {
             let vehicle = GameInstance.FindEntityByID(this.GetGameInstance(), entity) as VehicleObject;
@@ -351,6 +358,35 @@ public class VCEngine extends ScriptableSystem {
             }
         }
         this.m_partnerLed = led;
+    }
+
+    // --- the garage follows ownership ---
+    // A shop copy is this player's when it has a saved build, which belongs to the character; the game's garage belongs
+    // to the world. So a copy bought as a guest is unlocked in the host's world only, while its build comes home with
+    // the character, and NightCoop never carries a mod's copies into a host's world (RECORD.md, 2026-11-10: in ten
+    // entries it opened only the game's own cars). The garage is brought in line with ownership: a few seconds after
+    // any world loads, and every 10 s in a session. Only owned copies are asked about, a handful at most.
+    private func OnPlayerAttach(request: ref<PlayerAttachRequest>) {
+        if GameInstance.GetSystemRequestsHandler().IsPreGame() {
+            return;
+        }
+        let later = new VCGarageLater();
+        later.engine = this;
+        GameInstance.GetDelaySystem(this.GetGameInstance()).DelayCallback(later, 5.0, false);
+    }
+
+    public func SyncGarage(why: String) -> Int32 {
+        let opened = 0;
+        for record in this.m_poolRecords {
+            if StrLen(this.GetBuildText(record)) > 0 && !this.IsUnlocked(record) {
+                let answer = this.Unlock(record);
+                this.Note(s"garage (\(why)): \(TDBID.ToStringDEBUG(record)) is ours but wasn't in this world's garage; unlock answered \(answer)");
+                if answer {
+                    opened += 1;
+                }
+            }
+        }
+        return opened;
     }
 
     // A whole build for a record, kept as a change (the shop's buying, which saves the build first).
@@ -527,6 +563,7 @@ public class VCEngine extends ScriptableSystem {
                 while c < ArraySize(corners) && c < ArraySize(meshes) {
                     let name = VCData.PartOf(cat, base, slot, corners[c]);
                     let mesh = this.FindMesh(parts, name);
+                    let skinned = this.FindSkinned(parts, name);
                     let cornerPaint = build.CornerPaint(slot, corners[c]);
                     if IsDefined(mesh) {
                         let had = mesh.meshAppearance;
@@ -558,6 +595,21 @@ public class VCEngine extends ScriptableSystem {
                         }
                         mesh.meshAppearance = paint;
                         this.UpdateDependency(controller, mesh);
+                    } else if IsDefined(skinned) {
+                        // A frame or fork: a skinned mesh, which only ever gets painted (a slot for paint alone).
+                        let paint = skinned.meshAppearance;
+                        if IsNameValid(cornerPaint) {
+                            paint = cornerPaint;
+                        } else if IsNameValid(chosenPaint) {
+                            paint = chosenPaint;
+                        } else if IsNameValid(build.paint) && VCData.Offers(cat, inEffect, offered, build.paint) {
+                            paint = build.paint;
+                        }
+                        if !Equals(paint, skinned.meshAppearance) {
+                            painted += 1;
+                        }
+                        skinned.meshAppearance = paint;
+                        this.SetDependency(controller, skinned.name, skinned.mesh, paint);
                     } else if IsNameValid(option) {
                         // The look has no such part (the police body over the stock one, on a Suburban): it's added
                         // on the slot's mount point, where the looks that have it carry it.
@@ -583,12 +635,19 @@ public class VCEngine extends ScriptableSystem {
             if ArraySize(extras) > 0 {
                 for part in parts {
                     let mesh = part as MeshComponent;
-                    if IsDefined(mesh) && VCEngine.IsOnList(extras, mesh) {
+                    let skinned = part as entSkinnedMeshComponent;
+                    if IsDefined(mesh) && VCEngine.IsOnList(extras, mesh.mesh) {
                         if !Equals(mesh.meshAppearance, build.paint) {
                             painted += 1;
                         }
                         mesh.meshAppearance = build.paint;
                         this.UpdateDependency(controller, mesh);
+                    } else if IsDefined(skinned) && VCEngine.IsOnList(extras, skinned.mesh) {
+                        if !Equals(skinned.meshAppearance, build.paint) {
+                            painted += 1;
+                        }
+                        skinned.meshAppearance = build.paint;
+                        this.SetDependency(controller, skinned.name, skinned.mesh, build.paint);
                     }
                 }
             }
@@ -613,10 +672,9 @@ public class VCEngine extends ScriptableSystem {
         return IsNameValid(paint) && StrBeginsWith(NameToString(paint), "vcs_");
     }
 
-    private static func IsOnList(list: array<ResRef>, mesh: ref<MeshComponent>) -> Bool {
-        let ref = mesh.mesh;
+    private static func IsOnList(list: array<ResRef>, mesh: ResourceAsyncRef) -> Bool {
         for path in list {
-            if ResourceAsyncRef.GetHash(ref) == ResRef.GetHash(path) {
+            if ResourceAsyncRef.GetHash(mesh) == ResRef.GetHash(path) {
                 return true;
             }
         }
@@ -841,6 +899,20 @@ public class VCEngine extends ScriptableSystem {
 
     // The shadow of a part: a mesh bound to it with "shadow" in its name, else one named after it with "_shadow"
     // (the Quadra's tire_01_fl_a_shadow hangs off the wheel's mount point, beside its tire).
+    // A bike's frame, forks and handlebar are skinned meshes, a class of their own and not a MeshComponent, with the same
+    // mesh and meshAppearance (RECORD.md, 2026-11-08).
+    private func FindSkinned(parts: array<ref<IComponent>>, name: CName) -> ref<entSkinnedMeshComponent> {
+        if !IsNameValid(name) {
+            return null;
+        }
+        for part in parts {
+            if Equals(part.name, name) {
+                return part as entSkinnedMeshComponent;
+            }
+        }
+        return null;
+    }
+
     private func FindShadow(parts: array<ref<IComponent>>, parent: CName) -> ref<MeshComponent> {
         let named = StringToName(NameToString(parent) + "_shadow");
         for part in parts {
@@ -858,6 +930,10 @@ public class VCEngine extends ScriptableSystem {
     // Points the visual controller's entry for a part at its new mesh and paint, since the game reloads parts
     // from that list when the car comes back into view.
     private func UpdateDependency(controller: ref<entVisualControllerComponent>, part: ref<MeshComponent>) {
+        this.SetDependency(controller, part.name, part.mesh, part.meshAppearance);
+    }
+
+    private func SetDependency(controller: ref<entVisualControllerComponent>, name: CName, mesh: ResourceAsyncRef, appearance: CName) {
         if !IsDefined(controller) {
             return;
         }
@@ -865,10 +941,10 @@ public class VCEngine extends ScriptableSystem {
         let found = false;
         let j = 0;
         while j < ArraySize(deps) {
-            if Equals(deps[j].componentName, part.name) {
+            if Equals(deps[j].componentName, name) {
                 let dep = deps[j];
-                dep.mesh = part.mesh;
-                dep.appearanceName = part.meshAppearance;
+                dep.mesh = mesh;
+                dep.appearanceName = appearance;
                 deps[j] = dep;
                 found = true;
             }
@@ -876,9 +952,9 @@ public class VCEngine extends ScriptableSystem {
         }
         if !found {
             let dep: entVisualControllerDependency;
-            dep.componentName = part.name;
-            dep.mesh = part.mesh;
-            dep.appearanceName = part.meshAppearance;
+            dep.componentName = name;
+            dep.mesh = mesh;
+            dep.appearanceName = appearance;
             ArrayPush(deps, dep);
         }
         controller.appearanceDependency = deps;
@@ -1490,8 +1566,18 @@ public class VCEngine extends ScriptableSystem {
                         name = VCEngine.SlotPartName(slot, corners[c]); // added, since the look has none
                     }
                     let mesh = this.FindMesh(parts, name);
+                    let skinned = this.FindSkinned(parts, name);
                     if !IsNameValid(name) {
                         // the look has no such part and none was chosen: nothing to check
+                    } else if IsDefined(skinned) {
+                        let want = build.CornerPaint(slot, corners[c]);
+                        if !IsNameValid(want) {
+                            want = wantPaint;
+                        }
+                        if IsNameValid(want) && !Equals(skinned.meshAppearance, want) {
+                            problems += s"\(NameToString(name)) is painted \(NameToString(skinned.meshAppearance)), not \(NameToString(want)); ";
+                        }
+                        checked += 1;
                     } else if !IsDefined(mesh) {
                         problems += s"\(NameToString(name)) missing; ";
                     } else {
@@ -1517,9 +1603,15 @@ public class VCEngine extends ScriptableSystem {
             let extras = VCData.Paths(cat, "shopMeshes");
             for part in parts {
                 let extra = part as MeshComponent;
-                if IsDefined(extra) && VCEngine.IsOnList(extras, extra) {
+                let skinned = part as entSkinnedMeshComponent;
+                if IsDefined(extra) && VCEngine.IsOnList(extras, extra.mesh) {
                     if !Equals(extra.meshAppearance, build.paint) {
                         problems += s"\(NameToString(extra.name)) is painted \(NameToString(extra.meshAppearance)), not \(NameToString(build.paint)); ";
+                    }
+                    checked += 1;
+                } else if IsDefined(skinned) && VCEngine.IsOnList(extras, skinned.mesh) {
+                    if !Equals(skinned.meshAppearance, build.paint) {
+                        problems += s"\(NameToString(skinned.name)) is painted \(NameToString(skinned.meshAppearance)), not \(NameToString(build.paint)); ";
                     }
                     checked += 1;
                 }
@@ -1642,6 +1734,16 @@ public class VCEngine extends ScriptableSystem {
         let garageID: GarageVehicleID;
         garageID.recordID = record;
         GameInstance.GetVehicleSystem(this.GetGameInstance()).DespawnPlayerVehicle(garageID);
+    }
+}
+
+public class VCGarageLater extends DelayCallback {
+    public let engine: wref<VCEngine>;
+
+    public func Call() {
+        if IsDefined(this.engine) {
+            this.engine.SyncGarage("after loading");
+        }
     }
 }
 

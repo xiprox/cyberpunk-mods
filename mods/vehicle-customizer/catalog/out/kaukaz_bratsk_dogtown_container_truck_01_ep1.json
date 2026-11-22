@@ -16,7 +16,7 @@
   {
    "id": "kaukaz_bratsk_barghest_container_truck_dogtown_01",
    "code": "kaukaz_bratsk_barghest_container_truck_dogtown_01",
-   "label": "Kaukaz bratsk barghest container truck dogtown",
+   "label": "Dogtown",
    "base_look": "kaukaz_bratsk_barghest_container_truck_dogtown_01",
    "looks": [
     "kaukaz_bratsk_barghest_container_truck_dogtown_01",
@@ -26,13 +26,22 @@
     "kaukaz_bratsk_barghest_container_truck_dogtown_05",
     "kaukaz_bratsk_barghest_container_truck_dogtown_06"
    ],
+   "look_labels": {
+    "kaukaz_bratsk_barghest_container_truck_dogtown_01": "Dogtown",
+    "kaukaz_bratsk_barghest_container_truck_dogtown_02": "Dogtown 02",
+    "kaukaz_bratsk_barghest_container_truck_dogtown_03": "Dogtown 03",
+    "kaukaz_bratsk_barghest_container_truck_dogtown_04": "Dogtown 04",
+    "kaukaz_bratsk_barghest_container_truck_dogtown_05": "Dogtown 05",
+    "kaukaz_bratsk_barghest_container_truck_dogtown_06": "Dogtown 06"
+   },
    "options": {
     "base.body": "2d776852",
     "base.interior": "207e9efc",
     "wheel.tire": "b69f0ad0",
     "door.door": "5f8b9f99",
     "bumper_front_d.bumper": "282e3958",
-    "wheel_b.tire": "6ea4a147"
+    "wheel_b.tire": "6ea4a147",
+    "paint.bumper_b_01": "d46e503d"
    },
    "kits": []
   }
@@ -74,7 +83,7 @@
     {
      "id": "2d776852",
      "code": "body_01",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_body_01.mesh"
      },
@@ -163,7 +172,7 @@
     {
      "id": "207e9efc",
      "code": "interior_01",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__int01_interior_01.mesh"
      },
@@ -274,7 +283,7 @@
     {
      "id": "b69f0ad0",
      "code": "tire_01",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_tire_01.mesh",
       "fr": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_tire_01.mesh",
@@ -367,7 +376,7 @@
     {
      "id": "5f8b9f99",
      "code": "door_01",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_door_fl_01.mesh",
       "fr": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_door_fr_01.mesh"
@@ -456,7 +465,7 @@
     {
      "id": "282e3958",
      "code": "bumper_f_01",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_bumper_f_01.mesh"
      },
@@ -554,7 +563,7 @@
     {
      "id": "6ea4a147",
      "code": "tire_01",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_tire_01.mesh",
       "fr": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_tire_01.mesh"
@@ -593,6 +602,162 @@
       "look:container_truck_barghest_04",
       "look:container_truck_barghest_05",
       "style:kaukaz_bratsk_barghest_container_truck_dogtown_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.bumper_b_01",
+   "label": "Bumper back",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "bumper_b_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "d46e503d",
+     "code": "bumper_b_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_bumper_b_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "poor_03",
+     "paints": [
+      "industrial_02",
+      "industrial_03",
+      "industrial_01",
+      "industrial_04",
+      "industrial_05",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "militech_01",
+      "urban_05",
+      "urban_04",
+      "urban_01",
+      "urban_03",
+      "urban_02"
+     ],
+     "looks": [
+      "kaukaz_bratsk_barghest:container_truck_barghest_01",
+      "kaukaz_bratsk_barghest:container_truck_barghest_02",
+      "kaukaz_bratsk_barghest:container_truck_barghest_03",
+      "kaukaz_bratsk_barghest:container_truck_barghest_04",
+      "kaukaz_bratsk_barghest:container_truck_barghest_05",
+      "kaukaz_bratsk_barghest_container_truck_burnt_01",
+      "kaukaz_bratsk_barghest_container_truck_dogtown_01",
+      "kaukaz_bratsk_barghest_container_truck_dogtown_02",
+      "kaukaz_bratsk_barghest_container_truck_dogtown_03",
+      "kaukaz_bratsk_barghest_container_truck_dogtown_04",
+      "kaukaz_bratsk_barghest_container_truck_dogtown_05",
+      "kaukaz_bratsk_barghest_container_truck_dogtown_06"
+     ],
+     "origins": [
+      "look:container_truck_barghest_01",
+      "look:container_truck_barghest_02",
+      "look:container_truck_barghest_03",
+      "look:container_truck_barghest_04",
+      "look:container_truck_barghest_05",
+      "style:kaukaz_bratsk_barghest_container_truck_dogtown_01",
+      "wreck:kaukaz_bratsk_barghest_container_truck_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_utility4_kaukaz_bratsk__ext01_freight_c",
+   "label": "Freight c",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_utility4_kaukaz_bratsk__ext01_freight_c"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "57b7827f",
+     "code": "freight_c",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_freight_c.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "blue_light",
+     "paints": [
+      "blue_light",
+      "green",
+      "red",
+      "yellow"
+     ],
+     "looks": [
+      "kaukaz_bratsk_barghest:container_truck_barghest_01",
+      "kaukaz_bratsk_barghest:container_truck_barghest_02",
+      "kaukaz_bratsk_barghest:container_truck_barghest_03",
+      "kaukaz_bratsk_barghest:container_truck_barghest_04",
+      "kaukaz_bratsk_barghest:container_truck_barghest_05",
+      "kaukaz_bratsk_barghest_container_truck_burnt_01"
+     ],
+     "origins": [
+      "look:container_truck_barghest_01",
+      "look:container_truck_barghest_02",
+      "look:container_truck_barghest_03",
+      "look:container_truck_barghest_04",
+      "look:container_truck_barghest_05",
+      "wreck:kaukaz_bratsk_barghest_container_truck_burnt_01"
      ]
     }
    ]
@@ -719,6 +884,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.bumper_b_01": {
+     "all": "bumper_b_01"
+    },
+    "paint.v_utility4_kaukaz_bratsk__ext01_freight_c": {
+     "all": "v_utility4_kaukaz_bratsk__ext01_freight_c"
     }
    }
   },
@@ -776,6 +947,9 @@
     },
     "bumper_front_d.bumper": {
      "all": "bumper_f_01"
+    },
+    "paint.bumper_b_01": {
+     "all": "bumper_b_01"
     }
    }
   },
@@ -833,6 +1007,9 @@
     },
     "bumper_front_d.bumper": {
      "all": "bumper_f_01"
+    },
+    "paint.bumper_b_01": {
+     "all": "bumper_b_01"
     }
    }
   },
@@ -890,6 +1067,9 @@
     },
     "bumper_front_d.bumper": {
      "all": "bumper_f_01"
+    },
+    "paint.bumper_b_01": {
+     "all": "bumper_b_01"
     }
    }
   },
@@ -947,6 +1127,9 @@
     },
     "bumper_front_d.bumper": {
      "all": "bumper_f_01"
+    },
+    "paint.bumper_b_01": {
+     "all": "bumper_b_01"
     }
    }
   },
@@ -1004,6 +1187,9 @@
     },
     "bumper_front_d.bumper": {
      "all": "bumper_f_01"
+    },
+    "paint.bumper_b_01": {
+     "all": "bumper_b_01"
     }
    }
   },
@@ -1061,6 +1247,9 @@
     },
     "bumper_front_d.bumper": {
      "all": "bumper_f_01"
+    },
+    "paint.bumper_b_01": {
+     "all": "bumper_b_01"
     }
    }
   }

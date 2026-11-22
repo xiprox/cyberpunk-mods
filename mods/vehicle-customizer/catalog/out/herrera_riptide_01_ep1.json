@@ -14,6 +14,44 @@
  ],
  "styles": [
   {
+   "id": "player_01",
+   "code": "player_01",
+   "label": "Terrier",
+   "base_look": "herrera_riptide__basic_player_01",
+   "looks": [
+    "herrera_riptide__basic_player_01"
+   ],
+   "look_labels": {
+    "herrera_riptide__basic_player_01": "Terrier"
+   },
+   "options": {
+    "bumper_front.bumper": "dd4593a4",
+    "bumper_back.bumper": "6e61033f",
+    "hood_a.hood": "7e2a69cf",
+    "hood_a.window": "1d453cab",
+    "trunk_a.trunk": "bcd9cc0c",
+    "base.body": "979a808d",
+    "base.interior": "8cd72e9b",
+    "wheel.wheel": "8b83288b",
+    "door_b.door": "ae44202a",
+    "door_c.door": "ff30a5cd",
+    "roof_a.roof": "c306555e",
+    "roof_a.window": "e219dbfb",
+    "roof_a.window.window_fl_b": "58722ac2",
+    "roof_a.window.window_fr_b": "83beb1b6",
+    "trunk_b.trunk": "42e2554e",
+    "window.window": "ee6b8633",
+    "paint.body_wing_l_01": "e04d1bbe",
+    "paint.body_wing_r_01": "df9cef06",
+    "paint.fuelportcap_01": "8e6a94a6",
+    "paint.mirror_fl": "dd8ba2f6",
+    "paint.mirror_fl_01": "87517b68"
+   },
+   "kits": [
+    "player_2cc1"
+   ]
+  },
+  {
    "id": "urban_01",
    "code": "urban_01",
    "label": "Urban",
@@ -41,6 +79,29 @@
     "herrera_riptide__basic_suburban_09",
     "herrera_riptide__basic_suburban_10"
    ],
+   "look_labels": {
+    "herrera_riptide__basic_urban_01": "Urban",
+    "herrera_riptide__basic_urban_02": "Urban 02",
+    "herrera_riptide__basic_urban_03": "Urban 03",
+    "herrera_riptide__basic_urban_04": "Urban 04",
+    "herrera_riptide__basic_urban_05": "Urban 05",
+    "herrera_riptide__basic_urban_06": "Urban 06",
+    "herrera_riptide__basic_urban_07": "Urban 07",
+    "herrera_riptide__basic_urban_08": "Urban 08",
+    "herrera_riptide__basic_urban_09": "Urban 09",
+    "herrera_riptide__basic_urban_10": "Urban 10",
+    "herrera_riptide__basic_web_01": "Web",
+    "herrera_riptide__basic_suburban_01": "Suburban",
+    "herrera_riptide__basic_suburban_02": "Suburban 02",
+    "herrera_riptide__basic_suburban_03": "Suburban 03",
+    "herrera_riptide__basic_suburban_04": "Suburban 04",
+    "herrera_riptide__basic_suburban_05": "Suburban 05",
+    "herrera_riptide__basic_suburban_06": "Suburban 06",
+    "herrera_riptide__basic_suburban_07": "Suburban 07",
+    "herrera_riptide__basic_suburban_08": "Suburban 08",
+    "herrera_riptide__basic_suburban_09": "Suburban 09",
+    "herrera_riptide__basic_suburban_10": "Suburban 10"
+   },
    "options": {
     "bumper_front.bumper": "dd4593a4",
     "bumper_back.bumper": "ad23e5de",
@@ -57,39 +118,14 @@
     "roof_a.window.window_fl_b": "58722ac2",
     "roof_a.window.window_fr_b": "83beb1b6",
     "trunk_b.trunk": "b8bad630",
-    "window.window": "ee6b8633"
+    "window.window": "ee6b8633",
+    "paint.body_wing_l_01": "e04d1bbe",
+    "paint.body_wing_r_01": "df9cef06",
+    "paint.fuelportcap_01": "8e6a94a6",
+    "paint.mirror_fl": "dd8ba2f6",
+    "paint.mirror_fl_01": "87517b68"
    },
    "kits": []
-  },
-  {
-   "id": "player_01",
-   "code": "player_01",
-   "label": "V's own",
-   "base_look": "herrera_riptide__basic_player_01",
-   "looks": [
-    "herrera_riptide__basic_player_01"
-   ],
-   "options": {
-    "bumper_front.bumper": "dd4593a4",
-    "bumper_back.bumper": "6e61033f",
-    "hood_a.hood": "7e2a69cf",
-    "hood_a.window": "1d453cab",
-    "trunk_a.trunk": "bcd9cc0c",
-    "base.body": "979a808d",
-    "base.interior": "8cd72e9b",
-    "wheel.wheel": "8b83288b",
-    "door_b.door": "ae44202a",
-    "door_c.door": "ff30a5cd",
-    "roof_a.roof": "c306555e",
-    "roof_a.window": "e219dbfb",
-    "roof_a.window.window_fl_b": "58722ac2",
-    "roof_a.window.window_fr_b": "83beb1b6",
-    "trunk_b.trunk": "42e2554e",
-    "window.window": "ee6b8633"
-   },
-   "kits": [
-    "player_2cc1"
-   ]
   }
  ],
  "wrecks": [
@@ -1662,6 +1698,499 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.body_wing_l_01",
+   "label": "Body wing left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "body_wing_l_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "e04d1bbe",
+     "code": "body_wing_l_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport1_herrera_riptide\\entities\\meshes\\v_sport1_herrera_riptide__ext01_body_wing_l_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "urban_02",
+     "paints": [
+      "suburban_02",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05",
+      "urban_03",
+      "suburban_01",
+      "urban_02",
+      "urban_05",
+      "urban_04",
+      "player_01",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "suburban_09",
+      "suburban_10",
+      "urban_06",
+      "urban_07",
+      "urban_08",
+      "urban_09",
+      "urban_10",
+      "urban_01"
+     ],
+     "looks": [
+      "herrera_riptide__basic_burnt_01",
+      "herrera_riptide__basic_player_01",
+      "herrera_riptide__basic_suburban_01",
+      "herrera_riptide__basic_suburban_02",
+      "herrera_riptide__basic_suburban_03",
+      "herrera_riptide__basic_suburban_04",
+      "herrera_riptide__basic_suburban_05",
+      "herrera_riptide__basic_suburban_06",
+      "herrera_riptide__basic_suburban_07",
+      "herrera_riptide__basic_suburban_08",
+      "herrera_riptide__basic_suburban_09",
+      "herrera_riptide__basic_suburban_10",
+      "herrera_riptide__basic_urban_01",
+      "herrera_riptide__basic_urban_02",
+      "herrera_riptide__basic_urban_03",
+      "herrera_riptide__basic_urban_04",
+      "herrera_riptide__basic_urban_05",
+      "herrera_riptide__basic_urban_06",
+      "herrera_riptide__basic_urban_07",
+      "herrera_riptide__basic_urban_08",
+      "herrera_riptide__basic_urban_09",
+      "herrera_riptide__basic_urban_10",
+      "herrera_riptide__basic_web_01"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:urban_01",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.body_wing_r_01",
+   "label": "Body wing right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "body_wing_r_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "df9cef06",
+     "code": "body_wing_r_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport1_herrera_riptide\\entities\\meshes\\v_sport1_herrera_riptide__ext01_body_wing_r_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "urban_02",
+     "paints": [
+      "suburban_02",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05",
+      "suburban_01",
+      "urban_02",
+      "urban_03",
+      "urban_05",
+      "urban_04",
+      "player_01",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "suburban_09",
+      "suburban_10",
+      "urban_06",
+      "urban_07",
+      "urban_08",
+      "urban_09",
+      "urban_10",
+      "urban_01"
+     ],
+     "looks": [
+      "herrera_riptide__basic_burnt_01",
+      "herrera_riptide__basic_player_01",
+      "herrera_riptide__basic_suburban_01",
+      "herrera_riptide__basic_suburban_02",
+      "herrera_riptide__basic_suburban_03",
+      "herrera_riptide__basic_suburban_04",
+      "herrera_riptide__basic_suburban_05",
+      "herrera_riptide__basic_suburban_06",
+      "herrera_riptide__basic_suburban_07",
+      "herrera_riptide__basic_suburban_08",
+      "herrera_riptide__basic_suburban_09",
+      "herrera_riptide__basic_suburban_10",
+      "herrera_riptide__basic_urban_01",
+      "herrera_riptide__basic_urban_02",
+      "herrera_riptide__basic_urban_03",
+      "herrera_riptide__basic_urban_04",
+      "herrera_riptide__basic_urban_05",
+      "herrera_riptide__basic_urban_06",
+      "herrera_riptide__basic_urban_07",
+      "herrera_riptide__basic_urban_08",
+      "herrera_riptide__basic_urban_09",
+      "herrera_riptide__basic_urban_10",
+      "herrera_riptide__basic_web_01"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:urban_01",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuelportcap_01",
+   "label": "Fuelportcap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuelportcap_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "8e6a94a6",
+     "code": "fuelportcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport1_herrera_riptide\\entities\\meshes\\v_sport1_herrera_riptide__ext01_fuelportcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "urban_02",
+     "paints": [
+      "suburban_02",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05",
+      "urban_02",
+      "urban_03",
+      "urban_05",
+      "urban_04",
+      "player_01",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "suburban_09",
+      "suburban_10",
+      "urban_06",
+      "urban_07",
+      "urban_08",
+      "urban_09",
+      "urban_10",
+      "suburban_01",
+      "urban_01"
+     ],
+     "looks": [
+      "herrera_riptide__basic_burnt_01",
+      "herrera_riptide__basic_player_01",
+      "herrera_riptide__basic_suburban_01",
+      "herrera_riptide__basic_suburban_02",
+      "herrera_riptide__basic_suburban_03",
+      "herrera_riptide__basic_suburban_04",
+      "herrera_riptide__basic_suburban_05",
+      "herrera_riptide__basic_suburban_06",
+      "herrera_riptide__basic_suburban_07",
+      "herrera_riptide__basic_suburban_08",
+      "herrera_riptide__basic_suburban_09",
+      "herrera_riptide__basic_suburban_10",
+      "herrera_riptide__basic_urban_01",
+      "herrera_riptide__basic_urban_02",
+      "herrera_riptide__basic_urban_03",
+      "herrera_riptide__basic_urban_04",
+      "herrera_riptide__basic_urban_05",
+      "herrera_riptide__basic_urban_06",
+      "herrera_riptide__basic_urban_07",
+      "herrera_riptide__basic_urban_08",
+      "herrera_riptide__basic_urban_09",
+      "herrera_riptide__basic_urban_10",
+      "herrera_riptide__basic_web_01"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:urban_01",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "dd8ba2f6",
+     "code": "mirror_fr_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport1_herrera_riptide\\entities\\meshes\\v_sport1_herrera_riptide__ext01_mirror_fr_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "black_01b",
+     "paints": [
+      "suburban_02",
+      "suburban_03",
+      "blue_black_01",
+      "suburban_05",
+      "black_01b",
+      "urban_02",
+      "urban_03",
+      "urban_05",
+      "player_01",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "suburban_09",
+      "suburban_10",
+      "urban_06",
+      "urban_07",
+      "urban_08",
+      "urban_09",
+      "urban_10",
+      "suburban_01",
+      "urban_01",
+      "urban_04"
+     ],
+     "looks": [
+      "herrera_riptide__basic_player_01",
+      "herrera_riptide__basic_suburban_01",
+      "herrera_riptide__basic_suburban_02",
+      "herrera_riptide__basic_suburban_03",
+      "herrera_riptide__basic_suburban_04",
+      "herrera_riptide__basic_suburban_05",
+      "herrera_riptide__basic_suburban_06",
+      "herrera_riptide__basic_suburban_07",
+      "herrera_riptide__basic_suburban_08",
+      "herrera_riptide__basic_suburban_09",
+      "herrera_riptide__basic_suburban_10",
+      "herrera_riptide__basic_urban_01",
+      "herrera_riptide__basic_urban_02",
+      "herrera_riptide__basic_urban_03",
+      "herrera_riptide__basic_urban_04",
+      "herrera_riptide__basic_urban_05",
+      "herrera_riptide__basic_urban_06",
+      "herrera_riptide__basic_urban_07",
+      "herrera_riptide__basic_urban_08",
+      "herrera_riptide__basic_urban_09",
+      "herrera_riptide__basic_urban_10",
+      "herrera_riptide__basic_web_01"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:urban_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl_01",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "87517b68",
+     "code": "mirror_fl_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport1_herrera_riptide\\entities\\meshes\\v_sport1_herrera_riptide__ext01_mirror_fl_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "black_01b",
+     "paints": [
+      "suburban_02",
+      "suburban_03",
+      "blue_black_01",
+      "suburban_05",
+      "black_01b",
+      "urban_02",
+      "urban_03",
+      "urban_05",
+      "player_01",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "suburban_09",
+      "suburban_10",
+      "urban_06",
+      "urban_07",
+      "urban_08",
+      "urban_09",
+      "urban_10",
+      "suburban_01",
+      "urban_01",
+      "urban_04"
+     ],
+     "looks": [
+      "herrera_riptide__basic_player_01",
+      "herrera_riptide__basic_suburban_01",
+      "herrera_riptide__basic_suburban_02",
+      "herrera_riptide__basic_suburban_03",
+      "herrera_riptide__basic_suburban_04",
+      "herrera_riptide__basic_suburban_05",
+      "herrera_riptide__basic_suburban_06",
+      "herrera_riptide__basic_suburban_07",
+      "herrera_riptide__basic_suburban_08",
+      "herrera_riptide__basic_suburban_09",
+      "herrera_riptide__basic_suburban_10",
+      "herrera_riptide__basic_urban_01",
+      "herrera_riptide__basic_urban_02",
+      "herrera_riptide__basic_urban_03",
+      "herrera_riptide__basic_urban_04",
+      "herrera_riptide__basic_urban_05",
+      "herrera_riptide__basic_urban_06",
+      "herrera_riptide__basic_urban_07",
+      "herrera_riptide__basic_urban_08",
+      "herrera_riptide__basic_urban_09",
+      "herrera_riptide__basic_urban_10",
+      "herrera_riptide__basic_web_01"
+     ],
+     "origins": [
+      "style:player_01",
+      "style:urban_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -1786,6 +2315,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -1865,6 +2409,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -1944,6 +2503,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2023,6 +2597,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2102,6 +2691,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2181,6 +2785,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2260,6 +2879,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2339,6 +2973,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2418,6 +3067,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2497,6 +3161,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2515,6 +3194,15 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
     }
    }
   },
@@ -2594,6 +3282,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2673,6 +3376,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2752,6 +3470,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2831,6 +3564,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2910,6 +3658,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -2989,6 +3752,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -3068,6 +3846,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -3147,6 +3940,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -3226,6 +4034,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -3305,6 +4128,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -3384,6 +4222,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   },
@@ -3463,6 +4316,21 @@
     "door_d.door": {
      "fl": "door_fl_d_01",
      "fr": "door_fr_d_01"
+    },
+    "paint.body_wing_l_01": {
+     "all": "body_wing_l_01"
+    },
+    "paint.body_wing_r_01": {
+     "all": "body_wing_r_01"
+    },
+    "paint.fuelportcap_01": {
+     "all": "fuelportcap_01"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fl_01": {
+     "all": "mirror_fl_01"
     }
    }
   }

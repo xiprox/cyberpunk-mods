@@ -3,66 +3,84 @@ records: Vehicle.v_sportbike3_brennan_apollo_nomad_player, Vehicle.v_sportbike3_
 generated 2026-11-08
 
 STYLES (8; a style's other looks are its factory paints)
-  brennan_apollo_basic_adventure_01 Brennan apollo basic adventure 3 looks
+  brennan_apollo_basic_adventure_01 Adventure        3 looks
                                             paints: brennan_apollo_basic_adventure_01_1, brennan_apollo_basic_adventure_01_2
                                             kits: nomad_stickers_01
-  brennan_apollo_basic_aldecados_01 Brennan apollo basic aldecados 3 looks
+  brennan_apollo_basic_aldecados_01 Aldecados        3 looks
                                             paints: brennan_apollo_basic_aldecados_02, brennan_apollo_basic_aldecados_03
                                             kits: nomad_stickers_aldecaldos_01
-  brennan_apollo_basic_brennan_apollo_v2 Brennan apollo basic brennan apollo v2 3 looks
+  brennan_apollo_basic_player_01 Apollo           1 looks
+  brennan_apollo_basic_player_02 Apollo 650-S     1 looks
+                                            kits: engine_player_a_01
+  brennan_apollo_basic_brennan_apollo_v2 Brennan apollo v2 3 looks
                                             paints: brennan_apollo_basic_brennan_apollo_v2_1, brennan_apollo_basic_brennan_apollo_v2_2
                                             kits: nomad_stickers_01
-  brennan_apollo_basic_brennan_apollo_v3 Brennan apollo basic brennan apollo v3 2 looks
+  brennan_apollo_basic_brennan_apollo_v3 Brennan apollo v3 2 looks
                                             paints: brennan_apollo_basic_brennan_apollo_v3_1
-  brennan_apollo_basic_brennan_damage Brennan apollo basic brennan damage 1 looks
-  brennan_apollo_basic_player_01 Brennan apollo basic player 1 looks
-  brennan_apollo_basic_player_02 Brennan apollo basic player 02 1 looks
-                                            kits: engine_player_a_01
-  brennan_apollo_basic_scorpion Brennan apollo basic scorpion 1 looks
+  brennan_apollo_basic_brennan_damage Brennan damage   1 looks
+  brennan_apollo_basic_scorpion Scorpion's Apollo 1 looks
                                             kits: kit_nomad_body
 WRECKS: brennan_apollo_basic_burnt_adventure_01, brennan_apollo_basic_burnt_player_02, brennan_apollo_basic_burnt_v3, brennan_apollo_basic_burnt_v_2
 
-SLOTS (8)
+SLOTS (16)
   Body: a [base.body] (Base): 4 options
-    body_a_01                                      15 paints  19 looks  [car: v_sportbike3_brennan_apollo] [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Brennan apollo basic adventure] ...
-    body_b_police_01                                1 paints   3 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_police_01] [look: militia_01] [look: police_01]
-    body_b_player_01                                0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
-    body_kurtz_01                                   0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_kurtz_01] [look: kurtz_01]
+    body_a_01                                      15 paints  19 looks  [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Adventure] [style: Aldecados] ...
+    body_b_police_01                                1 paints   3 looks  [look: burnt_police_01] [look: militia_01] [look: police_01]
+    body_b_player_01                                0 paints   2 looks  [style: Apollo 650-S] [wreck: brennan_apollo_basic_burnt_player_02]
+    body_kurtz_01                                   0 paints   2 looks  [look: burnt_kurtz_01] [look: kurtz_01]
   Body: c [base.body.body_c] (Base): 5 options
-    body_c_01                                       0 paints   8 looks  [car: v_sportbike3_brennan_apollo] [look: default1] [style: Brennan apollo basic adventure] [style: Brennan apollo basic aldecados] [style: Brennan apollo basic player]
-    body_b_01                                       3 paints   5 looks  [car: v_sportbike3_brennan_apollo] [look: q108_santiago] [style: Brennan apollo basic brennan apollo v2] [wreck: brennan_apollo_basic_burnt_v_2]
-    body_a_militia_01                               0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_militia_01] [look: militia_01]
-    body_a_player_01                                0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
-    body_a_police_01                                1 paints   2 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_police_01] [look: police_01]
+    body_c_01                                       0 paints   8 looks  [look: default1] [style: Adventure] [style: Aldecados] [style: Apollo]
+    body_b_01                                       3 paints   5 looks  [look: q108_santiago] [style: Brennan apollo v2] [wreck: brennan_apollo_basic_burnt_v_2]
+    body_a_militia_01                               0 paints   2 looks  [look: burnt_militia_01] [look: militia_01]
+    body_a_player_01                                0 paints   2 looks  [style: Apollo 650-S] [wreck: brennan_apollo_basic_burnt_player_02]
+    body_a_police_01                                1 paints   2 looks  [look: burnt_police_01] [look: police_01]
   Exhaust [base.exhaust] (Base): 4 options
-    exhaust_01                                      1 paints  18 looks  [car: v_sportbike3_brennan_apollo] [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Brennan apollo basic adventure] ...
-    exhaust_02                                      1 paints   4 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_militia_01] [look: burnt_police_01] [look: militia_01] [look: police_01]
-    exhaust_04                                      0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
-    exhaust_kurtz_01                                0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_kurtz_01] [look: kurtz_01]
+    exhaust_01                                      1 paints  18 looks  [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Adventure] [style: Aldecados] ...
+    exhaust_02                                      1 paints   4 looks  [look: burnt_militia_01] [look: burnt_police_01] [look: militia_01] [look: police_01]
+    exhaust_04                                      0 paints   2 looks  [style: Apollo 650-S] [wreck: brennan_apollo_basic_burnt_player_02]
+    exhaust_kurtz_01                                0 paints   2 looks  [look: burnt_kurtz_01] [look: kurtz_01]
   Fairing [base.fairing] (Base): 9 options
-    fairing_a_01                                    4 paints   6 looks  [car: v_sportbike3_brennan_apollo] [look: default1] [style: Brennan apollo basic adventure] [style: Brennan apollo basic player] [wreck: brennan_apollo_basic_burnt_adventure_01]
-    fairing_b_01                                    2 paints   5 looks  [car: v_sportbike3_brennan_apollo] [look: q108_santiago] [style: Brennan apollo basic brennan apollo v2] [wreck: brennan_apollo_basic_burnt_v_2]
-    fairing_c_01                                    2 paints   3 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic brennan apollo v3] [wreck: brennan_apollo_basic_burnt_v3]
-    fairing_e_01                                    0 paints   3 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic aldecados]
-    fairing_police_01                               0 paints   3 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_militia_01] [look: burnt_police_01] [look: police_01]
-    fairing_f_01                                    1 paints   2 looks  [car: v_sportbike3_brennan_apollo] [look: stunt_bike] [style: Brennan apollo basic scorpion]
-    fairing_kurtz_01                                0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_kurtz_01] [look: kurtz_01]
-    fairing_player_01                               0 paints   2 looks  [car: v_sportbike3_brennan_apollo] [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
-    fairing_militia_01                              0 paints   1 looks  [car: v_sportbike3_brennan_apollo] [look: militia_01]
+    fairing_a_01                                    4 paints   6 looks  [look: default1] [style: Adventure] [style: Apollo] [wreck: brennan_apollo_basic_burnt_adventure_01]
+    fairing_b_01                                    2 paints   5 looks  [look: q108_santiago] [style: Brennan apollo v2] [wreck: brennan_apollo_basic_burnt_v_2]
+    fairing_c_01                                    2 paints   3 looks  [style: Brennan apollo v3] [wreck: brennan_apollo_basic_burnt_v3]
+    fairing_e_01                                    0 paints   3 looks  [style: Aldecados]
+    fairing_police_01                               0 paints   3 looks  [look: burnt_militia_01] [look: burnt_police_01] [look: police_01]
+    fairing_f_01                                    1 paints   2 looks  [look: stunt_bike] [style: Scorpion's Apollo]
+    fairing_kurtz_01                                0 paints   2 looks  [look: burnt_kurtz_01] [look: kurtz_01]
+    fairing_player_01                               0 paints   2 looks  [style: Apollo 650-S] [wreck: brennan_apollo_basic_burnt_player_02]
+    fairing_militia_01                              0 paints   1 looks  [look: militia_01]
   Tire (axle_back_wheel) [axle_back_wheel.tire] (axle_back_wheel): 2 options
-    tire_b_01                                       3 paints  18 looks  [car: v_sportbike3_brennan_apollo] [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Brennan apollo basic adventure] ...
-    tire_b_02                                       0 paints   5 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_police_01] [look: kurtz_01] [look: militia_01] [look: police_01] ...
+    tire_b_01                                       3 paints  18 looks  [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Adventure] [style: Aldecados] ...
+    tire_b_02                                       0 paints   5 looks  [look: burnt_police_01] [look: kurtz_01] [look: militia_01] [look: police_01] [style: Apollo 650-S]
   Wheel (axle_back_wheel) [axle_back_wheel.wheel] (axle_back_wheel): 3 options
-    wheel_b_01                                     11 paints  18 looks  [car: v_sportbike3_brennan_apollo] [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Brennan apollo basic adventure] ...
-    wheel_b_kurtz_01                                1 paints   3 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_police_01] [look: kurtz_01] [look: militia_01]
-    wheel_b_02                                      1 paints   2 looks  [car: v_sportbike3_brennan_apollo] [look: police_01] [style: Brennan apollo basic player 02]
+    wheel_b_01                                     11 paints  18 looks  [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Adventure] [style: Aldecados] ...
+    wheel_b_kurtz_01                                1 paints   3 looks  [look: burnt_police_01] [look: kurtz_01] [look: militia_01]
+    wheel_b_02                                      1 paints   2 looks  [look: police_01] [style: Apollo 650-S]
   Tire (wheel_front_rot_set) [wheel_front_rot_set.tire] (wheel_front_rot_set): 2 options
-    tire_f_01                                       3 paints  19 looks  [car: v_sportbike3_brennan_apollo] [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Brennan apollo basic adventure] ...
-    tire_f_02                                       0 paints   8 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_kurtz_01] [look: burnt_militia_01] [look: burnt_police_01] [look: kurtz_01] ...
+    tire_f_01                                       3 paints  19 looks  [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Adventure] [style: Aldecados] ...
+    tire_f_02                                       0 paints   8 looks  [look: burnt_kurtz_01] [look: burnt_militia_01] [look: burnt_police_01] [look: kurtz_01] [look: militia_01] ...
   Wheel (wheel_front_rot_set) [wheel_front_rot_set.wheel] (wheel_front_rot_set): 3 options
-    wheel_f_01                                     11 paints  19 looks  [car: v_sportbike3_brennan_apollo] [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Brennan apollo basic adventure] ...
-    wheel_f_kurtz_01                                1 paints   5 looks  [car: v_sportbike3_brennan_apollo] [look: burnt_kurtz_01] [look: burnt_militia_01] [look: burnt_police_01] [look: kurtz_01] ...
-    wheel_f_02                                      1 paints   3 looks  [car: v_sportbike3_brennan_apollo] [look: police_01] [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
+    wheel_f_01                                     11 paints  19 looks  [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Adventure] [style: Aldecados] ...
+    wheel_f_kurtz_01                                1 paints   5 looks  [look: burnt_kurtz_01] [look: burnt_militia_01] [look: burnt_police_01] [look: kurtz_01] [look: militia_01]
+    wheel_f_02                                      1 paints   3 looks  [look: police_01] [style: Apollo 650-S] [wreck: brennan_apollo_basic_burnt_player_02]
+  Axle a [paint.axle_a_01] (Base): 2 options
+    axle_a_01                                       3 paints  23 looks  [look: burnt_police_01] [look: default1] [look: police_01] [look: q108_santiago] [look: stunt_bike] ...
+    axle_a_01                                       2 paints   4 looks  [look: burnt_kurtz_01] [look: burnt_militia_01] [look: kurtz_01] [look: militia_01]
+  Axle back [paint.axle_b_01] (Base): 2 options
+    axle_b_01                                       8 paints  19 looks  [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Adventure] [style: Aldecados] ...
+    axle_b_02                                       3 paints   8 looks  [look: burnt_kurtz_01] [look: burnt_militia_01] [look: burnt_police_01] [look: kurtz_01] [look: militia_01] ...
+  Fuel cap [paint.fuelcap_01] (fuel_cap): 1 options
+    fuelcap_01                                     16 paints  23 looks  [look: burnt_police_01] [look: default1] [look: police_01] [look: q108_santiago] [look: stunt_bike] ...
+  Handlebar [paint.handlebar_01] (Base): 1 options
+    steering_01                                    10 paints  26 looks  [look: burnt_kurtz_01] [look: burnt_militia_01] [look: burnt_police_01] [look: default1] [look: kurtz_01] ...
+  Bars [paint.v_sportbike3_brennan_apollo__ext01_bars_01] (Base): 1 options
+    bars_01                                         5 paints   9 looks  [look: default1] [style: Adventure] [style: Aldecados] [style: Scorpion's Apollo] [wreck: brennan_apollo_basic_burnt_adventure_01]
+  Break [paint.v_sportbike3_brennan_apollo__ext01_break_01] (wheel_front_rot_turn_set): 1 options
+    break_01                                        5 paints  19 looks  [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Adventure] [style: Aldecados] ...
+  Engine a [paint.v_sportbike3_brennan_apollo__ext01_engine_a_01] (Base): 1 options
+    engine_a_01                                     2 paints  19 looks  [look: default1] [look: q108_santiago] [look: stunt_bike] [style: Adventure] [style: Aldecados] ...
+  Engine back [paint.v_sportbike3_brennan_apollo__ext01_engine_b_01] (Base): 1 options
+    engine_b_01                                     3 paints  13 looks  [look: default1] [look: stunt_bike] [style: Adventure] [style: Aldecados] [style: Brennan apollo v3] ...
 
 KITS (11)
   engine_militia_01                              1 parts   2 looks  [look: burnt_militia_01] [look: militia_01]
@@ -71,10 +89,10 @@ KITS (11)
                                                  made to sit on Fairing
   windscreen_kurtz_militia_01                    1 parts   1 looks  [look: militia_01]
                                                  made to sit on Fairing
-  kit_nomad_body                                 2 parts   1 looks  [style: Brennan apollo basic scorpion]
-  nomad_stickers_01                              1 parts   8 looks  [look: q108_santiago] [style: Brennan apollo basic adventure] [style: Brennan apollo basic brennan apollo v2] [wreck: brennan_apollo_basic_burnt_v_2]
-  nomad_stickers_aldecaldos_01                   1 parts   4 looks  [look: q108_santiago] [style: Brennan apollo basic aldecados]
-  engine_player_a_01                             1 parts   2 looks  [style: Brennan apollo basic player 02] [wreck: brennan_apollo_basic_burnt_player_02]
+  kit_nomad_body                                 2 parts   1 looks  [style: Scorpion's Apollo]
+  nomad_stickers_01                              1 parts   8 looks  [look: q108_santiago] [style: Adventure] [style: Brennan apollo v2] [wreck: brennan_apollo_basic_burnt_v_2]
+  nomad_stickers_aldecaldos_01                   1 parts   4 looks  [look: q108_santiago] [style: Aldecados]
+  engine_player_a_01                             1 parts   2 looks  [style: Apollo 650-S] [wreck: brennan_apollo_basic_burnt_player_02]
   police_lights_01                               1 parts   2 looks  [look: burnt_police_01] [look: police_01]
   police_lights_02                               1 parts   4 looks  [look: burnt_militia_01] [look: burnt_police_01] [look: militia_01] [look: police_01]
                                                  made to sit on Body: c

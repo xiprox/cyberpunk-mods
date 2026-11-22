@@ -3,15 +3,17 @@ VehicleCustomizer.archer_bandit_01.label: "Quartz \"Bandit\""
 VehicleCustomizer.archer_bandit_01.entity: r"base\vehicles\standard\v_standard2_archer_bandit_01.ent"
 VehicleCustomizer.archer_bandit_01.apps: [ r"base\vehicles\appearances\standard\archer_bandit.app" ]
 VehicleCustomizer.archer_bandit_01.styles: [ n"archer_bandit_bandit_01" ]
-VehicleCustomizer.archer_bandit_01.slots: [ n"base.body", n"door.door", n"door.door.mirror" ]
+VehicleCustomizer.archer_bandit_01.slots: [ n"base.body", n"door.door", n"door.door.mirror", n"paint.chasis" ]
 VehicleCustomizer.archer_bandit_01.kits: [ n"nomad_bf64" ]
 VehicleCustomizer.archer_bandit_01.wrecks: [ n"archer_bandit_burnt_01" ]
 VehicleCustomizer.archer_bandit_01.style.archer_bandit_bandit_01.code: "archer_bandit_bandit_01"
-VehicleCustomizer.archer_bandit_01.style.archer_bandit_bandit_01.label: "Archer bandit bandit"
+VehicleCustomizer.archer_bandit_01.style.archer_bandit_bandit_01.label: "Bandit"
 VehicleCustomizer.archer_bandit_01.style.archer_bandit_bandit_01.base: n"archer_bandit_bandit_01"
 VehicleCustomizer.archer_bandit_01.style.archer_bandit_bandit_01.looks: [ n"archer_bandit_bandit_01", n"archer_bandit_bandit_02" ]
 VehicleCustomizer.archer_bandit_01.style.archer_bandit_bandit_01.kits: [ n"nomad_bf64" ]
-VehicleCustomizer.archer_bandit_01.style.archer_bandit_bandit_01.options: [ n"base.body=0ada66c8", n"door.door=88342189", n"door.door.mirror=d9b29646" ]
+VehicleCustomizer.archer_bandit_01.style.archer_bandit_bandit_01.options: [ n"base.body=0ada66c8", n"door.door=88342189", n"door.door.mirror=d9b29646", n"paint.chasis=ac5b0f95" ]
+VehicleCustomizer.archer_bandit_01.look.archer_bandit_bandit_01.label: "Bandit"
+VehicleCustomizer.archer_bandit_01.look.archer_bandit_bandit_02.label: "Bandit 02"
 VehicleCustomizer.archer_bandit_01.slot.base.body.label: "Body"
 VehicleCustomizer.archer_bandit_01.slot.base.body.kind: n"body"
 VehicleCustomizer.archer_bandit_01.slot.base.body.corners: [ n"all" ]
@@ -50,6 +52,19 @@ VehicleCustomizer.archer_bandit_01.option.d9b29646.meshes: [ r"base\vehicles\sta
 VehicleCustomizer.archer_bandit_01.option.d9b29646.defaultPaint: n"bandit_01"
 VehicleCustomizer.archer_bandit_01.option.d9b29646.origins: [ n"style:archer_bandit_bandit_01" ]
 VehicleCustomizer.archer_bandit_01.option.d9b29646.paints: [ n"bandit_01", n"bandit_02" ]
+VehicleCustomizer.archer_bandit_01.slot.paint.chasis.label: "Chasis"
+VehicleCustomizer.archer_bandit_01.slot.paint.chasis.kind: n"paint"
+VehicleCustomizer.archer_bandit_01.slot.paint.chasis.corners: [ n"all" ]
+VehicleCustomizer.archer_bandit_01.slot.paint.chasis.options: [ n"ac5b0f95" ]
+VehicleCustomizer.archer_bandit_01.slot.paint.chasis.mounts: [ n"Base" ]
+VehicleCustomizer.archer_bandit_01.slot.paint.chasis.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.archer_bandit_01.slot.paint.chasis.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.archer_bandit_01.slot.paint.chasis.paintOnly: true
+VehicleCustomizer.archer_bandit_01.option.ac5b0f95.code: "chassis_01"
+VehicleCustomizer.archer_bandit_01.option.ac5b0f95.meshes: [ r"base\vehicles\standard\v_standard2_archer_quartz\entities\meshes\v_standard2_archer_quartz__ext01_chassis_01.mesh" ]
+VehicleCustomizer.archer_bandit_01.option.ac5b0f95.defaultPaint: n"yellow_brakes"
+VehicleCustomizer.archer_bandit_01.option.ac5b0f95.origins: [ n"style:archer_bandit_bandit_01", n"wreck:archer_bandit_burnt_01" ]
+VehicleCustomizer.archer_bandit_01.option.ac5b0f95.paints: [ n"yellow_brakes", n"red_brakes", n"blue_brakes" ]
 VehicleCustomizer.archer_bandit_01.kit.nomad_bf64.code: "kit_nomad_doors_hood"
 VehicleCustomizer.archer_bandit_01.kit.nomad_bf64.origins: [ n"style:archer_bandit_bandit_01" ]
 VehicleCustomizer.archer_bandit_01.kit.nomad_bf64.parts: [ n"attachments_generator_f_int", n"door_fl__sticker_01", n"door_fr_sticker_01" ]
@@ -64,6 +79,6 @@ VehicleCustomizer.archer_bandit_01.kit.nomad_bf64.rotations: [ { i: -0.678697, j
 VehicleCustomizer.archer_bandit_01.wheelKind: n"car"
 VehicleCustomizer.archer_bandit_01.wheelFit: [ { x: 0.3559, y: 0.3183, z: 0.2881 }, { x: 0.3559, y: 0.3183, z: 0.2881 } ]
 VehicleCustomizer.archer_bandit_01.wheelCenter: { x: -0.1416, y: -0.1416, z: 0.0000 }
-VehicleCustomizer.archer_bandit_01.look.archer_bandit_bandit_01.parts: [ n"base.body|all|body_01", n"base.window|all|window_b", n"base.window.window_bl|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.bumper|all|bumper_b_01_a", n"base.bumper.bumper_f_a|all|bumper_f_a_02", n"base.exhaust|all|exhaust_02", n"bumper_front.bumper|all|bumper_f_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door.mirror|fl|mirror_fl", n"door.door.mirror|fr|mirror_fr", n"window.window|fl|window_fl", n"window.window|fr|window_fr", n"hood_a.hood|all|hood_a_02", n"base.interior|all|interior_02", n"wheel.tire|fl|tire_02_fl_a", n"wheel.tire|fr|tire_02_fr_a", n"wheel.tire|bl|tire_02_bl_a", n"wheel.tire|br|tire_02_br_a", n"wheel.wheel|fl|wheel_fl_05", n"wheel.wheel|fr|wheel_fr_05", n"wheel.wheel|bl|wheel_bl_05", n"wheel.wheel|br|wheel_br_05" ]
-VehicleCustomizer.archer_bandit_01.look.archer_bandit_burnt_01.parts: [ n"base.body|all|body_01", n"base.window|all|window_b", n"base.window.window_bl|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.bumper|all|bumper_b_01_a", n"base.bumper.bumper_f_a|all|bumper_f_a_02", n"base.exhaust|all|exhaust_02", n"base.interior|all|interior_02" ]
-VehicleCustomizer.archer_bandit_01.look.archer_bandit_bandit_02.parts: [ n"base.body|all|body_01", n"base.window|all|window_b", n"base.window.window_bl|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.bumper|all|bumper_b_01_a", n"base.bumper.bumper_f_a|all|bumper_f_a_02", n"base.exhaust|all|exhaust_02", n"bumper_front.bumper|all|bumper_f_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door.mirror|fl|mirror_fl", n"door.door.mirror|fr|mirror_fr", n"window.window|fl|window_fl", n"window.window|fr|window_fr", n"hood_a.hood|all|hood_a_02", n"base.interior|all|interior_02", n"wheel.tire|fl|tire_02_fl_a", n"wheel.tire|fr|tire_02_fr_a", n"wheel.tire|bl|tire_02_bl_a", n"wheel.tire|br|tire_02_br_a", n"wheel.wheel|fl|wheel_fl_05", n"wheel.wheel|fr|wheel_fr_05", n"wheel.wheel|bl|wheel_bl_05", n"wheel.wheel|br|wheel_br_05" ]
+VehicleCustomizer.archer_bandit_01.look.archer_bandit_bandit_01.parts: [ n"base.body|all|body_01", n"base.window|all|window_b", n"base.window.window_bl|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.bumper|all|bumper_b_01_a", n"base.bumper.bumper_f_a|all|bumper_f_a_02", n"base.exhaust|all|exhaust_02", n"bumper_front.bumper|all|bumper_f_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door.mirror|fl|mirror_fl", n"door.door.mirror|fr|mirror_fr", n"window.window|fl|window_fl", n"window.window|fr|window_fr", n"hood_a.hood|all|hood_a_02", n"base.interior|all|interior_02", n"wheel.tire|fl|tire_02_fl_a", n"wheel.tire|fr|tire_02_fr_a", n"wheel.tire|bl|tire_02_bl_a", n"wheel.tire|br|tire_02_br_a", n"wheel.wheel|fl|wheel_fl_05", n"wheel.wheel|fr|wheel_fr_05", n"wheel.wheel|bl|wheel_bl_05", n"wheel.wheel|br|wheel_br_05", n"paint.chasis|all|chasis" ]
+VehicleCustomizer.archer_bandit_01.look.archer_bandit_burnt_01.parts: [ n"base.body|all|body_01", n"base.window|all|window_b", n"base.window.window_bl|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.bumper|all|bumper_b_01_a", n"base.bumper.bumper_f_a|all|bumper_f_a_02", n"base.exhaust|all|exhaust_02", n"base.interior|all|interior_02", n"paint.chasis|all|chasis" ]
+VehicleCustomizer.archer_bandit_01.look.archer_bandit_bandit_02.parts: [ n"base.body|all|body_01", n"base.window|all|window_b", n"base.window.window_bl|all|window_bl", n"base.window.window_br|all|window_br", n"base.window.window_f|all|window_f", n"base.bumper|all|bumper_b_01_a", n"base.bumper.bumper_f_a|all|bumper_f_a_02", n"base.exhaust|all|exhaust_02", n"bumper_front.bumper|all|bumper_f_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door.mirror|fl|mirror_fl", n"door.door.mirror|fr|mirror_fr", n"window.window|fl|window_fl", n"window.window|fr|window_fr", n"hood_a.hood|all|hood_a_02", n"base.interior|all|interior_02", n"wheel.tire|fl|tire_02_fl_a", n"wheel.tire|fr|tire_02_fr_a", n"wheel.tire|bl|tire_02_bl_a", n"wheel.tire|br|tire_02_br_a", n"wheel.wheel|fl|wheel_fl_05", n"wheel.wheel|fr|wheel_fr_05", n"wheel.wheel|bl|wheel_bl_05", n"wheel.wheel|br|wheel_br_05", n"paint.chasis|all|chasis" ]

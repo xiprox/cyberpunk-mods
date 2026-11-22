@@ -29,6 +29,9 @@
    "looks": [
     "villefort_cortes__basic_black_agent"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_black_agent": "Black agent"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "f7458b64",
@@ -41,7 +44,11 @@
     "wheel.tire": "91100bc8",
     "wheel.wheel": "f51fabbf",
     "door.door": "5e42787d",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "nomad_8e74",
@@ -58,6 +65,9 @@
    "looks": [
     "villefort_cortes__basic_boder_patrol_01"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_boder_patrol_01": "Cortes V6000 NCPD Overlord"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "f7458b64",
@@ -70,7 +80,11 @@
     "wheel.tire": "91100bc8",
     "wheel.wheel": "f51fabbf",
     "door.door": "5e42787d",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "nomad_8e74",
@@ -93,6 +107,9 @@
    "looks": [
     "villefort_cortes__basic_police_01"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_police_01": "Cortes V6000 NCPD Overlord"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "f7458b64",
@@ -105,7 +122,11 @@
     "wheel.tire": "91100bc8",
     "wheel.wheel": "f51fabbf",
     "door.door": "5e42787d",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "nomad_8e74",
@@ -127,6 +148,9 @@
    "looks": [
     "villefort_cortes__basic_police_q000_streetkid"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_police_q000_streetkid": "Police q000 streetkid"
+   },
    "options": {
     "bumper_front.bumper": "6f95cfaa",
     "bumper_back.bumper": "f7458b64",
@@ -139,7 +163,11 @@
     "wheel.tire": "91100bc8",
     "wheel.wheel": "f51fabbf",
     "door.door": "5e42787d",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "nomad_8e74",
@@ -160,6 +188,9 @@
    "looks": [
     "villefort_cortes__basic_police_q000_streetkid_02"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_police_q000_streetkid_02": "Police q000 streetkid 02"
+   },
    "options": {
     "bumper_front.bumper": "6f95cfaa",
     "bumper_back.bumper": "f7458b64",
@@ -172,7 +203,11 @@
     "wheel.tire": "91100bc8",
     "wheel.wheel": "f51fabbf",
     "door.door": "5e42787d",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "nomad_8e74",
@@ -192,6 +227,9 @@
    "looks": [
     "villefort_cortes__basic_sheriff_01"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_sheriff_01": "Cortes V6000 NCPD Overlord"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "f7458b64",
@@ -204,7 +242,11 @@
     "wheel.tire": "91100bc8",
     "wheel.wheel": "f51fabbf",
     "door.door": "5e42787d",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "nomad_8e74",
@@ -2742,6 +2784,656 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "54c515bf",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_villefort_cortes\\entities\\meshes\\v_standard2_villefort_cortes__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "red_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "villefort_cortes__basic:arasaka_01",
+      "villefort_cortes__basic:default",
+      "villefort_cortes__basic:delamain",
+      "villefort_cortes__basic:delamain_bulletholes",
+      "villefort_cortes__basic:delamain_dented_q005",
+      "villefort_cortes__basic:delamain_dented_q005_bulletholes",
+      "villefort_cortes__basic:delamain_konpeki",
+      "villefort_cortes__basic:delamain_konpeki_garage",
+      "villefort_cortes__basic:delamain_missile_trunk",
+      "villefort_cortes__basic:delamain_q307",
+      "villefort_cortes__basic:delamain_taxi",
+      "villefort_cortes__basic:kangtao_01",
+      "villefort_cortes__basic:mafia_01",
+      "villefort_cortes__basic:padre",
+      "villefort_cortes__basic:player_01",
+      "villefort_cortes__basic:poor_1_01",
+      "villefort_cortes__basic:poor_1_02",
+      "villefort_cortes__basic:poor_1_03",
+      "villefort_cortes__basic:poor_1_04",
+      "villefort_cortes__basic:poor_1_05",
+      "villefort_cortes__basic:poor_1_06",
+      "villefort_cortes__basic:q108_15c_arasaka",
+      "villefort_cortes__basic:sq012_peralez",
+      "villefort_cortes__basic:suburban_1_01",
+      "villefort_cortes__basic:suburban_1_02",
+      "villefort_cortes__basic:suburban_1_03",
+      "villefort_cortes__basic:suburban_1_04",
+      "villefort_cortes__basic:suburban_1_05",
+      "villefort_cortes__basic:suburban_1_06",
+      "villefort_cortes__basic:suburban_1_07",
+      "villefort_cortes__basic:suburban_1_08",
+      "villefort_cortes__basic:trevors",
+      "villefort_cortes__basic:urban_1_01",
+      "villefort_cortes__basic:urban_1_02",
+      "villefort_cortes__basic:urban_1_03",
+      "villefort_cortes__basic:urban_1_04",
+      "villefort_cortes__basic:urban_1_05",
+      "villefort_cortes__basic_black_agent",
+      "villefort_cortes__basic_boder_patrol_01",
+      "villefort_cortes__basic_burnt_01",
+      "villefort_cortes__basic_burnt_police",
+      "villefort_cortes__basic_police_01",
+      "villefort_cortes__basic_police_q000_streetkid",
+      "villefort_cortes__basic_police_q000_streetkid_02",
+      "villefort_cortes__basic_sheriff_01"
+     ],
+     "origins": [
+      "look:arasaka_01",
+      "look:default",
+      "look:delamain",
+      "look:delamain_bulletholes",
+      "look:delamain_dented_q005",
+      "look:delamain_dented_q005_bulletholes",
+      "look:delamain_konpeki",
+      "look:delamain_konpeki_garage",
+      "look:delamain_missile_trunk",
+      "look:delamain_q307",
+      "look:delamain_taxi",
+      "look:kangtao_01",
+      "look:mafia_01",
+      "look:padre",
+      "look:player_01",
+      "look:poor_1_01",
+      "look:poor_1_02",
+      "look:poor_1_03",
+      "look:poor_1_04",
+      "look:poor_1_05",
+      "look:poor_1_06",
+      "look:q108_15c_arasaka",
+      "look:sq012_peralez",
+      "look:suburban_1_01",
+      "look:suburban_1_02",
+      "look:suburban_1_03",
+      "look:suburban_1_04",
+      "look:suburban_1_05",
+      "look:suburban_1_06",
+      "look:suburban_1_07",
+      "look:suburban_1_08",
+      "look:trevors",
+      "look:urban_1_01",
+      "look:urban_1_02",
+      "look:urban_1_03",
+      "look:urban_1_04",
+      "look:urban_1_05",
+      "style:black_agent",
+      "style:boder_patrol_01",
+      "style:police_01",
+      "style:police_q000_streetkid",
+      "style:police_q000_streetkid_02",
+      "style:sheriff_01",
+      "wreck:burnt_01",
+      "wreck:burnt_police"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "682a5a47",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_villefort_cortes\\entities\\meshes\\v_standard2_villefort_cortes__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "delamain",
+     "paints": [
+      "border_patrol",
+      "delamain",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "police_01",
+      "padre",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "kangtao_01",
+      "sheriff",
+      "black_agent_01",
+      "mafia_01",
+      "arasaka_01"
+     ],
+     "looks": [
+      "villefort_cortes__basic:arasaka_01",
+      "villefort_cortes__basic:default",
+      "villefort_cortes__basic:delamain",
+      "villefort_cortes__basic:delamain_bulletholes",
+      "villefort_cortes__basic:delamain_dented_q005",
+      "villefort_cortes__basic:delamain_dented_q005_bulletholes",
+      "villefort_cortes__basic:delamain_konpeki",
+      "villefort_cortes__basic:delamain_konpeki_garage",
+      "villefort_cortes__basic:delamain_missile_trunk",
+      "villefort_cortes__basic:delamain_q307",
+      "villefort_cortes__basic:delamain_taxi",
+      "villefort_cortes__basic:kangtao_01",
+      "villefort_cortes__basic:mafia_01",
+      "villefort_cortes__basic:padre",
+      "villefort_cortes__basic:player_01",
+      "villefort_cortes__basic:poor_1_01",
+      "villefort_cortes__basic:poor_1_02",
+      "villefort_cortes__basic:poor_1_03",
+      "villefort_cortes__basic:poor_1_04",
+      "villefort_cortes__basic:poor_1_05",
+      "villefort_cortes__basic:poor_1_06",
+      "villefort_cortes__basic:q108_15c_arasaka",
+      "villefort_cortes__basic:sq012_peralez",
+      "villefort_cortes__basic:suburban_1_01",
+      "villefort_cortes__basic:suburban_1_02",
+      "villefort_cortes__basic:suburban_1_03",
+      "villefort_cortes__basic:suburban_1_04",
+      "villefort_cortes__basic:suburban_1_05",
+      "villefort_cortes__basic:suburban_1_06",
+      "villefort_cortes__basic:suburban_1_07",
+      "villefort_cortes__basic:suburban_1_08",
+      "villefort_cortes__basic:trevors",
+      "villefort_cortes__basic:urban_1_01",
+      "villefort_cortes__basic:urban_1_02",
+      "villefort_cortes__basic:urban_1_03",
+      "villefort_cortes__basic:urban_1_04",
+      "villefort_cortes__basic:urban_1_05",
+      "villefort_cortes__basic_black_agent",
+      "villefort_cortes__basic_boder_patrol_01",
+      "villefort_cortes__basic_burnt_01",
+      "villefort_cortes__basic_burnt_police",
+      "villefort_cortes__basic_police_01",
+      "villefort_cortes__basic_police_q000_streetkid",
+      "villefort_cortes__basic_police_q000_streetkid_02",
+      "villefort_cortes__basic_sheriff_01"
+     ],
+     "origins": [
+      "look:arasaka_01",
+      "look:default",
+      "look:delamain",
+      "look:delamain_bulletholes",
+      "look:delamain_dented_q005",
+      "look:delamain_dented_q005_bulletholes",
+      "look:delamain_konpeki",
+      "look:delamain_konpeki_garage",
+      "look:delamain_missile_trunk",
+      "look:delamain_q307",
+      "look:delamain_taxi",
+      "look:kangtao_01",
+      "look:mafia_01",
+      "look:padre",
+      "look:player_01",
+      "look:poor_1_01",
+      "look:poor_1_02",
+      "look:poor_1_03",
+      "look:poor_1_04",
+      "look:poor_1_05",
+      "look:poor_1_06",
+      "look:q108_15c_arasaka",
+      "look:sq012_peralez",
+      "look:suburban_1_01",
+      "look:suburban_1_02",
+      "look:suburban_1_03",
+      "look:suburban_1_04",
+      "look:suburban_1_05",
+      "look:suburban_1_06",
+      "look:suburban_1_07",
+      "look:suburban_1_08",
+      "look:trevors",
+      "look:urban_1_01",
+      "look:urban_1_02",
+      "look:urban_1_03",
+      "look:urban_1_04",
+      "look:urban_1_05",
+      "style:black_agent",
+      "style:boder_patrol_01",
+      "style:police_01",
+      "style:police_q000_streetkid",
+      "style:police_q000_streetkid_02",
+      "style:sheriff_01",
+      "wreck:burnt_01",
+      "wreck:burnt_police"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "696088a5",
+     "code": "door_fl_mirror_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_villefort_cortes\\entities\\meshes\\v_standard2_villefort_cortes__ext01_door_fl_mirror_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "delamain",
+     "paints": [
+      "border_patrol",
+      "delamain",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "police_01",
+      "padre",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "kangtao_01",
+      "sheriff",
+      "black_agent_01",
+      "mafia_01",
+      "arasaka_01"
+     ],
+     "looks": [
+      "villefort_cortes__basic:arasaka_01",
+      "villefort_cortes__basic:default",
+      "villefort_cortes__basic:delamain",
+      "villefort_cortes__basic:delamain_bulletholes",
+      "villefort_cortes__basic:delamain_dented_q005",
+      "villefort_cortes__basic:delamain_dented_q005_bulletholes",
+      "villefort_cortes__basic:delamain_konpeki",
+      "villefort_cortes__basic:delamain_konpeki_garage",
+      "villefort_cortes__basic:delamain_missile_trunk",
+      "villefort_cortes__basic:delamain_q307",
+      "villefort_cortes__basic:delamain_taxi",
+      "villefort_cortes__basic:kangtao_01",
+      "villefort_cortes__basic:mafia_01",
+      "villefort_cortes__basic:padre",
+      "villefort_cortes__basic:player_01",
+      "villefort_cortes__basic:poor_1_01",
+      "villefort_cortes__basic:poor_1_02",
+      "villefort_cortes__basic:poor_1_03",
+      "villefort_cortes__basic:poor_1_04",
+      "villefort_cortes__basic:poor_1_05",
+      "villefort_cortes__basic:poor_1_06",
+      "villefort_cortes__basic:q108_15c_arasaka",
+      "villefort_cortes__basic:sq012_peralez",
+      "villefort_cortes__basic:suburban_1_01",
+      "villefort_cortes__basic:suburban_1_02",
+      "villefort_cortes__basic:suburban_1_03",
+      "villefort_cortes__basic:suburban_1_04",
+      "villefort_cortes__basic:suburban_1_05",
+      "villefort_cortes__basic:suburban_1_06",
+      "villefort_cortes__basic:suburban_1_07",
+      "villefort_cortes__basic:suburban_1_08",
+      "villefort_cortes__basic:trevors",
+      "villefort_cortes__basic:urban_1_01",
+      "villefort_cortes__basic:urban_1_02",
+      "villefort_cortes__basic:urban_1_03",
+      "villefort_cortes__basic:urban_1_04",
+      "villefort_cortes__basic:urban_1_05",
+      "villefort_cortes__basic_black_agent",
+      "villefort_cortes__basic_boder_patrol_01",
+      "villefort_cortes__basic_police_01",
+      "villefort_cortes__basic_police_q000_streetkid",
+      "villefort_cortes__basic_police_q000_streetkid_02",
+      "villefort_cortes__basic_sheriff_01"
+     ],
+     "origins": [
+      "look:arasaka_01",
+      "look:default",
+      "look:delamain",
+      "look:delamain_bulletholes",
+      "look:delamain_dented_q005",
+      "look:delamain_dented_q005_bulletholes",
+      "look:delamain_konpeki",
+      "look:delamain_konpeki_garage",
+      "look:delamain_missile_trunk",
+      "look:delamain_q307",
+      "look:delamain_taxi",
+      "look:kangtao_01",
+      "look:mafia_01",
+      "look:padre",
+      "look:player_01",
+      "look:poor_1_01",
+      "look:poor_1_02",
+      "look:poor_1_03",
+      "look:poor_1_04",
+      "look:poor_1_05",
+      "look:poor_1_06",
+      "look:q108_15c_arasaka",
+      "look:sq012_peralez",
+      "look:suburban_1_01",
+      "look:suburban_1_02",
+      "look:suburban_1_03",
+      "look:suburban_1_04",
+      "look:suburban_1_05",
+      "look:suburban_1_06",
+      "look:suburban_1_07",
+      "look:suburban_1_08",
+      "look:trevors",
+      "look:urban_1_01",
+      "look:urban_1_02",
+      "look:urban_1_03",
+      "look:urban_1_04",
+      "look:urban_1_05",
+      "style:black_agent",
+      "style:boder_patrol_01",
+      "style:police_01",
+      "style:police_q000_streetkid",
+      "style:police_q000_streetkid_02",
+      "style:sheriff_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fr",
+   "label": "Mirror front right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fr"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "5ec064d1",
+     "code": "door_fr_mirror_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_villefort_cortes\\entities\\meshes\\v_standard2_villefort_cortes__ext01_door_fr_mirror_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "delamain",
+     "paints": [
+      "border_patrol",
+      "delamain",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "police_01",
+      "padre",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "kangtao_01",
+      "sheriff",
+      "black_agent_01",
+      "mafia_01",
+      "arasaka_01"
+     ],
+     "looks": [
+      "villefort_cortes__basic:arasaka_01",
+      "villefort_cortes__basic:default",
+      "villefort_cortes__basic:delamain",
+      "villefort_cortes__basic:delamain_bulletholes",
+      "villefort_cortes__basic:delamain_dented_q005",
+      "villefort_cortes__basic:delamain_dented_q005_bulletholes",
+      "villefort_cortes__basic:delamain_konpeki",
+      "villefort_cortes__basic:delamain_konpeki_garage",
+      "villefort_cortes__basic:delamain_missile_trunk",
+      "villefort_cortes__basic:delamain_q307",
+      "villefort_cortes__basic:delamain_taxi",
+      "villefort_cortes__basic:kangtao_01",
+      "villefort_cortes__basic:mafia_01",
+      "villefort_cortes__basic:padre",
+      "villefort_cortes__basic:player_01",
+      "villefort_cortes__basic:poor_1_01",
+      "villefort_cortes__basic:poor_1_02",
+      "villefort_cortes__basic:poor_1_03",
+      "villefort_cortes__basic:poor_1_04",
+      "villefort_cortes__basic:poor_1_05",
+      "villefort_cortes__basic:poor_1_06",
+      "villefort_cortes__basic:q108_15c_arasaka",
+      "villefort_cortes__basic:sq012_peralez",
+      "villefort_cortes__basic:suburban_1_01",
+      "villefort_cortes__basic:suburban_1_02",
+      "villefort_cortes__basic:suburban_1_03",
+      "villefort_cortes__basic:suburban_1_04",
+      "villefort_cortes__basic:suburban_1_05",
+      "villefort_cortes__basic:suburban_1_06",
+      "villefort_cortes__basic:suburban_1_07",
+      "villefort_cortes__basic:suburban_1_08",
+      "villefort_cortes__basic:trevors",
+      "villefort_cortes__basic:urban_1_01",
+      "villefort_cortes__basic:urban_1_02",
+      "villefort_cortes__basic:urban_1_03",
+      "villefort_cortes__basic:urban_1_04",
+      "villefort_cortes__basic:urban_1_05",
+      "villefort_cortes__basic_black_agent",
+      "villefort_cortes__basic_boder_patrol_01",
+      "villefort_cortes__basic_police_01",
+      "villefort_cortes__basic_police_q000_streetkid",
+      "villefort_cortes__basic_police_q000_streetkid_02",
+      "villefort_cortes__basic_sheriff_01"
+     ],
+     "origins": [
+      "look:arasaka_01",
+      "look:default",
+      "look:delamain",
+      "look:delamain_bulletholes",
+      "look:delamain_dented_q005",
+      "look:delamain_dented_q005_bulletholes",
+      "look:delamain_konpeki",
+      "look:delamain_konpeki_garage",
+      "look:delamain_missile_trunk",
+      "look:delamain_q307",
+      "look:delamain_taxi",
+      "look:kangtao_01",
+      "look:mafia_01",
+      "look:padre",
+      "look:player_01",
+      "look:poor_1_01",
+      "look:poor_1_02",
+      "look:poor_1_03",
+      "look:poor_1_04",
+      "look:poor_1_05",
+      "look:poor_1_06",
+      "look:q108_15c_arasaka",
+      "look:sq012_peralez",
+      "look:suburban_1_01",
+      "look:suburban_1_02",
+      "look:suburban_1_03",
+      "look:suburban_1_04",
+      "look:suburban_1_05",
+      "look:suburban_1_06",
+      "look:suburban_1_07",
+      "look:suburban_1_08",
+      "look:trevors",
+      "look:urban_1_01",
+      "look:urban_1_02",
+      "look:urban_1_03",
+      "look:urban_1_04",
+      "look:urban_1_05",
+      "style:black_agent",
+      "style:boder_patrol_01",
+      "style:police_01",
+      "style:police_q000_streetkid",
+      "style:police_q000_streetkid_02",
+      "style:sheriff_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -4987,6 +5679,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5010,6 +5714,12 @@
     },
     "base.seat.headrest_delamain": {
      "all": "headrest_delamain"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -5069,6 +5779,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5131,6 +5853,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5193,6 +5927,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5255,6 +6001,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5317,6 +6075,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5343,6 +6113,12 @@
     },
     "base.seat.headrest_delamain": {
      "all": "headrest_delamain"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

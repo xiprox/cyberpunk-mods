@@ -9,7 +9,7 @@ STYLES (4; a style's other looks are its factory paints)
   cargo_cargo_04           Cargo cargo 04   1 looks
 WRECKS: cargo_burnt_01
 
-SLOTS (16)
+SLOTS (19)
   Front bumper [bumper_front.bumper] (bumper_front): 1 options
     bumper_b_01                                    19 paints  24 looks  [look: default] [look: player_01] [look: player_02] [look: poor_1] [look: poor_1_2] ...
   Rear bumper [bumper_back.bumper] (bumper_back): 2 options
@@ -50,6 +50,12 @@ SLOTS (16)
   Door (window) [window.door] (window_front_left_a, window_front_right_a, window_back_left_a, window_back_right_a): 2 options
     door_window_01                                  2 paints  20 looks  [look: default] [look: player_01] [look: player_02] [look: poor_1] [look: poor_1_2] ...
     door_window_courier_01                          0 paints   4 looks  [style: Cargo cargo] [style: Cargo cargo 02] [style: Cargo cargo 03] [style: Cargo cargo 04]
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      3 paints  26 looks  [look: burnt_01] [look: default] [look: player_01] [look: player_02] [look: poor_1] ...
+  Engine [paint.engine] (Base): 1 options
+    engine_01                                       2 paints  26 looks  [look: burnt_01] [look: default] [look: player_01] [look: player_02] [look: poor_1] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                     21 paints  26 looks  [look: burnt_01] [look: default] [look: player_01] [look: player_02] [look: poor_1] ...
 
 KITS (1)
   kit_sticker_body                               4 parts   1 looks  [look: valentinos_01]

@@ -11,7 +11,7 @@ STYLES (3; a style's other looks are its factory paints)
                                             kits: door_bl_sticker_scavengers_01, kit_scavengers_doors, stickers_sensors_01
 WRECKS: burnt_01
 
-SLOTS (14)
+SLOTS (16)
   Front bumper [bumper_front.bumper] (bumper_front): 1 options
     bumper_f_01                                    21 paints  23 looks  [look: 6th_street_01] [look: combat_cab_01] [look: deathrace_01] [look: default] [look: maelstrom_01] ...
   Rear bumper [bumper_back.bumper] (bumper_back): 1 options
@@ -46,6 +46,10 @@ SLOTS (14)
     door_01                                        21 paints   2 looks  [look: default] [look: q001_dex_limo]
   Side windows [window.window] (window_front_left_a, window_front_right_a, window_back_left_a, window_back_right_a): 1 options
     window_01                                       3 paints  25 looks  [look: 6th_street_01] [look: combat_cab_01] [look: deathrace_01] [look: default] [look: maelstrom_01] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                     21 paints  27 looks  [look: 6th_street_01] [look: burnt_01] [look: combat_cab_01] [look: deathrace_01] [look: default] ...
+  Cage [paint.v_standard2_chevalier_thrax__ext01_cage_01] (Base): 1 options
+    junk_enginebay_01                               2 paints   1 looks  [style: Scavenger 02]
 
 KITS (14)
   door_fl_6th_street_sticker_01                  1 parts   3 looks  [look: 6th_street_01] [look: deathrace_01] [look: valentinos_01]

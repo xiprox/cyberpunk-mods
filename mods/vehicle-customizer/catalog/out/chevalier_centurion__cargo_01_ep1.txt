@@ -3,13 +3,13 @@ records: Vehicle.v_utility4_chevalier_centurion_cargo, Vehicle.v_utility4_cheval
 generated 2026-11-08
 
 STYLES (4; a style's other looks are its factory paints)
-  chevalier_centurion_basic_dumptruck_cargo_01 Chevalier centurion basic dumptruck cargo 1 looks
-  chevalier_centurion_basic_dumptruck_cargo_02 Chevalier centurion basic dumptruck cargo 02 1 looks
-  chevalier_centurion_basic_dumptruck_cargo_03 Chevalier centurion basic dumptruck cargo 03 1 looks
-  chevalier_centurion_basic_dumptruck_cargo_04 Chevalier centurion basic dumptruck cargo 04 1 looks
+  chevalier_centurion_basic_dumptruck_cargo_01 Cargo            1 looks
+  chevalier_centurion_basic_dumptruck_cargo_02 Cargo 02         1 looks
+  chevalier_centurion_basic_dumptruck_cargo_03 Cargo 03         1 looks
+  chevalier_centurion_basic_dumptruck_cargo_04 Cargo 04         1 looks
 WRECKS: chevalier_centurion_basic_dumptruck_01_burnt
 
-SLOTS (19)
+SLOTS (21)
   Front bumper [bumper_front.bumper] (bumper_front): 1 options
     bumper_f_01                                    14 paints  26 looks  [car: v_utilty4_chevalier_centurion] [look: dumptruck_poor_01] [look: dumptruck_poor_02] [look: dumptruck_poor_03] [look: dumptruck_poor_04] ...
   Rear bumper [bumper_back.bumper] (bumper_back): 1 options
@@ -32,11 +32,11 @@ SLOTS (19)
   Seats: front right [base.seat.seats_fr] (Base): 1 options
     seats_fr_01                                    11 paints  28 looks  [car: v_utilty4_chevalier_centurion] [look: dumptruck_poor_01] [look: dumptruck_poor_02] [look: dumptruck_poor_03] [look: dumptruck_poor_04] ...
   Tank: gas c [base.tank] (Base): 2 options
-    gas_tank_c                                      1 paints   2 looks  [style: Chevalier centurion basic dumptruck cargo] [style: Chevalier centurion basic dumptruck cargo 02]
-    drug_lab_equipment_c_tank_a                     0 paints   1 looks  [style: Chevalier centurion basic dumptruck cargo 03]
+    gas_tank_c                                      1 paints   2 looks  [style: Cargo] [style: Cargo 02]
+    drug_lab_equipment_c_tank_a                     0 paints   1 looks  [style: Cargo 03]
   Tank: fuel a [base.tank.fuel_tank_a] (Base): 2 options
-    fuel_tank_a                                     4 paints   1 looks  [style: Chevalier centurion basic dumptruck cargo 03]
-    gas_tank_e                                      2 paints   1 looks  [style: Chevalier centurion basic dumptruck cargo]
+    fuel_tank_a                                     4 paints   1 looks  [style: Cargo 03]
+    gas_tank_e                                      2 paints   1 looks  [style: Cargo]
   Tires [wheel.tire] (wheel_front_left, wheel_front_right, wheel_back_left, wheel_back_right): 1 options
     tire_01 + tire_03                               3 paints  26 looks  [car: v_utilty4_chevalier_centurion] [look: dumptruck_poor_01] [look: dumptruck_poor_02] [look: dumptruck_poor_03] [look: dumptruck_poor_04] ...
   Rims [wheel.wheel] (wheel_front_left, wheel_front_right, wheel_back_left, wheel_back_right): 1 options
@@ -51,5 +51,9 @@ SLOTS (19)
     tire_03                                         3 paints  15 looks  [car: v_utilty4_chevalier_centurion] [look: dumptruck_poor_01] [look: dumptruck_poor_02] [look: dumptruck_poor_03] [look: dumptruck_poor_04] ...
   Rims (b) [wheel_b.wheel] (wheel_back_left_b, wheel_back_right_b): 1 options
     wheel_01                                        5 paints  15 looks  [car: v_utilty4_chevalier_centurion] [look: dumptruck_poor_01] [look: dumptruck_poor_02] [look: dumptruck_poor_03] [look: dumptruck_poor_04] ...
+  Dumpster [paint.dumpster_01] (Base): 1 options
+    dumpster_01                                    14 paints  16 looks  [look: dumptruck_poor_01] [look: dumptruck_poor_02] [look: dumptruck_poor_03] [look: dumptruck_poor_04] [look: dumptruck_poor_05] ...
+  Engine [paint.engine] (Base): 1 options
+    engine_01                                       2 paints  28 looks  [look: dumptruck_poor_01] [look: dumptruck_poor_02] [look: dumptruck_poor_03] [look: dumptruck_poor_04] [look: dumptruck_poor_05] ...
 
 KITS (0)

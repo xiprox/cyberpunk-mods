@@ -7,7 +7,7 @@ STYLES (1; a style's other looks are its factory paints)
                                             paints: metalstud_truck_02
 WRECKS: metalstud_truck_burnt_01
 
-SLOTS (7)
+SLOTS (9)
   Body [base.body] (Base): 1 options
     body_01                                        17 paints  26 looks  [look: burnt_01] [look: concrete_truck_01] [look: concrete_truck_burnt_01] [look: container_truck_01] [look: container_truck_02] ...
   Interior [base.interior] (Base): 1 options
@@ -22,5 +22,9 @@ SLOTS (7)
     bumper_f_01                                    17 paints   9 looks  [look: container_truck_01] [look: container_truck_02] [look: container_truck_03] [look: container_truck_04] [look: container_truck_05] ...
   Tires (b) [wheel_b.tire] (wheel_front_left_b, wheel_front_right_b): 1 options
     tire_01                                         4 paints  20 looks  [look: concrete_truck_01] [look: container_truck_01] [look: container_truck_02] [look: container_truck_03] [look: container_truck_04] ...
+  Bumper back [paint.bumper_b_01] (Base): 1 options
+    bumper_b_01                                    17 paints  26 looks  [look: burnt_01] [look: concrete_truck_01] [look: concrete_truck_burnt_01] [look: container_truck_01] [look: container_truck_02] ...
+  Lift a [paint.v_utility4_kaukaz_bratsk__ext01_lift_a] (Base): 1 options
+    lift_a                                         17 paints   6 looks  [look: machine_truck_01] [look: machine_truck_02] [look: machine_truck_burnt_01] [style: Metalstud truck] [wreck: metalstud_truck_burnt_01]
 
 KITS (0)

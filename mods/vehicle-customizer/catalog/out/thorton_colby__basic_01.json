@@ -16,6 +16,66 @@
  ],
  "styles": [
   {
+   "id": "player_01",
+   "code": "player_01",
+   "label": "Colby C125",
+   "base_look": "thorton_colby__basic_player_01",
+   "looks": [
+    "thorton_colby__basic_player_01"
+   ],
+   "look_labels": {
+    "thorton_colby__basic_player_01": "Colby C125"
+   },
+   "options": {
+    "bumper_front.bumper": "ca00ed5c",
+    "bumper_back.bumper": "d52ebeb3",
+    "hood_a.hood": "386cc4fe",
+    "trunk_a.trunk": "55039144",
+    "base.body": "528b20c1",
+    "base.interior": "19f0b30f",
+    "base.window": "148caa96",
+    "base.window.window_br": "8b74658f",
+    "wheel.tire": "b2efc610",
+    "wheel.wheel": "b97246c5",
+    "door.door": "2297d30b",
+    "door.door.mirror": "b9bc6332",
+    "paint.chasis": "030e1e31",
+    "paint.fuel_cap": "6d88f881"
+   },
+   "kits": []
+  },
+  {
+   "id": "urban_01_1",
+   "code": "urban_01_1",
+   "label": "Colby CST40",
+   "base_look": "thorton_colby__basic_urban_01_1",
+   "looks": [
+    "thorton_colby__basic_urban_01_1",
+    "thorton_colby__basic_urban_01"
+   ],
+   "look_labels": {
+    "thorton_colby__basic_urban_01_1": "Colby CST40",
+    "thorton_colby__basic_urban_01": "Urban"
+   },
+   "options": {
+    "bumper_front.bumper": "ca00ed5c",
+    "bumper_back.bumper": "cd9e9c6e",
+    "hood_a.hood": "386cc4fe",
+    "trunk_a.trunk": "55039144",
+    "base.body": "528b20c1",
+    "base.interior": "19f0b30f",
+    "base.window": "148caa96",
+    "base.window.window_br": "8b74658f",
+    "wheel.tire": "b2efc610",
+    "wheel.wheel": "f373c41d",
+    "door.door": "2297d30b",
+    "door.door.mirror": "b9bc6332",
+    "paint.chasis": "030e1e31",
+    "paint.fuel_cap": "6d88f881"
+   },
+   "kits": []
+  },
+  {
    "id": "family_car",
    "code": "family_car",
    "label": "Family car",
@@ -23,6 +83,9 @@
    "looks": [
     "thorton_colby__basic_family_car"
    ],
+   "look_labels": {
+    "thorton_colby__basic_family_car": "Family car"
+   },
    "options": {
     "bumper_front.bumper": "ca00ed5c",
     "bumper_back.bumper": "cd9e9c6e",
@@ -35,7 +98,9 @@
     "wheel.tire": "b2efc610",
     "wheel.wheel": "fb737b85",
     "door.door": "2297d30b",
-    "door.door.mirror": "b9bc6332"
+    "door.door.mirror": "b9bc6332",
+    "paint.chasis": "030e1e31",
+    "paint.fuel_cap": "6d88f881"
    },
    "kits": [
     "sticker_0738"
@@ -49,6 +114,9 @@
    "looks": [
     "thorton_colby__basic_muamar_reyes_car"
    ],
+   "look_labels": {
+    "thorton_colby__basic_muamar_reyes_car": "Muamar reyes car"
+   },
    "options": {
     "bumper_front.bumper": "971ce815",
     "bumper_back.bumper": "d52ebeb3",
@@ -59,7 +127,11 @@
     "base.window": "148caa96",
     "base.window.window_br": "8b74658f",
     "wheel.tire": "00cdde4c",
-    "wheel.wheel": "e0f8bf5d"
+    "wheel.wheel": "e0f8bf5d",
+    "paint.chasis": "030e1e31",
+    "paint.fuel_cap": "6d88f881",
+    "paint.junk_fuelcell": "dadd6bdc",
+    "paint.junk_solar": "689b0f84"
    },
    "kits": []
   },
@@ -75,6 +147,13 @@
     "thorton_colby__basic_poor_2_3",
     "thorton_colby__basic_poor_2_4"
    ],
+   "look_labels": {
+    "thorton_colby__basic_poor_2": "Poor 2",
+    "thorton_colby__basic_poor_2_1": "Poor 2",
+    "thorton_colby__basic_poor_2_2": "Poor 2 2",
+    "thorton_colby__basic_poor_2_3": "Poor 2 3",
+    "thorton_colby__basic_poor_2_4": "Poor 2 4"
+   },
    "options": {
     "bumper_front.bumper": "971ce815",
     "bumper_back.bumper": "d52ebeb3",
@@ -86,7 +165,11 @@
     "wheel.tire": "b2efc610",
     "wheel.wheel": "fb737b85",
     "door.door": "2297d30b",
-    "door.door.mirror": "b9bc6332"
+    "door.door.mirror": "b9bc6332",
+    "paint.chasis": "030e1e31",
+    "paint.fuel_cap": "6d88f881",
+    "paint.junk_fuelcell": "dadd6bdc",
+    "paint.junk_solar": "689b0f84"
    },
    "kits": []
   },
@@ -102,6 +185,13 @@
     "thorton_colby__basic_suburban_1_3",
     "thorton_colby__basic_suburban_1_4"
    ],
+   "look_labels": {
+    "thorton_colby__basic_suburban_1": "Suburban",
+    "thorton_colby__basic_suburban_1_1": "Suburban 1",
+    "thorton_colby__basic_suburban_1_2": "Suburban 1 2",
+    "thorton_colby__basic_suburban_1_3": "Suburban 1 3",
+    "thorton_colby__basic_suburban_1_4": "Suburban 1 4"
+   },
    "options": {
     "bumper_front.bumper": "ca00ed5c",
     "bumper_back.bumper": "cd9e9c6e",
@@ -114,7 +204,9 @@
     "wheel.tire": "b2efc610",
     "wheel.wheel": "259540ad",
     "door.door": "2297d30b",
-    "door.door.mirror": "b9bc6332"
+    "door.door.mirror": "b9bc6332",
+    "paint.chasis": "030e1e31",
+    "paint.fuel_cap": "6d88f881"
    },
    "kits": []
   },
@@ -135,6 +227,18 @@
     "thorton_colby__basic_poor_1_3",
     "thorton_colby__basic_poor_1_4"
    ],
+   "look_labels": {
+    "thorton_colby__basic_suburban_2": "Suburban 2",
+    "thorton_colby__basic_suburban_2_1": "Suburban 2",
+    "thorton_colby__basic_suburban_2_2": "Suburban 2 2",
+    "thorton_colby__basic_suburban_2_3": "Suburban 2 3",
+    "thorton_colby__basic_suburban_2_4": "Suburban 2 4",
+    "thorton_colby__basic_poor_1": "Poor",
+    "thorton_colby__basic_poor_1_1": "Poor 1",
+    "thorton_colby__basic_poor_1_2": "Poor 1 2",
+    "thorton_colby__basic_poor_1_3": "Poor 1 3",
+    "thorton_colby__basic_poor_1_4": "Poor 1 4"
+   },
    "options": {
     "bumper_front.bumper": "ca00ed5c",
     "bumper_back.bumper": "cd9e9c6e",
@@ -147,56 +251,9 @@
     "wheel.tire": "b2efc610",
     "wheel.wheel": "fb737b85",
     "door.door": "2297d30b",
-    "door.door.mirror": "b9bc6332"
-   },
-   "kits": []
-  },
-  {
-   "id": "urban_01",
-   "code": "urban_01",
-   "label": "Urban",
-   "base_look": "thorton_colby__basic_urban_01",
-   "looks": [
-    "thorton_colby__basic_urban_01",
-    "thorton_colby__basic_urban_01_1"
-   ],
-   "options": {
-    "bumper_front.bumper": "ca00ed5c",
-    "bumper_back.bumper": "cd9e9c6e",
-    "hood_a.hood": "386cc4fe",
-    "trunk_a.trunk": "55039144",
-    "base.body": "528b20c1",
-    "base.interior": "19f0b30f",
-    "base.window": "148caa96",
-    "base.window.window_br": "8b74658f",
-    "wheel.tire": "b2efc610",
-    "wheel.wheel": "f373c41d",
-    "door.door": "2297d30b",
-    "door.door.mirror": "b9bc6332"
-   },
-   "kits": []
-  },
-  {
-   "id": "player_01",
-   "code": "player_01",
-   "label": "V's own",
-   "base_look": "thorton_colby__basic_player_01",
-   "looks": [
-    "thorton_colby__basic_player_01"
-   ],
-   "options": {
-    "bumper_front.bumper": "ca00ed5c",
-    "bumper_back.bumper": "d52ebeb3",
-    "hood_a.hood": "386cc4fe",
-    "trunk_a.trunk": "55039144",
-    "base.body": "528b20c1",
-    "base.interior": "19f0b30f",
-    "base.window": "148caa96",
-    "base.window.window_br": "8b74658f",
-    "wheel.tire": "b2efc610",
-    "wheel.wheel": "b97246c5",
-    "door.door": "2297d30b",
-    "door.door.mirror": "b9bc6332"
+    "door.door.mirror": "b9bc6332",
+    "paint.chasis": "030e1e31",
+    "paint.fuel_cap": "6d88f881"
    },
    "kits": []
   },
@@ -208,6 +265,9 @@
    "looks": [
     "thorton_colby__basic_valentinos_01"
    ],
+   "look_labels": {
+    "thorton_colby__basic_valentinos_01": "Valentinos"
+   },
    "options": {
     "bumper_front.bumper": "ca00ed5c",
     "bumper_back.bumper": "cd9e9c6e",
@@ -220,7 +280,9 @@
     "wheel.tire": "b2efc610",
     "wheel.wheel": "f373c41d",
     "door.door": "2297d30b",
-    "door.door.mirror": "b9bc6332"
+    "door.door.mirror": "b9bc6332",
+    "paint.chasis": "030e1e31",
+    "paint.fuel_cap": "6d88f881"
    },
    "kits": [
     "sticker_0738",
@@ -323,7 +385,7 @@
       "style:player_01",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01"
      ]
     },
@@ -451,7 +513,7 @@
       "style:family_car",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01"
      ]
     },
@@ -586,7 +648,7 @@
       "style:player_01",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01"
      ]
     }
@@ -696,7 +758,7 @@
       "style:poor_2",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01"
      ]
     }
@@ -808,7 +870,7 @@
       "style:poor_2",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01",
       "wreck:burnt_01"
      ]
@@ -910,7 +972,7 @@
       "style:poor_2",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01",
       "wreck:burnt_01"
      ]
@@ -1006,7 +1068,7 @@
       "style:poor_2",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01",
       "wreck:burnt_01"
      ]
@@ -1101,7 +1163,7 @@
       "style:poor_2",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01",
       "wreck:burnt_01"
      ]
@@ -1238,7 +1300,7 @@
       "style:poor_2",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01"
      ]
     },
@@ -1456,7 +1518,7 @@
       "thorton_colby__basic_valentinos_01"
      ],
      "origins": [
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01"
      ]
     },
@@ -1660,7 +1722,7 @@
       "style:poor_2",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01"
      ]
     }
@@ -1776,8 +1838,354 @@
       "style:poor_2",
       "style:suburban_1",
       "style:suburban_2",
-      "style:urban_01",
+      "style:urban_01_1",
       "style:valentinos_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "030e1e31",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_colby\\entities\\meshes\\v_standard2_thorton_colby__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "yellow_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "thorton_colby__basic:default_01",
+      "thorton_colby__basic:scavenger_01",
+      "thorton_colby__basic:scavenger_02",
+      "thorton_colby__basic_burnt_01",
+      "thorton_colby__basic_family_car",
+      "thorton_colby__basic_muamar_reyes_car",
+      "thorton_colby__basic_player_01",
+      "thorton_colby__basic_poor_1",
+      "thorton_colby__basic_poor_1_1",
+      "thorton_colby__basic_poor_1_2",
+      "thorton_colby__basic_poor_1_3",
+      "thorton_colby__basic_poor_1_4",
+      "thorton_colby__basic_poor_2",
+      "thorton_colby__basic_poor_2_1",
+      "thorton_colby__basic_poor_2_2",
+      "thorton_colby__basic_poor_2_3",
+      "thorton_colby__basic_poor_2_4",
+      "thorton_colby__basic_suburban_1",
+      "thorton_colby__basic_suburban_1_1",
+      "thorton_colby__basic_suburban_1_2",
+      "thorton_colby__basic_suburban_1_3",
+      "thorton_colby__basic_suburban_1_4",
+      "thorton_colby__basic_suburban_2",
+      "thorton_colby__basic_suburban_2_1",
+      "thorton_colby__basic_suburban_2_2",
+      "thorton_colby__basic_suburban_2_3",
+      "thorton_colby__basic_suburban_2_4",
+      "thorton_colby__basic_urban_01",
+      "thorton_colby__basic_urban_01_1",
+      "thorton_colby__basic_valentinos_01"
+     ],
+     "origins": [
+      "look:default_01",
+      "look:scavenger_01",
+      "look:scavenger_02",
+      "style:family_car",
+      "style:muamar_reyes_car",
+      "style:player_01",
+      "style:poor_2",
+      "style:suburban_1",
+      "style:suburban_2",
+      "style:urban_01_1",
+      "style:valentinos_01",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "6d88f881",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_colby\\entities\\meshes\\v_standard2_thorton_colby__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "suburban_04",
+     "paints": [
+      "primer_red",
+      "valentinos_01",
+      "valentinos_02",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_01",
+      "urban_02",
+      "primer_black",
+      "primer_gray",
+      "family_car",
+      "deafult"
+     ],
+     "looks": [
+      "thorton_colby__basic:default_01",
+      "thorton_colby__basic:scavenger_01",
+      "thorton_colby__basic:scavenger_02",
+      "thorton_colby__basic_burnt_01",
+      "thorton_colby__basic_family_car",
+      "thorton_colby__basic_muamar_reyes_car",
+      "thorton_colby__basic_player_01",
+      "thorton_colby__basic_poor_1",
+      "thorton_colby__basic_poor_1_1",
+      "thorton_colby__basic_poor_1_2",
+      "thorton_colby__basic_poor_1_3",
+      "thorton_colby__basic_poor_1_4",
+      "thorton_colby__basic_poor_2",
+      "thorton_colby__basic_poor_2_1",
+      "thorton_colby__basic_poor_2_2",
+      "thorton_colby__basic_poor_2_3",
+      "thorton_colby__basic_poor_2_4",
+      "thorton_colby__basic_suburban_1",
+      "thorton_colby__basic_suburban_1_1",
+      "thorton_colby__basic_suburban_1_2",
+      "thorton_colby__basic_suburban_1_3",
+      "thorton_colby__basic_suburban_1_4",
+      "thorton_colby__basic_suburban_2",
+      "thorton_colby__basic_suburban_2_1",
+      "thorton_colby__basic_suburban_2_2",
+      "thorton_colby__basic_suburban_2_3",
+      "thorton_colby__basic_suburban_2_4",
+      "thorton_colby__basic_urban_01",
+      "thorton_colby__basic_urban_01_1",
+      "thorton_colby__basic_valentinos_01"
+     ],
+     "origins": [
+      "look:default_01",
+      "look:scavenger_01",
+      "look:scavenger_02",
+      "style:family_car",
+      "style:muamar_reyes_car",
+      "style:player_01",
+      "style:poor_2",
+      "style:suburban_1",
+      "style:suburban_2",
+      "style:urban_01_1",
+      "style:valentinos_01",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.junk_fuelcell",
+   "label": "Junk fuelcell",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "junk_fuelcell"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "dadd6bdc",
+     "code": "junk_fuelcell_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_colby\\entities\\meshes\\v_standard2_thorton_colby__ext01_junk_fuelcell_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "color_03",
+     "paints": [
+      "color_02",
+      "color_03"
+     ],
+     "looks": [
+      "thorton_colby__basic:scavenger_02",
+      "thorton_colby__basic_muamar_reyes_car",
+      "thorton_colby__basic_poor_2",
+      "thorton_colby__basic_poor_2_1",
+      "thorton_colby__basic_poor_2_2",
+      "thorton_colby__basic_poor_2_3",
+      "thorton_colby__basic_poor_2_4"
+     ],
+     "origins": [
+      "look:scavenger_02",
+      "style:muamar_reyes_car",
+      "style:poor_2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.junk_solar",
+   "label": "Junk solar",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "junk_solar"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "689b0f84",
+     "code": "junk_solar_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_thorton_colby\\entities\\meshes\\v_standard2_thorton_colby__ext01_junk_solar_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "color_02",
+     "paints": [
+      "color_02",
+      "color_03"
+     ],
+     "looks": [
+      "thorton_colby__basic:scavenger_01",
+      "thorton_colby__basic:scavenger_02",
+      "thorton_colby__basic_muamar_reyes_car",
+      "thorton_colby__basic_poor_2",
+      "thorton_colby__basic_poor_2_1",
+      "thorton_colby__basic_poor_2_2",
+      "thorton_colby__basic_poor_2_3",
+      "thorton_colby__basic_poor_2_4",
+      "thorton_colby__basic_suburban_2",
+      "thorton_colby__basic_suburban_2_1",
+      "thorton_colby__basic_suburban_2_2",
+      "thorton_colby__basic_suburban_2_3",
+      "thorton_colby__basic_suburban_2_4"
+     ],
+     "origins": [
+      "look:scavenger_01",
+      "look:scavenger_02",
+      "style:muamar_reyes_car",
+      "style:poor_2",
+      "style:suburban_2"
      ]
     }
    ]
@@ -2342,6 +2750,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2404,6 +2818,15 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
@@ -2469,6 +2892,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2531,6 +2960,15 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
@@ -2593,6 +3031,15 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
@@ -2652,6 +3099,18 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
@@ -2717,6 +3176,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2776,6 +3241,18 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
@@ -2838,6 +3315,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2903,6 +3386,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2968,6 +3457,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3030,6 +3525,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3092,6 +3593,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3154,6 +3661,15 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
@@ -3216,6 +3732,15 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
@@ -3281,6 +3806,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3340,6 +3871,18 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
@@ -3399,6 +3942,18 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
@@ -3461,6 +4016,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3526,6 +4087,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3585,6 +4152,18 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
@@ -3635,13 +4214,25 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.junk_fuelcell": {
+     "all": "junk_fuelcell"
+    },
+    "paint.junk_solar": {
+     "all": "junk_solar"
     }
    }
   },
   "thorton_colby__basic_urban_01": {
    "app": "base\\vehicles\\appearances\\standard\\thorton_colby__basic.app",
    "app_look": "urban_01",
-   "style": "urban_01",
+   "style": "urban_01_1",
    "wreck": false,
    "parts": {
     "bumper_front.bumper": {
@@ -3697,6 +4288,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3759,6 +4356,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3785,6 +4388,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3850,13 +4459,19 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "thorton_colby__basic_urban_01_1": {
    "app": "base\\vehicles\\appearances\\standard\\thorton_colby__basic.app",
    "app_look": "urban_01_1",
-   "style": "urban_01",
+   "style": "urban_01_1",
    "wreck": false,
    "parts": {
     "bumper_front.bumper": {
@@ -3912,6 +4527,12 @@
     },
     "base.exhaust": {
      "all": "exhaust_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

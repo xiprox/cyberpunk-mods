@@ -873,7 +873,7 @@ local function paintToolSteps()
     local function text()
         return engine():GetBuildText(rid()) or ""
     end
-    local chosen, second, factory
+    local chosen, second, factory, finished
     return {
         { "noon; the engine and the tool", function()
             check("the paint tool runs", T() ~= nil)
@@ -930,6 +930,22 @@ local function paintToolSteps()
         { "a part that can't take it", function()
             check("a tire says no", T():PaintPart(car(), CName.new("wheel.tire"), CName.new("fl")) == false)
         end, 1 },
+        { "Right changes the finish", function()
+            key("right")
+            finished = T():Loaded()
+            check("the loaded paint is the colour in gloss", finished == chosen .. "__gloss", finished)
+        end, 1 },
+        { "the other front door in that finish", rebuilt(function(_, v)
+            check("the door takes it", T():PaintPart(v, SLOT, CName.new("fr")) == true)
+        end), 5 },
+        { "it wears the finish", function()
+            check("front right wears the finish", wearing("door_fr_a") == finished, wearing("door_fr_a"))
+            check("front left keeps its own", wearing("door_fl_a") == chosen, wearing("door_fl_a"))
+            verify("after a finish")
+            shot("p3b_finish")
+            key("left")
+            check("Left comes back", T():Loaded() == chosen, T():Loaded())
+        end, 2 },
         { "empty it, back to the top row, copy the door", function()
             key("up")
             check("Up empties it", T():Loaded() == "", T():Loaded())
@@ -1362,12 +1378,12 @@ local function buySteps()
         table.insert(steps, { "open the screen" .. (garage and " on Garage, My cars" or ""), function()
             local s = shopSystem()
             if garage then
-                s.tab = 6
+                s.tab = 1
                 s.garagePick = CName.new("mine")
             end
             s:Open()
             if garage then
-                s.tab = 6
+                s.tab = 1
             end
             return { what = "the screen to open", timeout = 10, test = function() return shopSystem():IsOpen() end }
         end, 2 })
@@ -1548,7 +1564,7 @@ local function sessionSteps()
         end, 1 },
         { "the screen on it, in a session", function()
             local s = shopSystem()
-            s.tab = 0
+            s.tab = 2
             s:Open()
             return { what = "the screen to open", timeout = 10, test = function() return shopSystem():IsOpen() end }
         end, 2 },

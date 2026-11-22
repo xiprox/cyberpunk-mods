@@ -5,15 +5,18 @@ VehicleCustomizer.mt28_coach_basic_01.apps: [ r"base\vehicles\appearances\specia
 VehicleCustomizer.mt28_coach_basic_01.styles: [ n"mahir_mt28_basic_cinematic_no_strut", n"mahir_mt28_basic_coach_01" ]
 VehicleCustomizer.mt28_coach_basic_01.slots: [ n"base.window.window_strut", n"base.window.windowstatic_right_2", n"window.window" ]
 VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_cinematic_no_strut.code: "mahir_mt28_basic_cinematic_no_strut"
-VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_cinematic_no_strut.label: "Mahir mt28 basic cinematic no strut"
+VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_cinematic_no_strut.label: "Cinematic no strut"
 VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_cinematic_no_strut.base: n"mahir_mt28_basic_cinematic_no_strut"
 VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_cinematic_no_strut.looks: [ n"mahir_mt28_basic_cinematic_no_strut" ]
 VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_cinematic_no_strut.options: [ n"base.window.window_strut=d6dbafb1", n"base.window.windowstatic_right_2=095d3ad5", n"window.window=c6350e3b" ]
+VehicleCustomizer.mt28_coach_basic_01.look.mahir_mt28_basic_cinematic_no_strut.label: "Cinematic no strut"
 VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_coach_01.code: "mahir_mt28_basic_coach_01"
-VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_coach_01.label: "Mahir mt28 basic coach"
+VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_coach_01.label: "Coach"
 VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_coach_01.base: n"mahir_mt28_basic_coach_01"
 VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_coach_01.looks: [ n"mahir_mt28_basic_coach_01", n"mahir_mt28_basic_coach_closed_01" ]
 VehicleCustomizer.mt28_coach_basic_01.style.mahir_mt28_basic_coach_01.options: [ n"base.window.window_strut=b55c6a49", n"base.window.windowstatic_right_2=095d3ad5", n"window.window=c6350e3b" ]
+VehicleCustomizer.mt28_coach_basic_01.look.mahir_mt28_basic_coach_01.label: "Coach"
+VehicleCustomizer.mt28_coach_basic_01.look.mahir_mt28_basic_coach_closed_01.label: "Coach closed"
 VehicleCustomizer.mt28_coach_basic_01.slot.base.window.window_strut.label: "Windshield: strut"
 VehicleCustomizer.mt28_coach_basic_01.slot.base.window.window_strut.kind: n"window"
 VehicleCustomizer.mt28_coach_basic_01.slot.base.window.window_strut.corners: [ n"all" ]
@@ -25,17 +28,14 @@ VehicleCustomizer.mt28_coach_basic_01.option.b55c6a49.code: "window_strut_01"
 VehicleCustomizer.mt28_coach_basic_01.option.b55c6a49.meshes: [ r"base\vehicles\special\v_mahir_mt28_coach\entities\meshes\v_mahir_mt28_coach__int01_window_strut_01.mesh" ]
 VehicleCustomizer.mt28_coach_basic_01.option.b55c6a49.defaultPaint: n"default"
 VehicleCustomizer.mt28_coach_basic_01.option.b55c6a49.origins: [ n"look:coach_q204", n"look:default", n"style:mahir_mt28_basic_coach_01" ]
-VehicleCustomizer.mt28_coach_basic_01.option.b55c6a49.vehicle: "v_mahir_mt28_coach"
 VehicleCustomizer.mt28_coach_basic_01.option.d6dbafb1.code: "window_no_strut_01"
 VehicleCustomizer.mt28_coach_basic_01.option.d6dbafb1.meshes: [ r"base\vehicles\special\v_mahir_mt28_coach\entities\meshes\v_mahir_mt28_coach__int01_window_no_strut_01.mesh" ]
 VehicleCustomizer.mt28_coach_basic_01.option.d6dbafb1.defaultPaint: n"default"
 VehicleCustomizer.mt28_coach_basic_01.option.d6dbafb1.origins: [ n"style:mahir_mt28_basic_cinematic_no_strut" ]
-VehicleCustomizer.mt28_coach_basic_01.option.d6dbafb1.vehicle: "v_mahir_mt28_coach"
 VehicleCustomizer.mt28_coach_basic_01.option.688304df.code: "window_strut_01_q204"
 VehicleCustomizer.mt28_coach_basic_01.option.688304df.meshes: [ r"base\vehicles\special\v_mahir_mt28_coach\entities\meshes\v_mahir_mt28_coach__int01_window_strut_01_q204.mesh" ]
 VehicleCustomizer.mt28_coach_basic_01.option.688304df.defaultPaint: n"default"
 VehicleCustomizer.mt28_coach_basic_01.option.688304df.origins: [ n"look:coach_q204_final" ]
-VehicleCustomizer.mt28_coach_basic_01.option.688304df.vehicle: "v_mahir_mt28_coach"
 VehicleCustomizer.mt28_coach_basic_01.slot.base.window.windowstatic_right_2.label: "Windshield: windowstatic right"
 VehicleCustomizer.mt28_coach_basic_01.slot.base.window.windowstatic_right_2.kind: n"window"
 VehicleCustomizer.mt28_coach_basic_01.slot.base.window.windowstatic_right_2.corners: [ n"all" ]
@@ -47,13 +47,11 @@ VehicleCustomizer.mt28_coach_basic_01.option.095d3ad5.code: "window_fr_04"
 VehicleCustomizer.mt28_coach_basic_01.option.095d3ad5.meshes: [ r"base\vehicles\special\v_mahir_mt28_coach\entities\meshes\v_mahir_mt28_coach__ext01_window_fr_04.mesh" ]
 VehicleCustomizer.mt28_coach_basic_01.option.095d3ad5.defaultPaint: n"default"
 VehicleCustomizer.mt28_coach_basic_01.option.095d3ad5.origins: [ n"look:coach_q204", n"look:default", n"style:mahir_mt28_basic_cinematic_no_strut", n"style:mahir_mt28_basic_coach_01" ]
-VehicleCustomizer.mt28_coach_basic_01.option.095d3ad5.vehicle: "v_mahir_mt28_coach"
 VehicleCustomizer.mt28_coach_basic_01.option.095d3ad5.paints: [ n"opaque" ]
 VehicleCustomizer.mt28_coach_basic_01.option.51e2b013.code: "window_fr_04_q204"
 VehicleCustomizer.mt28_coach_basic_01.option.51e2b013.meshes: [ r"base\vehicles\special\v_mahir_mt28_coach\entities\meshes\v_mahir_mt28_coach__ext01_window_fr_04_q204.mesh" ]
 VehicleCustomizer.mt28_coach_basic_01.option.51e2b013.defaultPaint: n"default"
 VehicleCustomizer.mt28_coach_basic_01.option.51e2b013.origins: [ n"look:coach_q204_final" ]
-VehicleCustomizer.mt28_coach_basic_01.option.51e2b013.vehicle: "v_mahir_mt28_coach"
 VehicleCustomizer.mt28_coach_basic_01.option.51e2b013.paints: [ n"opaque" ]
 VehicleCustomizer.mt28_coach_basic_01.slot.window.window.label: "Side windows"
 VehicleCustomizer.mt28_coach_basic_01.slot.window.window.kind: n"window"
@@ -66,13 +64,11 @@ VehicleCustomizer.mt28_coach_basic_01.option.c6350e3b.code: "window_sliding_fr_0
 VehicleCustomizer.mt28_coach_basic_01.option.c6350e3b.meshes: [ r"base\vehicles\special\v_mahir_mt28_coach\entities\meshes\v_mahir_mt28_coach__ext01_window_sliding_fr_03.mesh" ]
 VehicleCustomizer.mt28_coach_basic_01.option.c6350e3b.defaultPaint: n"default"
 VehicleCustomizer.mt28_coach_basic_01.option.c6350e3b.origins: [ n"look:default", n"style:mahir_mt28_basic_cinematic_no_strut", n"style:mahir_mt28_basic_coach_01" ]
-VehicleCustomizer.mt28_coach_basic_01.option.c6350e3b.vehicle: "v_mahir_mt28_coach"
 VehicleCustomizer.mt28_coach_basic_01.option.c6350e3b.paints: [ n"opaque" ]
 VehicleCustomizer.mt28_coach_basic_01.option.06fcba05.code: "window_sliding_fr_03_q204"
 VehicleCustomizer.mt28_coach_basic_01.option.06fcba05.meshes: [ r"base\vehicles\special\v_mahir_mt28_coach\entities\meshes\v_mahir_mt28_coach__ext01_window_sliding_fr_03_q204.mesh" ]
 VehicleCustomizer.mt28_coach_basic_01.option.06fcba05.defaultPaint: n"default"
 VehicleCustomizer.mt28_coach_basic_01.option.06fcba05.origins: [ n"look:coach_q204", n"look:coach_q204_final" ]
-VehicleCustomizer.mt28_coach_basic_01.option.06fcba05.vehicle: "v_mahir_mt28_coach"
 VehicleCustomizer.mt28_coach_basic_01.option.06fcba05.paints: [ n"opaque" ]
 VehicleCustomizer.mt28_coach_basic_01.wheelKind: n"car"
 VehicleCustomizer.mt28_coach_basic_01.wheelFit: [ { x: 0.4658, y: 0.4371, z: 0.3860 }, { x: 0.4658, y: 0.5707, z: 0.2908 } ]

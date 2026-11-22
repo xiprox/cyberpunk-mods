@@ -7,7 +7,7 @@ STYLES (1; a style's other looks are its factory paints)
                                             kits: trunk_a_stickers_netwatch_01, kit_police_body_bumper_doors_hood_trunk, kit_police_trunk, door_bl_stickers_01
 WRECKS: burnt
 
-SLOTS (19)
+SLOTS (21)
   Hood [hood_a.hood] (hood_a): 1 options
     hood_a_01                                      25 paints  31 looks  [look: arasaka_01] [look: arasaka_q000_chase_01] [look: arasaka_q000_chase_02] [look: arasaka_q000_chase_03] [look: autonomous_truck] ...
   Trunk [trunk_a.trunk] (trunk_a): 1 options
@@ -48,6 +48,10 @@ SLOTS (19)
     trunk_d_01                                     25 paints  33 looks  [look: arasaka_01] [look: arasaka_q000_chase_01] [look: arasaka_q000_chase_02] [look: arasaka_q000_chase_03] [look: autonomous_truck] ...
   Door (window) [window.door] (window_front_left_a, window_front_right_a, window_back_left_a, window_back_right_a): 1 options
     door_window_01                                  3 paints  32 looks  [look: arasaka_01] [look: arasaka_q000_chase_01] [look: arasaka_q000_chase_02] [look: arasaka_q000_chase_03] [look: autonomous_truck] ...
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      3 paints  33 looks  [look: arasaka_01] [look: arasaka_q000_chase_01] [look: arasaka_q000_chase_02] [look: arasaka_q000_chase_03] [look: autonomous_truck] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                     25 paints  33 looks  [look: arasaka_01] [look: arasaka_q000_chase_01] [look: arasaka_q000_chase_02] [look: arasaka_q000_chase_03] [look: autonomous_truck] ...
 
 KITS (10)
   trunk_a_stickers_netwatch_01                   1 parts   2 looks  [look: netwatch_01] [style: Police]

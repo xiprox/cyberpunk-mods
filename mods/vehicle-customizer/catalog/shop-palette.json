@@ -1,5 +1,12 @@
 {
   "note": "The shop palette the user approved on 2026-11-08 (UX.md, The paint tool and the tool rack). Colours are sRGB as shown on screen, to be judged again on a car. Names are placeholders.",
+  "finishes": [
+    { "id": "metallic", "label": "Metallic", "rough": 0.2667, "metal": 0.75, "normal": 0.33 },
+    { "id": "gloss", "label": "Gloss", "rough": 0.06, "metal": 0.0, "normal": 0.0 },
+    { "id": "satin", "label": "Satin", "rough": 0.42, "metal": 0.0, "normal": 0.0 },
+    { "id": "matte", "label": "Matte", "rough": 0.7, "metal": 0.0, "normal": 0.0 },
+    { "id": "chrome", "label": "Chrome", "rough": 0.04, "metal": 1.0, "normal": 0.0 }
+  ],
   "groups": [
     { "name": "Whites", "colours": [["Alpine", "#F4F4F0"], ["Ice white", "#E6EDF0"], ["Pearl", "#EAE6DC"], ["Cream", "#E8DFC8"], ["Ivory", "#DDD3B8"], ["Bone", "#CFC6B0"]] },
     { "name": "Silvers and greys", "colours": [["Bright silver", "#D2D4D6"], ["Silver", "#B9BCBF"], ["Champagne silver", "#BDB5A6"], ["Quartz", "#A3A6A8"], ["Flat grey", "#8E9193"], ["Warm grey", "#89837B"], ["Titanium", "#7F8184"], ["Slate", "#64707A"], ["Gunmetal", "#4E5357"], ["Graphite", "#37393D"], ["Anthracite", "#2A2C2F"]] },

@@ -52,6 +52,8 @@ if os.path.exists(os.path.join(CACHE, "extra-parts.json")):
         EXTRA = set(json.load(f)["meshes"])
 for mesh in EXTRA:
     kinds[mesh].add("extra")
+# Parts with a slot for paint alone (make-catalogs.py) are held to the same test: a bike's forks can be bare metal.
+EXTRA |= {mesh for mesh, kind in kinds.items() if kind == {"paint"}}
 
 
 def named_ext(mask):

@@ -8,7 +8,7 @@ The UI is native to the game, with no Cyber Engine Tweaks window. Where framewor
 
 Status of each moment: **proven** (seen in the game), **likely** (the game has the pieces, untried), **unknown** (needs a test or research), **out** (not possible, or not wanted).
 
-**Until the shop exists** (2026-11-06, for the crew's co-op test): F7 opens a panel down the right of the screen in the game's own popup style, beside the car, with every choice the engine has, tried on the car at once, undo, buying any model in any style, and buttons that step V round the car. No stand, pictures, prices or robot arms; it's dropped once the shop is built (user). RECORD.md has the details.
+**Until the shop exists** (2026-11-06, for the crew's co-op test): F7 opens a panel down the right of the screen in the game's own popup style, beside the car, with every choice the engine has, tried on the car at once, undo, buying any model in any style, and buttons that step V round the car. No stand, pictures, prices or robot arms; it's dropped once the shop is built (user). RECORD.md has the details. Since 2026-11-08 it only has what the wrench and paint tool can't do, and its Workshop tab hands them over and places the colour stand (user).
 
 ## 1. A real shop in Night City
 
@@ -104,8 +104,9 @@ The trouble it answers: a car put together from parts of different cars can't be
 
 **What can be loaded, the top row: Factory, Swatches, Custom.**
 - **Factory:** the aimed part's own paints; the list follows your aim and locks once you go in, as the wrench's does. They come with their finish built in.
-- **Swatches:** a color and a finish each, the same on every car and part. First the shop palette, 89 colors in uneven groups the way cars really come (`catalog/shop-palette.json`): dense in whites, silvers, greys, tinted blacks and earth tones, and a loud Night City group, the vibrance the base game lacks. Up and Down move between groups, Left and Right along one. Each color loads with the finish that suits it. Then your saved colors, 16 to a page and several pages. The palette is plain generated paint files, so it needs no live colors and is the same for everyone in co-op; a download of a few hundred MB is fine (user).
-- **Custom** (left out of the paint tool's first version, user, 2026-11-08)**:** a color wheel, and saving to a swatch. Left and Right go round the hue, Up and Down between pale at the center and vivid at the edge, Shift with Up and Down is brightness, and holding a key speeds up. Under the wheel a row for the finish, about five curated from the game's surfaces (gloss, metallic, matte, pearl, chrome). Finish is chosen only here; to change a swatch's, open it in Custom and save it again.
+- **Swatches:** a color, the same on every car and part, in the finish chosen last. First the shop palette, 89 colors in uneven groups the way cars really come (`catalog/shop-palette.json`): dense in whites, silvers, greys, tinted blacks and earth tones, and a loud Night City group, the vibrance the base game lacks. Up and Down move between groups, Left and Right along one. Then your saved colors, 16 to a page and several pages. The palette is plain generated paint files, so it needs no live colors and is the same for everyone in co-op; a download of a few hundred MB is fine (user).
+- **Custom** (left out of the paint tool's first version, user, 2026-11-08)**:** a color wheel, and saving to a swatch. Left and Right go round the hue, Up and Down between pale at the center and vivid at the edge, Shift with Up and Down is brightness, and holding a key speeds up.
+- **Finish** (2026-11-08, user, ahead of Custom)**:** while a shop color is loaded, Left and Right go through Metallic, Gloss, Satin, Matte and Chrome, and the choice stays for the next color. Nothing changes on a car until you click. A factory paint keeps its own. Copying takes the finish too. Pearl is left out: the car shader has no color shift, so it would only be another shiny paint.
 
 **The color wall** (user's idea; the painted chips are a proposal). A wall in the shop the paint tool can copy from, as it copies from a car: real metal chips in the palette's groups, painted with the same paint files, so a color looks as it will on the car under the shop's lights. A strip of larger plates, one per finish, changes only the loaded finish. Your saved colors could go on a small screen beside it, later. It comes with the first real shop.
 
@@ -113,7 +114,7 @@ The trouble it answers: a car put together from parts of different cars can't be
 - One at a time: taking the other puts the first back by itself.
 - Anything that takes it out of your hands sends it back to the rack, a weapon switch or leaving the shop, so no tool lies on the ground and none leaves the shop.
 - The rack never runs out: in co-op each player takes their own, and partners see it in your hands.
-- It comes with the first real shop (Dakota's); until then the F7 Service tab hands the tool over.
+- It comes with the first real shop (Dakota's); until then the F7 Workshop tab hands the tool over.
 
 **Proven** (test runs, 2026-11-08, RECORD.md; pictures read by me): the whole palette on a door's mesh, as plain patches or ArchiveXL dynamic materials, with no stutter or memory growth we could measure on one car's doors; the far version of a part needs the paint too, and holds it to at least 60 m; the mouse buttons and R reach us while firing is blocked; aiming can be blocked, and the tool stays raised past the 15 s relaxing; a tool put away is gone, with no pickup left. Only the paint tool's aim stays blocked, since its right click copies a color; the wrench aims, for the zoom on details such as a rim's fit (user).
 

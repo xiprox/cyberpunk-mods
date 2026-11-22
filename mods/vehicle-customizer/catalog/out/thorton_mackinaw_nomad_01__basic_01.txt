@@ -3,31 +3,39 @@ records: Vehicle.v_standard3_thorton_mackinaw_02_player, Vehicle.v_standard3_tho
 generated 2026-11-08
 
 STYLES (2; a style's other looks are its factory paints)
-  thorton_mackinaw_nomad_deathrace_01 Thorton mackinaw nomad deathrace 2 looks
-                                            paints: thorton_mackinaw_nomad_saguaro_01
-                                            kits: speedometer_01, kit_nomad_body
-  thorton_mackinaw_nomad_panams_truck Thorton mackinaw nomad panams truck 2 looks
+  thorton_mackinaw_nomad_panams_truck Panams truck     2 looks
                                             paints: thorton_mackinaw_nomad_panams_truck_q103
                                             kits: kit_nomad_body_2, kit_nomad_body
+  thorton_mackinaw_nomad_saguaro_01 Saguaro          2 looks
+                                            paints: thorton_mackinaw_nomad_deathrace_01
+                                            kits: speedometer_01, kit_nomad_body
 WRECKS: thorton_mackinaw_nomad_burnt_01
 
-SLOTS (6)
+SLOTS (10)
   Rear bumper [bumper_back.bumper] (bumper_back): 1 options
-    bumper_c_01                                     2 paints   5 looks  [look: default] [style: Thorton mackinaw nomad deathrace] [style: Thorton mackinaw nomad panams truck]
+    bumper_c_01                                     2 paints   5 looks  [look: default] [style: Panams truck] [style: Saguaro]
   Trunk: a [trunk_a.trunk] (trunk_a): 1 options
-    trunk_a_01                                      2 paints   5 looks  [look: default] [style: Thorton mackinaw nomad deathrace] [style: Thorton mackinaw nomad panams truck]
+    trunk_a_01                                      2 paints   5 looks  [look: default] [style: Panams truck] [style: Saguaro]
   Trunk: back [trunk_a.trunk.trunk_b] (trunk_a): 1 options
-    trunk_b_01                                      2 paints   5 looks  [look: default] [style: Thorton mackinaw nomad deathrace] [style: Thorton mackinaw nomad panams truck]
+    trunk_b_01                                      2 paints   5 looks  [look: default] [style: Panams truck] [style: Saguaro]
   Body [base.body] (Base): 1 options
-    body_01                                         2 paints   6 looks  [look: default] [style: Thorton mackinaw nomad deathrace] [style: Thorton mackinaw nomad panams truck] [wreck: thorton_mackinaw_nomad_burnt_01]
+    body_01                                         2 paints   6 looks  [look: default] [style: Panams truck] [style: Saguaro] [wreck: thorton_mackinaw_nomad_burnt_01]
   Rims [wheel.wheel] (wheel_front_left, wheel_front_right, wheel_back_left, wheel_back_right): 2 options
-    wheel_01                                        1 paints   3 looks  [look: default] [style: Thorton mackinaw nomad panams truck]
-    wheel_01                                        5 paints   2 looks  [car: Mackinaw MTL1] [style: Thorton mackinaw nomad deathrace]
+    wheel_01                                        1 paints   3 looks  [look: default] [style: Panams truck]
+    wheel_01                                        5 paints   2 looks  [style: Saguaro]
   Doors [door.door] (door_front_left_a, door_front_right_a, door_back_left_a): 1 options
-    door_01                                         3 paints   5 looks  [look: default] [style: Thorton mackinaw nomad deathrace] [style: Thorton mackinaw nomad panams truck]
+    door_01                                         3 paints   5 looks  [look: default] [style: Panams truck] [style: Saguaro]
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                     21 paints   6 looks  [look: default] [style: Panams truck] [style: Saguaro] [wreck: thorton_mackinaw_nomad_burnt_01]
+  Roof hatch [paint.roof_hatch] (roofhatch): 1 options
+    roofhatch_01                                    2 paints   6 looks  [look: default] [style: Panams truck] [style: Saguaro] [wreck: thorton_mackinaw_nomad_burnt_01]
+  Sensor medium [paint.v_common_nomad_part__ext01_sensor_medium_02] (Base): 1 options
+    sensor_medium_02                                2 paints   5 looks  [look: default] [style: Panams truck] [style: Saguaro]
+  Sensor medium [paint.v_common_nomad_part__ext01_sensor_medium_6448] (Base): 1 options
+    sensor_medium_02                                2 paints   5 looks  [look: default] [style: Panams truck] [style: Saguaro]
 
 KITS (3)
-  kit_nomad_body                                 9 parts   6 looks  [look: default] [style: Thorton mackinaw nomad deathrace] [style: Thorton mackinaw nomad panams truck] [wreck: thorton_mackinaw_nomad_burnt_01]
-  kit_nomad_body_2                               6 parts   3 looks  [look: default] [style: Thorton mackinaw nomad panams truck]
+  kit_nomad_body                                 9 parts   6 looks  [look: default] [style: Panams truck] [style: Saguaro] [wreck: thorton_mackinaw_nomad_burnt_01]
+  kit_nomad_body_2                               6 parts   3 looks  [look: default] [style: Panams truck]
                                                  made to sit on kit_nomad_body, door.door.window_a, window.door
-  speedometer_01                                 1 parts   4 looks  [look: default] [style: Thorton mackinaw nomad deathrace] [wreck: thorton_mackinaw_nomad_burnt_01]
+  speedometer_01                                 1 parts   4 looks  [look: default] [style: Saguaro] [wreck: thorton_mackinaw_nomad_burnt_01]

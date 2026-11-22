@@ -7,17 +7,19 @@ VehicleCustomizer.kaukaz_bratsk_extended__basic_01.slots: [ n"bumper_front.bumpe
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.kits: [ n"militech_a41f" ]
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.wrecks: [ n"kaukaz_bratsk_extended_sq027_basilsk_cargo_body_burnt", n"kaukaz_bratsk_extended_sq027_basilsk_cargo_wings_burnt" ]
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_body.code: "kaukaz_bratsk_extended_sq027_basilsk_cargo_body"
-VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_body.label: "Kaukaz bratsk extended sq027 basilsk cargo body"
+VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_body.label: "Body"
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_body.base: n"kaukaz_bratsk_extended_sq027_basilsk_cargo_body"
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_body.looks: [ n"kaukaz_bratsk_extended_sq027_basilsk_cargo_body" ]
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_body.kits: [ n"militech_a41f" ]
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_body.options: [ n"bumper_front.bumper=3f094b36", n"base.body.av_militech_basilisk_ext01_body=38f54b1e", n"base.body.av_militech_basilisk_ext01_body_kit_transport=f6c579a0", n"base.trunk=bc8cafd8", n"base.trunk.av_militech_basilisk_ext01_trunk_b=25c22e76" ]
+VehicleCustomizer.kaukaz_bratsk_extended__basic_01.look.kaukaz_bratsk_extended_sq027_basilsk_cargo_body.label: "Body"
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_wings.code: "kaukaz_bratsk_extended_sq027_basilsk_cargo_wings"
-VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_wings.label: "Kaukaz bratsk extended sq027 basilsk cargo wings"
+VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_wings.label: "Bratsk U4020"
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_wings.base: n"kaukaz_bratsk_extended_sq027_basilsk_cargo_wings"
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_wings.looks: [ n"kaukaz_bratsk_extended_sq027_basilsk_cargo_wings" ]
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_wings.kits: [ n"militech_a41f" ]
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.style.kaukaz_bratsk_extended_sq027_basilsk_cargo_wings.options: [ n"bumper_front.bumper=3f094b36", n"base.wing=f6c9a972", n"base.wing.av_militech_basilisk_ext01_wing_left_kit_transport=0c79d523", n"base.wing.av_militech_basilisk_ext01_wing_right=ffc476a9", n"base.wing.av_militech_basilisk_ext01_wing_right_kit_transport=cb1a1a3b" ]
+VehicleCustomizer.kaukaz_bratsk_extended__basic_01.look.kaukaz_bratsk_extended_sq027_basilsk_cargo_wings.label: "Bratsk U4020"
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.slot.bumper_front.bumper.label: "Front bumper"
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.slot.bumper_front.bumper.kind: n"bumper"
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.slot.bumper_front.bumper.corners: [ n"all" ]
@@ -29,7 +31,6 @@ VehicleCustomizer.kaukaz_bratsk_extended__basic_01.option.3f094b36.code: "bumper
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.option.3f094b36.meshes: [ r"base\vehicles\utility\v_utility4_kaukaz_bratsk\entities\meshes\v_utility4_kaukaz_bratsk__ext01_bumper_f_02.mesh" ]
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.option.3f094b36.defaultPaint: n"militech_01"
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.option.3f094b36.origins: [ n"look:burnt_01", n"look:default", n"style:kaukaz_bratsk_extended_sq027_basilsk_cargo_body", n"style:kaukaz_bratsk_extended_sq027_basilsk_cargo_wings", n"wreck:kaukaz_bratsk_extended_sq027_basilsk_cargo_body_burnt", n"wreck:kaukaz_bratsk_extended_sq027_basilsk_cargo_wings_burnt" ]
-VehicleCustomizer.kaukaz_bratsk_extended__basic_01.option.3f094b36.vehicle: "Bratsk U4020"
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.option.3f094b36.shadows: [ r"base\vehicles\utility\v_utility4_kaukaz_bratsk_extended\entities\meshes\v_utility4_kaukaz_bratsk__ext01_bumper_f_02_shadow.mesh" ]
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.option.3f094b36.paints: [ n"industrial_02", n"industrial_03", n"industrial_01", n"industrial_04", n"industrial_05", n"poor_01", n"poor_03", n"poor_02", n"poor_05", n"poor_04", n"poor_06", n"militech_01", n"urban_05", n"urban_04", n"urban_01", n"urban_03", n"urban_02" ]
 VehicleCustomizer.kaukaz_bratsk_extended__basic_01.slot.base.body.av_militech_basilisk_ext01_body.label: "Body: av militech basilisk ext01"

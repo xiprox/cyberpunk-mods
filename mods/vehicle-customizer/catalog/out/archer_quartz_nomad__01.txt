@@ -3,50 +3,54 @@ records: Vehicle.v_standard2_archer_quartz_nomad_player, Vehicle.v_standard2_arc
 generated 2026-11-08
 
 STYLES (4; a style's other looks are its factory paints)
-  archer_quartz_nomad_aldecados_02 Archer quartz nomad aldecados 02 11 looks
+  archer_quartz_nomad_aldecados_02 Aldecados 02     11 looks
                                             paints: archer_quartz_nomad_aldecados_03, archer_quartz_nomad_aldecados_04, archer_quartz_nomad_aldecados_05, archer_quartz_nomad_aldecados_01_1, archer_quartz_nomad_wraiths_03, archer_quartz_nomad_wraiths_01_1, archer_quartz_nomad_wraiths_03_missiles, archer_quartz_nomad_aldecados_02_missiles, archer_quartz_nomad_aldecados_03_missiles, archer_quartz_nomad_aldecados_05_missiles
                                             kits: kit_nomad_body, kit_nomad_body_doors_hood_trunk
-  archer_quartz_nomad_player_02 Archer quartz nomad player 02 1 looks
+  archer_quartz_nomad_player_01_missiles Sidewinder       3 looks
+                                            paints: archer_quartz_nomad_wraiths_04, archer_quartz_nomad_player_01
+                                            kits: kit_nomad_body, kit_nomad_body_2, kit_nomad_body_doors_hood_trunk
+  archer_quartz_nomad_player_02 Specter          1 looks
                                             kits: kit_nomad_body, kit_nomad_body_doors_hood_trunk
-  archer_quartz_nomad_wraiths_01 Archer quartz nomad wraiths 8 looks
+  archer_quartz_nomad_wraiths_01 Wraiths          8 looks
                                             paints: archer_quartz_nomad_wraiths_02, archer_quartz_nomad_wraiths_05, archer_quartz_nomad_aldecados_01, archer_quartz_nomad_wraiths_01_missiles, archer_quartz_nomad_wraiths_02_missiles, archer_quartz_nomad_wraiths_05_missiles, archer_quartz_nomad_aldecados_01_missiles
                                             kits: kit_nomad_body, kit_nomad_body_2, trunk_b_sticker_01, kit_nomad_body_doors_hood_trunk
-  archer_quartz_nomad_wraiths_04 Archer quartz nomad wraiths 04 3 looks
-                                            paints: archer_quartz_nomad_player_01, archer_quartz_nomad_player_01_missiles
-                                            kits: kit_nomad_body, kit_nomad_body_2, kit_nomad_body_doors_hood_trunk
 WRECKS: archer_quartz_nomad_burnt_01
 
-SLOTS (12)
+SLOTS (14)
   Front bumper [bumper_front.bumper] (bumper_front): 1 options
-    bumper_f_01                                     5 paints  23 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04]
+    bumper_f_01                                     5 paints  23 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths]
   Rear bumper [bumper_back.bumper] (bumper_back): 1 options
-    bumper_b_01                                     2 paints  23 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04]
+    bumper_b_01                                     2 paints  23 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths]
   Hood [hood_a.hood] (hood_a): 1 options
-    hood_01                                         5 paints  23 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04]
+    hood_01                                         5 paints  23 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths]
   Trunk [trunk_a.trunk] (trunk_a): 1 options
-    trunk_a_01                                      3 paints  23 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04]
+    trunk_a_01                                      3 paints  23 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths]
   Body [base.body] (Base): 1 options
-    body_01                                        13 paints  24 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04] [wreck: archer_quartz_nomad_burnt_01]
+    body_01                                        13 paints  24 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths] [wreck: archer_quartz_nomad_burnt_01]
   Interior [base.interior] (Base): 1 options
-    interior_01                                     2 paints  24 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04] [wreck: archer_quartz_nomad_burnt_01]
+    interior_01                                     2 paints  24 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths] [wreck: archer_quartz_nomad_burnt_01]
   Trunk [base.trunk] (Base): 1 options
-    trunk_b_01                                      3 paints  11 looks  [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04]
+    trunk_b_01                                      3 paints  11 looks  [style: Sidewinder] [style: Wraiths]
   Windshield [base.window.window_f] (Base): 1 options
-    window_f_01                                     2 paints  24 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04] [wreck: archer_quartz_nomad_burnt_01]
+    window_f_01                                     2 paints  24 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths] [wreck: archer_quartz_nomad_burnt_01]
   Tires [wheel.tire] (wheel_front_left, wheel_front_right, wheel_back_left, wheel_back_right): 1 options
-    tire_a_01                                       9 paints  23 looks  [car: Galena "Gecko"] [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04]
+    tire_a_01                                       9 paints  23 looks  [car: Galena "Gecko"] [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths]
   Rims: a [wheel.wheel] (wheel_front_left, wheel_front_right, wheel_back_left, wheel_back_right): 2 options
-    wheel_01                                        4 paints  22 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04]
-    wheel_01 + wheel_a_01                           5 paints   1 looks  [car: Mackinaw MTL1] [style: Archer quartz nomad player 02]
+    wheel_01                                        4 paints  22 looks  [style: Aldecados 02] [style: Sidewinder] [style: Wraiths]
+    wheel_01 + wheel_a_01                           5 paints   1 looks  [car: Mackinaw MTL1] [style: Specter]
   Rims: a1880 [wheel.wheel.wheel_a1880] (wheel_back_left, wheel_back_right): 1 options
-    wheel_01                                        7 paints   1 looks  [car: Thrax 388 Jefferson] [style: Archer quartz nomad player 02]
+    wheel_01                                        7 paints   1 looks  [car: Thrax 388 Jefferson] [style: Specter]
   Doors [door.door] (door_front_left_a, door_front_right_a): 1 options
-    door_01                                         9 paints  23 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04]
+    door_01                                         9 paints  23 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths]
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      5 paints  24 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths] [wreck: archer_quartz_nomad_burnt_01]
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                      6 paints  24 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths] [wreck: archer_quartz_nomad_burnt_01]
 
 KITS (4)
-  kit_nomad_body                                 13 parts  24 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04] [wreck: archer_quartz_nomad_burnt_01]
-  kit_nomad_body_2                               2 parts  11 looks  [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04]
-  kit_nomad_body_doors_hood_trunk                7 parts  23 looks  [style: Archer quartz nomad aldecados 02] [style: Archer quartz nomad player 02] [style: Archer quartz nomad wraiths] [style: Archer quartz nomad wraiths 04]
+  kit_nomad_body                                 13 parts  24 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths] [wreck: archer_quartz_nomad_burnt_01]
+  kit_nomad_body_2                               2 parts  11 looks  [style: Sidewinder] [style: Wraiths]
+  kit_nomad_body_doors_hood_trunk                7 parts  23 looks  [style: Aldecados 02] [style: Sidewinder] [style: Specter] [style: Wraiths]
                                                  made to sit on Doors, Hood, Trunk, window.window
-  trunk_b_sticker_01                             1 parts   8 looks  [style: Archer quartz nomad wraiths]
+  trunk_b_sticker_01                             1 parts   8 looks  [style: Wraiths]
                                                  made to sit on Trunk

@@ -6,15 +6,17 @@ VehicleCustomizer.chevalier_legatus_basic_01.styles: [ n"chevalier_legatus_basic
 VehicleCustomizer.chevalier_legatus_basic_01.slots: [ n"base.seat.seats_f" ]
 VehicleCustomizer.chevalier_legatus_basic_01.wrecks: [ n"chevalier_legatus_basic_burnt_01", n"chevalier_legatus_basic_burnt_aquila_01" ]
 VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_01.code: "chevalier_legatus_basic_legatus_01"
-VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_01.label: "Chevalier legatus basic legatus"
+VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_01.label: "Legatus"
 VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_01.base: n"chevalier_legatus_basic_legatus_01"
 VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_01.looks: [ n"chevalier_legatus_basic_legatus_01" ]
 VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_01.options: [ n"base.seat.seats_f=a63076e1" ]
+VehicleCustomizer.chevalier_legatus_basic_01.look.chevalier_legatus_basic_legatus_01.label: "Legatus"
 VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_aquila_01.code: "chevalier_legatus_basic_legatus_aquila_01"
-VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_aquila_01.label: "Chevalier legatus basic legatus aquila"
+VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_aquila_01.label: "Legatus 450 Aquila"
 VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_aquila_01.base: n"chevalier_legatus_basic_legatus_aquila_01"
 VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_aquila_01.looks: [ n"chevalier_legatus_basic_legatus_aquila_01" ]
 VehicleCustomizer.chevalier_legatus_basic_01.style.chevalier_legatus_basic_legatus_aquila_01.options: [ n"base.seat.seats_f=e8093891" ]
+VehicleCustomizer.chevalier_legatus_basic_01.look.chevalier_legatus_basic_legatus_aquila_01.label: "Legatus 450 Aquila"
 VehicleCustomizer.chevalier_legatus_basic_01.slot.base.seat.seats_f.label: "Seats"
 VehicleCustomizer.chevalier_legatus_basic_01.slot.base.seat.seats_f.kind: n"seat"
 VehicleCustomizer.chevalier_legatus_basic_01.slot.base.seat.seats_f.corners: [ n"all" ]
@@ -26,13 +28,11 @@ VehicleCustomizer.chevalier_legatus_basic_01.option.e8093891.code: "seats_f_01"
 VehicleCustomizer.chevalier_legatus_basic_01.option.e8093891.meshes: [ r"base\vehicles\utility\v_utility4_chevalier_legatus\entities\meshes\v_utility4_chevalier_legatus__int01_seats_f_01.mesh" ]
 VehicleCustomizer.chevalier_legatus_basic_01.option.e8093891.defaultPaint: n"default"
 VehicleCustomizer.chevalier_legatus_basic_01.option.e8093891.origins: [ n"style:chevalier_legatus_basic_legatus_aquila_01", n"wreck:chevalier_legatus_basic_burnt_aquila_01" ]
-VehicleCustomizer.chevalier_legatus_basic_01.option.e8093891.vehicle: "v_utility4_chevalier_legatus"
 VehicleCustomizer.chevalier_legatus_basic_01.option.e8093891.shadows: [ r"base\vehicles\utility\v_utility4_chevalier_legatus\entities\meshes\v_utility4_chevalier_legatus__int01_seats_f_01_shadow.mesh" ]
 VehicleCustomizer.chevalier_legatus_basic_01.option.a63076e1.code: "seats_fl_01"
 VehicleCustomizer.chevalier_legatus_basic_01.option.a63076e1.meshes: [ r"base\vehicles\utility\v_utility4_chevalier_legatus\entities\meshes\v_utility4_chevalier_centurion__int01_seats_fl_01.mesh" ]
 VehicleCustomizer.chevalier_legatus_basic_01.option.a63076e1.defaultPaint: n"default"
 VehicleCustomizer.chevalier_legatus_basic_01.option.a63076e1.origins: [ n"style:chevalier_legatus_basic_legatus_01", n"wreck:chevalier_legatus_basic_burnt_01" ]
-VehicleCustomizer.chevalier_legatus_basic_01.option.a63076e1.vehicle: "v_utility4_chevalier_legatus"
 VehicleCustomizer.chevalier_legatus_basic_01.option.a63076e1.shadows: [ r"base\vehicles\utility\v_utility4_chevalier_legatus\entities\meshes\v_utility4_chevalier_centurion__int01_seats_fl_01_shadow.mesh" ]
 VehicleCustomizer.chevalier_legatus_basic_01.wheelKind: n"car"
 VehicleCustomizer.chevalier_legatus_basic_01.wheelFit: [ { x: 0.6073, y: 0.5144, z: 0.3621 }, { x: 0.6073, y: 1.0008, z: 0.3492 } ]

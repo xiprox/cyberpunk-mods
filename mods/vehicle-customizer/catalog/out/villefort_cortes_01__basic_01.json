@@ -21,6 +21,9 @@
    "looks": [
     "villefort_cortes__basic_arasaka_01"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_arasaka_01": "Arasaka"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "f7458b64",
@@ -34,12 +37,64 @@
     "wheel.wheel": "deb1263d",
     "door.door": "5e42787d",
     "brake.wheel": "8ec53a39",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "aldecaldos_192d",
     "arasaka_0d97",
     "arasaka_efd6",
+    "nomad_cb1c"
+   ]
+  },
+  {
+   "id": "player_01",
+   "code": "player_01",
+   "label": "Cortes V5000 Valor",
+   "base_look": "villefort_cortes__basic_player_01",
+   "looks": [
+    "villefort_cortes__basic_player_01",
+    "villefort_cortes__basic_urban_1_01",
+    "villefort_cortes__basic_urban_1_02",
+    "villefort_cortes__basic_urban_1_03",
+    "villefort_cortes__basic_urban_1_04",
+    "villefort_cortes__basic_urban_1_05",
+    "villefort_cortes__basic_mafia_01",
+    "villefort_cortes__basic_sq012_peralez"
+   ],
+   "look_labels": {
+    "villefort_cortes__basic_player_01": "Cortes V5000 Valor",
+    "villefort_cortes__basic_urban_1_01": "Urban 1",
+    "villefort_cortes__basic_urban_1_02": "Urban 1 02",
+    "villefort_cortes__basic_urban_1_03": "Urban 1 03",
+    "villefort_cortes__basic_urban_1_04": "Urban 1 04",
+    "villefort_cortes__basic_urban_1_05": "Urban 1 05",
+    "villefort_cortes__basic_mafia_01": "Mafia",
+    "villefort_cortes__basic_sq012_peralez": "Sq012 peralez"
+   },
+   "options": {
+    "bumper_front.bumper": "fff51522",
+    "bumper_back.bumper": "f7458b64",
+    "hood_a.hood": "3dd807f4",
+    "trunk_a.trunk": "50de95d2",
+    "base.body": "e20f958b",
+    "base.interior": "7870f9ad",
+    "base.seat": "ae110d9a",
+    "base.window": "62b1539e",
+    "wheel.tire": "fa0360f8",
+    "wheel.wheel": "77e1dffd",
+    "door.door": "5e42787d",
+    "brake.wheel": "8ec53a39",
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
+   },
+   "kits": [
     "nomad_cb1c"
    ]
   },
@@ -51,6 +106,9 @@
    "looks": [
     "villefort_cortes__basic_kangtao_01"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_kangtao_01": "Kangtao"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "f7458b64",
@@ -64,7 +122,11 @@
     "wheel.wheel": "deb1263d",
     "door.door": "5e42787d",
     "brake.wheel": "8ec53a39",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "nomad_cb1c",
@@ -81,6 +143,9 @@
    "looks": [
     "villefort_cortes__basic_padre"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_padre": "Padre"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "cb100123",
@@ -94,7 +159,11 @@
     "wheel.wheel": "77e1dffd",
     "door.door": "5e42787d",
     "brake.wheel": "8ec53a39",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "nomad_cb1c"
@@ -113,6 +182,14 @@
     "villefort_cortes__basic_poor_1_05",
     "villefort_cortes__basic_poor_1_06"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_poor_1_01": "Poor 1",
+    "villefort_cortes__basic_poor_1_02": "Poor 1 02",
+    "villefort_cortes__basic_poor_1_03": "Poor 1 03",
+    "villefort_cortes__basic_poor_1_04": "Poor 1 04",
+    "villefort_cortes__basic_poor_1_05": "Poor 1 05",
+    "villefort_cortes__basic_poor_1_06": "Poor 1 06"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "f7458b64",
@@ -125,7 +202,11 @@
     "wheel.tire": "68370bd0",
     "wheel.wheel": "cb61b5fd",
     "door.door": "5e42787d",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "nomad_cb1c"
@@ -139,6 +220,9 @@
    "looks": [
     "villefort_cortes__basic_q108_15c_arasaka"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_q108_15c_arasaka": "Q108 15c arasaka"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "f7458b64",
@@ -151,7 +235,11 @@
     "wheel.tire": "91100bc8",
     "wheel.wheel": "f51fabbf",
     "door.door": "5e42787d",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "aldecaldos_761e",
@@ -177,6 +265,16 @@
     "villefort_cortes__basic_suburban_1_07",
     "villefort_cortes__basic_suburban_1_08"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_suburban_1_01": "Suburban 1",
+    "villefort_cortes__basic_suburban_1_02": "Suburban 1 02",
+    "villefort_cortes__basic_suburban_1_03": "Suburban 1 03",
+    "villefort_cortes__basic_suburban_1_04": "Suburban 1 04",
+    "villefort_cortes__basic_suburban_1_05": "Suburban 1 05",
+    "villefort_cortes__basic_suburban_1_06": "Suburban 1 06",
+    "villefort_cortes__basic_suburban_1_07": "Suburban 1 07",
+    "villefort_cortes__basic_suburban_1_08": "Suburban 1 08"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "f7458b64",
@@ -190,7 +288,11 @@
     "wheel.wheel": "deb1263d",
     "door.door": "5e42787d",
     "brake.wheel": "8ec53a39",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "delamain_4b0b",
@@ -205,6 +307,9 @@
    "looks": [
     "villefort_cortes__basic_trevors"
    ],
+   "look_labels": {
+    "villefort_cortes__basic_trevors": "Trevors"
+   },
    "options": {
     "bumper_front.bumper": "fff51522",
     "bumper_back.bumper": "f7458b64",
@@ -217,7 +322,11 @@
     "wheel.tire": "68370bd0",
     "wheel.wheel": "cb61b5fd",
     "door.door": "5e42787d",
-    "window.door": "98ec8995"
+    "window.door": "98ec8995",
+    "paint.chasis": "54c515bf",
+    "paint.fuel_cap": "682a5a47",
+    "paint.mirror_fl": "696088a5",
+    "paint.mirror_fr": "5ec064d1"
    },
    "kits": [
     "aldecaldos_192d",
@@ -225,40 +334,6 @@
     "aldecaldos_b161",
     "nomad_cb1c",
     "sticker_f5af"
-   ]
-  },
-  {
-   "id": "urban_1_01",
-   "code": "urban_1_01",
-   "label": "Urban 1",
-   "base_look": "villefort_cortes__basic_urban_1_01",
-   "looks": [
-    "villefort_cortes__basic_urban_1_01",
-    "villefort_cortes__basic_urban_1_02",
-    "villefort_cortes__basic_urban_1_03",
-    "villefort_cortes__basic_urban_1_04",
-    "villefort_cortes__basic_urban_1_05",
-    "villefort_cortes__basic_mafia_01",
-    "villefort_cortes__basic_player_01",
-    "villefort_cortes__basic_sq012_peralez"
-   ],
-   "options": {
-    "bumper_front.bumper": "fff51522",
-    "bumper_back.bumper": "f7458b64",
-    "hood_a.hood": "3dd807f4",
-    "trunk_a.trunk": "50de95d2",
-    "base.body": "e20f958b",
-    "base.interior": "7870f9ad",
-    "base.seat": "ae110d9a",
-    "base.window": "62b1539e",
-    "wheel.tire": "fa0360f8",
-    "wheel.wheel": "77e1dffd",
-    "door.door": "5e42787d",
-    "brake.wheel": "8ec53a39",
-    "window.door": "98ec8995"
-   },
-   "kits": [
-    "nomad_cb1c"
    ]
   }
  ],
@@ -402,11 +477,11 @@
       "style:arasaka_01",
       "style:kangtao_01",
       "style:padre",
+      "style:player_01",
       "style:poor_1_01",
       "style:q108_15c_arasaka",
       "style:suburban_1_01",
-      "style:trevors",
-      "style:urban_1_01"
+      "style:trevors"
      ]
     },
     {
@@ -603,11 +678,11 @@
       "look:sheriff_01",
       "style:arasaka_01",
       "style:kangtao_01",
+      "style:player_01",
       "style:poor_1_01",
       "style:q108_15c_arasaka",
       "style:suburban_1_01",
-      "style:trevors",
-      "style:urban_1_01"
+      "style:trevors"
      ]
     },
     {
@@ -804,11 +879,11 @@
       "style:arasaka_01",
       "style:kangtao_01",
       "style:padre",
+      "style:player_01",
       "style:poor_1_01",
       "style:q108_15c_arasaka",
       "style:suburban_1_01",
-      "style:trevors",
-      "style:urban_1_01"
+      "style:trevors"
      ]
     }
    ]
@@ -935,11 +1010,11 @@
       "style:arasaka_01",
       "style:kangtao_01",
       "style:padre",
+      "style:player_01",
       "style:poor_1_01",
       "style:q108_15c_arasaka",
       "style:suburban_1_01",
-      "style:trevors",
-      "style:urban_1_01"
+      "style:trevors"
      ]
     }
    ]
@@ -1087,11 +1162,11 @@
       "style:arasaka_01",
       "style:kangtao_01",
       "style:padre",
+      "style:player_01",
       "style:poor_1_01",
       "style:q108_15c_arasaka",
       "style:suburban_1_01",
       "style:trevors",
-      "style:urban_1_01",
       "wreck:burnt_01"
      ]
     }
@@ -1222,11 +1297,11 @@
       "look:sheriff_01",
       "style:arasaka_01",
       "style:kangtao_01",
+      "style:player_01",
       "style:poor_1_01",
       "style:q108_15c_arasaka",
       "style:suburban_1_01",
       "style:trevors",
-      "style:urban_1_01",
       "wreck:burnt_01"
      ]
     },
@@ -1395,11 +1470,11 @@
       "style:arasaka_01",
       "style:kangtao_01",
       "style:padre",
+      "style:player_01",
       "style:poor_1_01",
       "style:q108_15c_arasaka",
       "style:suburban_1_01",
       "style:trevors",
-      "style:urban_1_01",
       "wreck:burnt_01"
      ]
     }
@@ -1521,11 +1596,11 @@
       "style:arasaka_01",
       "style:kangtao_01",
       "style:padre",
+      "style:player_01",
       "style:poor_1_01",
       "style:q108_15c_arasaka",
       "style:suburban_1_01",
       "style:trevors",
-      "style:urban_1_01",
       "wreck:burnt_01"
      ]
     }
@@ -1665,8 +1740,8 @@
       "style:arasaka_01",
       "style:kangtao_01",
       "style:padre",
-      "style:suburban_1_01",
-      "style:urban_1_01"
+      "style:player_01",
+      "style:suburban_1_01"
      ]
     },
     {
@@ -1941,7 +2016,7 @@
      ],
      "origins": [
       "style:padre",
-      "style:urban_1_01"
+      "style:player_01"
      ]
     },
     {
@@ -2203,11 +2278,11 @@
       "style:arasaka_01",
       "style:kangtao_01",
       "style:padre",
+      "style:player_01",
       "style:poor_1_01",
       "style:q108_15c_arasaka",
       "style:suburban_1_01",
-      "style:trevors",
-      "style:urban_1_01"
+      "style:trevors"
      ]
     }
    ]
@@ -2351,8 +2426,8 @@
       "style:arasaka_01",
       "style:kangtao_01",
       "style:padre",
-      "style:suburban_1_01",
-      "style:urban_1_01"
+      "style:player_01",
+      "style:suburban_1_01"
      ]
     }
    ]
@@ -2508,11 +2583,11 @@
       "style:arasaka_01",
       "style:kangtao_01",
       "style:padre",
+      "style:player_01",
       "style:poor_1_01",
       "style:q108_15c_arasaka",
       "style:suburban_1_01",
-      "style:trevors",
-      "style:urban_1_01"
+      "style:trevors"
      ]
     },
     {
@@ -2539,6 +2614,580 @@
      ],
      "origins": [
       "look:delamain_q307"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "54c515bf",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_villefort_cortes\\entities\\meshes\\v_standard2_villefort_cortes__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "red_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "villefort_cortes__basic:black_agent",
+      "villefort_cortes__basic:boder_patrol_01",
+      "villefort_cortes__basic:burnt_police",
+      "villefort_cortes__basic:default",
+      "villefort_cortes__basic:delamain",
+      "villefort_cortes__basic:delamain_bulletholes",
+      "villefort_cortes__basic:delamain_dented_q005",
+      "villefort_cortes__basic:delamain_dented_q005_bulletholes",
+      "villefort_cortes__basic:delamain_konpeki",
+      "villefort_cortes__basic:delamain_konpeki_garage",
+      "villefort_cortes__basic:delamain_missile_trunk",
+      "villefort_cortes__basic:delamain_q307",
+      "villefort_cortes__basic:delamain_taxi",
+      "villefort_cortes__basic:police_01",
+      "villefort_cortes__basic:police_q000_streetkid",
+      "villefort_cortes__basic:police_q000_streetkid_02",
+      "villefort_cortes__basic:sheriff_01",
+      "villefort_cortes__basic_arasaka_01",
+      "villefort_cortes__basic_burnt_01",
+      "villefort_cortes__basic_kangtao_01",
+      "villefort_cortes__basic_mafia_01",
+      "villefort_cortes__basic_padre",
+      "villefort_cortes__basic_player_01",
+      "villefort_cortes__basic_poor_1_01",
+      "villefort_cortes__basic_poor_1_02",
+      "villefort_cortes__basic_poor_1_03",
+      "villefort_cortes__basic_poor_1_04",
+      "villefort_cortes__basic_poor_1_05",
+      "villefort_cortes__basic_poor_1_06",
+      "villefort_cortes__basic_q108_15c_arasaka",
+      "villefort_cortes__basic_sq012_peralez",
+      "villefort_cortes__basic_suburban_1_01",
+      "villefort_cortes__basic_suburban_1_02",
+      "villefort_cortes__basic_suburban_1_03",
+      "villefort_cortes__basic_suburban_1_04",
+      "villefort_cortes__basic_suburban_1_05",
+      "villefort_cortes__basic_suburban_1_06",
+      "villefort_cortes__basic_suburban_1_07",
+      "villefort_cortes__basic_suburban_1_08",
+      "villefort_cortes__basic_trevors",
+      "villefort_cortes__basic_urban_1_01",
+      "villefort_cortes__basic_urban_1_02",
+      "villefort_cortes__basic_urban_1_03",
+      "villefort_cortes__basic_urban_1_04",
+      "villefort_cortes__basic_urban_1_05"
+     ],
+     "origins": [
+      "look:black_agent",
+      "look:boder_patrol_01",
+      "look:burnt_police",
+      "look:default",
+      "look:delamain",
+      "look:delamain_bulletholes",
+      "look:delamain_dented_q005",
+      "look:delamain_dented_q005_bulletholes",
+      "look:delamain_konpeki",
+      "look:delamain_konpeki_garage",
+      "look:delamain_missile_trunk",
+      "look:delamain_q307",
+      "look:delamain_taxi",
+      "look:police_01",
+      "look:police_q000_streetkid",
+      "look:police_q000_streetkid_02",
+      "look:sheriff_01",
+      "style:arasaka_01",
+      "style:kangtao_01",
+      "style:padre",
+      "style:player_01",
+      "style:poor_1_01",
+      "style:q108_15c_arasaka",
+      "style:suburban_1_01",
+      "style:trevors",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "682a5a47",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_villefort_cortes\\entities\\meshes\\v_standard2_villefort_cortes__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "delamain",
+     "paints": [
+      "border_patrol",
+      "delamain",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "police_01",
+      "padre",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "kangtao_01",
+      "sheriff",
+      "black_agent_01",
+      "mafia_01",
+      "arasaka_01"
+     ],
+     "looks": [
+      "villefort_cortes__basic:black_agent",
+      "villefort_cortes__basic:boder_patrol_01",
+      "villefort_cortes__basic:burnt_police",
+      "villefort_cortes__basic:default",
+      "villefort_cortes__basic:delamain",
+      "villefort_cortes__basic:delamain_bulletholes",
+      "villefort_cortes__basic:delamain_dented_q005",
+      "villefort_cortes__basic:delamain_dented_q005_bulletholes",
+      "villefort_cortes__basic:delamain_konpeki",
+      "villefort_cortes__basic:delamain_konpeki_garage",
+      "villefort_cortes__basic:delamain_missile_trunk",
+      "villefort_cortes__basic:delamain_q307",
+      "villefort_cortes__basic:delamain_taxi",
+      "villefort_cortes__basic:police_01",
+      "villefort_cortes__basic:police_q000_streetkid",
+      "villefort_cortes__basic:police_q000_streetkid_02",
+      "villefort_cortes__basic:sheriff_01",
+      "villefort_cortes__basic_arasaka_01",
+      "villefort_cortes__basic_burnt_01",
+      "villefort_cortes__basic_kangtao_01",
+      "villefort_cortes__basic_mafia_01",
+      "villefort_cortes__basic_padre",
+      "villefort_cortes__basic_player_01",
+      "villefort_cortes__basic_poor_1_01",
+      "villefort_cortes__basic_poor_1_02",
+      "villefort_cortes__basic_poor_1_03",
+      "villefort_cortes__basic_poor_1_04",
+      "villefort_cortes__basic_poor_1_05",
+      "villefort_cortes__basic_poor_1_06",
+      "villefort_cortes__basic_q108_15c_arasaka",
+      "villefort_cortes__basic_sq012_peralez",
+      "villefort_cortes__basic_suburban_1_01",
+      "villefort_cortes__basic_suburban_1_02",
+      "villefort_cortes__basic_suburban_1_03",
+      "villefort_cortes__basic_suburban_1_04",
+      "villefort_cortes__basic_suburban_1_05",
+      "villefort_cortes__basic_suburban_1_06",
+      "villefort_cortes__basic_suburban_1_07",
+      "villefort_cortes__basic_suburban_1_08",
+      "villefort_cortes__basic_trevors",
+      "villefort_cortes__basic_urban_1_01",
+      "villefort_cortes__basic_urban_1_02",
+      "villefort_cortes__basic_urban_1_03",
+      "villefort_cortes__basic_urban_1_04",
+      "villefort_cortes__basic_urban_1_05"
+     ],
+     "origins": [
+      "look:black_agent",
+      "look:boder_patrol_01",
+      "look:burnt_police",
+      "look:default",
+      "look:delamain",
+      "look:delamain_bulletholes",
+      "look:delamain_dented_q005",
+      "look:delamain_dented_q005_bulletholes",
+      "look:delamain_konpeki",
+      "look:delamain_konpeki_garage",
+      "look:delamain_missile_trunk",
+      "look:delamain_q307",
+      "look:delamain_taxi",
+      "look:police_01",
+      "look:police_q000_streetkid",
+      "look:police_q000_streetkid_02",
+      "look:sheriff_01",
+      "style:arasaka_01",
+      "style:kangtao_01",
+      "style:padre",
+      "style:player_01",
+      "style:poor_1_01",
+      "style:q108_15c_arasaka",
+      "style:suburban_1_01",
+      "style:trevors",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "696088a5",
+     "code": "door_fl_mirror_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_villefort_cortes\\entities\\meshes\\v_standard2_villefort_cortes__ext01_door_fl_mirror_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "delamain",
+     "paints": [
+      "border_patrol",
+      "delamain",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "police_01",
+      "padre",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "kangtao_01",
+      "sheriff",
+      "black_agent_01",
+      "mafia_01",
+      "arasaka_01"
+     ],
+     "looks": [
+      "villefort_cortes__basic:black_agent",
+      "villefort_cortes__basic:boder_patrol_01",
+      "villefort_cortes__basic:default",
+      "villefort_cortes__basic:delamain",
+      "villefort_cortes__basic:delamain_bulletholes",
+      "villefort_cortes__basic:delamain_dented_q005",
+      "villefort_cortes__basic:delamain_dented_q005_bulletholes",
+      "villefort_cortes__basic:delamain_konpeki",
+      "villefort_cortes__basic:delamain_konpeki_garage",
+      "villefort_cortes__basic:delamain_missile_trunk",
+      "villefort_cortes__basic:delamain_q307",
+      "villefort_cortes__basic:delamain_taxi",
+      "villefort_cortes__basic:police_01",
+      "villefort_cortes__basic:police_q000_streetkid",
+      "villefort_cortes__basic:police_q000_streetkid_02",
+      "villefort_cortes__basic:sheriff_01",
+      "villefort_cortes__basic_arasaka_01",
+      "villefort_cortes__basic_kangtao_01",
+      "villefort_cortes__basic_mafia_01",
+      "villefort_cortes__basic_padre",
+      "villefort_cortes__basic_player_01",
+      "villefort_cortes__basic_poor_1_01",
+      "villefort_cortes__basic_poor_1_02",
+      "villefort_cortes__basic_poor_1_03",
+      "villefort_cortes__basic_poor_1_04",
+      "villefort_cortes__basic_poor_1_05",
+      "villefort_cortes__basic_poor_1_06",
+      "villefort_cortes__basic_q108_15c_arasaka",
+      "villefort_cortes__basic_sq012_peralez",
+      "villefort_cortes__basic_suburban_1_01",
+      "villefort_cortes__basic_suburban_1_02",
+      "villefort_cortes__basic_suburban_1_03",
+      "villefort_cortes__basic_suburban_1_04",
+      "villefort_cortes__basic_suburban_1_05",
+      "villefort_cortes__basic_suburban_1_06",
+      "villefort_cortes__basic_suburban_1_07",
+      "villefort_cortes__basic_suburban_1_08",
+      "villefort_cortes__basic_trevors",
+      "villefort_cortes__basic_urban_1_01",
+      "villefort_cortes__basic_urban_1_02",
+      "villefort_cortes__basic_urban_1_03",
+      "villefort_cortes__basic_urban_1_04",
+      "villefort_cortes__basic_urban_1_05"
+     ],
+     "origins": [
+      "look:black_agent",
+      "look:boder_patrol_01",
+      "look:default",
+      "look:delamain",
+      "look:delamain_bulletholes",
+      "look:delamain_dented_q005",
+      "look:delamain_dented_q005_bulletholes",
+      "look:delamain_konpeki",
+      "look:delamain_konpeki_garage",
+      "look:delamain_missile_trunk",
+      "look:delamain_q307",
+      "look:delamain_taxi",
+      "look:police_01",
+      "look:police_q000_streetkid",
+      "look:police_q000_streetkid_02",
+      "look:sheriff_01",
+      "style:arasaka_01",
+      "style:kangtao_01",
+      "style:padre",
+      "style:player_01",
+      "style:poor_1_01",
+      "style:q108_15c_arasaka",
+      "style:suburban_1_01",
+      "style:trevors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fr",
+   "label": "Mirror front right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fr"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "5ec064d1",
+     "code": "door_fr_mirror_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_villefort_cortes\\entities\\meshes\\v_standard2_villefort_cortes__ext01_door_fr_mirror_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "delamain",
+     "paints": [
+      "border_patrol",
+      "delamain",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "police_01",
+      "padre",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "kangtao_01",
+      "sheriff",
+      "black_agent_01",
+      "mafia_01",
+      "arasaka_01"
+     ],
+     "looks": [
+      "villefort_cortes__basic:black_agent",
+      "villefort_cortes__basic:boder_patrol_01",
+      "villefort_cortes__basic:default",
+      "villefort_cortes__basic:delamain",
+      "villefort_cortes__basic:delamain_bulletholes",
+      "villefort_cortes__basic:delamain_dented_q005",
+      "villefort_cortes__basic:delamain_dented_q005_bulletholes",
+      "villefort_cortes__basic:delamain_konpeki",
+      "villefort_cortes__basic:delamain_konpeki_garage",
+      "villefort_cortes__basic:delamain_missile_trunk",
+      "villefort_cortes__basic:delamain_q307",
+      "villefort_cortes__basic:delamain_taxi",
+      "villefort_cortes__basic:police_01",
+      "villefort_cortes__basic:police_q000_streetkid",
+      "villefort_cortes__basic:police_q000_streetkid_02",
+      "villefort_cortes__basic:sheriff_01",
+      "villefort_cortes__basic_arasaka_01",
+      "villefort_cortes__basic_kangtao_01",
+      "villefort_cortes__basic_mafia_01",
+      "villefort_cortes__basic_padre",
+      "villefort_cortes__basic_player_01",
+      "villefort_cortes__basic_poor_1_01",
+      "villefort_cortes__basic_poor_1_02",
+      "villefort_cortes__basic_poor_1_03",
+      "villefort_cortes__basic_poor_1_04",
+      "villefort_cortes__basic_poor_1_05",
+      "villefort_cortes__basic_poor_1_06",
+      "villefort_cortes__basic_q108_15c_arasaka",
+      "villefort_cortes__basic_sq012_peralez",
+      "villefort_cortes__basic_suburban_1_01",
+      "villefort_cortes__basic_suburban_1_02",
+      "villefort_cortes__basic_suburban_1_03",
+      "villefort_cortes__basic_suburban_1_04",
+      "villefort_cortes__basic_suburban_1_05",
+      "villefort_cortes__basic_suburban_1_06",
+      "villefort_cortes__basic_suburban_1_07",
+      "villefort_cortes__basic_suburban_1_08",
+      "villefort_cortes__basic_trevors",
+      "villefort_cortes__basic_urban_1_01",
+      "villefort_cortes__basic_urban_1_02",
+      "villefort_cortes__basic_urban_1_03",
+      "villefort_cortes__basic_urban_1_04",
+      "villefort_cortes__basic_urban_1_05"
+     ],
+     "origins": [
+      "look:black_agent",
+      "look:boder_patrol_01",
+      "look:default",
+      "look:delamain",
+      "look:delamain_bulletholes",
+      "look:delamain_dented_q005",
+      "look:delamain_dented_q005_bulletholes",
+      "look:delamain_konpeki",
+      "look:delamain_konpeki_garage",
+      "look:delamain_missile_trunk",
+      "look:delamain_q307",
+      "look:delamain_taxi",
+      "look:police_01",
+      "look:police_q000_streetkid",
+      "look:police_q000_streetkid_02",
+      "look:sheriff_01",
+      "style:arasaka_01",
+      "style:kangtao_01",
+      "style:padre",
+      "style:player_01",
+      "style:poor_1_01",
+      "style:q108_15c_arasaka",
+      "style:suburban_1_01",
+      "style:trevors"
      ]
     }
    ]
@@ -3385,11 +4034,11 @@
     "style:arasaka_01",
     "style:kangtao_01",
     "style:padre",
+    "style:player_01",
     "style:poor_1_01",
     "style:q108_15c_arasaka",
     "style:suburban_1_01",
-    "style:trevors",
-    "style:urban_1_01"
+    "style:trevors"
    ]
   },
   {
@@ -4761,6 +5410,18 @@
      "fr": "wheel_01_fr_a6437",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -4823,6 +5484,18 @@
      "fr": "wheel_01_fr_center",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -4879,6 +5552,18 @@
      "fr": "wheel_03_fr",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -4941,13 +5626,25 @@
      "fr": "wheel_01_fr_a6437",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
   "villefort_cortes__basic_mafia_01": {
    "app": "base\\vehicles\\appearances\\standard\\villefort_cortes__basic.app",
    "app_look": "mafia_01",
-   "style": "urban_1_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -5003,6 +5700,18 @@
      "fr": "wheel_01_fr_center",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5059,13 +5768,25 @@
      "fr": "wheel_03_fr",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
   "villefort_cortes__basic_urban_1_01": {
    "app": "base\\vehicles\\appearances\\standard\\villefort_cortes__basic.app",
    "app_look": "urban_1_01",
-   "style": "urban_1_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -5121,13 +5842,25 @@
      "fr": "wheel_01_fr_center",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
   "villefort_cortes__basic_urban_1_04": {
    "app": "base\\vehicles\\appearances\\standard\\villefort_cortes__basic.app",
    "app_look": "urban_1_04",
-   "style": "urban_1_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -5183,6 +5916,18 @@
      "fr": "wheel_01_fr_center",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5239,6 +5984,18 @@
      "fr": "wheel_03_fr",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5295,6 +6052,18 @@
      "fr": "wheel_03_fr",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5357,6 +6126,18 @@
      "fr": "wheel_01_fr_a6437",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5419,13 +6200,25 @@
      "fr": "wheel_01_fr_a6437",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
   "villefort_cortes__basic_urban_1_02": {
    "app": "base\\vehicles\\appearances\\standard\\villefort_cortes__basic.app",
    "app_look": "urban_1_02",
-   "style": "urban_1_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -5481,13 +6274,25 @@
      "fr": "wheel_01_fr_center",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
   "villefort_cortes__basic_urban_1_05": {
    "app": "base\\vehicles\\appearances\\standard\\villefort_cortes__basic.app",
    "app_look": "urban_1_05",
-   "style": "urban_1_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -5543,6 +6348,18 @@
      "fr": "wheel_01_fr_center",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5605,6 +6422,18 @@
      "fr": "wheel_01_fr_a6437",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5628,6 +6457,12 @@
     },
     "base.seat.headrest_delamain": {
      "all": "headrest_delamain"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -5690,6 +6525,18 @@
      "fr": "wheel_01_fr_a6437",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5752,6 +6599,18 @@
      "fr": "wheel_01_fr_a6437",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5808,13 +6667,25 @@
      "fr": "wheel_03_fr",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
   "villefort_cortes__basic_urban_1_03": {
    "app": "base\\vehicles\\appearances\\standard\\villefort_cortes__basic.app",
    "app_look": "urban_1_03",
-   "style": "urban_1_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -5870,6 +6741,18 @@
      "fr": "wheel_01_fr_center",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5926,6 +6809,18 @@
      "fr": "wheel_03_fr",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -5982,6 +6877,18 @@
      "fr": "wheel_03_fr",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -6044,6 +6951,18 @@
      "fr": "wheel_01_fr_a6437",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -6106,6 +7025,18 @@
      "fr": "wheel_01_fr_a6437",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -6168,13 +7099,25 @@
      "fr": "wheel_01_fr_a6437",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
   "villefort_cortes__basic_player_01": {
    "app": "base\\vehicles\\appearances\\standard\\villefort_cortes__basic.app",
    "app_look": "player_01",
-   "style": "urban_1_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -6230,13 +7173,25 @@
      "fr": "wheel_01_fr_center",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
   "villefort_cortes__basic_sq012_peralez": {
    "app": "base\\vehicles\\appearances\\standard\\villefort_cortes__basic.app",
    "app_look": "sq012_peralez",
-   "style": "urban_1_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.body": {
@@ -6295,6 +7250,18 @@
      "fr": "wheel_01_fr_center",
      "bl": "wheel_01_bl_center",
      "br": "wheel_01_br_center"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -6354,6 +7321,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_03_bl",
      "br": "wheel_03_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   }

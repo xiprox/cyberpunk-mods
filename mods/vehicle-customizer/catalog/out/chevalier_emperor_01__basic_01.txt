@@ -8,19 +8,19 @@ STYLES (6; a style's other looks are its factory paints)
                                             kits: door_bl_stickers_01, door_fl_stickers_01, kit_sticker_doors, hood_a_stickers_01
   autonomous_truck         Autonomous truck 1 looks
                                             kits: door_bl_stickers_01
-  chevalier_emperor_nusa_nusa_01 Chevalier emperor nusa nusa 1 looks
-                                            kits: door_bl_stickers_01, door_fl_stickers_01, kit_sticker_body_doors
+  player_01                Emperor 620 Ragnar 14 looks
+                                            paints: suburban_1, suburban_1_2, suburban_1_3, suburban_1_4, suburban_1_5, suburban_1_6, urban_1, urban_1_3, urban_1_4, urban_1_5, urban_1_6, mobile_lab, deathrace_01
+                                            kits: door_bl_stickers_01
   militech                 Militech         2 looks
                                             paints: militech_camo_01
                                             kits: light_device_medium_02, door_bl_stickers_01, door_fl_stickers_01, kit_sticker_doors, hood_a_stickers_01
   netwatch_01              Netwatch         1 looks
                                             kits: trunk_c_stickers_netwatch_01, trunk_a_stickers_netwatch_01, door_bl_stickers_01, door_fl_stickers_01, kit_sticker_doors
-  suburban_1               Suburban         14 looks
-                                            paints: suburban_1_2, suburban_1_3, suburban_1_4, suburban_1_5, suburban_1_6, urban_1, player_01, urban_1_3, urban_1_4, urban_1_5, urban_1_6, mobile_lab, deathrace_01
-                                            kits: door_bl_stickers_01
+  chevalier_emperor_nusa_nusa_01 Nusa nusa        1 looks
+                                            kits: door_bl_stickers_01, door_fl_stickers_01, kit_sticker_body_doors
 WRECKS: burnt, mobile_lab_burnt
 
-SLOTS (19)
+SLOTS (21)
   Hood [hood_a.hood] (hood_a): 1 options
     hood_a_01                                      25 paints  31 looks  [look: autonomous_zetatech_01] [look: default1] [look: militech_q003] [look: police] [look: q305_hologram] ...
   Trunk [trunk_a.trunk] (trunk_a): 1 options
@@ -61,6 +61,10 @@ SLOTS (19)
     trunk_d_01                                     25 paints  33 looks  [look: autonomous_zetatech_01] [look: default1] [look: militech_q003] [look: police] [look: q305_hologram] ...
   Door (window) [window.door] (window_front_left_a, window_front_right_a, window_back_left_a, window_back_right_a): 1 options
     door_window_01                                  3 paints  32 looks  [look: autonomous_zetatech_01] [look: default1] [look: militech_q003] [look: police] [look: q305_hologram] ...
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      3 paints  33 looks  [look: autonomous_zetatech_01] [look: default1] [look: militech_q003] [look: police] [look: q305_hologram] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                     25 paints  33 looks  [look: autonomous_zetatech_01] [look: default1] [look: militech_q003] [look: police] [look: q305_hologram] ...
 
 KITS (10)
   trunk_a_stickers_netwatch_01                   1 parts   2 looks  [look: police] [style: Netwatch]
@@ -71,11 +75,11 @@ KITS (10)
   kit_police_trunk                               2 parts   2 looks  [look: police] [wreck: burnt]
   door_bl_stickers_01                            1 parts  32 looks  [look: autonomous_zetatech_01] [look: default1] [look: militech_q003] [look: police] [look: q305_hologram] ...
                                                  made to sit on Doors
-  door_fl_stickers_01                            1 parts  13 looks  [look: militech_q003] [look: q305_hologram] [look: q305_hologram_red] [style: Arasaka q000 chase] [style: Chevalier emperor nusa nusa] ...
+  door_fl_stickers_01                            1 parts  13 looks  [look: militech_q003] [look: q305_hologram] [look: q305_hologram_red] [style: Arasaka q000 chase] [style: Nusa nusa] ...
                                                  made to sit on Doors
   hood_a_stickers_01                             1 parts   9 looks  [look: militech_q003] [style: Arasaka q000 chase] [style: Militech]
                                                  made to sit on Hood
-  kit_sticker_body_doors                         5 parts   3 looks  [look: q305_hologram] [look: q305_hologram_red] [style: Chevalier emperor nusa nusa]
+  kit_sticker_body_doors                         5 parts   3 looks  [look: q305_hologram] [look: q305_hologram_red] [style: Nusa nusa]
                                                  made to sit on Doors
   kit_sticker_doors                              2 parts  10 looks  [look: militech_q003] [style: Arasaka q000 chase] [style: Militech] [style: Netwatch]
                                                  made to sit on Doors

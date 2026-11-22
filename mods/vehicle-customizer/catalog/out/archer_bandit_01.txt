@@ -3,19 +3,21 @@ records: Vehicle.v_standard2_archer_bandit_player
 generated 2026-11-08
 
 STYLES (1; a style's other looks are its factory paints)
-  archer_bandit_bandit_01  Archer bandit bandit 2 looks
+  archer_bandit_bandit_01  Bandit           2 looks
                                             paints: archer_bandit_bandit_02
                                             kits: kit_nomad_doors_hood
 WRECKS: archer_bandit_burnt_01
 
-SLOTS (3)
+SLOTS (4)
   Body [base.body] (Base): 1 options
-    body_01                                         2 paints   3 looks  [style: Archer bandit bandit] [wreck: archer_bandit_burnt_01]
+    body_01                                         2 paints   3 looks  [style: Bandit] [wreck: archer_bandit_burnt_01]
   Doors: a [door.door] (door_front_left_a, door_front_right_a): 1 options
-    door_01                                         2 paints   2 looks  [style: Archer bandit bandit]
+    door_01                                         2 paints   2 looks  [style: Bandit]
   Doors: mirror [door.door.mirror] (door_front_left_a, door_front_right_a): 1 options
-    door_mirror_01                                  2 paints   2 looks  [style: Archer bandit bandit]
+    door_mirror_01                                  2 paints   2 looks  [style: Bandit]
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      3 paints   3 looks  [style: Bandit] [wreck: archer_bandit_burnt_01]
 
 KITS (1)
-  kit_nomad_doors_hood                           3 parts   2 looks  [style: Archer bandit bandit]
+  kit_nomad_doors_hood                           3 parts   2 looks  [style: Bandit]
                                                  made to sit on Doors: a, hood_a.hood

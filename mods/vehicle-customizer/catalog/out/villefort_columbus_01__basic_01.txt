@@ -10,6 +10,8 @@ STYLES (15; a style's other looks are its factory paints)
   arasaka_01               Arasaka          2 looks
                                             paints: corpo_01
                                             kits: 6th_street_door_br_stickers_01, trunk_b_arasaka_sticker_01, kit_arasaka_body_doors_interior, kit_nomad_body
+  player_01                Columbus V340-F Freight 1 looks
+                                            kits: 6th_street_door_br_stickers_01, kit_nomad_body
   growl_fm                 Growl fm         1 looks
                                             kits: 6th_street_door_br_stickers_01, trunk_b_arasaka_sticker_01, kit_netwatch_body, kit_nomad_body, kit_sticker_doors, judy_trunk_b_stickers, trunk_b_kangtao_sticker_01, trunk_b_tygerclaw_sticker_01
   jammer_truck             Jammer truck     1 looks
@@ -35,11 +37,9 @@ STYLES (15; a style's other looks are its factory paints)
                                             kits: 6th_street_door_br_stickers_01, kit_nomad_body
   tygerclaws_01            Tygerclaws       1 looks
                                             kits: 6th_street_door_br_stickers_01, kit_nomad_body, electric_device_04, fuelcap_kangtao_sticker_01, body_tygerclaw_stickers_01, trunk_b_tygerclaw_sticker_01
-  player_01                V's own          1 looks
-                                            kits: 6th_street_door_br_stickers_01, kit_nomad_body
 WRECKS: burnt_01
 
-SLOTS (12)
+SLOTS (16)
   Front bumper [bumper_front.bumper] (bumper_front): 2 options
     bumper_f_a_01                                  23 paints  28 looks  [look: default] [look: destroyed_01] [look: destroyed_02] [look: destroyed_03] [look: destroyed_04] ...
     jammer_bumper_f_01                              1 paints   5 looks  [look: q_104_jammer_holo] [look: q_104_rescuevan_holo] [style: Aldecaldos] [style: Jammer truck] [style: Sq004 saul rescue van]
@@ -66,13 +66,21 @@ SLOTS (12)
     wheel_01                                        1 paints  17 looks  [look: default] [look: destroyed_01] [look: destroyed_02] [look: destroyed_03] [look: destroyed_04] ...
     wheel_cortes_b2_01                              1 paints   7 looks  [style: 6th Street] [style: Judys van] [style: Poor 02]
     wheel_bratsk_a_01                               1 paints   5 looks  [look: q_104_rescuevan_holo] [style: Aldecaldos] [style: Arasaka] [style: Sq004 saul rescue van]
-    wheel_quadra66_b2_01                            1 paints   2 looks  [style: V's own] [style: Tygerclaws]
+    wheel_quadra66_b2_01                            1 paints   2 looks  [style: Columbus V340-F Freight] [style: Tygerclaws]
     wheel_01 + wheel_a_01                           5 paints   1 looks  [car: Mackinaw MTL1] [style: Jammer truck]
     wheel_quadra66_b2_01 + wheel_bratsk_a_01        1 paints   1 looks  [style: Growl fm]
   Doors [door.door] (door_front_left_a, door_front_right_a, door_back_left_a, door_back_right_a): 1 options
     door_01                                        23 paints  32 looks  [look: default] [look: destroyed_01] [look: destroyed_02] [look: destroyed_03] [look: destroyed_04] ...
   Trunk (b) [trunk_b.trunk] (trunk_b): 1 options
     trunk_b_01                                     23 paints  33 looks  [look: default] [look: destroyed_01] [look: destroyed_02] [look: destroyed_03] [look: destroyed_04] ...
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      4 paints  34 looks  [look: default] [look: destroyed_01] [look: destroyed_02] [look: destroyed_03] [look: destroyed_04] ...
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                     23 paints  34 looks  [look: default] [look: destroyed_01] [look: destroyed_02] [look: destroyed_03] [look: destroyed_04] ...
+  Mirror front left [paint.mirror_fl_01] (Base): 1 options
+    door_fl_mirror_01                              21 paints  33 looks  [look: default] [look: destroyed_01] [look: destroyed_02] [look: destroyed_03] [look: destroyed_04] ...
+  Mirror front right [paint.mirror_fr_01] (Base): 1 options
+    door_fr_mirror_01                              21 paints  33 looks  [look: default] [look: destroyed_01] [look: destroyed_02] [look: destroyed_03] [look: destroyed_04] ...
 
 KITS (21)
   6th_street_door_br_stickers_01                 1 parts  31 looks  [look: default] [look: destroyed_01] [look: destroyed_02] [look: destroyed_03] [look: destroyed_04] ...

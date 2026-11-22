@@ -37,7 +37,9 @@ public class VCCoop extends ScriptableSystem {
         // read, so players on it don't exchange anything with this one.
         // Protocol 3 (2026-11-07, evening): builds name rims and tires apart (rims=, tires=), which a protocol 2
         // build would drop, so the two don't exchange builds; everyone updates together.
-        if !NightCoopSdk.RegisterMod(VCCoop.Id(), "Vehicle Customizer", "0.3.0", 3, flags) {
+        // Protocol 4 (2026-11-08): builds have paint per corner (corner=), which a protocol 3 build would drop, and
+        // the session's state has the colour stand; everyone updates together.
+        if !NightCoopSdk.RegisterMod(VCCoop.Id(), "Vehicle Customizer", "0.4.0", 4, flags) {
             FTLog("[VehicleCustomizer] co-op: NightCoop didn't take the registration");
             return;
         }
@@ -64,14 +66,20 @@ public class VCCoop extends ScriptableSystem {
     protected cb func OnCoopEvent(evt: ref<NightCoopSdkEvent>) -> Void {
         let engine = VCEngine.Get(this.GetGameInstance());
         let shop = VCShop.Get(this.GetGameInstance());
+        let stand = VCStand.Get(this.GetGameInstance());
         if !IsDefined(engine) {
             return;
         }
         if evt.kind == EnumInt(NightCoopSdkEventKind.State) {
-            // "own.<peer>": a player's list of the shop cars they own; anything else: a car's build.
+            // "own.<peer>": a player's list of the shop cars they own; "stand": where the colour stand is; anything
+            // else: a car's build.
             if StrBeginsWith(evt.key, VCOwnKeyPrefix()) {
                 if IsDefined(shop) {
                     shop.OnOwnedList(evt.key, evt.removed ? "" : evt.data);
+                }
+            } else if Equals(evt.key, VCStand.Key()) {
+                if IsDefined(stand) {
+                    stand.OnState(evt.removed ? "" : evt.data);
                 }
             } else {
                 engine.OnSessionState(evt.key, evt.removed ? "" : evt.data, evt.peer);
@@ -84,10 +92,16 @@ public class VCCoop extends ScriptableSystem {
                 if IsDefined(shop) {
                     shop.OwnedChanged();
                 }
+                if IsDefined(stand) && NightCoopSdk.IsHost() {
+                    stand.OnHosting();
+                }
             } else if evt.a == EnumInt(NightCoopSdkSessionEvent.SessionEnd) {
                 engine.ForgetSession();
                 if IsDefined(shop) {
                     shop.ForgetOwned();
+                }
+                if IsDefined(stand) {
+                    stand.OnState("");
                 }
             }
         }
@@ -102,6 +116,7 @@ public class VCCoop extends ScriptableSystem {
     public func OnFrame(dt: Float) -> Void {
         let engine = VCEngine.Get(this.GetGameInstance());
         let shop = VCShop.Get(this.GetGameInstance());
+        let stand = VCStand.Get(this.GetGameInstance());
         if !IsDefined(engine) || !IsDefined(shop) {
             return;
         }
@@ -116,8 +131,14 @@ public class VCCoop extends ScriptableSystem {
                 }
             }
             shop.OwnedChanged();
+            if IsDefined(stand) && NightCoopSdk.HasState(VCCoop.Id(), VCStand.Key()) {
+                stand.OnState(NightCoopSdk.GetState(VCCoop.Id(), VCStand.Key()));
+            }
         }
         this.m_loaded = true;
+        if IsDefined(stand) {
+            stand.OnFrame();
+        }
         engine.OnCoopFrame(inSession);
         this.m_clock += dt;
         if this.m_clock < 1.0 {

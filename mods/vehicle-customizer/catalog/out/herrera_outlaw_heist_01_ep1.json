@@ -21,6 +21,9 @@
    "looks": [
     "herrera_outlaw__heist_heist_01"
    ],
+   "look_labels": {
+    "herrera_outlaw__heist_heist_01": "Heist heist"
+   },
    "options": {
     "bumper_front.bumper": "c4a681c9",
     "bumper_back.bumper": "978863ff",
@@ -28,18 +31,26 @@
     "trunk_a.trunk": "ffbb8363",
     "base.interior": "b6a9af84",
     "wheel.wheel": "5bcdd37d",
-    "door.door": "08ac4a8d"
+    "door.door": "08ac4a8d",
+    "paint.chasis": "1fd25ab4",
+    "paint.engine": "467e2779",
+    "paint.fuel_cap": "7a4ffb20",
+    "paint.mirror_fl": "95af9233",
+    "paint.mirror_fr": "62c245af"
    },
    "kits": []
   },
   {
    "id": "heist_player_01",
    "code": "heist_player_01",
-   "label": "Heist player",
+   "label": "Weiler",
    "base_look": "herrera_outlaw__heist_player_01",
    "looks": [
     "herrera_outlaw__heist_player_01"
    ],
+   "look_labels": {
+    "herrera_outlaw__heist_player_01": "Weiler"
+   },
    "options": {
     "bumper_front.bumper": "c4a681c9",
     "bumper_back.bumper": "978863ff",
@@ -48,7 +59,12 @@
     "base.interior": "b6a9af84",
     "wheel.wheel": "a369fcad",
     "door.door": "08ac4a8d",
-    "brake.wheel": "ce5df489"
+    "brake.wheel": "ce5df489",
+    "paint.chasis": "1fd25ab4",
+    "paint.engine": "467e2779",
+    "paint.fuel_cap": "7a4ffb20",
+    "paint.mirror_fl": "95af9233",
+    "paint.mirror_fr": "62c245af"
    },
    "kits": []
   }
@@ -90,7 +106,7 @@
     {
      "id": "c4a681c9",
      "code": "bumper_f_01",
-     "vehicle": "v_sport1_herrera_outlaw",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_bumper_f_01.mesh"
      },
@@ -157,7 +173,7 @@
     {
      "id": "978863ff",
      "code": "bumper_b_01",
-     "vehicle": "v_sport1_herrera_outlaw",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_bumper_b_01.mesh"
      },
@@ -223,7 +239,7 @@
     {
      "id": "8cc4ea73",
      "code": "hood_01",
-     "vehicle": "v_sport1_herrera_outlaw",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_hood_01.mesh"
      },
@@ -289,7 +305,7 @@
     {
      "id": "ffbb8363",
      "code": "trunk_01",
-     "vehicle": "v_sport1_herrera_outlaw",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_trunk_01.mesh"
      },
@@ -355,7 +371,7 @@
     {
      "id": "b6a9af84",
      "code": "interior_01",
-     "vehicle": "v_sport1_herrera_outlaw",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__int01_interior_01.mesh"
      },
@@ -457,7 +473,7 @@
     {
      "id": "5bcdd37d",
      "code": "wheel_outlaw_heist",
-     "vehicle": "v_sport1_herrera_outlaw",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_wheel_outlaw_f_heist.mesh",
       "fr": "ep1\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_wheel_outlaw_f_heist.mesh",
@@ -483,7 +499,7 @@
     {
      "id": "a369fcad",
      "code": "wheel_type66",
-     "vehicle": "v_sport1_herrera_outlaw",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\wheel_type66.mesh",
       "fr": "ep1\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\wheel_type66.mesh",
@@ -579,7 +595,7 @@
     {
      "id": "08ac4a8d",
      "code": "door_a_01 + door_01",
-     "vehicle": "v_sport1_herrera_outlaw",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_door_fl_a_01.mesh",
       "fr": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_door_fr_a_01.mesh",
@@ -720,6 +736,324 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "1fd25ab4",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "red_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "herrera_outlaw__heist_burnt_01",
+      "herrera_outlaw__heist_heist_01",
+      "herrera_outlaw__heist_player_01"
+     ],
+     "origins": [
+      "style:heist_heist_01",
+      "style:heist_player_01",
+      "wreck:heist_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.engine",
+   "label": "Engine",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "engine"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "467e2779",
+     "code": "engine_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_engine_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "black_red",
+     "paints": [
+      "carbon_fiber",
+      "black_red"
+     ],
+     "looks": [
+      "herrera_outlaw__heist_burnt_01",
+      "herrera_outlaw__heist_heist_01",
+      "herrera_outlaw__heist_player_01"
+     ],
+     "origins": [
+      "style:heist_heist_01",
+      "style:heist_player_01",
+      "wreck:heist_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "7a4ffb20",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "mafia_01",
+     "paints": [
+      "red",
+      "anthracite_blue",
+      "blue",
+      "burgundy",
+      "orange",
+      "black",
+      "green",
+      "mafia_01",
+      "arctic_white"
+     ],
+     "looks": [
+      "herrera_outlaw__heist_burnt_01",
+      "herrera_outlaw__heist_heist_01",
+      "herrera_outlaw__heist_player_01"
+     ],
+     "origins": [
+      "style:heist_heist_01",
+      "style:heist_player_01",
+      "wreck:heist_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "95af9233",
+     "code": "mirror_fl_a_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_mirror_fl_a_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "mafia_01",
+     "paints": [
+      "red",
+      "anthracite_blue",
+      "blue",
+      "burgundy",
+      "orange",
+      "black",
+      "green",
+      "mafia_01",
+      "arctic_white"
+     ],
+     "looks": [
+      "herrera_outlaw__heist_heist_01",
+      "herrera_outlaw__heist_player_01"
+     ],
+     "origins": [
+      "style:heist_heist_01",
+      "style:heist_player_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fr",
+   "label": "Mirror front right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fr"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "62c245af",
+     "code": "mirror_fr_a_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport1_herrera_outlaw\\entities\\meshes\\v_sport1_herrera_outlaw__ext01_mirror_fr_a_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "mafia_01",
+     "paints": [
+      "red",
+      "anthracite_blue",
+      "blue",
+      "burgundy",
+      "orange",
+      "black",
+      "green",
+      "mafia_01",
+      "arctic_white"
+     ],
+     "looks": [
+      "herrera_outlaw__heist_heist_01",
+      "herrera_outlaw__heist_player_01"
+     ],
+     "origins": [
+      "style:heist_heist_01",
+      "style:heist_player_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [],
@@ -750,6 +1084,15 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -813,6 +1156,21 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -894,6 +1252,21 @@
      "fr": "wheel_hellhound_fr",
      "bl": "wheel_riptide_bl",
      "br": "wheel_riptide_br"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   }

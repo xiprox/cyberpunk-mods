@@ -21,13 +21,17 @@
    "looks": [
     "kaukaz_bratsk_corpbud_machine_truck"
    ],
+   "look_labels": {
+    "kaukaz_bratsk_corpbud_machine_truck": "Kaukaz bratsk corpbud machine truck"
+   },
    "options": {
     "base.body": "a97d84a8",
     "base.interior": "4f43d78c",
     "wheel.tire": "0cc9e858",
     "door.door": "efec10a1",
     "bumper_front_d.bumper": "5b9ace75",
-    "wheel_b.tire": "6674b951"
+    "wheel_b.tire": "6674b951",
+    "paint.bumper_b_01": "87b51d7e"
    },
    "kits": [
     "sticker_b028",
@@ -70,7 +74,7 @@
     {
      "id": "a97d84a8",
      "code": "body_corp_01",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_body_corp_01.mesh"
      },
@@ -115,7 +119,7 @@
     {
      "id": "de1705a5",
      "code": "body_01",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_body_01.mesh"
      },
@@ -169,7 +173,7 @@
     {
      "id": "4f43d78c",
      "code": "interior_02",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__int01_interior_02.mesh"
      },
@@ -267,7 +271,7 @@
     {
      "id": "0cc9e858",
      "code": "tire_02",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_tire_02.mesh",
       "fr": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_tire_02.mesh",
@@ -352,7 +356,7 @@
     {
      "id": "efec10a1",
      "code": "door_02",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_door_fl_02.mesh",
       "fr": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_door_fr_02.mesh"
@@ -431,7 +435,7 @@
     {
      "id": "f7871644",
      "code": "bumper_f_04",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_bumper_f_04.mesh"
      },
@@ -504,7 +508,7 @@
     {
      "id": "5b9ace75",
      "code": "bumper_f_03",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_bumper_f_03.mesh"
      },
@@ -590,7 +594,7 @@
     {
      "id": "6674b951",
      "code": "tire_02",
-     "vehicle": "Bratsk U4020",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_tire_02.mesh",
       "fr": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_tire_02.mesh"
@@ -608,6 +612,84 @@
       "tyre_clean",
       "tyre_dirt_02",
       "tyre_dirt_03_cracks"
+     ],
+     "looks": [
+      "kaukaz_bratsk_corpbud:concrete_truck",
+      "kaukaz_bratsk_corpbud:damaged_q305",
+      "kaukaz_bratsk_corpbud:dumpster_truck",
+      "kaukaz_bratsk_corpbud_machine_truck"
+     ],
+     "origins": [
+      "look:concrete_truck",
+      "look:damaged_q305",
+      "look:dumpster_truck",
+      "style:kaukaz_bratsk_corpbud_machine_truck"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.bumper_b_01",
+   "label": "Bumper back",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "bumper_b_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "87b51d7e",
+     "code": "bumper_b_03",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\utility\\v_utility4_kaukaz_bratsk\\entities\\meshes\\v_utility4_kaukaz_bratsk__ext01_bumper_b_03.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalSkinnedMeshComponent"
+     ],
+     "default_paint": "corpbud",
+     "paints": [
+      "industrial_02",
+      "industrial_03",
+      "industrial_01",
+      "industrial_04",
+      "industrial_05",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_06",
+      "militech_01",
+      "urban_05",
+      "urban_04",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "corpbud"
      ],
      "looks": [
       "kaukaz_bratsk_corpbud:concrete_truck",
@@ -863,6 +945,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.bumper_b_01": {
+     "all": "bumper_b_01"
     }
    }
   }

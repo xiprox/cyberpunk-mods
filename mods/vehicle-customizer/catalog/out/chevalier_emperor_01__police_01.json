@@ -25,6 +25,9 @@
    "looks": [
     "chevalier_emperor__basic_police"
    ],
+   "look_labels": {
+    "chevalier_emperor__basic_police": "Police"
+   },
    "options": {
     "hood_a.hood": "baec35c6",
     "trunk_a.trunk": "fa936050",
@@ -44,7 +47,9 @@
     "trunk_b.trunk": "e1658650",
     "trunk_c.trunk": "d6ff2834",
     "trunk_d.trunk": "162db6bc",
-    "window.door": "3b8ccbfd"
+    "window.door": "3b8ccbfd",
+    "paint.chasis": "4a9261d5",
+    "paint.fuel_cap": "eeba1da5"
    },
    "kits": [
     "netwatch_c88f",
@@ -2902,6 +2907,271 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "4a9261d5",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_chevalier_emperor\\entities\\meshes\\v_standard3_chevalier_emperor__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "red_brakes",
+     "paints": [
+      "blue_brakes",
+      "red_brakes",
+      "yellow_brakes"
+     ],
+     "looks": [
+      "chevalier_emperor__basic:arasaka_01",
+      "chevalier_emperor__basic:arasaka_q000_chase_01",
+      "chevalier_emperor__basic:arasaka_q000_chase_02",
+      "chevalier_emperor__basic:arasaka_q000_chase_03",
+      "chevalier_emperor__basic:autonomous_truck",
+      "chevalier_emperor__basic:autonomous_zetatech_01",
+      "chevalier_emperor__basic:deathrace_01",
+      "chevalier_emperor__basic:default1",
+      "chevalier_emperor__basic:militech",
+      "chevalier_emperor__basic:militech_camo_01",
+      "chevalier_emperor__basic:militech_q003",
+      "chevalier_emperor__basic:mobile_lab",
+      "chevalier_emperor__basic:mobile_lab_burnt",
+      "chevalier_emperor__basic:netwatch_01",
+      "chevalier_emperor__basic:player_01",
+      "chevalier_emperor__basic:suburban_1",
+      "chevalier_emperor__basic:suburban_1_2",
+      "chevalier_emperor__basic:suburban_1_3",
+      "chevalier_emperor__basic:suburban_1_4",
+      "chevalier_emperor__basic:suburban_1_5",
+      "chevalier_emperor__basic:suburban_1_6",
+      "chevalier_emperor__basic:urban_1",
+      "chevalier_emperor__basic:urban_1_3",
+      "chevalier_emperor__basic:urban_1_4",
+      "chevalier_emperor__basic:urban_1_5",
+      "chevalier_emperor__basic:urban_1_6",
+      "chevalier_emperor__basic:zetatech_01",
+      "chevalier_emperor__basic:zetatech_02",
+      "chevalier_emperor__basic_burnt",
+      "chevalier_emperor__basic_police",
+      "chevalier_emperor_nusa:nusa_01",
+      "chevalier_emperor_nusa:q305_hologram",
+      "chevalier_emperor_nusa:q305_hologram_red"
+     ],
+     "origins": [
+      "look:arasaka_01",
+      "look:arasaka_q000_chase_01",
+      "look:arasaka_q000_chase_02",
+      "look:arasaka_q000_chase_03",
+      "look:autonomous_truck",
+      "look:autonomous_zetatech_01",
+      "look:deathrace_01",
+      "look:default1",
+      "look:militech",
+      "look:militech_camo_01",
+      "look:militech_q003",
+      "look:mobile_lab",
+      "look:mobile_lab_burnt",
+      "look:netwatch_01",
+      "look:nusa_01",
+      "look:player_01",
+      "look:q305_hologram",
+      "look:q305_hologram_red",
+      "look:suburban_1",
+      "look:suburban_1_2",
+      "look:suburban_1_3",
+      "look:suburban_1_4",
+      "look:suburban_1_5",
+      "look:suburban_1_6",
+      "look:urban_1",
+      "look:urban_1_3",
+      "look:urban_1_4",
+      "look:urban_1_5",
+      "look:urban_1_6",
+      "look:zetatech_01",
+      "look:zetatech_02",
+      "style:police",
+      "wreck:burnt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "eeba1da5",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_chevalier_emperor\\entities\\meshes\\v_standard3_chevalier_emperor__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent",
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "militech",
+     "paints": [
+      "police_blue",
+      "armored_03",
+      "armored_02",
+      "armored_01",
+      "police_white",
+      "mobile_lab",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "deathrace_01",
+      "arasaka_01",
+      "militech",
+      "militech_camo",
+      "zetatech_01",
+      "autonomous_zetatech_01",
+      "nusa_01"
+     ],
+     "looks": [
+      "chevalier_emperor__basic:arasaka_01",
+      "chevalier_emperor__basic:arasaka_q000_chase_01",
+      "chevalier_emperor__basic:arasaka_q000_chase_02",
+      "chevalier_emperor__basic:arasaka_q000_chase_03",
+      "chevalier_emperor__basic:autonomous_truck",
+      "chevalier_emperor__basic:autonomous_zetatech_01",
+      "chevalier_emperor__basic:deathrace_01",
+      "chevalier_emperor__basic:default1",
+      "chevalier_emperor__basic:militech",
+      "chevalier_emperor__basic:militech_camo_01",
+      "chevalier_emperor__basic:militech_q003",
+      "chevalier_emperor__basic:mobile_lab",
+      "chevalier_emperor__basic:mobile_lab_burnt",
+      "chevalier_emperor__basic:netwatch_01",
+      "chevalier_emperor__basic:player_01",
+      "chevalier_emperor__basic:suburban_1",
+      "chevalier_emperor__basic:suburban_1_2",
+      "chevalier_emperor__basic:suburban_1_3",
+      "chevalier_emperor__basic:suburban_1_4",
+      "chevalier_emperor__basic:suburban_1_5",
+      "chevalier_emperor__basic:suburban_1_6",
+      "chevalier_emperor__basic:urban_1",
+      "chevalier_emperor__basic:urban_1_3",
+      "chevalier_emperor__basic:urban_1_4",
+      "chevalier_emperor__basic:urban_1_5",
+      "chevalier_emperor__basic:urban_1_6",
+      "chevalier_emperor__basic:zetatech_01",
+      "chevalier_emperor__basic:zetatech_02",
+      "chevalier_emperor__basic_burnt",
+      "chevalier_emperor__basic_police",
+      "chevalier_emperor_nusa:nusa_01",
+      "chevalier_emperor_nusa:q305_hologram",
+      "chevalier_emperor_nusa:q305_hologram_red"
+     ],
+     "origins": [
+      "look:arasaka_01",
+      "look:arasaka_q000_chase_01",
+      "look:arasaka_q000_chase_02",
+      "look:arasaka_q000_chase_03",
+      "look:autonomous_truck",
+      "look:autonomous_zetatech_01",
+      "look:deathrace_01",
+      "look:default1",
+      "look:militech",
+      "look:militech_camo_01",
+      "look:militech_q003",
+      "look:mobile_lab",
+      "look:mobile_lab_burnt",
+      "look:netwatch_01",
+      "look:nusa_01",
+      "look:player_01",
+      "look:q305_hologram",
+      "look:q305_hologram_red",
+      "look:suburban_1",
+      "look:suburban_1_2",
+      "look:suburban_1_3",
+      "look:suburban_1_4",
+      "look:suburban_1_5",
+      "look:suburban_1_6",
+      "look:urban_1",
+      "look:urban_1_3",
+      "look:urban_1_4",
+      "look:urban_1_5",
+      "look:urban_1_6",
+      "look:zetatech_01",
+      "look:zetatech_02",
+      "style:police",
+      "wreck:burnt"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -4443,6 +4713,12 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4487,6 +4763,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

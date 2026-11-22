@@ -16,12 +16,16 @@
   {
    "id": "makigai_tanishi_basic_cargo_01",
    "code": "makigai_tanishi_basic_cargo_01",
-   "label": "Makigai tanishi basic cargo",
+   "label": "Cargo",
    "base_look": "makigai_tanishi_basic_cargo_01",
    "looks": [
     "makigai_tanishi_basic_cargo_01",
     "makigai_tanishi_basic_cargo_04"
    ],
+   "look_labels": {
+    "makigai_tanishi_basic_cargo_01": "Cargo",
+    "makigai_tanishi_basic_cargo_04": "Cargo 04"
+   },
    "options": {
     "bumper_front.bumper": "dd678a81",
     "bumper_back.bumper": "6ceb206f",
@@ -35,7 +39,15 @@
     "wheel.tire": "0f2d94b0",
     "wheel.wheel": "a5cd2a2d",
     "door.door": "1fe69191",
-    "door.mirror": "4715d6eb"
+    "door.mirror": "4715d6eb",
+    "paint.chasis": "d211269e",
+    "paint.door_fr_mirror": "90fc03a0",
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": "751a758c",
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": "f7b42d10",
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": "5d76c21a",
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": "04f68324",
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": "46e857d8",
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": "8de27130"
    },
    "kits": [
     "antenna_39b6"
@@ -44,11 +56,14 @@
   {
    "id": "makigai_tanishi_basic_cargo_02",
    "code": "makigai_tanishi_basic_cargo_02",
-   "label": "Makigai tanishi basic cargo 02",
+   "label": "Cargo 02",
    "base_look": "makigai_tanishi_basic_cargo_02",
    "looks": [
     "makigai_tanishi_basic_cargo_02"
    ],
+   "look_labels": {
+    "makigai_tanishi_basic_cargo_02": "Cargo 02"
+   },
    "options": {
     "bumper_front.bumper": "dd678a81",
     "bumper_back.bumper": "6ceb206f",
@@ -68,7 +83,15 @@
     "wheel.tire": "0f2d94b0",
     "wheel.wheel": "a5cd2a2d",
     "door.door": "1fe69191",
-    "door.mirror": "4715d6eb"
+    "door.mirror": "4715d6eb",
+    "paint.chasis": "d211269e",
+    "paint.door_fr_mirror": "90fc03a0",
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": "751a758c",
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": "f7b42d10",
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": "5d76c21a",
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": "04f68324",
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": "46e857d8",
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": "8de27130"
    },
    "kits": [
     "antenna_39b6"
@@ -77,11 +100,14 @@
   {
    "id": "makigai_tanishi_basic_cargo_03",
    "code": "makigai_tanishi_basic_cargo_03",
-   "label": "Makigai tanishi basic cargo 03",
+   "label": "Cargo 03",
    "base_look": "makigai_tanishi_basic_cargo_03",
    "looks": [
     "makigai_tanishi_basic_cargo_03"
    ],
+   "look_labels": {
+    "makigai_tanishi_basic_cargo_03": "Cargo 03"
+   },
    "options": {
     "bumper_front.bumper": "dd678a81",
     "bumper_back.bumper": "6ceb206f",
@@ -103,7 +129,15 @@
     "wheel.tire": "0f2d94b0",
     "wheel.wheel": "a5cd2a2d",
     "door.door": "1fe69191",
-    "door.mirror": "4715d6eb"
+    "door.mirror": "4715d6eb",
+    "paint.chasis": "d211269e",
+    "paint.door_fr_mirror": "90fc03a0",
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": "751a758c",
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": "f7b42d10",
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": "5d76c21a",
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": "04f68324",
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": "46e857d8",
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": "8de27130"
    },
    "kits": [
     "antenna_39b6"
@@ -112,13 +146,18 @@
   {
    "id": "makigai_tanishi_basic_poor_01",
    "code": "makigai_tanishi_basic_poor_01",
-   "label": "Makigai tanishi basic poor",
+   "label": "Poor",
    "base_look": "makigai_tanishi_basic_poor_01",
    "looks": [
     "makigai_tanishi_basic_poor_01",
     "makigai_tanishi_basic_poor_03",
     "makigai_tanishi_basic_poor_05"
    ],
+   "look_labels": {
+    "makigai_tanishi_basic_poor_01": "Poor",
+    "makigai_tanishi_basic_poor_03": "Poor 03",
+    "makigai_tanishi_basic_poor_05": "Poor 05"
+   },
    "options": {
     "bumper_front.bumper": "dd678a81",
     "bumper_back.bumper": "6ceb206f",
@@ -132,14 +171,19 @@
     "wheel.tire": "573406a8",
     "wheel.wheel": "6dc63b45",
     "door.door": "1fe69191",
-    "door.mirror": "4715d6eb"
+    "door.mirror": "4715d6eb",
+    "paint.chasis": "d211269e",
+    "paint.door_fr_mirror": "90fc03a0",
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": "5d76c21a",
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": "8de27130",
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": "21432810"
    },
    "kits": []
   },
   {
    "id": "makigai_tanishi_basic_poor_02",
    "code": "makigai_tanishi_basic_poor_02",
-   "label": "Makigai tanishi basic poor 02",
+   "label": "Poor 02",
    "base_look": "makigai_tanishi_basic_poor_02",
    "looks": [
     "makigai_tanishi_basic_poor_02",
@@ -150,6 +194,15 @@
     "makigai_tanishi_basic_poor_14",
     "makigai_tanishi_basic_poor_15"
    ],
+   "look_labels": {
+    "makigai_tanishi_basic_poor_02": "Poor 02",
+    "makigai_tanishi_basic_poor_04": "Poor 04",
+    "makigai_tanishi_basic_poor_06": "Poor 06",
+    "makigai_tanishi_basic_poor_07": "Poor 07",
+    "makigai_tanishi_basic_poor_13": "Poor 13",
+    "makigai_tanishi_basic_poor_14": "Poor 14",
+    "makigai_tanishi_basic_poor_15": "Poor 15"
+   },
    "options": {
     "bumper_front.bumper": "dd678a81",
     "bumper_back.bumper": "6ceb206f",
@@ -163,14 +216,18 @@
     "wheel.tire": "573406a8",
     "wheel.wheel": "2a344825",
     "door.door": "1fe69191",
-    "door.mirror": "4715d6eb"
+    "door.mirror": "4715d6eb",
+    "paint.chasis": "d211269e",
+    "paint.door_fr_mirror": "90fc03a0",
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": "5d76c21a",
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": "8de27130"
    },
    "kits": []
   },
   {
    "id": "makigai_tanishi_basic_poor_08",
    "code": "makigai_tanishi_basic_poor_08",
-   "label": "Makigai tanishi basic poor 08",
+   "label": "Poor 08",
    "base_look": "makigai_tanishi_basic_poor_08",
    "looks": [
     "makigai_tanishi_basic_poor_08",
@@ -179,6 +236,13 @@
     "makigai_tanishi_basic_poor_11",
     "makigai_tanishi_basic_poor_12"
    ],
+   "look_labels": {
+    "makigai_tanishi_basic_poor_08": "Poor 08",
+    "makigai_tanishi_basic_poor_09": "Poor 09",
+    "makigai_tanishi_basic_poor_10": "Poor 10",
+    "makigai_tanishi_basic_poor_11": "Poor 11",
+    "makigai_tanishi_basic_poor_12": "Poor 12"
+   },
    "options": {
     "bumper_back.bumper": "6ceb206f",
     "hood_a.hood": "88acee7d",
@@ -191,45 +255,18 @@
     "wheel.tire": "573406a8",
     "wheel.wheel": "6dc63b45",
     "door.door": "1fe69191",
-    "door.mirror": "4715d6eb"
+    "door.mirror": "4715d6eb",
+    "paint.chasis": "d211269e",
+    "paint.door_fr_mirror": "90fc03a0",
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": "5d76c21a",
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": "8de27130"
    },
    "kits": []
   },
   {
-   "id": "makigai_tanishi_basic_suburban_01",
-   "code": "makigai_tanishi_basic_suburban_01",
-   "label": "Makigai tanishi basic suburban",
-   "base_look": "makigai_tanishi_basic_suburban_01",
-   "looks": [
-    "makigai_tanishi_basic_suburban_01",
-    "makigai_tanishi_basic_suburban_02",
-    "makigai_tanishi_basic_suburban_03",
-    "makigai_tanishi_basic_suburban_04",
-    "makigai_tanishi_basic_player_mr_hands"
-   ],
-   "options": {
-    "bumper_front.bumper": "dd678a81",
-    "bumper_back.bumper": "6ceb206f",
-    "hood_a.hood": "88acee7d",
-    "trunk_a.trunk": "75277345",
-    "base.body": "e67f2a08",
-    "base.interior": "538784bc",
-    "base.window": "8cb603f5",
-    "base.window.window_br": "83b22dca",
-    "base.window.window_f": "72bff612",
-    "wheel.tire": "573406a8",
-    "wheel.wheel": "2a344825",
-    "door.door": "1fe69191",
-    "door.mirror": "4715d6eb"
-   },
-   "kits": [
-    "antenna_39b6"
-   ]
-  },
-  {
    "id": "makigai_tanishi_basic_suburban_05",
    "code": "makigai_tanishi_basic_suburban_05",
-   "label": "Makigai tanishi basic suburban 05",
+   "label": "Suburban 05",
    "base_look": "makigai_tanishi_basic_suburban_05",
    "looks": [
     "makigai_tanishi_basic_suburban_05",
@@ -237,6 +274,12 @@
     "makigai_tanishi_basic_suburban_07",
     "makigai_tanishi_basic_suburban_08"
    ],
+   "look_labels": {
+    "makigai_tanishi_basic_suburban_05": "Suburban 05",
+    "makigai_tanishi_basic_suburban_06": "Suburban 06",
+    "makigai_tanishi_basic_suburban_07": "Suburban 07",
+    "makigai_tanishi_basic_suburban_08": "Suburban 08"
+   },
    "options": {
     "bumper_front.bumper": "dd678a81",
     "bumper_back.bumper": "6ceb206f",
@@ -250,7 +293,15 @@
     "wheel.tire": "573406a8",
     "wheel.wheel": "79e80f7d",
     "door.door": "1fe69191",
-    "door.mirror": "4715d6eb"
+    "door.mirror": "4715d6eb",
+    "paint.chasis": "d211269e",
+    "paint.door_fr_mirror": "90fc03a0",
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": "751a758c",
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": "f7b42d10",
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": "5d76c21a",
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": "04f68324",
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": "46e857d8",
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": "8de27130"
    },
    "kits": [
     "antenna_39b6"
@@ -259,12 +310,16 @@
   {
    "id": "makigai_tanishi_basic_suburban_09",
    "code": "makigai_tanishi_basic_suburban_09",
-   "label": "Makigai tanishi basic suburban 09",
+   "label": "Suburban 09",
    "base_look": "makigai_tanishi_basic_suburban_09",
    "looks": [
     "makigai_tanishi_basic_suburban_09",
     "makigai_tanishi_basic_suburban_10"
    ],
+   "look_labels": {
+    "makigai_tanishi_basic_suburban_09": "Suburban 09",
+    "makigai_tanishi_basic_suburban_10": "Suburban 10"
+   },
    "options": {
     "bumper_front.bumper": "dd678a81",
     "bumper_back.bumper": "6ceb206f",
@@ -279,14 +334,70 @@
     "wheel.tire": "573406a8",
     "wheel.wheel": "2a344825",
     "door.door": "1fe69191",
-    "door.mirror": "4715d6eb"
+    "door.mirror": "4715d6eb",
+    "paint.chasis": "d211269e",
+    "paint.door_fr_mirror": "90fc03a0",
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": "751a758c",
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": "f7b42d10",
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": "5d76c21a",
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": "04f68324",
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": "46e857d8",
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": "8de27130",
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": "21432810"
    },
    "kits": []
   },
   {
+   "id": "makigai_tanishi_basic_player_mr_hands",
+   "code": "makigai_tanishi_basic_player_mr_hands",
+   "label": "Tanishi T400",
+   "base_look": "makigai_tanishi_basic_player_mr_hands",
+   "looks": [
+    "makigai_tanishi_basic_player_mr_hands",
+    "makigai_tanishi_basic_suburban_01",
+    "makigai_tanishi_basic_suburban_02",
+    "makigai_tanishi_basic_suburban_03",
+    "makigai_tanishi_basic_suburban_04"
+   ],
+   "look_labels": {
+    "makigai_tanishi_basic_player_mr_hands": "Tanishi T400",
+    "makigai_tanishi_basic_suburban_01": "Suburban",
+    "makigai_tanishi_basic_suburban_02": "Suburban 02",
+    "makigai_tanishi_basic_suburban_03": "Suburban 03",
+    "makigai_tanishi_basic_suburban_04": "Suburban 04"
+   },
+   "options": {
+    "bumper_front.bumper": "dd678a81",
+    "bumper_back.bumper": "6ceb206f",
+    "hood_a.hood": "88acee7d",
+    "trunk_a.trunk": "75277345",
+    "base.body": "e67f2a08",
+    "base.interior": "538784bc",
+    "base.window": "8cb603f5",
+    "base.window.window_br": "83b22dca",
+    "base.window.window_f": "72bff612",
+    "wheel.tire": "573406a8",
+    "wheel.wheel": "2a344825",
+    "door.door": "1fe69191",
+    "door.mirror": "4715d6eb",
+    "paint.chasis": "d211269e",
+    "paint.door_fr_mirror": "90fc03a0",
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": "751a758c",
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": "f7b42d10",
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": "5d76c21a",
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": "04f68324",
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": "46e857d8",
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": "8de27130",
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": "21432810"
+   },
+   "kits": [
+    "antenna_39b6"
+   ]
+  },
+  {
    "id": "makigai_tanishi_basic_urban_01",
    "code": "makigai_tanishi_basic_urban_01",
-   "label": "Makigai tanishi basic urban",
+   "label": "Urban",
    "base_look": "makigai_tanishi_basic_urban_01",
    "looks": [
     "makigai_tanishi_basic_urban_01",
@@ -300,6 +411,18 @@
     "makigai_tanishi_basic_urban_09",
     "makigai_tanishi_basic_urban_10"
    ],
+   "look_labels": {
+    "makigai_tanishi_basic_urban_01": "Urban",
+    "makigai_tanishi_basic_urban_02": "Urban 02",
+    "makigai_tanishi_basic_urban_03": "Urban 03",
+    "makigai_tanishi_basic_urban_04": "Urban 04",
+    "makigai_tanishi_basic_urban_05": "Urban 05",
+    "makigai_tanishi_basic_urban_06": "Urban 06",
+    "makigai_tanishi_basic_urban_07": "Urban 07",
+    "makigai_tanishi_basic_urban_08": "Urban 08",
+    "makigai_tanishi_basic_urban_09": "Urban 09",
+    "makigai_tanishi_basic_urban_10": "Urban 10"
+   },
    "options": {
     "bumper_front.bumper": "dd678a81",
     "bumper_back.bumper": "6ceb206f",
@@ -313,7 +436,11 @@
     "wheel.tire": "573406a8",
     "wheel.wheel": "79e80f7d",
     "door.door": "1fe69191",
-    "door.mirror": "4715d6eb"
+    "door.mirror": "4715d6eb",
+    "paint.chasis": "d211269e",
+    "paint.door_fr_mirror": "90fc03a0",
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": "5d76c21a",
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": "8de27130"
    },
    "kits": []
   }
@@ -356,7 +483,7 @@
     {
      "id": "dd678a81",
      "code": "f_bumper_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_f_bumper_01.mesh"
      },
@@ -450,9 +577,9 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01"
@@ -493,7 +620,7 @@
     {
      "id": "6ceb206f",
      "code": "b_bumper_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_b_bumper_01.mesh"
      },
@@ -592,10 +719,10 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01"
@@ -636,7 +763,7 @@
     {
      "id": "88acee7d",
      "code": "hood_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_hood_01.mesh"
      },
@@ -735,10 +862,10 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01"
@@ -779,7 +906,7 @@
     {
      "id": "75277345",
      "code": "trunk_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_trunk_01.mesh"
      },
@@ -878,10 +1005,10 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01"
@@ -922,7 +1049,7 @@
     {
      "id": "e67f2a08",
      "code": "body_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_body_01.mesh"
      },
@@ -1021,10 +1148,10 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01",
@@ -1035,7 +1162,7 @@
     {
      "id": "1f8c51e6",
      "code": "body_player_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_body_player_01.mesh"
      },
@@ -1093,7 +1220,7 @@
     {
      "id": "538784bc",
      "code": "interior_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_interior_01.mesh"
      },
@@ -1190,10 +1317,10 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01",
@@ -1204,7 +1331,7 @@
     {
      "id": "0a2c656a",
      "code": "interior_player_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_interior_player_01.mesh"
      },
@@ -1260,7 +1387,7 @@
     {
      "id": "98d148f5",
      "code": "mirror_fl_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_mirror_fl_01.mesh"
      },
@@ -1914,7 +2041,7 @@
     {
      "id": "90271136",
      "code": "trunk_cover_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_trunk_cover_01.mesh"
      },
@@ -1937,7 +2064,7 @@
     {
      "id": "68724c69",
      "code": "trunk_cover_02",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_trunk_cover_02.mesh"
      },
@@ -1991,7 +2118,7 @@
     {
      "id": "8cb603f5",
      "code": "window_bl_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_window_bl_01.mesh"
      },
@@ -2054,10 +2181,10 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01",
@@ -2100,7 +2227,7 @@
     {
      "id": "83b22dca",
      "code": "window_br_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_window_br_01.mesh"
      },
@@ -2163,10 +2290,10 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01",
@@ -2209,7 +2336,7 @@
     {
      "id": "72bff612",
      "code": "window_f_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_window_f_01.mesh"
      },
@@ -2273,10 +2400,10 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01",
@@ -2359,7 +2486,7 @@
     {
      "id": "573406a8",
      "code": "tire_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_tire_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_tire_01.mesh",
@@ -2423,10 +2550,10 @@
      ],
      "origins": [
       "look:hfs_01",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01"
@@ -2468,7 +2595,7 @@
     {
      "id": "75ed22b2",
      "code": "tire_01 + tire_02",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_tire_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_tire_01.mesh",
@@ -2573,7 +2700,7 @@
     {
      "id": "2a344825",
      "code": "wheel_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_wheel_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_wheel_01.mesh",
@@ -2612,15 +2739,15 @@
      ],
      "origins": [
       "look:hfs_01",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_02",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_09"
      ]
     },
     {
      "id": "79e80f7d",
      "code": "wheel_03",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_wheel_03.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_wheel_03.mesh",
@@ -2662,7 +2789,7 @@
     {
      "id": "6dc63b45",
      "code": "wheel_02",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_wheel_02.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_wheel_02.mesh",
@@ -2772,7 +2899,7 @@
     {
      "id": "5a61be5b",
      "code": "wheel_03",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "bl": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_wheel_03.mesh",
       "br": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_wheel_03.mesh"
@@ -2842,7 +2969,7 @@
     {
      "id": "1fe69191",
      "code": "door_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_door_fl_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_door_fr_01.mesh"
@@ -2941,10 +3068,10 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01"
@@ -2953,7 +3080,7 @@
     {
      "id": "3d80c6e1",
      "code": "door_player_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_door_fl_player_01.mesh",
       "fr": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_door_fr_player_01.mesh"
@@ -3009,7 +3136,7 @@
     {
      "id": "4715d6eb",
      "code": "mirror_fl_01",
-     "vehicle": "v_standard3_makigai_tanishi",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_mirror_fl_01.mesh"
      },
@@ -3106,11 +3233,1092 @@
       "style:makigai_tanishi_basic_cargo_01",
       "style:makigai_tanishi_basic_cargo_02",
       "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
       "style:makigai_tanishi_basic_poor_01",
       "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_poor_08",
-      "style:makigai_tanishi_basic_suburban_01",
       "style:makigai_tanishi_basic_suburban_05",
+      "style:makigai_tanishi_basic_suburban_09",
+      "style:makigai_tanishi_basic_urban_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "d211269e",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "red",
+     "paints": [
+      "yellow",
+      "red",
+      "white_poor",
+      "black_poor",
+      "black"
+     ],
+     "looks": [
+      "makigai_tanishi_basic:burnt_player_01",
+      "makigai_tanishi_basic:hfs_01",
+      "makigai_tanishi_basic:player_01",
+      "makigai_tanishi_basic_burnt_01",
+      "makigai_tanishi_basic_burnt_hfs_01",
+      "makigai_tanishi_basic_cargo_01",
+      "makigai_tanishi_basic_cargo_02",
+      "makigai_tanishi_basic_cargo_03",
+      "makigai_tanishi_basic_cargo_04",
+      "makigai_tanishi_basic_player_mr_hands",
+      "makigai_tanishi_basic_poor_01",
+      "makigai_tanishi_basic_poor_02",
+      "makigai_tanishi_basic_poor_03",
+      "makigai_tanishi_basic_poor_04",
+      "makigai_tanishi_basic_poor_05",
+      "makigai_tanishi_basic_poor_06",
+      "makigai_tanishi_basic_poor_07",
+      "makigai_tanishi_basic_poor_08",
+      "makigai_tanishi_basic_poor_09",
+      "makigai_tanishi_basic_poor_10",
+      "makigai_tanishi_basic_poor_11",
+      "makigai_tanishi_basic_poor_12",
+      "makigai_tanishi_basic_poor_13",
+      "makigai_tanishi_basic_poor_14",
+      "makigai_tanishi_basic_poor_15",
+      "makigai_tanishi_basic_suburban_01",
+      "makigai_tanishi_basic_suburban_02",
+      "makigai_tanishi_basic_suburban_03",
+      "makigai_tanishi_basic_suburban_04",
+      "makigai_tanishi_basic_suburban_05",
+      "makigai_tanishi_basic_suburban_06",
+      "makigai_tanishi_basic_suburban_07",
+      "makigai_tanishi_basic_suburban_08",
+      "makigai_tanishi_basic_suburban_09",
+      "makigai_tanishi_basic_suburban_10",
+      "makigai_tanishi_basic_urban_01",
+      "makigai_tanishi_basic_urban_02",
+      "makigai_tanishi_basic_urban_03",
+      "makigai_tanishi_basic_urban_04",
+      "makigai_tanishi_basic_urban_05",
+      "makigai_tanishi_basic_urban_06",
+      "makigai_tanishi_basic_urban_07",
+      "makigai_tanishi_basic_urban_08",
+      "makigai_tanishi_basic_urban_09",
+      "makigai_tanishi_basic_urban_10"
+     ],
+     "origins": [
+      "look:burnt_player_01",
+      "look:hfs_01",
+      "look:player_01",
+      "style:makigai_tanishi_basic_cargo_01",
+      "style:makigai_tanishi_basic_cargo_02",
+      "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
+      "style:makigai_tanishi_basic_poor_01",
+      "style:makigai_tanishi_basic_poor_02",
+      "style:makigai_tanishi_basic_poor_08",
+      "style:makigai_tanishi_basic_suburban_05",
+      "style:makigai_tanishi_basic_suburban_09",
+      "style:makigai_tanishi_basic_urban_01",
+      "wreck:makigai_tanishi_basic_burnt_01",
+      "wreck:makigai_tanishi_basic_burnt_hfs_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.door_fr_mirror",
+   "label": "Door front right mirror",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "door_fr_mirror"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "90fc03a0",
+     "code": "mirror_fr_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_mirror_fr_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "player_01",
+      "poor_14",
+      "poor_15",
+      "poor_12",
+      "poor_13",
+      "poor_10",
+      "poor_11",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_10",
+      "suburban_09",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_10",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_09",
+      "urban_08"
+     ],
+     "looks": [
+      "makigai_tanishi_basic_burnt_01",
+      "makigai_tanishi_basic_burnt_hfs_01",
+      "makigai_tanishi_basic_cargo_01",
+      "makigai_tanishi_basic_cargo_02",
+      "makigai_tanishi_basic_cargo_03",
+      "makigai_tanishi_basic_cargo_04",
+      "makigai_tanishi_basic_player_mr_hands",
+      "makigai_tanishi_basic_poor_01",
+      "makigai_tanishi_basic_poor_02",
+      "makigai_tanishi_basic_poor_03",
+      "makigai_tanishi_basic_poor_04",
+      "makigai_tanishi_basic_poor_05",
+      "makigai_tanishi_basic_poor_06",
+      "makigai_tanishi_basic_poor_07",
+      "makigai_tanishi_basic_poor_08",
+      "makigai_tanishi_basic_poor_09",
+      "makigai_tanishi_basic_poor_10",
+      "makigai_tanishi_basic_poor_11",
+      "makigai_tanishi_basic_poor_12",
+      "makigai_tanishi_basic_poor_13",
+      "makigai_tanishi_basic_poor_14",
+      "makigai_tanishi_basic_poor_15",
+      "makigai_tanishi_basic_suburban_01",
+      "makigai_tanishi_basic_suburban_02",
+      "makigai_tanishi_basic_suburban_03",
+      "makigai_tanishi_basic_suburban_04",
+      "makigai_tanishi_basic_suburban_05",
+      "makigai_tanishi_basic_suburban_06",
+      "makigai_tanishi_basic_suburban_07",
+      "makigai_tanishi_basic_suburban_08",
+      "makigai_tanishi_basic_suburban_09",
+      "makigai_tanishi_basic_suburban_10",
+      "makigai_tanishi_basic_urban_01",
+      "makigai_tanishi_basic_urban_02",
+      "makigai_tanishi_basic_urban_03",
+      "makigai_tanishi_basic_urban_04",
+      "makigai_tanishi_basic_urban_05",
+      "makigai_tanishi_basic_urban_06",
+      "makigai_tanishi_basic_urban_07",
+      "makigai_tanishi_basic_urban_08",
+      "makigai_tanishi_basic_urban_09",
+      "makigai_tanishi_basic_urban_10"
+     ],
+     "origins": [
+      "style:makigai_tanishi_basic_cargo_01",
+      "style:makigai_tanishi_basic_cargo_02",
+      "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
+      "style:makigai_tanishi_basic_poor_01",
+      "style:makigai_tanishi_basic_poor_02",
+      "style:makigai_tanishi_basic_poor_08",
+      "style:makigai_tanishi_basic_suburban_05",
+      "style:makigai_tanishi_basic_suburban_09",
+      "style:makigai_tanishi_basic_urban_01",
+      "wreck:makigai_tanishi_basic_burnt_01",
+      "wreck:makigai_tanishi_basic_burnt_hfs_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01",
+   "label": "Back left flare",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "751a758c",
+     "code": "bl_flare_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_bl_flare_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "player_01",
+      "poor_14",
+      "poor_15",
+      "poor_12",
+      "poor_13",
+      "poor_10",
+      "poor_11",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_10",
+      "suburban_09",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_10",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_09",
+      "urban_08"
+     ],
+     "looks": [
+      "makigai_tanishi_basic:hfs_01",
+      "makigai_tanishi_basic_cargo_01",
+      "makigai_tanishi_basic_cargo_02",
+      "makigai_tanishi_basic_cargo_03",
+      "makigai_tanishi_basic_cargo_04",
+      "makigai_tanishi_basic_player_mr_hands",
+      "makigai_tanishi_basic_suburban_01",
+      "makigai_tanishi_basic_suburban_02",
+      "makigai_tanishi_basic_suburban_03",
+      "makigai_tanishi_basic_suburban_04",
+      "makigai_tanishi_basic_suburban_05",
+      "makigai_tanishi_basic_suburban_06",
+      "makigai_tanishi_basic_suburban_07",
+      "makigai_tanishi_basic_suburban_08",
+      "makigai_tanishi_basic_suburban_09",
+      "makigai_tanishi_basic_suburban_10",
+      "makigai_tanishi_basic_urban_01",
+      "makigai_tanishi_basic_urban_02",
+      "makigai_tanishi_basic_urban_03",
+      "makigai_tanishi_basic_urban_04",
+      "makigai_tanishi_basic_urban_08",
+      "makigai_tanishi_basic_urban_09",
+      "makigai_tanishi_basic_urban_10"
+     ],
+     "origins": [
+      "look:hfs_01",
+      "style:makigai_tanishi_basic_cargo_01",
+      "style:makigai_tanishi_basic_cargo_02",
+      "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
+      "style:makigai_tanishi_basic_suburban_05",
+      "style:makigai_tanishi_basic_suburban_09",
+      "style:makigai_tanishi_basic_urban_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_standard3_makigai_tanishi__ext01_br_flare_01",
+   "label": "Back right flare",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_standard3_makigai_tanishi__ext01_br_flare_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "f7b42d10",
+     "code": "br_flare_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_br_flare_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "player_01",
+      "poor_14",
+      "poor_15",
+      "poor_12",
+      "poor_13",
+      "poor_10",
+      "poor_11",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_10",
+      "suburban_09",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_10",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_09",
+      "urban_08"
+     ],
+     "looks": [
+      "makigai_tanishi_basic:hfs_01",
+      "makigai_tanishi_basic_cargo_01",
+      "makigai_tanishi_basic_cargo_02",
+      "makigai_tanishi_basic_cargo_03",
+      "makigai_tanishi_basic_cargo_04",
+      "makigai_tanishi_basic_player_mr_hands",
+      "makigai_tanishi_basic_suburban_01",
+      "makigai_tanishi_basic_suburban_02",
+      "makigai_tanishi_basic_suburban_03",
+      "makigai_tanishi_basic_suburban_04",
+      "makigai_tanishi_basic_suburban_05",
+      "makigai_tanishi_basic_suburban_06",
+      "makigai_tanishi_basic_suburban_07",
+      "makigai_tanishi_basic_suburban_08",
+      "makigai_tanishi_basic_suburban_09",
+      "makigai_tanishi_basic_suburban_10",
+      "makigai_tanishi_basic_urban_01",
+      "makigai_tanishi_basic_urban_02",
+      "makigai_tanishi_basic_urban_03",
+      "makigai_tanishi_basic_urban_04",
+      "makigai_tanishi_basic_urban_08",
+      "makigai_tanishi_basic_urban_09",
+      "makigai_tanishi_basic_urban_10"
+     ],
+     "origins": [
+      "look:hfs_01",
+      "style:makigai_tanishi_basic_cargo_01",
+      "style:makigai_tanishi_basic_cargo_02",
+      "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
+      "style:makigai_tanishi_basic_suburban_05",
+      "style:makigai_tanishi_basic_suburban_09",
+      "style:makigai_tanishi_basic_urban_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_standard3_makigai_tanishi__ext01_engine_01",
+   "label": "Engine",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_standard3_makigai_tanishi__ext01_engine_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "5d76c21a",
+     "code": "engine_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_engine_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "poor_01",
+     "paints": [
+      "poor_01",
+      "suburban_01",
+      "urban_01",
+      "poor_02"
+     ],
+     "looks": [
+      "makigai_tanishi_basic:burnt_player_01",
+      "makigai_tanishi_basic:hfs_01",
+      "makigai_tanishi_basic:player_01",
+      "makigai_tanishi_basic_burnt_01",
+      "makigai_tanishi_basic_burnt_hfs_01",
+      "makigai_tanishi_basic_cargo_01",
+      "makigai_tanishi_basic_cargo_02",
+      "makigai_tanishi_basic_cargo_03",
+      "makigai_tanishi_basic_cargo_04",
+      "makigai_tanishi_basic_player_mr_hands",
+      "makigai_tanishi_basic_poor_01",
+      "makigai_tanishi_basic_poor_02",
+      "makigai_tanishi_basic_poor_03",
+      "makigai_tanishi_basic_poor_04",
+      "makigai_tanishi_basic_poor_05",
+      "makigai_tanishi_basic_poor_06",
+      "makigai_tanishi_basic_poor_07",
+      "makigai_tanishi_basic_poor_08",
+      "makigai_tanishi_basic_poor_09",
+      "makigai_tanishi_basic_poor_10",
+      "makigai_tanishi_basic_poor_11",
+      "makigai_tanishi_basic_poor_12",
+      "makigai_tanishi_basic_poor_13",
+      "makigai_tanishi_basic_poor_14",
+      "makigai_tanishi_basic_poor_15",
+      "makigai_tanishi_basic_suburban_01",
+      "makigai_tanishi_basic_suburban_02",
+      "makigai_tanishi_basic_suburban_03",
+      "makigai_tanishi_basic_suburban_04",
+      "makigai_tanishi_basic_suburban_05",
+      "makigai_tanishi_basic_suburban_06",
+      "makigai_tanishi_basic_suburban_07",
+      "makigai_tanishi_basic_suburban_08",
+      "makigai_tanishi_basic_suburban_09",
+      "makigai_tanishi_basic_suburban_10",
+      "makigai_tanishi_basic_urban_01",
+      "makigai_tanishi_basic_urban_02",
+      "makigai_tanishi_basic_urban_03",
+      "makigai_tanishi_basic_urban_04",
+      "makigai_tanishi_basic_urban_05",
+      "makigai_tanishi_basic_urban_06",
+      "makigai_tanishi_basic_urban_07",
+      "makigai_tanishi_basic_urban_08",
+      "makigai_tanishi_basic_urban_09",
+      "makigai_tanishi_basic_urban_10"
+     ],
+     "origins": [
+      "look:burnt_player_01",
+      "look:hfs_01",
+      "look:player_01",
+      "style:makigai_tanishi_basic_cargo_01",
+      "style:makigai_tanishi_basic_cargo_02",
+      "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
+      "style:makigai_tanishi_basic_poor_01",
+      "style:makigai_tanishi_basic_poor_02",
+      "style:makigai_tanishi_basic_poor_08",
+      "style:makigai_tanishi_basic_suburban_05",
+      "style:makigai_tanishi_basic_suburban_09",
+      "style:makigai_tanishi_basic_urban_01",
+      "wreck:makigai_tanishi_basic_burnt_01",
+      "wreck:makigai_tanishi_basic_burnt_hfs_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01",
+   "label": "Front left flare",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "04f68324",
+     "code": "fl_flare_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_fl_flare_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "player_01",
+      "poor_14",
+      "poor_15",
+      "poor_12",
+      "poor_13",
+      "poor_10",
+      "poor_11",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_10",
+      "suburban_09",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_10",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_09",
+      "urban_08"
+     ],
+     "looks": [
+      "makigai_tanishi_basic:hfs_01",
+      "makigai_tanishi_basic_cargo_01",
+      "makigai_tanishi_basic_cargo_02",
+      "makigai_tanishi_basic_cargo_03",
+      "makigai_tanishi_basic_cargo_04",
+      "makigai_tanishi_basic_player_mr_hands",
+      "makigai_tanishi_basic_suburban_01",
+      "makigai_tanishi_basic_suburban_02",
+      "makigai_tanishi_basic_suburban_03",
+      "makigai_tanishi_basic_suburban_04",
+      "makigai_tanishi_basic_suburban_05",
+      "makigai_tanishi_basic_suburban_06",
+      "makigai_tanishi_basic_suburban_07",
+      "makigai_tanishi_basic_suburban_08",
+      "makigai_tanishi_basic_suburban_09",
+      "makigai_tanishi_basic_suburban_10",
+      "makigai_tanishi_basic_urban_01",
+      "makigai_tanishi_basic_urban_02",
+      "makigai_tanishi_basic_urban_03",
+      "makigai_tanishi_basic_urban_04",
+      "makigai_tanishi_basic_urban_08",
+      "makigai_tanishi_basic_urban_09",
+      "makigai_tanishi_basic_urban_10"
+     ],
+     "origins": [
+      "look:hfs_01",
+      "style:makigai_tanishi_basic_cargo_01",
+      "style:makigai_tanishi_basic_cargo_02",
+      "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
+      "style:makigai_tanishi_basic_suburban_05",
+      "style:makigai_tanishi_basic_suburban_09",
+      "style:makigai_tanishi_basic_urban_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01",
+   "label": "Front right flare",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "46e857d8",
+     "code": "fr_flare_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_fr_flare_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "player_01",
+      "poor_14",
+      "poor_15",
+      "poor_12",
+      "poor_13",
+      "poor_10",
+      "poor_11",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_10",
+      "suburban_09",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_10",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_09",
+      "urban_08"
+     ],
+     "looks": [
+      "makigai_tanishi_basic:hfs_01",
+      "makigai_tanishi_basic_cargo_01",
+      "makigai_tanishi_basic_cargo_02",
+      "makigai_tanishi_basic_cargo_03",
+      "makigai_tanishi_basic_cargo_04",
+      "makigai_tanishi_basic_player_mr_hands",
+      "makigai_tanishi_basic_suburban_01",
+      "makigai_tanishi_basic_suburban_02",
+      "makigai_tanishi_basic_suburban_03",
+      "makigai_tanishi_basic_suburban_04",
+      "makigai_tanishi_basic_suburban_05",
+      "makigai_tanishi_basic_suburban_06",
+      "makigai_tanishi_basic_suburban_07",
+      "makigai_tanishi_basic_suburban_08",
+      "makigai_tanishi_basic_suburban_09",
+      "makigai_tanishi_basic_suburban_10",
+      "makigai_tanishi_basic_urban_01",
+      "makigai_tanishi_basic_urban_02",
+      "makigai_tanishi_basic_urban_03",
+      "makigai_tanishi_basic_urban_04",
+      "makigai_tanishi_basic_urban_08",
+      "makigai_tanishi_basic_urban_09",
+      "makigai_tanishi_basic_urban_10"
+     ],
+     "origins": [
+      "look:hfs_01",
+      "style:makigai_tanishi_basic_cargo_01",
+      "style:makigai_tanishi_basic_cargo_02",
+      "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
+      "style:makigai_tanishi_basic_suburban_05",
+      "style:makigai_tanishi_basic_suburban_09",
+      "style:makigai_tanishi_basic_urban_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "8de27130",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "suburban_08",
+     "paints": [
+      "player_01",
+      "poor_14",
+      "poor_15",
+      "poor_12",
+      "poor_13",
+      "poor_10",
+      "poor_11",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_10",
+      "suburban_09",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_10",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_09",
+      "urban_08"
+     ],
+     "looks": [
+      "makigai_tanishi_basic:burnt_player_01",
+      "makigai_tanishi_basic:hfs_01",
+      "makigai_tanishi_basic:player_01",
+      "makigai_tanishi_basic_burnt_01",
+      "makigai_tanishi_basic_burnt_hfs_01",
+      "makigai_tanishi_basic_cargo_01",
+      "makigai_tanishi_basic_cargo_02",
+      "makigai_tanishi_basic_cargo_03",
+      "makigai_tanishi_basic_cargo_04",
+      "makigai_tanishi_basic_player_mr_hands",
+      "makigai_tanishi_basic_poor_01",
+      "makigai_tanishi_basic_poor_02",
+      "makigai_tanishi_basic_poor_03",
+      "makigai_tanishi_basic_poor_04",
+      "makigai_tanishi_basic_poor_05",
+      "makigai_tanishi_basic_poor_06",
+      "makigai_tanishi_basic_poor_07",
+      "makigai_tanishi_basic_poor_08",
+      "makigai_tanishi_basic_poor_09",
+      "makigai_tanishi_basic_poor_10",
+      "makigai_tanishi_basic_poor_11",
+      "makigai_tanishi_basic_poor_12",
+      "makigai_tanishi_basic_poor_13",
+      "makigai_tanishi_basic_poor_14",
+      "makigai_tanishi_basic_poor_15",
+      "makigai_tanishi_basic_suburban_01",
+      "makigai_tanishi_basic_suburban_02",
+      "makigai_tanishi_basic_suburban_03",
+      "makigai_tanishi_basic_suburban_04",
+      "makigai_tanishi_basic_suburban_05",
+      "makigai_tanishi_basic_suburban_06",
+      "makigai_tanishi_basic_suburban_07",
+      "makigai_tanishi_basic_suburban_08",
+      "makigai_tanishi_basic_suburban_09",
+      "makigai_tanishi_basic_suburban_10",
+      "makigai_tanishi_basic_urban_01",
+      "makigai_tanishi_basic_urban_02",
+      "makigai_tanishi_basic_urban_03",
+      "makigai_tanishi_basic_urban_04",
+      "makigai_tanishi_basic_urban_05",
+      "makigai_tanishi_basic_urban_06",
+      "makigai_tanishi_basic_urban_07",
+      "makigai_tanishi_basic_urban_08",
+      "makigai_tanishi_basic_urban_09",
+      "makigai_tanishi_basic_urban_10"
+     ],
+     "origins": [
+      "look:burnt_player_01",
+      "look:hfs_01",
+      "look:player_01",
+      "style:makigai_tanishi_basic_cargo_01",
+      "style:makigai_tanishi_basic_cargo_02",
+      "style:makigai_tanishi_basic_cargo_03",
+      "style:makigai_tanishi_basic_player_mr_hands",
+      "style:makigai_tanishi_basic_poor_01",
+      "style:makigai_tanishi_basic_poor_02",
+      "style:makigai_tanishi_basic_poor_08",
+      "style:makigai_tanishi_basic_suburban_05",
+      "style:makigai_tanishi_basic_suburban_09",
+      "style:makigai_tanishi_basic_urban_01",
+      "wreck:makigai_tanishi_basic_burnt_01",
+      "wreck:makigai_tanishi_basic_burnt_hfs_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_standard3_makigai_tanishi__ext01_snorkel_01",
+   "label": "Snorkel",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_standard3_makigai_tanishi__ext01_snorkel_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "21432810",
+     "code": "snorkel_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\standard\\v_standard3_makigai_tanishi\\entities\\meshes\\v_standard3_makigai_tanishi__ext01_snorkel_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "poor_01",
+      "suburban_01",
+      "urban_01"
+     ],
+     "looks": [
+      "makigai_tanishi_basic:hfs_01",
+      "makigai_tanishi_basic_player_mr_hands",
+      "makigai_tanishi_basic_poor_01",
+      "makigai_tanishi_basic_poor_02",
+      "makigai_tanishi_basic_poor_03",
+      "makigai_tanishi_basic_poor_04",
+      "makigai_tanishi_basic_poor_05",
+      "makigai_tanishi_basic_poor_06",
+      "makigai_tanishi_basic_poor_07",
+      "makigai_tanishi_basic_suburban_01",
+      "makigai_tanishi_basic_suburban_02",
+      "makigai_tanishi_basic_suburban_03",
+      "makigai_tanishi_basic_suburban_04",
+      "makigai_tanishi_basic_suburban_09",
+      "makigai_tanishi_basic_suburban_10",
+      "makigai_tanishi_basic_urban_05",
+      "makigai_tanishi_basic_urban_06",
+      "makigai_tanishi_basic_urban_07",
+      "makigai_tanishi_basic_urban_08",
+      "makigai_tanishi_basic_urban_09",
+      "makigai_tanishi_basic_urban_10"
+     ],
+     "origins": [
+      "look:hfs_01",
+      "style:makigai_tanishi_basic_player_mr_hands",
+      "style:makigai_tanishi_basic_poor_01",
+      "style:makigai_tanishi_basic_poor_02",
       "style:makigai_tanishi_basic_suburban_09",
       "style:makigai_tanishi_basic_urban_01"
      ]
@@ -3172,7 +4380,7 @@
     "style:makigai_tanishi_basic_cargo_01",
     "style:makigai_tanishi_basic_cargo_02",
     "style:makigai_tanishi_basic_cargo_03",
-    "style:makigai_tanishi_basic_suburban_01",
+    "style:makigai_tanishi_basic_player_mr_hands",
     "style:makigai_tanishi_basic_suburban_05"
    ]
   },
@@ -3458,13 +4666,28 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
   "makigai_tanishi_basic_suburban_01": {
    "app": "ep1\\vehicles\\appearances\\standard\\makigai_tanishi_basic.app",
    "app_look": "suburban_01",
-   "style": "makigai_tanishi_basic_suburban_01",
+   "style": "makigai_tanishi_basic_player_mr_hands",
    "wreck": false,
    "parts": {
     "hood_a.hood": {
@@ -3516,6 +4739,33 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -3574,6 +4824,30 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -3597,6 +4871,18 @@
     },
     "base.window.window_f": {
      "all": "v_standard3_makigai_tanishi__ext01_window_f_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -3655,13 +4941,28 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
   "makigai_tanishi_basic_suburban_02": {
    "app": "ep1\\vehicles\\appearances\\standard\\makigai_tanishi_basic.app",
    "app_look": "suburban_02",
-   "style": "makigai_tanishi_basic_suburban_01",
+   "style": "makigai_tanishi_basic_player_mr_hands",
    "wreck": false,
    "parts": {
     "hood_a.hood": {
@@ -3713,6 +5014,33 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -3771,13 +5099,28 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
   "makigai_tanishi_basic_suburban_03": {
    "app": "ep1\\vehicles\\appearances\\standard\\makigai_tanishi_basic.app",
    "app_look": "suburban_03",
-   "style": "makigai_tanishi_basic_suburban_01",
+   "style": "makigai_tanishi_basic_player_mr_hands",
    "wreck": false,
    "parts": {
     "hood_a.hood": {
@@ -3829,6 +5172,33 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -3887,6 +5257,30 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -3945,13 +5339,37 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
   "makigai_tanishi_basic_suburban_04": {
    "app": "ep1\\vehicles\\appearances\\standard\\makigai_tanishi_basic.app",
    "app_look": "suburban_04",
-   "style": "makigai_tanishi_basic_suburban_01",
+   "style": "makigai_tanishi_basic_player_mr_hands",
    "wreck": false,
    "parts": {
     "hood_a.hood": {
@@ -4003,6 +5421,33 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -4061,6 +5506,30 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -4122,6 +5591,33 @@
     },
     "base.trunk": {
      "all": "trunk_cover_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -4183,6 +5679,33 @@
     },
     "base.trunk": {
      "all": "trunk_cover_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -4241,6 +5764,30 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -4299,6 +5846,30 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -4357,6 +5928,30 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -4415,6 +6010,21 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -4473,6 +6083,30 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -4558,6 +6192,30 @@
     },
     "base.tank.gas_tank_e6425": {
      "all": "gas_tank_e6425"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -4616,6 +6274,30 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -4692,6 +6374,30 @@
     },
     "base.tank.drug_lab_tank_big_top_c": {
      "all": "gas_tank_c0615"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -4718,6 +6424,18 @@
     },
     "base.trunk": {
      "all": "trunk_cover_02"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -4776,6 +6494,21 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -4834,6 +6567,21 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -4892,6 +6640,21 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -4950,6 +6713,21 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -5005,6 +6783,18 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -5060,6 +6850,18 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -5115,6 +6917,18 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -5170,6 +6984,18 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -5228,6 +7054,18 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -5286,6 +7124,30 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -5344,6 +7206,18 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -5402,6 +7276,21 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -5460,6 +7349,33 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -5518,6 +7434,33 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -5573,6 +7516,18 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -5631,6 +7586,18 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
     }
    }
   },
@@ -5689,6 +7656,33 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
@@ -5747,13 +7741,28 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   },
   "makigai_tanishi_basic_player_mr_hands": {
    "app": "ep1\\vehicles\\appearances\\standard\\makigai_tanishi_basic.app",
    "app_look": "player_mr_hands",
-   "style": "makigai_tanishi_basic_suburban_01",
+   "style": "makigai_tanishi_basic_player_mr_hands",
    "wreck": false,
    "parts": {
     "hood_a.hood": {
@@ -5805,6 +7814,33 @@
     "window.window": {
      "fl": "v_standard3_makigai_tanishi__ext01_window_fl_01",
      "fr": "v_standard3_makigai_tanishi__ext01_window_fr_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.door_fr_mirror": {
+     "all": "door_fr_mirror"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_bl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_bl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_br_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_br_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_engine_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_engine_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fl_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fl_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fr_flare_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fr_flare_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_fuelcap_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_fuelcap_01"
+    },
+    "paint.v_standard3_makigai_tanishi__ext01_snorkel_01": {
+     "all": "v_standard3_makigai_tanishi__ext01_snorkel_01"
     }
    }
   }

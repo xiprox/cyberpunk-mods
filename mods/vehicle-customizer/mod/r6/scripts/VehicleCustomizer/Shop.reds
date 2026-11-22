@@ -53,7 +53,6 @@ public class VCShop extends ScriptableSystem {
     public let tab: Int32;
     public let styleShown: CName;
     public let slotIndex: Int32;
-    public let paintTarget: CName;
     public let kitIndex: Int32;
     public let kitPart: Int32;
     public let fine: Bool;
@@ -66,10 +65,6 @@ public class VCShop extends ScriptableSystem {
     public let garageCar: CName;
     public let viewExtra: Float;
     public let lastView: Int32;
-    // How the screen opens, chosen in the Service tab while we find what freezes the world behind it (2026-11-06):
-    // 1 the CrystalCoat picker's way exactly, 2 the picker's without blur, 3 blocking with no slow motion or blur,
-    // 4 Codeware's own in-game popup.
-    public let popupMode: Int32;
 
     public static func Get(game: GameInstance) -> ref<VCShop> {
         return GameInstance.GetScriptableSystemsContainer(game).Get(n"VehicleCustomizer.VCShop") as VCShop;
@@ -79,9 +74,7 @@ public class VCShop extends ScriptableSystem {
         this.axle = n"all";
         this.wheelPart = n"rim";
         this.kitPart = -1;
-        this.paintTarget = n"car";
         this.garagePick = n"mine";
-        this.popupMode = 1;
         this.m_settings = new VCSettings();
         VCListenToSettings(this.m_settings, true);
         GameInstance.GetCallbackSystem().RegisterCallback(n"Input/Key", this, n"OnKey");
@@ -143,8 +136,9 @@ public class VCShop extends ScriptableSystem {
             return;
         }
         this.PickTarget();
-        if !IsDefined(this.Car()) && this.tab != 5 {
-            this.tab = 6;
+        // Workshop and Garage work without a car; the others go to the Garage.
+        if !IsDefined(this.Car()) && this.tab >= 2 {
+            this.tab = 1;
         }
         let screen = new VCScreen();
         screen.SetShop(this);
@@ -265,7 +259,6 @@ public class VCShop extends ScriptableSystem {
             this.kitIndex = 0;
             this.kitPart = -1;
             this.styleShown = n"";
-            this.paintTarget = n"car";
         }
         if ArrayFindFirst(this.m_startRecords, record) < 0 {
             let text = this.Engine().GetBuildText(record);
@@ -749,8 +742,17 @@ public class VCShop extends ScriptableSystem {
             this.Say("A partner is driving it.");
             return;
         }
+        // The game calls only a car in this world's garage; one bought as a guest elsewhere may be missing (SyncGarage).
+        let engine = this.Engine();
+        if !engine.IsUnlocked(record) {
+            engine.SyncGarage("bring here");
+        }
+        if !engine.IsUnlocked(record) {
+            this.Say("The game won't call it: it isn't in this world's garage.");
+            return;
+        }
         // The call's answer isn't what happened (see Buy).
-        this.Engine().Call(record);
+        engine.Call(record);
         this.Say("On its way to you.");
     }
 

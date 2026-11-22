@@ -4,26 +4,36 @@ generated 2026-11-08
 
 STYLES (2; a style's other looks are its factory paints)
   heist_heist_01           Heist heist      1 looks
-  heist_player_01          Heist player     1 looks
+  heist_player_01          Weiler           1 looks
 WRECKS: heist_burnt_01
 
-SLOTS (8)
+SLOTS (13)
   Front bumper [bumper_front.bumper] (bumper_front): 1 options
-    bumper_f_01                                    10 paints   2 looks  [car: v_sport1_herrera_outlaw] [style: Heist heist] [style: Heist player]
+    bumper_f_01                                    10 paints   2 looks  [style: Heist heist] [style: Weiler]
   Rear bumper [bumper_back.bumper] (bumper_back): 1 options
-    bumper_b_01                                     9 paints   2 looks  [car: v_sport1_herrera_outlaw] [style: Heist heist] [style: Heist player]
+    bumper_b_01                                     9 paints   2 looks  [style: Heist heist] [style: Weiler]
   Hood [hood_a.hood] (hood_a): 1 options
-    hood_01                                         9 paints   2 looks  [car: v_sport1_herrera_outlaw] [style: Heist heist] [style: Heist player]
+    hood_01                                         9 paints   2 looks  [style: Heist heist] [style: Weiler]
   Trunk [trunk_a.trunk] (trunk_a): 1 options
-    trunk_01                                        9 paints   2 looks  [car: v_sport1_herrera_outlaw] [style: Heist heist] [style: Heist player]
+    trunk_01                                        9 paints   2 looks  [style: Heist heist] [style: Weiler]
   Interior [base.interior] (Base): 1 options
-    interior_01                                     6 paints   3 looks  [car: v_sport1_herrera_outlaw] [style: Heist heist] [style: Heist player] [wreck: heist_burnt_01]
+    interior_01                                     6 paints   3 looks  [style: Heist heist] [style: Weiler] [wreck: heist_burnt_01]
   Rims [wheel.wheel] (wheel_front_left, wheel_front_right, wheel_back_left, wheel_back_right): 2 options
-    wheel_outlaw_heist                              0 paints   1 looks  [car: v_sport1_herrera_outlaw] [style: Heist heist]
-    wheel_type66                                    0 paints   1 looks  [car: v_sport1_herrera_outlaw] [style: Heist player]
+    wheel_outlaw_heist                              0 paints   1 looks  [style: Heist heist]
+    wheel_type66                                    0 paints   1 looks  [style: Weiler]
   Doors [door.door] (door_front_left_a, door_front_right_a, door_back_left_a, door_back_right_a): 1 options
-    door_a_01 + door_01                             9 paints   2 looks  [car: v_sport1_herrera_outlaw] [style: Heist heist] [style: Heist player]
+    door_a_01 + door_01                             9 paints   2 looks  [style: Heist heist] [style: Weiler]
   Wheel (brake) [brake.wheel] (brake_front_left, brake_front_right, brake_back_left, brake_back_right): 1 options
-    wheel_center_01                                 8 paints   1 looks  [car: Cortes V5000 Valor] [style: Heist player]
+    wheel_center_01                                 8 paints   1 looks  [car: Cortes V5000 Valor] [style: Weiler]
+  Chasis [paint.chasis] (Base): 1 options
+    chassis_01                                      3 paints   3 looks  [style: Heist heist] [style: Weiler] [wreck: heist_burnt_01]
+  Engine [paint.engine] (Base): 1 options
+    engine_01                                       2 paints   3 looks  [style: Heist heist] [style: Weiler] [wreck: heist_burnt_01]
+  Fuel cap [paint.fuel_cap] (fuel_cap): 1 options
+    fuelcap_01                                      9 paints   3 looks  [style: Heist heist] [style: Weiler] [wreck: heist_burnt_01]
+  Mirror front left [paint.mirror_fl] (Base): 1 options
+    mirror_fl_a_01                                  9 paints   2 looks  [style: Heist heist] [style: Weiler]
+  Mirror front right [paint.mirror_fr] (Base): 1 options
+    mirror_fr_a_01                                  9 paints   2 looks  [style: Heist heist] [style: Weiler]
 
 KITS (0)

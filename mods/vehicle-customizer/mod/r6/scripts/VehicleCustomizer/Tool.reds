@@ -4,7 +4,7 @@
 // tabs (the car, then each part under the crosshair), Down goes into a row, Left and Right choose, Up goes back
 // (user's design). A choice goes on once it has rested half a second, so scrolling past options rebuilds nothing;
 // Enter puts it on at once, Backspace undoes. Every change goes through the shop (Shop.reds), so undo, saving and
-// co-op work as on the F7 screen. The F7 screen's Service tab hands the tool over.
+// co-op work as on the F7 screen. The F7 screen's Workshop tab hands the tool over.
 // For now the tool is a stand-in, a copy of the Kyubi (tool.yaml); our own model with a bigger screen comes next.
 // The part under the crosshair: each part's box (boxes.yaml, by its mesh's hash) carried into the world by its
 // component's transform and tested against the crosshair's ray; the nearest part wins, unless a smaller one starts
@@ -435,8 +435,7 @@ public class VCTool extends ScriptableSystem {
         return false;
     }
 
-    private static func BoxKey(part: ref<MeshComponent>) -> String {
-        let mesh = part.mesh;
+    private static func BoxKey(mesh: ResourceAsyncRef) -> String {
         let hash = ResourceAsyncRef.GetHash(mesh);
         let signed = Cast<Int64>(hash);
         return signed < 0l ? "n" + s"\(-signed)" : "p" + s"\(signed)";
@@ -529,8 +528,11 @@ public class VCTool extends ScriptableSystem {
         let ts: array<Float>;
         let sizes: array<Float>;
         for component in car.GetComponents() {
+            // A bike's frame and forks are skinned meshes, a class apart (Engine.reds, FindSkinned).
             let part = component as MeshComponent;
-            let name = IsDefined(part) ? NameToString(part.name) : "";
+            let skin = component as entSkinnedMeshComponent;
+            let isMesh = IsDefined(part) || IsDefined(skin);
+            let name = isMesh ? NameToString(component.name) : "";
             let slot: CName;
             let corner: CName;
             // A fitted add-on's part: vc_kit_<kit>_<n> (Engine.reds), its kit the name between.
@@ -542,18 +544,20 @@ public class VCTool extends ScriptableSystem {
                     kit = StringToName(StrLeft(rest, cut));
                 }
             }
-            if IsDefined(part) && part.IsEnabled() && !StrEndsWith(name, "_shadow")
+            if isMesh && component.IsEnabled() && !StrEndsWith(name, "_shadow")
                 && (IsNameValid(kit) || this.SlotOf(rows, name, slot, corner)) {
-                let box = TweakDBInterface.GetVector3Array(TDBID.Create("VehicleCustomizer.box." + VCTool.BoxKey(part)));
+                let boxKey = IsDefined(part) ? VCTool.BoxKey(part.mesh) : VCTool.BoxKey(skin.mesh);
+                let box = TweakDBInterface.GetVector3Array(TDBID.Create("VehicleCustomizer.box." + boxKey));
                 if ArraySize(box) >= 2 {
                     let size = 0.0;
-                    let t = VCTool.RayBox(origin, dir, part.GetLocalToWorld(), box[0], box[1], size);
+                    let placed = component as IPlacedComponent;
+                    let t = VCTool.RayBox(origin, dir, placed.GetLocalToWorld(), box[0], box[1], size);
                     if t >= 0.0 {
                         let tab = new VCToolTab();
                         tab.slot = slot;
                         tab.corner = corner;
                         tab.kit = kit;
-                        tab.part = part.name;
+                        tab.part = component.name;
                         if IsNameValid(kit) {
                             tab.label = "Add-on: " + VCTool.Pretty(VCData.Text(cat, "kit." + NameToString(kit) + ".code"));
                         } else if VCEngine.IsWheelSlot(cat, slot) {
@@ -762,6 +766,12 @@ public class VCTool extends ScriptableSystem {
             if ArraySize(kits) > 0 {
                 ArrayPush(this.m_kinds, n"addons");
             }
+            let extras: array<CName>;
+            let extraLabels: array<String>;
+            this.ExtraParts(cat, build, extras, extraLabels);
+            if ArraySize(extras) > 0 {
+                ArrayPush(this.m_kinds, n"extras");
+            }
             return;
         }
         // A rim: every rim (this car's own first), its paint, its width, and which wheels. A tire: every tire, the
@@ -783,7 +793,7 @@ public class VCTool extends ScriptableSystem {
             return;
         }
         let options = VCData.Names(cat, "slot." + NameToString(tab.slot) + ".options");
-        if ArraySize(options) > 0 {
+        if ArraySize(options) > 0 && !VCData.IsPaintOnly(cat, tab.slot) {
             ArrayPush(this.m_kinds, n"part");
         }
         let option = this.OptionInEffect(cat, build, tab.slot);
@@ -800,6 +810,7 @@ public class VCTool extends ScriptableSystem {
             case n"part": return "Part";
             case n"partpaint": return "Paint";
             case n"addons": return "Add-ons";
+            case n"extras": return "Extra parts";
             case n"takeoff": return "Take it off";
             case n"rim": return "Rim";
             case n"rimpaint": return "Paint";
@@ -1011,6 +1022,13 @@ public class VCTool extends ScriptableSystem {
                 ArrayPush(this.m_choiceIds, kit);
                 ArrayPush(this.m_choiceLabels, VCData.Text(cat, "kit." + NameToString(kit) + ".code"));
             }
+        } else if Equals(kind, n"extras") {
+            // As the add-ons: Enter fits one or takes it off, and browsing changes nothing.
+            let extras: array<CName>;
+            let extraLabels: array<String>;
+            this.ExtraParts(cat, build, extras, extraLabels);
+            this.m_choiceIds = extras;
+            this.m_choiceLabels = extraLabels;
         }
         let now = this.NowOf(kind, tab, cat, build);
         let k = ArrayFindFirst(this.m_choiceIds, now);
@@ -1079,6 +1097,51 @@ public class VCTool extends ScriptableSystem {
 
     private func CurrentKind() -> CName {
         return this.m_kind >= 0 && this.m_kind < ArraySize(this.m_kinds) ? this.m_kinds[this.m_kind] : n"";
+    }
+
+    // Parts this style has no place for on the car, which can't be aimed at until they're on (F7's Extra parts tab
+    // lists the same): each as "<slot>|<option>".
+    private func ExtraParts(cat: CName, build: ref<VCBuild>, out ids: array<CName>, out labels: array<String>) {
+        let look = IsNameValid(build.look) ? NameToString(build.look) : VCData.BaseLook(NameToString(this.m_car.GetCurrentAppearanceName()));
+        let style = VCData.StyleOf(cat, look);
+        for slot in VCData.Names(cat, "slots") {
+            let key = "slot." + NameToString(slot);
+            let options = VCData.Names(cat, key + ".options");
+            if ArraySize(options) > 0 && !VCEngine.IsWheelSlot(cat, slot) && !VCData.IsPaintOnly(cat, slot)
+                && !IsNameValid(VCData.StyleOption(cat, style, slot)) {
+                for option in options {
+                    ArrayPush(ids, StringToName(NameToString(slot) + "|" + NameToString(option)));
+                    ArrayPush(labels, VCData.Text(cat, key + ".label") + ": " + VCData.Text(cat, "option." + NameToString(option) + ".code"));
+                }
+            }
+        }
+    }
+
+    private func ExtraOn(id: CName) -> Bool {
+        let text = NameToString(id);
+        let cut = StrFindFirst(text, "|");
+        let build = this.Build();
+        let i = build.SlotIndex(StringToName(StrLeft(text, cut)));
+        return i >= 0 && Equals(build.options[i], StringToName(StrRight(text, StrLen(text) - cut - 1)));
+    }
+
+    private func ToggleExtra(id: CName, label: String) {
+        if !IsDefined(this.m_car) {
+            return;
+        }
+        let text = NameToString(id);
+        let cut = StrFindFirst(text, "|");
+        let slot = StringToName(StrLeft(text, cut));
+        let on = this.ExtraOn(id);
+        let shop = VCShop.Get(this.GetGameInstance());
+        shop.SetTarget(this.m_car.GetRecordID());
+        if on {
+            shop.ClearSlot(slot);
+        } else {
+            shop.ChooseOption(slot, StringToName(StrRight(text, StrLen(text) - cut - 1)), VCTool.Pretty(label));
+        }
+        this.Say(shop.Message());
+        this.m_relightAt = this.Now() + 1.2;
     }
 
     // An add-on on or off, through the shop (which keeps it for undo and says what it did).
@@ -1175,13 +1238,18 @@ public class VCTool extends ScriptableSystem {
             }
         } else {
             let addons = Equals(this.CurrentKind(), n"addons");
+            let extras = Equals(this.CurrentKind(), n"extras");
             if Equals(key, n"left") || Equals(key, n"right") {
                 this.m_choice = VCTool.Wrap(this.m_choice + (Equals(key, n"left") ? -1 : 1), ArraySize(this.m_choiceIds));
-                this.m_pending = !addons;
+                this.m_pending = !addons && !extras;
                 this.m_pendingAt = this.Now() + 0.5;
-            } else if addons && (Equals(key, n"enter") || Equals(key, n"down")) {
+            } else if (addons || extras) && (Equals(key, n"enter") || Equals(key, n"down")) {
                 if this.m_choice >= 0 && this.m_choice < ArraySize(this.m_choiceIds) {
-                    this.ToggleKit(this.m_choiceIds[this.m_choice], this.m_choiceLabels[this.m_choice]);
+                    if addons {
+                        this.ToggleKit(this.m_choiceIds[this.m_choice], this.m_choiceLabels[this.m_choice]);
+                    } else {
+                        this.ToggleExtra(this.m_choiceIds[this.m_choice], this.m_choiceLabels[this.m_choice]);
+                    }
                 }
             } else if Equals(key, n"enter") || Equals(key, n"down") {
                 this.m_pending = false;
@@ -1233,7 +1301,7 @@ public class VCTool extends ScriptableSystem {
             return -1;
         }
         let kind = this.m_kinds[this.m_kind];
-        if Equals(kind, n"addons") {
+        if Equals(kind, n"addons") || Equals(kind, n"extras") {
             return -1;
         }
         let now = this.NowOf(kind, tab, this.Catalog(), this.Build());
@@ -1257,7 +1325,7 @@ public class VCTool extends ScriptableSystem {
             }
             return "Left / Right  what      Down  choose      Up  back";
         }
-        if Equals(this.CurrentKind(), n"addons") {
+        if Equals(this.CurrentKind(), n"addons") || Equals(this.CurrentKind(), n"extras") {
             return "Left / Right  browse      Enter  on / off      Up  back      Backspace  undo";
         }
         if Equals(this.CurrentKind(), n"axles") {
@@ -1368,7 +1436,7 @@ public class VCTool extends ScriptableSystem {
         return text;
     }
 
-    private static func HudRow(parent: ref<inkCompoundWidget>, name: CName, x: Float, y: Float) -> ref<inkHorizontalPanel> {
+    public static func HudRow(parent: ref<inkCompoundWidget>, name: CName, x: Float, y: Float) -> ref<inkHorizontalPanel> {
         let row = new inkHorizontalPanel();
         row.SetName(name);
         row.SetAnchor(inkEAnchor.TopLeft);
@@ -1454,7 +1522,7 @@ public class VCTool extends ScriptableSystem {
     }
 
     // A row of items: rebuilt only when its labels change; the chosen one bright, all dimmer when it isn't your row.
-    private func FillRow(row: wref<inkHorizontalPanel>, all: array<String>, allChosen: Int32, active: Bool, key: String) -> String {
+    public static func FillRow(row: wref<inkHorizontalPanel>, all: array<String>, allChosen: Int32, active: Bool, key: String) -> String {
         if !IsDefined(row) {
             return key;
         }
@@ -1515,17 +1583,17 @@ public class VCTool extends ScriptableSystem {
         }
         // Rows 1 and 2.
         let none: array<String>;
-        this.m_hudTabsKey = this.FillRow(this.m_hudTabs, hasCar ? this.TabLabels() : none, this.m_tab, this.m_row == 0, this.m_hudTabsKey);
+        this.m_hudTabsKey = VCTool.FillRow(this.m_hudTabs, hasCar ? this.TabLabels() : none, this.m_tab, this.m_row == 0, this.m_hudTabsKey);
         let kinds = this.m_row >= 1 ? this.KindLabels() : none;
-        this.m_hudKindsKey = this.FillRow(this.m_hudKinds, kinds, this.m_row >= 1 ? this.m_kind : -1, this.m_row == 1, this.m_hudKindsKey);
+        this.m_hudKindsKey = VCTool.FillRow(this.m_hudKinds, kinds, this.m_row >= 1 ? this.m_kind : -1, this.m_row == 1, this.m_hudKindsKey);
         // Row 3: the choice, how many, whether it's fitted.
         if this.m_row == 2 && ArraySize(this.m_choiceIds) > 0 {
             let label = VCTool.Pretty(this.m_choiceLabels[this.m_choice]);
             this.m_hudChoice.SetText("<  " + label + "  >");
             this.m_hudChoice.SetTintColor(new HDRColor(0.95, 1.0, 1.0, 1.0));
             let position = s"\(this.m_choice + 1) / \(ArraySize(this.m_choiceIds))";
-            if Equals(this.CurrentKind(), n"addons") {
-                let on = this.KitOn(this.m_choiceIds[this.m_choice]);
+            if Equals(this.CurrentKind(), n"addons") || Equals(this.CurrentKind(), n"extras") {
+                let on = Equals(this.CurrentKind(), n"addons") ? this.KitOn(this.m_choiceIds[this.m_choice]) : this.ExtraOn(this.m_choiceIds[this.m_choice]);
                 this.m_hudCount.SetText((on ? "On   " : "Off   ") + position);
                 this.m_hudCount.SetOpacity(on ? 1.0 : 0.55);
             } else {

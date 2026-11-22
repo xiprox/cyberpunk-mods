@@ -22,6 +22,9 @@
    "looks": [
     "mizutani_shion_nomad__technical_01"
    ],
+   "look_labels": {
+    "mizutani_shion_nomad__technical_01": "Technical"
+   },
    "options": {
     "bumper_front.bumper": "3706d92d",
     "bumper_back.bumper": "d40145c3",
@@ -36,7 +39,9 @@
     "door.door": "7cc90b9f",
     "door_c.door": "90df2563",
     "rotor_a.body": "0f7894ac",
-    "window.window": "1d744f29"
+    "window.window": "1d744f29",
+    "paint.chassis": "859e9a0f",
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": "eb325903"
    },
    "kits": [
     "nomad_0992",
@@ -1407,7 +1412,7 @@
     {
      "id": "71c129f5",
      "code": "door_a_01",
-     "vehicle": "Shion MZ1",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\sport\\v_sport2_mizutani_shion\\entities\\meshes\\v_sport2_mizutani_shion__ext01_door_fl_a_01.mesh",
       "fr": "base\\vehicles\\sport\\v_sport2_mizutani_shion\\entities\\meshes\\v_sport2_mizutani_shion__ext01_door_fr_a_01.mesh"
@@ -1587,7 +1592,7 @@
     {
      "id": "90df2563",
      "code": "door_c_01",
-     "vehicle": "Shion MZ1",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\sport\\v_sport2_mizutani_shion\\entities\\meshes\\v_sport2_mizutani_shion__ext01_door_fl_c_01.mesh",
       "fr": "base\\vehicles\\sport\\v_sport2_mizutani_shion\\entities\\meshes\\v_sport2_mizutani_shion__ext01_door_fr_c_01.mesh"
@@ -1843,6 +1848,233 @@
       "wraiths_01",
       "deathrace_01",
       "player_01"
+     ],
+     "looks": [
+      "mizutani_shion_nomad:aldecados_01",
+      "mizutani_shion_nomad:aldecados_02",
+      "mizutani_shion_nomad:aldecados_02_missiles",
+      "mizutani_shion_nomad:aldecados_03",
+      "mizutani_shion_nomad:aldecados_03_missiles",
+      "mizutani_shion_nomad:aldecados_04",
+      "mizutani_shion_nomad:aldecados_05",
+      "mizutani_shion_nomad:aldecados_05_missiles",
+      "mizutani_shion_nomad:deathrace_01",
+      "mizutani_shion_nomad:player_01",
+      "mizutani_shion_nomad:player_01_missiles",
+      "mizutani_shion_nomad:player_02",
+      "mizutani_shion_nomad:wraiths_01",
+      "mizutani_shion_nomad:wraiths_02",
+      "mizutani_shion_nomad:wraiths_02_missiles",
+      "mizutani_shion_nomad:wraiths_03",
+      "mizutani_shion_nomad:wraiths_03_missiles",
+      "mizutani_shion_nomad:wraiths_04",
+      "mizutani_shion_nomad:wraiths_05",
+      "mizutani_shion_nomad:wraiths_05_missiles",
+      "mizutani_shion_nomad__technical_01"
+     ],
+     "origins": [
+      "look:aldecados_01",
+      "look:aldecados_02",
+      "look:aldecados_02_missiles",
+      "look:aldecados_03",
+      "look:aldecados_03_missiles",
+      "look:aldecados_04",
+      "look:aldecados_05",
+      "look:aldecados_05_missiles",
+      "look:deathrace_01",
+      "look:player_01",
+      "look:player_01_missiles",
+      "look:player_02",
+      "look:wraiths_01",
+      "look:wraiths_02",
+      "look:wraiths_02_missiles",
+      "look:wraiths_03",
+      "look:wraiths_03_missiles",
+      "look:wraiths_04",
+      "look:wraiths_05",
+      "look:wraiths_05_missiles",
+      "style:technical_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.chassis",
+   "label": "Chassis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chassis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "859e9a0f",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_mizutani_shion_nomad\\entities\\meshes\\v_sport2_mizutani_shion_nomad__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "aldecados_02",
+     "paints": [
+      "aldecados_01",
+      "wraiths_01",
+      "deathrace_01",
+      "aldecados_02",
+      "aldecados_03",
+      "aldecados_04"
+     ],
+     "looks": [
+      "mizutani_shion_nomad:aldecados_01",
+      "mizutani_shion_nomad:aldecados_02",
+      "mizutani_shion_nomad:aldecados_02_missiles",
+      "mizutani_shion_nomad:aldecados_03",
+      "mizutani_shion_nomad:aldecados_03_missiles",
+      "mizutani_shion_nomad:aldecados_04",
+      "mizutani_shion_nomad:aldecados_05",
+      "mizutani_shion_nomad:aldecados_05_missiles",
+      "mizutani_shion_nomad:burnt_01",
+      "mizutani_shion_nomad:deathrace_01",
+      "mizutani_shion_nomad:player_01",
+      "mizutani_shion_nomad:player_01_missiles",
+      "mizutani_shion_nomad:player_02",
+      "mizutani_shion_nomad:wraiths_01",
+      "mizutani_shion_nomad:wraiths_02",
+      "mizutani_shion_nomad:wraiths_02_missiles",
+      "mizutani_shion_nomad:wraiths_03",
+      "mizutani_shion_nomad:wraiths_03_missiles",
+      "mizutani_shion_nomad:wraiths_04",
+      "mizutani_shion_nomad:wraiths_05",
+      "mizutani_shion_nomad:wraiths_05_missiles",
+      "mizutani_shion_nomad__technical_01",
+      "mizutani_shion_nomad__technical_burnt_01"
+     ],
+     "origins": [
+      "look:aldecados_01",
+      "look:aldecados_02",
+      "look:aldecados_02_missiles",
+      "look:aldecados_03",
+      "look:aldecados_03_missiles",
+      "look:aldecados_04",
+      "look:aldecados_05",
+      "look:aldecados_05_missiles",
+      "look:burnt_01",
+      "look:deathrace_01",
+      "look:player_01",
+      "look:player_01_missiles",
+      "look:player_02",
+      "look:wraiths_01",
+      "look:wraiths_02",
+      "look:wraiths_02_missiles",
+      "look:wraiths_03",
+      "look:wraiths_03_missiles",
+      "look:wraiths_04",
+      "look:wraiths_05",
+      "look:wraiths_05_missiles",
+      "style:technical_01",
+      "wreck:technical_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01",
+   "label": "Door mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "eb325903",
+     "code": "door_mirror_fl_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_mizutani_shion\\entities\\meshes\\v_sport2_mizutani_shion__ext01_door_mirror_fl_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "carbon",
+     "paints": [
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "tygerclaws_01",
+      "tygerclaws_02",
+      "tygerclaws_03",
+      "tygerclaws_04",
+      "tygerclaws_02_glass",
+      "urban_blackhole",
+      "carbon",
+      "targa_red",
+      "targa_black",
+      "targa_01",
+      "targa_blue",
+      "takemura_01"
      ],
      "looks": [
       "mizutani_shion_nomad:aldecados_01",
@@ -3107,6 +3339,9 @@
     },
     "base.window": {
      "all": "window_f"
+    },
+    "paint.chassis": {
+     "all": "chassis"
     }
    }
   },
@@ -3174,6 +3409,12 @@
     },
     "base.trunk": {
      "all": "spoiler_01"
+    },
+    "paint.chassis": {
+     "all": "chassis"
+    },
+    "paint.v_sport2_mizutani_shion__ext01_door_mirror_fl_01": {
+     "all": "v_sport2_mizutani_shion__ext01_door_mirror_fl_01"
     }
    }
   }

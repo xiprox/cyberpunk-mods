@@ -19,17 +19,22 @@
   {
    "id": "militech_behemoth_basic_arasaka",
    "code": "militech_behemoth_basic_arasaka",
-   "label": "Militech behemoth basic arasaka",
+   "label": "Arasaka",
    "base_look": "militech_behemoth_basic_arasaka",
    "looks": [
     "militech_behemoth_basic_arasaka"
    ],
+   "look_labels": {
+    "militech_behemoth_basic_arasaka": "Arasaka"
+   },
    "options": {
     "bumper_front.bumper": "898a991b",
     "base.body": "c7542498",
     "wheel.wheel": "e7a9a83d",
     "door.door": "a814e36d",
-    "wheel_b.wheel": "9e7866b2"
+    "wheel_b.wheel": "9e7866b2",
+    "paint.container_01": "3e844bf5",
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": "02457e88"
    },
    "kits": [
     "militech_51c3"
@@ -38,36 +43,48 @@
   {
    "id": "militech_behemoth_basic_base_01",
    "code": "militech_behemoth_basic_base_01",
-   "label": "Militech behemoth basic base",
+   "label": "Base",
    "base_look": "militech_behemoth_basic_base_01",
    "looks": [
     "militech_behemoth_basic_base_01",
     "militech_behemoth_basic_camo_01",
     "militech_behemoth_basic_brown_01"
    ],
+   "look_labels": {
+    "militech_behemoth_basic_base_01": "Base",
+    "militech_behemoth_basic_camo_01": "Camo",
+    "militech_behemoth_basic_brown_01": "Brown"
+   },
    "options": {
     "bumper_front.bumper": "898a991b",
     "base.body": "c7542498",
     "wheel.wheel": "f893e03f",
     "door.door": "a814e36d",
-    "wheel_b.wheel": "9e7866b2"
+    "wheel_b.wheel": "9e7866b2",
+    "paint.container_01": "3e844bf5",
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": "02457e88"
    },
    "kits": []
   },
   {
    "id": "militech_behemoth_basic_border_patrol_01",
    "code": "militech_behemoth_basic_border_patrol_01",
-   "label": "Militech behemoth basic border patrol",
+   "label": "Border patrol",
    "base_look": "militech_behemoth_basic_border_patrol_01",
    "looks": [
     "militech_behemoth_basic_border_patrol_01"
    ],
+   "look_labels": {
+    "militech_behemoth_basic_border_patrol_01": "Border patrol"
+   },
    "options": {
     "bumper_front.bumper": "898a991b",
     "base.body": "c7542498",
     "wheel.wheel": "f893e03f",
     "door.door": "a814e36d",
-    "wheel_b.wheel": "9e7866b2"
+    "wheel_b.wheel": "9e7866b2",
+    "paint.container_01": "3e844bf5",
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": "02457e88"
    },
    "kits": [
     "militech_f0d8"
@@ -76,17 +93,22 @@
   {
    "id": "militech_behemoth_basic_kang_tao",
    "code": "militech_behemoth_basic_kang_tao",
-   "label": "Militech behemoth basic kang tao",
+   "label": "Kang tao",
    "base_look": "militech_behemoth_basic_kang_tao",
    "looks": [
     "militech_behemoth_basic_kang_tao"
    ],
+   "look_labels": {
+    "militech_behemoth_basic_kang_tao": "Kang tao"
+   },
    "options": {
     "bumper_front.bumper": "898a991b",
     "base.body": "c7542498",
     "wheel.wheel": "f893e03f",
     "door.door": "a814e36d",
-    "wheel_b.wheel": "9e7866b2"
+    "wheel_b.wheel": "9e7866b2",
+    "paint.container_01": "3e844bf5",
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": "02457e88"
    },
    "kits": [
     "militech_51c3"
@@ -130,7 +152,7 @@
     {
      "id": "898a991b",
      "code": "bumper_f_01",
-     "vehicle": "v_utility4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_bumper_f_01.mesh"
      },
@@ -204,7 +226,7 @@
     {
      "id": "c7542498",
      "code": "body_01",
-     "vehicle": "v_utility4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "all": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_body_01.mesh"
      },
@@ -320,7 +342,7 @@
     {
      "id": "f893e03f",
      "code": "wheel_03 + wheel_04",
-     "vehicle": "v_utility4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_wheel_fl_03.mesh",
       "fr": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_wheel_fl_03.mesh",
@@ -351,7 +373,7 @@
     {
      "id": "b425ef4d",
      "code": "wheel_01",
-     "vehicle": "v_utility4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_wheel_fl_01.mesh",
       "fr": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_wheel_fl_01.mesh",
@@ -374,7 +396,7 @@
     {
      "id": "e7a9a83d",
      "code": "wheel_04",
-     "vehicle": "v_utility4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_wheel_fl_04.mesh",
       "fr": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_wheel_fl_04.mesh",
@@ -442,7 +464,7 @@
     {
      "id": "a814e36d",
      "code": "door_01",
-     "vehicle": "v_utility4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "fl": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_door_fl_01.mesh",
       "fr": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_door_fr_01.mesh"
@@ -532,7 +554,7 @@
     {
      "id": "9e7866b2",
      "code": "wheel_04",
-     "vehicle": "v_utility4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_wheel_fl_04.mesh",
       "br": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_wheel_fl_04.mesh"
@@ -563,7 +585,7 @@
     {
      "id": "32846298",
      "code": "wheel_01",
-     "vehicle": "v_utility4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "bl": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_wheel_fl_01.mesh",
       "br": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_wheel_fl_01.mesh"
@@ -579,6 +601,145 @@
      ],
      "origins": [
       "look:default"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.container_01",
+   "label": "Container",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "container_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "3e844bf5",
+     "code": "container_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_container_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "brown_01",
+     "paints": [
+      "kang_tao",
+      "brown_01",
+      "camo_01",
+      "border_patrol_01"
+     ],
+     "looks": [
+      "militech_behemoth_basic:default",
+      "militech_behemoth_basic_arasaka",
+      "militech_behemoth_basic_base_01",
+      "militech_behemoth_basic_border_patrol_01",
+      "militech_behemoth_basic_brown_01",
+      "militech_behemoth_basic_burnt_01",
+      "militech_behemoth_basic_camo_01",
+      "militech_behemoth_basic_kang_tao"
+     ],
+     "origins": [
+      "look:default",
+      "style:militech_behemoth_basic_arasaka",
+      "style:militech_behemoth_basic_base_01",
+      "style:militech_behemoth_basic_border_patrol_01",
+      "style:militech_behemoth_basic_kang_tao",
+      "wreck:militech_behemoth_basic_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01",
+   "label": "Cargo parts",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_utility4_militech_behemoth__ext01_cargo_parts_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "02457e88",
+     "code": "cargo_parts_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\utility\\v_utility4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_cargo_parts_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "brown_01",
+     "paints": [
+      "brown_01",
+      "camo_01",
+      "border_patrol_01"
+     ],
+     "looks": [
+      "militech_behemoth_basic:default",
+      "militech_behemoth_basic_arasaka",
+      "militech_behemoth_basic_base_01",
+      "militech_behemoth_basic_border_patrol_01",
+      "militech_behemoth_basic_brown_01",
+      "militech_behemoth_basic_burnt_01",
+      "militech_behemoth_basic_camo_01",
+      "militech_behemoth_basic_kang_tao"
+     ],
+     "origins": [
+      "look:default",
+      "style:militech_behemoth_basic_arasaka",
+      "style:militech_behemoth_basic_base_01",
+      "style:militech_behemoth_basic_border_patrol_01",
+      "style:militech_behemoth_basic_kang_tao",
+      "wreck:militech_behemoth_basic_burnt_01"
      ]
     }
    ]
@@ -762,6 +923,12 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.container_01": {
+     "all": "container_01"
+    },
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": {
+     "all": "v_utility4_militech_behemoth__ext01_cargo_parts_01"
     }
    }
   },
@@ -810,6 +977,12 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.container_01": {
+     "all": "container_01"
+    },
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": {
+     "all": "v_utility4_militech_behemoth__ext01_cargo_parts_01"
     }
    }
   },
@@ -858,6 +1031,12 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.container_01": {
+     "all": "container_01"
+    },
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": {
+     "all": "v_utility4_militech_behemoth__ext01_cargo_parts_01"
     }
    }
   },
@@ -886,6 +1065,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.container_01": {
+     "all": "container_01"
+    },
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": {
+     "all": "v_utility4_militech_behemoth__ext01_cargo_parts_01"
     }
    }
   },
@@ -934,6 +1119,12 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.container_01": {
+     "all": "container_01"
+    },
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": {
+     "all": "v_utility4_militech_behemoth__ext01_cargo_parts_01"
     }
    }
   },
@@ -982,6 +1173,12 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.container_01": {
+     "all": "container_01"
+    },
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": {
+     "all": "v_utility4_militech_behemoth__ext01_cargo_parts_01"
     }
    }
   },
@@ -1030,6 +1227,12 @@
      "fr": "tire_01_fr_a",
      "bl": "tire_01_bl_a",
      "br": "tire_01_br_a"
+    },
+    "paint.container_01": {
+     "all": "container_01"
+    },
+    "paint.v_utility4_militech_behemoth__ext01_cargo_parts_01": {
+     "all": "v_utility4_militech_behemoth__ext01_cargo_parts_01"
     }
    }
   }

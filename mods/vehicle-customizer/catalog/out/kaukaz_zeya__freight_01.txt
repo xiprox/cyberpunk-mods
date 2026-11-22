@@ -8,7 +8,7 @@ STYLES (1; a style's other looks are its factory paints)
                                             kits: kit_sticker_body_interior
 WRECKS: zeya_burnt_freight_01
 
-SLOTS (5)
+SLOTS (6)
   Body: main [base.body] (Base): 1 options
     body_01                                         6 paints  30 looks  [look: default] [look: zeya_barrels_01] [look: zeya_barrels_02] [look: zeya_barrels_03] [look: zeya_basic_01] ...
   Body: bed [base.body.bed] (Base): 1 options
@@ -19,6 +19,8 @@ SLOTS (5)
     tire_01                                         2 paints  25 looks  [look: default] [look: zeya_barrels_01] [look: zeya_barrels_02] [look: zeya_barrels_03] [look: zeya_basic_01] ...
   Doors [door.door] (door_front_left_a, door_front_right_a): 1 options
     door_01                                         6 paints  25 looks  [look: default] [look: zeya_barrels_01] [look: zeya_barrels_02] [look: zeya_barrels_03] [look: zeya_basic_01] ...
+  Freight c [paint.freight_c] (Base): 1 options
+    payload_freight_c                               4 paints   5 looks  [style: Zeya freight] [wreck: zeya_burnt_freight_01]
 
 KITS (3)
   kit_kurtz_body                                 3 parts   3 looks  [look: zeya_kurtz_1] [look: zeya_kurtz_2] [look: zeya_kurtz_3]

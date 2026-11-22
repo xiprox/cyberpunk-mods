@@ -23,6 +23,9 @@
    "looks": [
     "chevalier_thrax__basic_6th_street_01"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_6th_street_01": "6th Street"
+   },
    "options": {
     "bumper_front.bumper": "8c29b058",
     "bumper_back.bumper": "4d7dcd52",
@@ -37,7 +40,8 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "1841557d",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "6th_street_4736",
@@ -55,6 +59,9 @@
    "looks": [
     "chevalier_thrax__basic_combat_cab_01"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_combat_cab_01": "Combat cab"
+   },
    "options": {
     "bumper_front.bumper": "8c29b058",
     "bumper_back.bumper": "4d7dcd52",
@@ -69,7 +76,8 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "1841557d",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "6th_street_1634",
@@ -86,6 +94,9 @@
    "looks": [
     "chevalier_thrax__basic_deathrace_01"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_deathrace_01": "Deathrace"
+   },
    "options": {
     "bumper_front.bumper": "8c29b058",
     "bumper_back.bumper": "4d7dcd52",
@@ -100,7 +111,8 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "132977e5",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "6th_street_4736",
@@ -117,6 +129,9 @@
    "looks": [
     "chevalier_thrax__basic_maelstrom_01"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_maelstrom_01": "Maelstrom"
+   },
    "options": {
     "bumper_front.bumper": "8c29b058",
     "bumper_back.bumper": "4d7dcd52",
@@ -131,7 +146,8 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "1841557d",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "maelstrom_4d97",
@@ -149,6 +165,11 @@
     "chevalier_thrax__basic_poor_02",
     "chevalier_thrax__basic_poor_03"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_poor_01": "Poor",
+    "chevalier_thrax__basic_poor_02": "Poor 02",
+    "chevalier_thrax__basic_poor_03": "Poor 03"
+   },
    "options": {
     "bumper_front.bumper": "8c29b058",
     "bumper_back.bumper": "4d7dcd52",
@@ -163,7 +184,8 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "05e3e9fd",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "sticker_aef3"
@@ -184,6 +206,16 @@
     "chevalier_thrax__basic_suburban_07",
     "chevalier_thrax__basic_mafia_01"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_suburban_01": "Suburban",
+    "chevalier_thrax__basic_suburban_02": "Suburban 02",
+    "chevalier_thrax__basic_suburban_03": "Suburban 03",
+    "chevalier_thrax__basic_suburban_04": "Suburban 04",
+    "chevalier_thrax__basic_suburban_05": "Suburban 05",
+    "chevalier_thrax__basic_suburban_06": "Suburban 06",
+    "chevalier_thrax__basic_suburban_07": "Suburban 07",
+    "chevalier_thrax__basic_mafia_01": "Mafia"
+   },
    "options": {
     "bumper_front.bumper": "8c29b058",
     "bumper_back.bumper": "4d7dcd52",
@@ -198,21 +230,26 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "1841557d",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "sticker_aef3"
    ]
   },
   {
-   "id": "urban_01",
-   "code": "urban_01",
-   "label": "Urban",
-   "base_look": "chevalier_thrax__basic_urban_01",
+   "id": "player_01",
+   "code": "player_01",
+   "label": "Thrax 388 Jefferson",
+   "base_look": "chevalier_thrax__basic_player_01",
    "looks": [
-    "chevalier_thrax__basic_urban_01",
-    "chevalier_thrax__basic_player_01"
+    "chevalier_thrax__basic_player_01",
+    "chevalier_thrax__basic_urban_01"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_player_01": "Thrax 388 Jefferson",
+    "chevalier_thrax__basic_urban_01": "Urban"
+   },
    "options": {
     "bumper_front.bumper": "8c29b058",
     "bumper_back.bumper": "4d7dcd52",
@@ -227,7 +264,8 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "132977e5",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "sticker_aef3"
@@ -241,6 +279,9 @@
    "looks": [
     "chevalier_thrax__basic_valentinos_01"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_valentinos_01": "Valentinos"
+   },
    "options": {
     "bumper_front.bumper": "8c29b058",
     "bumper_back.bumper": "4d7dcd52",
@@ -255,7 +296,8 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "1841557d",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "6th_street_9eb2",
@@ -272,6 +314,9 @@
    "looks": [
     "chevalier_thrax__basic_valentinos_02"
    ],
+   "look_labels": {
+    "chevalier_thrax__basic_valentinos_02": "Valentinos 02"
+   },
    "options": {
     "bumper_front.bumper": "8c29b058",
     "bumper_back.bumper": "4d7dcd52",
@@ -286,7 +331,8 @@
     "wheel.tire": "983820d8",
     "wheel.wheel": "132977e5",
     "door.door": "4d871d67",
-    "window.window": "254a2a0d"
+    "window.window": "254a2a0d",
+    "paint.fuel_cap": "4b2d63dd"
    },
    "kits": [
     "sticker_aef3",
@@ -399,9 +445,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02"
      ]
@@ -508,9 +554,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02"
      ]
@@ -619,9 +665,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02"
      ]
@@ -732,9 +778,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02"
      ]
@@ -848,9 +894,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02",
       "wreck:burnt_01"
@@ -940,9 +986,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02",
       "wreck:burnt_01"
@@ -1105,9 +1151,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02",
       "wreck:burnt_01"
@@ -1220,9 +1266,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02",
       "wreck:burnt_01"
@@ -1317,9 +1363,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02",
       "wreck:burnt_01"
@@ -1414,9 +1460,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02",
       "wreck:burnt_01"
@@ -1559,9 +1605,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02"
      ]
@@ -1720,7 +1766,7 @@
      ],
      "origins": [
       "style:deathrace_01",
-      "style:urban_01",
+      "style:player_01",
       "style:valentinos_02"
      ]
     },
@@ -1926,9 +1972,9 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02"
      ]
@@ -2113,11 +2159,184 @@
       "style:combat_cab_01",
       "style:deathrace_01",
       "style:maelstrom_01",
+      "style:player_01",
       "style:poor_01",
       "style:suburban_01",
-      "style:urban_01",
       "style:valentinos_01",
       "style:valentinos_02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "4b2d63dd",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_chevalier_thrax\\entities\\meshes\\v_standard2_chevalier_thrax__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "combat_cab_01",
+     "paints": [
+      "valentinos_01",
+      "valentinos_02",
+      "6th_street_black_01",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "rich_01",
+      "maelstrom_red_01",
+      "maelstrom_01",
+      "6th_street_grey_01",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_01",
+      "urban_02",
+      "combat_cab_01",
+      "deathrace_01"
+     ],
+     "looks": [
+      "chevalier_thrax__basic:burnt_01",
+      "chevalier_thrax__basic:default",
+      "chevalier_thrax__basic:mq304",
+      "chevalier_thrax__basic:scavenger_01",
+      "chevalier_thrax__basic:scavenger_02",
+      "chevalier_thrax__basic_6th_street_01",
+      "chevalier_thrax__basic_burnt_01",
+      "chevalier_thrax__basic_combat_cab_01",
+      "chevalier_thrax__basic_deathrace_01",
+      "chevalier_thrax__basic_maelstrom_01",
+      "chevalier_thrax__basic_mafia_01",
+      "chevalier_thrax__basic_player_01",
+      "chevalier_thrax__basic_poor_01",
+      "chevalier_thrax__basic_poor_02",
+      "chevalier_thrax__basic_poor_03",
+      "chevalier_thrax__basic_suburban_01",
+      "chevalier_thrax__basic_suburban_02",
+      "chevalier_thrax__basic_suburban_03",
+      "chevalier_thrax__basic_suburban_04",
+      "chevalier_thrax__basic_suburban_05",
+      "chevalier_thrax__basic_suburban_06",
+      "chevalier_thrax__basic_suburban_07",
+      "chevalier_thrax__basic_urban_01",
+      "chevalier_thrax__basic_valentinos_01",
+      "chevalier_thrax__basic_valentinos_02",
+      "chevalier_thrax__dex_limo:default",
+      "chevalier_thrax__dex_limo:q001_dex_limo"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:default",
+      "look:mq304",
+      "look:q001_dex_limo",
+      "look:scavenger_01",
+      "look:scavenger_02",
+      "style:6th_street_01",
+      "style:combat_cab_01",
+      "style:deathrace_01",
+      "style:maelstrom_01",
+      "style:player_01",
+      "style:poor_01",
+      "style:suburban_01",
+      "style:valentinos_01",
+      "style:valentinos_02",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.v_standard2_chevalier_thrax__ext01_cage_01",
+   "label": "Cage",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "v_standard2_chevalier_thrax__ext01_cage_01"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "6a85b86e",
+     "code": "junk_enginebay_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard2_archer_quartz\\entities\\meshes\\v_standard2_archer_quartz__ext01_junk_enginebay_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent",
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "color_02",
+     "paints": [
+      "color_02",
+      "color_03"
+     ],
+     "looks": [
+      "chevalier_thrax__basic:scavenger_02"
+     ],
+     "origins": [
+      "look:scavenger_02"
      ]
     }
    ]
@@ -3046,9 +3265,9 @@
     "style:combat_cab_01",
     "style:deathrace_01",
     "style:maelstrom_01",
+    "style:player_01",
     "style:poor_01",
     "style:suburban_01",
-    "style:urban_01",
     "style:valentinos_01",
     "style:valentinos_02",
     "wreck:burnt_01"
@@ -3489,13 +3708,16 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "chevalier_thrax__basic_urban_01": {
    "app": "base\\vehicles\\appearances\\standard\\chevalier_thrax__basic.app",
    "app_look": "urban_01",
-   "style": "urban_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -3554,6 +3776,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3619,13 +3844,16 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
   "chevalier_thrax__basic_player_01": {
    "app": "base\\vehicles\\appearances\\standard\\chevalier_thrax__basic.app",
    "app_look": "player_01",
-   "style": "urban_01",
+   "style": "player_01",
    "wreck": false,
    "parts": {
     "base.window": {
@@ -3684,6 +3912,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3749,6 +3980,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3814,6 +4048,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3879,6 +4116,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3944,6 +4184,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4009,6 +4252,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4074,6 +4320,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4139,6 +4388,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4204,6 +4456,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4269,6 +4524,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4334,6 +4592,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4405,6 +4666,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4470,6 +4734,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4535,6 +4802,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4600,6 +4870,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4671,6 +4944,9 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -4700,6 +4976,9 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

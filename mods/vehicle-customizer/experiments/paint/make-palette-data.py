@@ -13,10 +13,13 @@ def slug(text):
 
 
 with open(os.path.join(ROOT, "catalog", "shop-palette.json"), encoding="utf-8") as f:
-    groups = json.load(f)["groups"]
+    palette = json.load(f)
+groups = palette["groups"]
 
 lines = ["# Written by experiments/paint/make-palette-data.py; don't edit by hand.",
-         "VehicleCustomizer.shop.groups: [ " + ", ".join(f'n"{slug(g["name"])}"' for g in groups) + " ]"]
+         "VehicleCustomizer.shop.groups: [ " + ", ".join(f'n"{slug(g["name"])}"' for g in groups) + " ]",
+         "VehicleCustomizer.shop.finishes: [ " + ", ".join(f'n"{f["id"]}"' for f in palette["finishes"]) + " ]",
+         "VehicleCustomizer.shop.finishLabels: [ " + ", ".join(f'"{f["label"]}"' for f in palette["finishes"]) + " ]"]
 for group in groups:
     key = "VehicleCustomizer.shop.group." + slug(group["name"])
     names = [name for name, _hex in group["colours"]]

@@ -2,16 +2,20 @@
 VehicleCustomizer.militech_hellhound__basic_01_ep1.label: "Hellhound"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.entity: r"ep1\vehicles\standard\v_standard3_militech_hellhound__basic_01.ent"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.apps: [ r"ep1\vehicles\appearances\standard\militech_hellhound__basic.app" ]
-VehicleCustomizer.militech_hellhound__basic_01_ep1.styles: [ n"max_tac_01" ]
-VehicleCustomizer.militech_hellhound__basic_01_ep1.slots: [ n"hood_a.hood", n"trunk_a.trunk", n"base.body", n"base.interior", n"base.window", n"wheel.tire", n"wheel.wheel", n"door.door", n"hatch_door.door", n"wheel_b.tire", n"wheel_b.wheel" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.styles: [ n"player_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slots: [ n"hood_a.hood", n"trunk_a.trunk", n"base.body", n"base.interior", n"base.window", n"wheel.tire", n"wheel.wheel", n"door.door", n"hatch_door.door", n"wheel_b.tire", n"wheel_b.wheel", n"paint.door_bl_b", n"paint.door_br_b", n"paint.door_fl_b", n"paint.door_fr_b", n"paint.doorstep_l_01", n"paint.doorstep_r_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kits: [ n"militech_9237", n"police_eb73", n"police_dd2a" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.wrecks: [ n"militech_hellhound__basic_burnt" ]
-VehicleCustomizer.militech_hellhound__basic_01_ep1.style.max_tac_01.code: "max_tac_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.style.max_tac_01.label: "Max tac"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.style.max_tac_01.base: n"militech_hellhound__basic_max_tac_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.style.max_tac_01.looks: [ n"militech_hellhound__basic_max_tac_01", n"militech_hellhound__basic_max_tac_02", n"militech_hellhound__basic_max_tac_03", n"militech_hellhound__basic_player_01" ]
-VehicleCustomizer.militech_hellhound__basic_01_ep1.style.max_tac_01.kits: [ n"militech_9237", n"police_dd2a" ]
-VehicleCustomizer.militech_hellhound__basic_01_ep1.style.max_tac_01.options: [ n"hood_a.hood=0d79361c", n"trunk_a.trunk=f128c49a", n"base.body=9b853b97", n"base.interior=f3069d39", n"base.window=ae82e41e", n"wheel.tire=0f2d94b0", n"wheel.wheel=2acd8d25", n"door.door=d61914ed", n"hatch_door.door=01ae2c6e", n"wheel_b.tire=9b1535e7", n"wheel_b.wheel=3464ea1e" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.style.player_01.code: "player_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.style.player_01.label: "Hellhound"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.style.player_01.base: n"militech_hellhound__basic_player_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.style.player_01.looks: [ n"militech_hellhound__basic_player_01", n"militech_hellhound__basic_max_tac_01", n"militech_hellhound__basic_max_tac_02", n"militech_hellhound__basic_max_tac_03" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.style.player_01.kits: [ n"militech_9237", n"police_dd2a" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.style.player_01.options: [ n"hood_a.hood=0d79361c", n"trunk_a.trunk=f128c49a", n"base.body=9b853b97", n"base.interior=f3069d39", n"base.window=ae82e41e", n"wheel.tire=0f2d94b0", n"wheel.wheel=2acd8d25", n"door.door=d61914ed", n"hatch_door.door=01ae2c6e", n"wheel_b.tire=9b1535e7", n"wheel_b.wheel=3464ea1e", n"paint.door_bl_b=3e0899ce", n"paint.door_br_b=de2e37a6", n"paint.door_fl_b=61fe06c6", n"paint.door_fr_b=4e3abf96", n"paint.doorstep_l_01=fa911c8a", n"paint.doorstep_r_01=0224481a" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_player_01.label: "Hellhound"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_max_tac_01.label: "Max tac"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_max_tac_02.label: "Max tac 02"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_max_tac_03.label: "Max tac 03"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.hood_a.hood.label: "Hood"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.hood_a.hood.kind: n"hood"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.hood_a.hood.corners: [ n"all" ]
@@ -22,7 +26,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.hood_a.hood.rotations: [
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0d79361c.code: "hood_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0d79361c.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_hood_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0d79361c.defaultPaint: n"police_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0d79361c.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:max_tac_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0d79361c.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0d79361c.shadows: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_hood_01_shadowmesh.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0d79361c.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.trunk_a.trunk.label: "Trunk"
@@ -35,7 +39,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.trunk_a.trunk.rotations:
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f128c49a.code: "trunk_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f128c49a.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_trunk_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f128c49a.defaultPaint: n"police_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f128c49a.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:max_tac_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f128c49a.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f128c49a.shadows: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_trunk_01_shadowmesh.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f128c49a.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.base.body.label: "Body"
@@ -48,7 +52,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.base.body.rotations: [ {
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b853b97.code: "body_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b853b97.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_body_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b853b97.defaultPaint: n"police_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b853b97.origins: [ n"look:burnt_police", n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:max_tac_01", n"wreck:burnt" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b853b97.origins: [ n"look:burnt_police", n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01", n"wreck:burnt" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b853b97.shadows: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_body_01_shadowmesh.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b853b97.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.base.interior.label: "Interior"
@@ -61,7 +65,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.base.interior.rotations:
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f3069d39.code: "interior_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f3069d39.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__int01_interior_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f3069d39.defaultPaint: n"player_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f3069d39.origins: [ n"look:burnt_police", n"look:police_01", n"look:police_02", n"look:police_03", n"style:max_tac_01", n"wreck:burnt" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f3069d39.origins: [ n"look:burnt_police", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01", n"wreck:burnt" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.f3069d39.paints: [ n"max_tac_01", n"player_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.base.window.label: "Windshield"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.base.window.kind: n"window"
@@ -73,7 +77,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.base.window.rotations: [
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.ae82e41e.code: "window_f_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.ae82e41e.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_window_f_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.ae82e41e.defaultPaint: n"police_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.ae82e41e.origins: [ n"look:burnt_police", n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:max_tac_01", n"wreck:burnt" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.ae82e41e.origins: [ n"look:burnt_police", n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01", n"wreck:burnt" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.ae82e41e.shadows: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_window_f_01_shadowmesh.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.ae82e41e.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.wheel.tire.label: "Tires"
@@ -86,7 +90,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.wheel.tire.rotations: [ 
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0f2d94b0.code: "tire_a_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0f2d94b0.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_tire_fl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_tire_fl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_tire_fl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_tire_fl_a_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0f2d94b0.defaultPaint: n"default"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0f2d94b0.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"style:max_tac_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0f2d94b0.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"style:player_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.05660c48.code: "tire_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.05660c48.meshes: [ r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_tire_fl_01.mesh", r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_tire_fl_01.mesh", r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_tire_fl_01.mesh", r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_tire_fl_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.05660c48.defaultPaint: n"default"
@@ -102,7 +106,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.wheel.wheel.rotations: [
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.2acd8d25.code: "wheel_a_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.2acd8d25.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_wheel_fl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_wheel_fl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_wheel_bl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_wheel_bl_a_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.2acd8d25.defaultPaint: n"default"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.2acd8d25.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"style:max_tac_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.2acd8d25.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"style:player_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.2acd8d25.paints: [ n"player_01", n"police_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.7488f0c3.code: "wheel_a_01 + wheel_police_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.7488f0c3.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_wheel_fl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_wheel_fl_a_01.mesh", r"base\vehicles\standard\v_standard2_villefort_cortes\entities\meshes\v_standard2_villefort_cortes__ext01_wheel_fl_police_01.mesh", r"base\vehicles\standard\v_standard2_villefort_cortes\entities\meshes\v_standard2_villefort_cortes__ext01_wheel_fl_police_01.mesh" ]
@@ -119,7 +123,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.door.door.rotations: [ {
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.d61914ed.code: "door_a_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.d61914ed.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_fl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_fr_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_bl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_br_a_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.d61914ed.defaultPaint: n"police_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.d61914ed.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:max_tac_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.d61914ed.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.d61914ed.shadows: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_fl_shadowmesh.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_fr_shadowmesh.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_bl_shadowmesh.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_br_shadowmesh.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.d61914ed.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.hatch_door.door.label: "Door (hatch_door)"
@@ -132,7 +136,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.hatch_door.door.rotation
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.01ae2c6e.code: "hatch_door_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.01ae2c6e.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_hatch_door_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.01ae2c6e.defaultPaint: n"player_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.01ae2c6e.origins: [ n"look:burnt_police", n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:max_tac_01", n"wreck:burnt" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.01ae2c6e.origins: [ n"look:burnt_police", n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01", n"wreck:burnt" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.01ae2c6e.shadows: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_hatch_door_01_shadowmesh.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.01ae2c6e.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.wheel_b.tire.label: "Tires (b)"
@@ -145,7 +149,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.wheel_b.tire.rotations: 
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b1535e7.code: "tire_a_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b1535e7.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_tire_fl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_tire_fl_a_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b1535e7.defaultPaint: n"default"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b1535e7.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"style:max_tac_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.9b1535e7.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"style:player_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.38d1d185.code: "tire_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.38d1d185.meshes: [ r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_tire_fl_01.mesh", r"base\vehicles\utility\v_utility4_militech_behemoth\entities\meshes\v_utility4_militech_behemoth__ext01_tire_fl_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.38d1d185.defaultPaint: n"default"
@@ -161,10 +165,88 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.wheel_b.wheel.rotations:
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3464ea1e.code: "wheel_a_01"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3464ea1e.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_wheel_fl_a_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_wheel_fl_a_01.mesh" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3464ea1e.defaultPaint: n"police_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3464ea1e.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:max_tac_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3464ea1e.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3464ea1e.paints: [ n"player_01", n"police_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_bl_b.label: "Door back left back"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_bl_b.kind: n"paint"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_bl_b.corners: [ n"all" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_bl_b.options: [ n"3e0899ce" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_bl_b.mounts: [ n"Base" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_bl_b.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_bl_b.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_bl_b.paintOnly: true
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3e0899ce.code: "door_bl_b_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3e0899ce.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_bl_b_01.mesh" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3e0899ce.defaultPaint: n"police_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3e0899ce.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.3e0899ce.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_br_b.label: "Door back right back"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_br_b.kind: n"paint"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_br_b.corners: [ n"all" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_br_b.options: [ n"de2e37a6" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_br_b.mounts: [ n"Base" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_br_b.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_br_b.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_br_b.paintOnly: true
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.de2e37a6.code: "door_br_b_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.de2e37a6.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_br_b_01.mesh" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.de2e37a6.defaultPaint: n"police_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.de2e37a6.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.de2e37a6.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fl_b.label: "Door front left back"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fl_b.kind: n"paint"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fl_b.corners: [ n"all" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fl_b.options: [ n"61fe06c6" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fl_b.mounts: [ n"Base" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fl_b.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fl_b.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fl_b.paintOnly: true
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.61fe06c6.code: "door_fl_b_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.61fe06c6.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_fl_b_01.mesh" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.61fe06c6.defaultPaint: n"police_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.61fe06c6.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.61fe06c6.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fr_b.label: "Door front right back"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fr_b.kind: n"paint"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fr_b.corners: [ n"all" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fr_b.options: [ n"4e3abf96" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fr_b.mounts: [ n"Base" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fr_b.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fr_b.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.door_fr_b.paintOnly: true
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.4e3abf96.code: "door_fr_b_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.4e3abf96.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_fr_b_01.mesh" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.4e3abf96.defaultPaint: n"police_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.4e3abf96.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.4e3abf96.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_l_01.label: "Doorstep left"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_l_01.kind: n"paint"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_l_01.corners: [ n"all" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_l_01.options: [ n"fa911c8a" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_l_01.mounts: [ n"doorstep_l" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_l_01.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_l_01.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_l_01.paintOnly: true
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.fa911c8a.code: "doorstep_l_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.fa911c8a.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_doorstep_l_01.mesh" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.fa911c8a.defaultPaint: n"police_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.fa911c8a.origins: [ n"look:burnt_police", n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01", n"wreck:burnt" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.fa911c8a.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_r_01.label: "Doorstep right"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_r_01.kind: n"paint"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_r_01.corners: [ n"all" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_r_01.options: [ n"0224481a" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_r_01.mounts: [ n"doorstep_r" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_r_01.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_r_01.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.slot.paint.doorstep_r_01.paintOnly: true
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0224481a.code: "doorstep_r_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0224481a.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_doorstep_r_01.mesh" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0224481a.defaultPaint: n"police_01"
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0224481a.origins: [ n"look:burnt_police", n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01", n"wreck:burnt" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.option.0224481a.paints: [ n"max_tac_01", n"max_tac_02", n"max_tac_03", n"player_01", n"police_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.militech_9237.code: "body_stickers_maxtac_01"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.militech_9237.origins: [ n"look:burnt_police", n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:max_tac_01", n"wreck:burnt" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.militech_9237.origins: [ n"look:burnt_police", n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01", n"wreck:burnt" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.militech_9237.parts: [ n"body_stickers_maxtac_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.militech_9237.codes: [ "body_stickers_maxtac_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.militech_9237.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_body_stickers_maxtac_01.mesh" ]
@@ -185,7 +267,7 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.police_eb73.madeFor: [ n"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.police_eb73.positions: [ { x: 0.0000, y: 0.0000, z: 0.0000 }, { x: 0.0000, y: 0.0000, z: 0.0000 }, { x: 0.0000, y: 0.0000, z: 0.0000 }, { x: 0.5900, y: -2.7820, z: 0.2229 }, { x: -0.5898, y: -2.7820, z: 0.2229 }, { x: -0.3328, y: -0.6357, z: 1.1734 } ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.police_eb73.rotations: [ { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 }, { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 }, { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 }, { i: -0.575667, j: -0.410619, k: 0.575667, r: 0.410619 }, { i: -0.575667, j: -0.410619, k: 0.575667, r: 0.410619 }, { i: 0.000000, j: 0.000000, k: 0.000000, r: 1.000000 } ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.police_dd2a.code: "kit_police_doors_hood_trunk"
-VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.police_dd2a.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:max_tac_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.police_dd2a.origins: [ n"look:militech_hellhound__basic_q305_hologrom_red", n"look:police_01", n"look:police_02", n"look:police_03", n"style:player_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.police_dd2a.parts: [ n"door_bl_stickers_maxtac_01", n"door_br_stickers_maxtac_01", n"door_fl_stickers_maxtac_01", n"door_fr_stickers_maxtac_01", n"hood_stickers_maxtac_01", n"police_door_bl_a_stickers_01", n"police_door_br_a_stickers_01", n"police_hood_stickers_01", n"police_trunk_stickers_01", n"trunk_stickers_maxtac_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.police_dd2a.codes: [ "door_bl_stickers_maxtac_01", "door_br_stickers_maxtac_01", "door_fl_stickers_maxtac_01", "door_fr_stickers_maxtac_01", "hood_stickers_maxtac_01", "police_door_bl_a_stickers_01", "police_door_br_a_stickers_01", "police_hood_stickers_01", "police_trunk_stickers_01", "trunk_stickers_maxtac_01" ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.police_dd2a.meshes: [ r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_bl_stickers_maxtac_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_br_stickers_maxtac_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_fl_stickers_maxtac_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_door_fr_stickers_maxtac_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_hood_stickers_maxtac_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_police_door_bl_a_stickers_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_police_door_br_a_stickers_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_police_hood_stickers_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_police_trunk_stickers_01.mesh", r"base\vehicles\standard\v_standard3_militech_hellhound\entities\meshes\v_standard3_militech_hellhound__ext01_trunk_stickers_maxtac_01.mesh" ]
@@ -198,9 +280,9 @@ VehicleCustomizer.militech_hellhound__basic_01_ep1.kit.police_dd2a.rotations: [ 
 VehicleCustomizer.militech_hellhound__basic_01_ep1.wheelKind: n"car"
 VehicleCustomizer.militech_hellhound__basic_01_ep1.wheelFit: [ { x: 0.5072, y: 0.3622, z: 0.3038 }, { x: 0.5072, y: 0.3622, z: 0.3003 } ]
 VehicleCustomizer.militech_hellhound__basic_01_ep1.wheelCenter: { x: -0.0676, y: -0.0676, z: 0.0000 }
-VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_burnt.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"base.interior|all|interior_01" ]
-VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_max_tac_02.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door|bl|door_bl_a", n"door.door|br|door_br_a", n"hood_a.hood|all|hood_a", n"trunk_a.trunk|all|trunk_a", n"base.interior|all|interior_01", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_a_01", n"wheel.wheel|fr|wheel_fr_a_01", n"wheel.wheel|bl|wheel_bl_a", n"wheel.wheel|br|wheel_br_a", n"wheel_b.tire|fl|tire_01_fl_b", n"wheel_b.tire|fr|tire_01_fr_b", n"wheel_b.wheel|fl|wheel_fl_b_01", n"wheel_b.wheel|fr|wheel_fr_b_01" ]
-VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_max_tac_01.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door|bl|door_bl_a", n"door.door|br|door_br_a", n"hood_a.hood|all|hood_a", n"trunk_a.trunk|all|trunk_a", n"base.interior|all|interior_01", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_a_01", n"wheel.wheel|fr|wheel_fr_a_01", n"wheel.wheel|bl|wheel_bl_a", n"wheel.wheel|br|wheel_br_a", n"wheel_b.tire|fl|tire_01_fl_b", n"wheel_b.tire|fr|tire_01_fr_b", n"wheel_b.wheel|fl|wheel_fl_b_01", n"wheel_b.wheel|fr|wheel_fr_b_01" ]
-VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_max_tac_03.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door|bl|door_bl_a", n"door.door|br|door_br_a", n"hood_a.hood|all|hood_a", n"trunk_a.trunk|all|trunk_a", n"base.interior|all|interior_01", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_a_01", n"wheel.wheel|fr|wheel_fr_a_01", n"wheel.wheel|bl|wheel_bl_a", n"wheel.wheel|br|wheel_br_a", n"wheel_b.tire|fl|tire_01_fl_b", n"wheel_b.tire|fr|tire_01_fr_b", n"wheel_b.wheel|fl|wheel_fl_b_01", n"wheel_b.wheel|fr|wheel_fr_b_01" ]
-VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_player_01.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door|bl|door_bl_a", n"door.door|br|door_br_a", n"hood_a.hood|all|hood_a", n"trunk_a.trunk|all|trunk_a", n"base.interior|all|interior_01", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_a_01", n"wheel.wheel|fr|wheel_fr_a_01", n"wheel.wheel|bl|wheel_bl_a", n"wheel.wheel|br|wheel_br_a", n"wheel_b.tire|fl|tire_01_fl_b", n"wheel_b.tire|fr|tire_01_fr_b", n"wheel_b.wheel|fl|wheel_fl_b_01", n"wheel_b.wheel|fr|wheel_fr_b_01" ]
-VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_q305_hologrom_red.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door|bl|door_bl_a", n"door.door|br|door_br_a", n"hood_a.hood|all|hood_a", n"trunk_a.trunk|all|trunk_a", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_a_01", n"wheel.wheel|fr|wheel_fr_a_01", n"wheel.wheel|bl|wheel_bl_a", n"wheel.wheel|br|wheel_br_a", n"wheel_b.tire|fl|tire_01_fl_b", n"wheel_b.tire|fr|tire_01_fr_b", n"wheel_b.wheel|fl|wheel_fl_b_01", n"wheel_b.wheel|fr|wheel_fr_b_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_burnt.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"base.interior|all|interior_01", n"paint.doorstep_l_01|all|doorstep_l_01", n"paint.doorstep_r_01|all|doorstep_r_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_max_tac_02.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door|bl|door_bl_a", n"door.door|br|door_br_a", n"hood_a.hood|all|hood_a", n"trunk_a.trunk|all|trunk_a", n"base.interior|all|interior_01", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_a_01", n"wheel.wheel|fr|wheel_fr_a_01", n"wheel.wheel|bl|wheel_bl_a", n"wheel.wheel|br|wheel_br_a", n"wheel_b.tire|fl|tire_01_fl_b", n"wheel_b.tire|fr|tire_01_fr_b", n"wheel_b.wheel|fl|wheel_fl_b_01", n"wheel_b.wheel|fr|wheel_fr_b_01", n"paint.door_bl_b|all|door_bl_b", n"paint.door_br_b|all|door_br_b", n"paint.door_fl_b|all|door_fl_b", n"paint.door_fr_b|all|door_fr_b", n"paint.doorstep_l_01|all|doorstep_l_01", n"paint.doorstep_r_01|all|doorstep_r_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_max_tac_01.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door|bl|door_bl_a", n"door.door|br|door_br_a", n"hood_a.hood|all|hood_a", n"trunk_a.trunk|all|trunk_a", n"base.interior|all|interior_01", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_a_01", n"wheel.wheel|fr|wheel_fr_a_01", n"wheel.wheel|bl|wheel_bl_a", n"wheel.wheel|br|wheel_br_a", n"wheel_b.tire|fl|tire_01_fl_b", n"wheel_b.tire|fr|tire_01_fr_b", n"wheel_b.wheel|fl|wheel_fl_b_01", n"wheel_b.wheel|fr|wheel_fr_b_01", n"paint.door_bl_b|all|door_bl_b", n"paint.door_br_b|all|door_br_b", n"paint.door_fl_b|all|door_fl_b", n"paint.door_fr_b|all|door_fr_b", n"paint.doorstep_l_01|all|doorstep_l_01", n"paint.doorstep_r_01|all|doorstep_r_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_max_tac_03.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door|bl|door_bl_a", n"door.door|br|door_br_a", n"hood_a.hood|all|hood_a", n"trunk_a.trunk|all|trunk_a", n"base.interior|all|interior_01", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_a_01", n"wheel.wheel|fr|wheel_fr_a_01", n"wheel.wheel|bl|wheel_bl_a", n"wheel.wheel|br|wheel_br_a", n"wheel_b.tire|fl|tire_01_fl_b", n"wheel_b.tire|fr|tire_01_fr_b", n"wheel_b.wheel|fl|wheel_fl_b_01", n"wheel_b.wheel|fr|wheel_fr_b_01", n"paint.door_bl_b|all|door_bl_b", n"paint.door_br_b|all|door_br_b", n"paint.door_fl_b|all|door_fl_b", n"paint.door_fr_b|all|door_fr_b", n"paint.doorstep_l_01|all|doorstep_l_01", n"paint.doorstep_r_01|all|doorstep_r_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_player_01.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door|bl|door_bl_a", n"door.door|br|door_br_a", n"hood_a.hood|all|hood_a", n"trunk_a.trunk|all|trunk_a", n"base.interior|all|interior_01", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_a_01", n"wheel.wheel|fr|wheel_fr_a_01", n"wheel.wheel|bl|wheel_bl_a", n"wheel.wheel|br|wheel_br_a", n"wheel_b.tire|fl|tire_01_fl_b", n"wheel_b.tire|fr|tire_01_fr_b", n"wheel_b.wheel|fl|wheel_fl_b_01", n"wheel_b.wheel|fr|wheel_fr_b_01", n"paint.door_bl_b|all|door_bl_b", n"paint.door_br_b|all|door_br_b", n"paint.door_fl_b|all|door_fl_b", n"paint.door_fr_b|all|door_fr_b", n"paint.doorstep_l_01|all|doorstep_l_01", n"paint.doorstep_r_01|all|doorstep_r_01" ]
+VehicleCustomizer.militech_hellhound__basic_01_ep1.look.militech_hellhound__basic_q305_hologrom_red.parts: [ n"base.body|all|body_01", n"base.body.vehicle_lights|all|vehicle_lights_01", n"base.window|all|window_f", n"hatch_door.door|all|hatch_door_01", n"door.door|fl|door_fl_a", n"door.door|fr|door_fr_a", n"door.door|bl|door_bl_a", n"door.door|br|door_br_a", n"hood_a.hood|all|hood_a", n"trunk_a.trunk|all|trunk_a", n"wheel.tire|fl|tire_01_fl_a", n"wheel.tire|fr|tire_01_fr_a", n"wheel.tire|bl|tire_01_bl_a", n"wheel.tire|br|tire_01_br_a", n"wheel.wheel|fl|wheel_fl_a_01", n"wheel.wheel|fr|wheel_fr_a_01", n"wheel.wheel|bl|wheel_bl_a", n"wheel.wheel|br|wheel_br_a", n"wheel_b.tire|fl|tire_01_fl_b", n"wheel_b.tire|fr|tire_01_fr_b", n"wheel_b.wheel|fl|wheel_fl_b_01", n"wheel_b.wheel|fr|wheel_fr_b_01", n"paint.door_bl_b|all|door_bl_b", n"paint.door_br_b|all|door_br_b", n"paint.door_fl_b|all|door_fl_b", n"paint.door_fr_b|all|door_fr_b", n"paint.doorstep_l_01|all|doorstep_l_01", n"paint.doorstep_r_01|all|doorstep_r_01" ]

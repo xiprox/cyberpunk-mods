@@ -16,12 +16,16 @@
   {
    "id": "militech_behemoth_police_police_01",
    "code": "militech_behemoth_police_police_01",
-   "label": "Militech behemoth police police",
+   "label": "Behemoth",
    "base_look": "militech_behemoth_police_police_01",
    "looks": [
     "militech_behemoth_police_police_01",
     "militech_behemoth_police_default"
    ],
+   "look_labels": {
+    "militech_behemoth_police_police_01": "Behemoth",
+    "militech_behemoth_police_default": "Default"
+   },
    "options": {
     "base.body": "1d1d42b0",
     "wheel.wheel": "2099b1fd",
@@ -133,7 +137,7 @@
     {
      "id": "1d1d42b0",
      "code": "body_01",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_body_01.mesh"
      },
@@ -205,7 +209,7 @@
     {
      "id": "ead5b516",
      "code": "body_02_police",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_body_02_police.mesh"
      },
@@ -270,7 +274,7 @@
     {
      "id": "c4a033bd",
      "code": "interior_01",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "all": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_netwatch__int01_interior_01.mesh"
      },
@@ -393,7 +397,7 @@
     {
      "id": "2099b1fd",
      "code": "wheel_police_01",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh",
       "fr": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh",
@@ -486,7 +490,7 @@
     {
      "id": "da096385",
      "code": "door_02_police",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "fl": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_door_fl_02_police.mesh",
       "fr": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth__ext01_door_fr_02_police.mesh"
@@ -585,7 +589,7 @@
     {
      "id": "dadec838",
      "code": "wheel_police_01",
-     "vehicle": "v_utilty4_militech_behemoth",
+     "vehicle": null,
      "meshes": {
       "bl": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh",
       "br": "ep1\\vehicles\\utility\\v_utilty4_militech_behemoth\\entities\\meshes\\v_utility4_militech_behemoth_police__ext01_wheel_fl_police_01.mesh"

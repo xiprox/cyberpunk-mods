@@ -23,6 +23,10 @@
     "villefort_alvarado__basic_mox_cabrio_01",
     "villefort_alvarado__basic_premium_cabrio_01"
    ],
+   "look_labels": {
+    "villefort_alvarado__basic_mox_cabrio_01": "Mox cabrio",
+    "villefort_alvarado__basic_premium_cabrio_01": "Premium cabrio"
+   },
    "options": {
     "bumper_front.bumper": "fded1815",
     "bumper_back.bumper": "403914df",
@@ -37,18 +41,25 @@
     "door.door": "c5a794a5",
     "door_b.door": "fdc4b3f2",
     "wheel_b.tire": "cb864969",
-    "wheel_b.wheel": "70a906c8"
+    "wheel_b.wheel": "70a906c8",
+    "paint.chasis": "c16c4638",
+    "paint.fuel_cap": "6c7fd864",
+    "paint.mirror_fl": "87c97500",
+    "paint.mirror_fr": "0a892098"
    },
    "kits": []
   },
   {
    "id": "valentinos_02",
    "code": "valentinos_02",
-   "label": "Valentinos 02",
+   "label": "Vato",
    "base_look": "villefort_alvarado__basic_valentinos_02",
    "looks": [
     "villefort_alvarado__basic_valentinos_02"
    ],
+   "look_labels": {
+    "villefort_alvarado__basic_valentinos_02": "Vato"
+   },
    "options": {
     "bumper_front.bumper": "fded1815",
     "bumper_back.bumper": "403914df",
@@ -63,7 +74,11 @@
     "door.door": "c5a794a5",
     "door_b.door": "fdc4b3f2",
     "wheel_b.tire": "958c45bb",
-    "wheel_b.wheel": "2cd0b356"
+    "wheel_b.wheel": "2cd0b356",
+    "paint.chasis": "c16c4638",
+    "paint.fuel_cap": "6c7fd864",
+    "paint.mirror_fl": "87c97500",
+    "paint.mirror_fr": "0a892098"
    },
    "kits": [
     "valentinos_8e51",
@@ -4461,6 +4476,889 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "c16c4638",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_villefort_alvarado\\entities\\meshes\\v_sport2_villefort_alvarado__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "red_brakes",
+     "paints": [
+      "yellow_brakes",
+      "red_brakes",
+      "blue_brakes"
+     ],
+     "looks": [
+      "villefort_alvarado__basic:burnt_01",
+      "villefort_alvarado__basic:default",
+      "villefort_alvarado__basic:mafia_01",
+      "villefort_alvarado__basic:mq301_paco",
+      "villefort_alvarado__basic:player_01",
+      "villefort_alvarado__basic:poor_01",
+      "villefort_alvarado__basic:poor_02",
+      "villefort_alvarado__basic:poor_03",
+      "villefort_alvarado__basic:poor_04",
+      "villefort_alvarado__basic:poor_05",
+      "villefort_alvarado__basic:posh_01",
+      "villefort_alvarado__basic:suburban_01",
+      "villefort_alvarado__basic:suburban_02",
+      "villefort_alvarado__basic:suburban_03",
+      "villefort_alvarado__basic:suburban_04",
+      "villefort_alvarado__basic:suburban_05",
+      "villefort_alvarado__basic:suburban_06",
+      "villefort_alvarado__basic:suburban_07",
+      "villefort_alvarado__basic:suburban_08",
+      "villefort_alvarado__basic:suburban_09",
+      "villefort_alvarado__basic:suburban_10",
+      "villefort_alvarado__basic:suburban_11",
+      "villefort_alvarado__basic:urban_01",
+      "villefort_alvarado__basic:urban_02",
+      "villefort_alvarado__basic:urban_03",
+      "villefort_alvarado__basic:urban_04",
+      "villefort_alvarado__basic:urban_05",
+      "villefort_alvarado__basic:urban_06",
+      "villefort_alvarado__basic:urban_07",
+      "villefort_alvarado__basic:valentinos_01",
+      "villefort_alvarado__basic_burnt_cabrio_1",
+      "villefort_alvarado__basic_mox_cabrio_01",
+      "villefort_alvarado__basic_premium_cabrio_01",
+      "villefort_alvarado__basic_valentinos_02",
+      "villefort_alvarado_hearse_01_basic:burnt_01",
+      "villefort_alvarado_hearse_01_basic:poor_01",
+      "villefort_alvarado_hearse_01_basic:poor_02",
+      "villefort_alvarado_hearse_01_basic:poor_03",
+      "villefort_alvarado_hearse_01_basic:poor_04",
+      "villefort_alvarado_hearse_01_basic:poor_05",
+      "villefort_alvarado_hearse_01_basic:poor_06",
+      "villefort_alvarado_hearse_01_basic:poor_07",
+      "villefort_alvarado_hearse_01_basic:poor_08",
+      "villefort_alvarado_hearse_01_basic:poor_09",
+      "villefort_alvarado_hearse_01_basic:poor_10",
+      "villefort_alvarado_hearse_01_basic:suburban_01",
+      "villefort_alvarado_hearse_01_basic:suburban_02",
+      "villefort_alvarado_hearse_01_basic:suburban_03",
+      "villefort_alvarado_hearse_01_basic:suburban_04",
+      "villefort_alvarado_hearse_01_basic:suburban_05",
+      "villefort_alvarado_hearse_01_basic:suburban_06",
+      "villefort_alvarado_hearse_01_basic:suburban_07",
+      "villefort_alvarado_hearse_01_basic:suburban_08",
+      "villefort_alvarado_hearse_01_basic:urban_01",
+      "villefort_alvarado_hearse_01_basic:urban_02",
+      "villefort_alvarado_hearse_01_basic:urban_03",
+      "villefort_alvarado_hearse_01_basic:urban_04",
+      "villefort_alvarado_hearse_01_basic:urban_05",
+      "villefort_alvarado_hearse_01_basic:urban_06",
+      "villefort_alvarado_hearse_01_basic:urban_07",
+      "villefort_alvarado_hearse_01_basic:urban_08",
+      "villefort_alvarado_hearse_01_basic:web_01"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:default",
+      "look:mafia_01",
+      "look:mq301_paco",
+      "look:player_01",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:poor_06",
+      "look:poor_07",
+      "look:poor_08",
+      "look:poor_09",
+      "look:poor_10",
+      "look:posh_01",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:suburban_09",
+      "look:suburban_10",
+      "look:suburban_11",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:urban_08",
+      "look:valentinos_01",
+      "look:web_01",
+      "style:mox_cabrio_01",
+      "style:valentinos_02",
+      "wreck:burnt_cabrio_1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "6c7fd864",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_villefort_alvarado\\entities\\meshes\\v_sport2_villefort_alvarado__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "posh_01",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "valentinos_01",
+      "valentinos_02",
+      "mox_01",
+      "rich_01"
+     ],
+     "looks": [
+      "villefort_alvarado__basic:burnt_01",
+      "villefort_alvarado__basic:default",
+      "villefort_alvarado__basic:mafia_01",
+      "villefort_alvarado__basic:mq301_paco",
+      "villefort_alvarado__basic:player_01",
+      "villefort_alvarado__basic:poor_01",
+      "villefort_alvarado__basic:poor_02",
+      "villefort_alvarado__basic:poor_03",
+      "villefort_alvarado__basic:poor_04",
+      "villefort_alvarado__basic:poor_05",
+      "villefort_alvarado__basic:posh_01",
+      "villefort_alvarado__basic:suburban_01",
+      "villefort_alvarado__basic:suburban_02",
+      "villefort_alvarado__basic:suburban_03",
+      "villefort_alvarado__basic:suburban_04",
+      "villefort_alvarado__basic:suburban_05",
+      "villefort_alvarado__basic:suburban_06",
+      "villefort_alvarado__basic:suburban_07",
+      "villefort_alvarado__basic:suburban_08",
+      "villefort_alvarado__basic:suburban_09",
+      "villefort_alvarado__basic:suburban_10",
+      "villefort_alvarado__basic:suburban_11",
+      "villefort_alvarado__basic:urban_01",
+      "villefort_alvarado__basic:urban_02",
+      "villefort_alvarado__basic:urban_03",
+      "villefort_alvarado__basic:urban_04",
+      "villefort_alvarado__basic:urban_05",
+      "villefort_alvarado__basic:urban_06",
+      "villefort_alvarado__basic:urban_07",
+      "villefort_alvarado__basic:valentinos_01",
+      "villefort_alvarado__basic_burnt_cabrio_1",
+      "villefort_alvarado__basic_mox_cabrio_01",
+      "villefort_alvarado__basic_premium_cabrio_01",
+      "villefort_alvarado__basic_valentinos_02"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:default",
+      "look:mafia_01",
+      "look:mq301_paco",
+      "look:player_01",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:posh_01",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:suburban_09",
+      "look:suburban_10",
+      "look:suburban_11",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:valentinos_01",
+      "style:mox_cabrio_01",
+      "style:valentinos_02",
+      "wreck:burnt_cabrio_1"
+     ]
+    },
+    {
+     "id": "46156ac3",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport1_villefort_alvarado\\entities\\meshes\\v_sport2_villefort_alvarado_hearse__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "player_01",
+      "poor_10",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_08"
+     ],
+     "looks": [
+      "villefort_alvarado_hearse_01_basic:burnt_01",
+      "villefort_alvarado_hearse_01_basic:poor_01",
+      "villefort_alvarado_hearse_01_basic:poor_02",
+      "villefort_alvarado_hearse_01_basic:poor_03",
+      "villefort_alvarado_hearse_01_basic:poor_04",
+      "villefort_alvarado_hearse_01_basic:poor_05",
+      "villefort_alvarado_hearse_01_basic:poor_06",
+      "villefort_alvarado_hearse_01_basic:poor_07",
+      "villefort_alvarado_hearse_01_basic:poor_08",
+      "villefort_alvarado_hearse_01_basic:poor_09",
+      "villefort_alvarado_hearse_01_basic:poor_10",
+      "villefort_alvarado_hearse_01_basic:suburban_01",
+      "villefort_alvarado_hearse_01_basic:suburban_02",
+      "villefort_alvarado_hearse_01_basic:suburban_03",
+      "villefort_alvarado_hearse_01_basic:suburban_04",
+      "villefort_alvarado_hearse_01_basic:suburban_05",
+      "villefort_alvarado_hearse_01_basic:suburban_06",
+      "villefort_alvarado_hearse_01_basic:suburban_07",
+      "villefort_alvarado_hearse_01_basic:suburban_08",
+      "villefort_alvarado_hearse_01_basic:urban_01",
+      "villefort_alvarado_hearse_01_basic:urban_02",
+      "villefort_alvarado_hearse_01_basic:urban_03",
+      "villefort_alvarado_hearse_01_basic:urban_04",
+      "villefort_alvarado_hearse_01_basic:urban_05",
+      "villefort_alvarado_hearse_01_basic:urban_06",
+      "villefort_alvarado_hearse_01_basic:urban_07",
+      "villefort_alvarado_hearse_01_basic:urban_08",
+      "villefort_alvarado_hearse_01_basic:web_01"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:poor_06",
+      "look:poor_07",
+      "look:poor_08",
+      "look:poor_09",
+      "look:poor_10",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:urban_08",
+      "look:web_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fl",
+   "label": "Mirror front left",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fl"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "87c97500",
+     "code": "door_mirror_fl_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_villefort_alvarado\\entities\\meshes\\v_sport2_villefort_alvarado__ext01_door_mirror_fl_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "poor_01",
+      "poor_02",
+      "poor_03",
+      "poor_04",
+      "poor_05",
+      "posh_01",
+      "suburban_01",
+      "suburban_02",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "urban_01",
+      "urban_02",
+      "urban_03",
+      "urban_04",
+      "urban_05",
+      "urban_06",
+      "urban_07",
+      "valentinos_01",
+      "valentinos_02",
+      "mox_01",
+      "rich_01"
+     ],
+     "looks": [
+      "villefort_alvarado__basic:default",
+      "villefort_alvarado__basic:mafia_01",
+      "villefort_alvarado__basic:mq301_paco",
+      "villefort_alvarado__basic:player_01",
+      "villefort_alvarado__basic:poor_01",
+      "villefort_alvarado__basic:poor_02",
+      "villefort_alvarado__basic:poor_03",
+      "villefort_alvarado__basic:poor_04",
+      "villefort_alvarado__basic:poor_05",
+      "villefort_alvarado__basic:posh_01",
+      "villefort_alvarado__basic:suburban_01",
+      "villefort_alvarado__basic:suburban_02",
+      "villefort_alvarado__basic:suburban_03",
+      "villefort_alvarado__basic:suburban_04",
+      "villefort_alvarado__basic:suburban_05",
+      "villefort_alvarado__basic:suburban_06",
+      "villefort_alvarado__basic:suburban_07",
+      "villefort_alvarado__basic:suburban_08",
+      "villefort_alvarado__basic:suburban_09",
+      "villefort_alvarado__basic:suburban_10",
+      "villefort_alvarado__basic:suburban_11",
+      "villefort_alvarado__basic:urban_01",
+      "villefort_alvarado__basic:urban_02",
+      "villefort_alvarado__basic:urban_03",
+      "villefort_alvarado__basic:urban_04",
+      "villefort_alvarado__basic:urban_05",
+      "villefort_alvarado__basic:urban_06",
+      "villefort_alvarado__basic:urban_07",
+      "villefort_alvarado__basic:valentinos_01",
+      "villefort_alvarado__basic_mox_cabrio_01",
+      "villefort_alvarado__basic_premium_cabrio_01",
+      "villefort_alvarado__basic_valentinos_02"
+     ],
+     "origins": [
+      "look:default",
+      "look:mafia_01",
+      "look:mq301_paco",
+      "look:player_01",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:posh_01",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:suburban_09",
+      "look:suburban_10",
+      "look:suburban_11",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:valentinos_01",
+      "style:mox_cabrio_01",
+      "style:valentinos_02"
+     ]
+    },
+    {
+     "id": "efaa8b95",
+     "code": "door_mirror_fl_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport1_villefort_alvarado\\entities\\meshes\\v_sport2_villefort_alvarado_hearse__ext01_door_mirror_fl_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "player_01",
+      "poor_10",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_08"
+     ],
+     "looks": [
+      "villefort_alvarado_hearse_01_basic:poor_01",
+      "villefort_alvarado_hearse_01_basic:poor_02",
+      "villefort_alvarado_hearse_01_basic:poor_03",
+      "villefort_alvarado_hearse_01_basic:poor_04",
+      "villefort_alvarado_hearse_01_basic:poor_05",
+      "villefort_alvarado_hearse_01_basic:poor_06",
+      "villefort_alvarado_hearse_01_basic:poor_07",
+      "villefort_alvarado_hearse_01_basic:poor_08",
+      "villefort_alvarado_hearse_01_basic:poor_09",
+      "villefort_alvarado_hearse_01_basic:poor_10",
+      "villefort_alvarado_hearse_01_basic:suburban_01",
+      "villefort_alvarado_hearse_01_basic:suburban_02",
+      "villefort_alvarado_hearse_01_basic:suburban_03",
+      "villefort_alvarado_hearse_01_basic:suburban_04",
+      "villefort_alvarado_hearse_01_basic:suburban_05",
+      "villefort_alvarado_hearse_01_basic:suburban_06",
+      "villefort_alvarado_hearse_01_basic:suburban_07",
+      "villefort_alvarado_hearse_01_basic:suburban_08",
+      "villefort_alvarado_hearse_01_basic:urban_01",
+      "villefort_alvarado_hearse_01_basic:urban_02",
+      "villefort_alvarado_hearse_01_basic:urban_03",
+      "villefort_alvarado_hearse_01_basic:urban_04",
+      "villefort_alvarado_hearse_01_basic:urban_05",
+      "villefort_alvarado_hearse_01_basic:urban_06",
+      "villefort_alvarado_hearse_01_basic:urban_07",
+      "villefort_alvarado_hearse_01_basic:urban_08",
+      "villefort_alvarado_hearse_01_basic:web_01"
+     ],
+     "origins": [
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:poor_06",
+      "look:poor_07",
+      "look:poor_08",
+      "look:poor_09",
+      "look:poor_10",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:urban_08",
+      "look:web_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.mirror_fr",
+   "label": "Mirror front right",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "mirror_fr"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "0a892098",
+     "code": "door_mirror_fr_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\sport\\v_sport2_villefort_alvarado\\entities\\meshes\\v_sport2_villefort_alvarado__ext01_door_mirror_fr_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "poor_01",
+      "poor_02",
+      "poor_03",
+      "poor_04",
+      "poor_05",
+      "posh_01",
+      "suburban_01",
+      "suburban_02",
+      "suburban_03",
+      "suburban_04",
+      "suburban_05",
+      "suburban_06",
+      "suburban_07",
+      "suburban_08",
+      "urban_01",
+      "urban_02",
+      "urban_03",
+      "urban_04",
+      "urban_05",
+      "urban_06",
+      "urban_07",
+      "valentinos_01",
+      "valentinos_02",
+      "mox_01",
+      "rich_01"
+     ],
+     "looks": [
+      "villefort_alvarado__basic:default",
+      "villefort_alvarado__basic:mafia_01",
+      "villefort_alvarado__basic:mq301_paco",
+      "villefort_alvarado__basic:player_01",
+      "villefort_alvarado__basic:poor_01",
+      "villefort_alvarado__basic:poor_02",
+      "villefort_alvarado__basic:poor_03",
+      "villefort_alvarado__basic:poor_04",
+      "villefort_alvarado__basic:poor_05",
+      "villefort_alvarado__basic:posh_01",
+      "villefort_alvarado__basic:suburban_01",
+      "villefort_alvarado__basic:suburban_02",
+      "villefort_alvarado__basic:suburban_03",
+      "villefort_alvarado__basic:suburban_04",
+      "villefort_alvarado__basic:suburban_05",
+      "villefort_alvarado__basic:suburban_06",
+      "villefort_alvarado__basic:suburban_07",
+      "villefort_alvarado__basic:suburban_08",
+      "villefort_alvarado__basic:suburban_09",
+      "villefort_alvarado__basic:suburban_10",
+      "villefort_alvarado__basic:suburban_11",
+      "villefort_alvarado__basic:urban_01",
+      "villefort_alvarado__basic:urban_02",
+      "villefort_alvarado__basic:urban_03",
+      "villefort_alvarado__basic:urban_04",
+      "villefort_alvarado__basic:urban_05",
+      "villefort_alvarado__basic:urban_06",
+      "villefort_alvarado__basic:urban_07",
+      "villefort_alvarado__basic:valentinos_01",
+      "villefort_alvarado__basic_mox_cabrio_01",
+      "villefort_alvarado__basic_premium_cabrio_01",
+      "villefort_alvarado__basic_valentinos_02"
+     ],
+     "origins": [
+      "look:default",
+      "look:mafia_01",
+      "look:mq301_paco",
+      "look:player_01",
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:posh_01",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:suburban_09",
+      "look:suburban_10",
+      "look:suburban_11",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:valentinos_01",
+      "style:mox_cabrio_01",
+      "style:valentinos_02"
+     ]
+    },
+    {
+     "id": "96df1929",
+     "code": "door_mirror_fr_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport1_villefort_alvarado\\entities\\meshes\\v_sport2_villefort_alvarado_hearse__ext01_door_mirror_fr_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "suburban_01",
+     "paints": [
+      "player_01",
+      "poor_10",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_08"
+     ],
+     "looks": [
+      "villefort_alvarado_hearse_01_basic:poor_01",
+      "villefort_alvarado_hearse_01_basic:poor_02",
+      "villefort_alvarado_hearse_01_basic:poor_03",
+      "villefort_alvarado_hearse_01_basic:poor_04",
+      "villefort_alvarado_hearse_01_basic:poor_05",
+      "villefort_alvarado_hearse_01_basic:poor_06",
+      "villefort_alvarado_hearse_01_basic:poor_07",
+      "villefort_alvarado_hearse_01_basic:poor_08",
+      "villefort_alvarado_hearse_01_basic:poor_09",
+      "villefort_alvarado_hearse_01_basic:poor_10",
+      "villefort_alvarado_hearse_01_basic:suburban_01",
+      "villefort_alvarado_hearse_01_basic:suburban_02",
+      "villefort_alvarado_hearse_01_basic:suburban_03",
+      "villefort_alvarado_hearse_01_basic:suburban_04",
+      "villefort_alvarado_hearse_01_basic:suburban_05",
+      "villefort_alvarado_hearse_01_basic:suburban_06",
+      "villefort_alvarado_hearse_01_basic:suburban_07",
+      "villefort_alvarado_hearse_01_basic:suburban_08",
+      "villefort_alvarado_hearse_01_basic:urban_01",
+      "villefort_alvarado_hearse_01_basic:urban_02",
+      "villefort_alvarado_hearse_01_basic:urban_03",
+      "villefort_alvarado_hearse_01_basic:urban_04",
+      "villefort_alvarado_hearse_01_basic:urban_05",
+      "villefort_alvarado_hearse_01_basic:urban_06",
+      "villefort_alvarado_hearse_01_basic:urban_07",
+      "villefort_alvarado_hearse_01_basic:urban_08",
+      "villefort_alvarado_hearse_01_basic:web_01"
+     ],
+     "origins": [
+      "look:poor_01",
+      "look:poor_02",
+      "look:poor_03",
+      "look:poor_04",
+      "look:poor_05",
+      "look:poor_06",
+      "look:poor_07",
+      "look:poor_08",
+      "look:poor_09",
+      "look:poor_10",
+      "look:suburban_01",
+      "look:suburban_02",
+      "look:suburban_03",
+      "look:suburban_04",
+      "look:suburban_05",
+      "look:suburban_06",
+      "look:suburban_07",
+      "look:suburban_08",
+      "look:urban_01",
+      "look:urban_02",
+      "look:urban_03",
+      "look:urban_04",
+      "look:urban_05",
+      "look:urban_06",
+      "look:urban_07",
+      "look:urban_08",
+      "look:web_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -4820,6 +5718,18 @@
     },
     "trunk_a.trunk": {
      "all": "trunk_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -4882,6 +5792,18 @@
     },
     "trunk_a.trunk": {
      "all": "trunk_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -4944,6 +5866,18 @@
     },
     "trunk_a.trunk": {
      "all": "trunk_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.mirror_fl": {
+     "all": "mirror_fl"
+    },
+    "paint.mirror_fr": {
+     "all": "mirror_fr"
     }
    }
   },
@@ -4961,6 +5895,12 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }

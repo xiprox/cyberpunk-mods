@@ -15,13 +15,24 @@
  ],
  "styles": [
   {
-   "id": "villefort_deleon_basic_player_01",
-   "code": "villefort_deleon_basic_player_01",
-   "label": "Villefort deleon basic player",
-   "base_look": "villefort_deleon_basic_player_01",
+   "id": "villefort_deleon_basic_urban_01",
+   "code": "villefort_deleon_basic_urban_01",
+   "label": "Deleon V410-S Coupe",
+   "base_look": "villefort_deleon_basic_urban_01",
    "looks": [
-    "villefort_deleon_basic_player_01"
+    "villefort_deleon_basic_urban_01",
+    "villefort_deleon_basic_urban_03",
+    "villefort_deleon_basic_urban_05",
+    "villefort_deleon_basic_urban_07",
+    "villefort_deleon_basic_urban_10"
    ],
+   "look_labels": {
+    "villefort_deleon_basic_urban_01": "Deleon V410-S Coupe",
+    "villefort_deleon_basic_urban_03": "Urban 03",
+    "villefort_deleon_basic_urban_05": "Urban 05",
+    "villefort_deleon_basic_urban_07": "Urban 07",
+    "villefort_deleon_basic_urban_10": "Urban 10"
+   },
    "options": {
     "bumper_front.bumper": "3a101b0c",
     "bumper_back.bumper": "31fb7866",
@@ -30,20 +41,23 @@
     "base.body": "136febd1",
     "base.exhaust": "097078a5",
     "base.interior": "4c24e6cf",
-    "wheel.tire": "46c3e230",
-    "wheel.wheel": "8a27c825",
+    "wheel.tire": "73d0c340",
+    "wheel.wheel": "df4e8bfd",
     "door.door": "9bbe4df3",
-    "door.door.mirror": "3c40fbf2"
+    "door.door.mirror": "3c40fbf2",
+    "paint.chasis": "773eb2a1",
+    "paint.engine": "598ffa6c",
+    "paint.fuel_cap": "f4872011",
+    "paint.wipers": "0752cbac"
    },
    "kits": [
-    "player_18a4",
     "sticker_30cd"
    ]
   },
   {
    "id": "villefort_deleon_basic_poor_01",
    "code": "villefort_deleon_basic_poor_01",
-   "label": "Villefort deleon basic poor",
+   "label": "Poor",
    "base_look": "villefort_deleon_basic_poor_01",
    "looks": [
     "villefort_deleon_basic_poor_01",
@@ -56,6 +70,17 @@
     "villefort_deleon_basic_poor_14",
     "villefort_deleon_basic_q301_no_wheels_01"
    ],
+   "look_labels": {
+    "villefort_deleon_basic_poor_01": "Poor",
+    "villefort_deleon_basic_poor_04": "Poor 04",
+    "villefort_deleon_basic_poor_06": "Poor 06",
+    "villefort_deleon_basic_poor_07": "Poor 07",
+    "villefort_deleon_basic_poor_08": "Poor 08",
+    "villefort_deleon_basic_poor_11": "Poor 11",
+    "villefort_deleon_basic_poor_12": "Poor 12",
+    "villefort_deleon_basic_poor_14": "Poor 14",
+    "villefort_deleon_basic_q301_no_wheels_01": "Q301 no wheels"
+   },
    "options": {
     "bumper_front.bumper": "3a101b0c",
     "bumper_back.bumper": "31fb7866",
@@ -67,7 +92,11 @@
     "wheel.tire": "68370bd0",
     "wheel.wheel": "85d8f09d",
     "door.door": "9bbe4df3",
-    "door.door.mirror": "3c40fbf2"
+    "door.door.mirror": "3c40fbf2",
+    "paint.chasis": "773eb2a1",
+    "paint.engine": "598ffa6c",
+    "paint.fuel_cap": "f4872011",
+    "paint.wipers": "0752cbac"
    },
    "kits": [
     "sticker_30cd"
@@ -76,7 +105,7 @@
   {
    "id": "villefort_deleon_basic_poor_02",
    "code": "villefort_deleon_basic_poor_02",
-   "label": "Villefort deleon basic poor 02",
+   "label": "Poor 02",
    "base_look": "villefort_deleon_basic_poor_02",
    "looks": [
     "villefort_deleon_basic_poor_02",
@@ -100,6 +129,28 @@
     "villefort_deleon_basic_suburban_10",
     "villefort_deleon_basic_q301_no_wheels_02"
    ],
+   "look_labels": {
+    "villefort_deleon_basic_poor_02": "Poor 02",
+    "villefort_deleon_basic_poor_03": "Poor 03",
+    "villefort_deleon_basic_poor_05": "Poor 05",
+    "villefort_deleon_basic_poor_09": "Poor 09",
+    "villefort_deleon_basic_poor_10": "Poor 10",
+    "villefort_deleon_basic_poor_13": "Poor 13",
+    "villefort_deleon_basic_poor_15": "Poor 15",
+    "villefort_deleon_basic_web_01": "Web",
+    "villefort_deleon_basic_urban_02": "Urban 02",
+    "villefort_deleon_basic_urban_04": "Urban 04",
+    "villefort_deleon_basic_urban_06": "Urban 06",
+    "villefort_deleon_basic_urban_08": "Urban 08",
+    "villefort_deleon_basic_urban_09": "Urban 09",
+    "villefort_deleon_basic_suburban_01": "Suburban",
+    "villefort_deleon_basic_suburban_03": "Suburban 03",
+    "villefort_deleon_basic_suburban_05": "Suburban 05",
+    "villefort_deleon_basic_suburban_06": "Suburban 06",
+    "villefort_deleon_basic_suburban_07": "Suburban 07",
+    "villefort_deleon_basic_suburban_10": "Suburban 10",
+    "villefort_deleon_basic_q301_no_wheels_02": "Q301 no wheels 02"
+   },
    "options": {
     "bumper_front.bumper": "3a101b0c",
     "bumper_back.bumper": "31fb7866",
@@ -111,7 +162,11 @@
     "wheel.tire": "6eb0b540",
     "wheel.wheel": "fa445e2d",
     "door.door": "9bbe4df3",
-    "door.door.mirror": "3c40fbf2"
+    "door.door.mirror": "3c40fbf2",
+    "paint.chasis": "773eb2a1",
+    "paint.engine": "598ffa6c",
+    "paint.fuel_cap": "f4872011",
+    "paint.wipers": "0752cbac"
    },
    "kits": [
     "sticker_30cd"
@@ -120,7 +175,7 @@
   {
    "id": "villefort_deleon_basic_suburban_02",
    "code": "villefort_deleon_basic_suburban_02",
-   "label": "Villefort deleon basic suburban 02",
+   "label": "Suburban 02",
    "base_look": "villefort_deleon_basic_suburban_02",
    "looks": [
     "villefort_deleon_basic_suburban_02",
@@ -128,6 +183,12 @@
     "villefort_deleon_basic_suburban_08",
     "villefort_deleon_basic_suburban_09"
    ],
+   "look_labels": {
+    "villefort_deleon_basic_suburban_02": "Suburban 02",
+    "villefort_deleon_basic_suburban_04": "Suburban 04",
+    "villefort_deleon_basic_suburban_08": "Suburban 08",
+    "villefort_deleon_basic_suburban_09": "Suburban 09"
+   },
    "options": {
     "bumper_front.bumper": "3a101b0c",
     "bumper_back.bumper": "31fb7866",
@@ -139,24 +200,27 @@
     "wheel.tire": "3546ca88",
     "wheel.wheel": "c689f515",
     "door.door": "9bbe4df3",
-    "door.door.mirror": "3c40fbf2"
+    "door.door.mirror": "3c40fbf2",
+    "paint.chasis": "773eb2a1",
+    "paint.engine": "598ffa6c",
+    "paint.fuel_cap": "f4872011",
+    "paint.wipers": "0752cbac"
    },
    "kits": [
     "sticker_30cd"
    ]
   },
   {
-   "id": "villefort_deleon_basic_urban_01",
-   "code": "villefort_deleon_basic_urban_01",
-   "label": "Villefort deleon basic urban",
-   "base_look": "villefort_deleon_basic_urban_01",
+   "id": "villefort_deleon_basic_player_01",
+   "code": "villefort_deleon_basic_player_01",
+   "label": "Vindicator",
+   "base_look": "villefort_deleon_basic_player_01",
    "looks": [
-    "villefort_deleon_basic_urban_01",
-    "villefort_deleon_basic_urban_03",
-    "villefort_deleon_basic_urban_05",
-    "villefort_deleon_basic_urban_07",
-    "villefort_deleon_basic_urban_10"
+    "villefort_deleon_basic_player_01"
    ],
+   "look_labels": {
+    "villefort_deleon_basic_player_01": "Vindicator"
+   },
    "options": {
     "bumper_front.bumper": "3a101b0c",
     "bumper_back.bumper": "31fb7866",
@@ -165,12 +229,17 @@
     "base.body": "136febd1",
     "base.exhaust": "097078a5",
     "base.interior": "4c24e6cf",
-    "wheel.tire": "73d0c340",
-    "wheel.wheel": "df4e8bfd",
+    "wheel.tire": "46c3e230",
+    "wheel.wheel": "8a27c825",
     "door.door": "9bbe4df3",
-    "door.door.mirror": "3c40fbf2"
+    "door.door.mirror": "3c40fbf2",
+    "paint.chasis": "773eb2a1",
+    "paint.engine": "598ffa6c",
+    "paint.fuel_cap": "f4872011",
+    "paint.wipers": "0752cbac"
    },
    "kits": [
+    "player_18a4",
     "sticker_30cd"
    ]
   }
@@ -1927,6 +1996,458 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "773eb2a1",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport2_villefort_deleon\\entities\\meshes\\v_sport2_villefort_deleon__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "red_breaks",
+     "paints": [
+      "blue_breaks",
+      "red_breaks"
+     ],
+     "looks": [
+      "villefort_deleon_basic:default",
+      "villefort_deleon_basic_burnt_01",
+      "villefort_deleon_basic_player_01",
+      "villefort_deleon_basic_poor_01",
+      "villefort_deleon_basic_poor_02",
+      "villefort_deleon_basic_poor_03",
+      "villefort_deleon_basic_poor_04",
+      "villefort_deleon_basic_poor_05",
+      "villefort_deleon_basic_poor_06",
+      "villefort_deleon_basic_poor_07",
+      "villefort_deleon_basic_poor_08",
+      "villefort_deleon_basic_poor_09",
+      "villefort_deleon_basic_poor_10",
+      "villefort_deleon_basic_poor_11",
+      "villefort_deleon_basic_poor_12",
+      "villefort_deleon_basic_poor_13",
+      "villefort_deleon_basic_poor_14",
+      "villefort_deleon_basic_poor_15",
+      "villefort_deleon_basic_q301_no_wheels_01",
+      "villefort_deleon_basic_q301_no_wheels_02",
+      "villefort_deleon_basic_suburban_01",
+      "villefort_deleon_basic_suburban_02",
+      "villefort_deleon_basic_suburban_03",
+      "villefort_deleon_basic_suburban_04",
+      "villefort_deleon_basic_suburban_05",
+      "villefort_deleon_basic_suburban_06",
+      "villefort_deleon_basic_suburban_07",
+      "villefort_deleon_basic_suburban_08",
+      "villefort_deleon_basic_suburban_09",
+      "villefort_deleon_basic_suburban_10",
+      "villefort_deleon_basic_urban_01",
+      "villefort_deleon_basic_urban_02",
+      "villefort_deleon_basic_urban_03",
+      "villefort_deleon_basic_urban_04",
+      "villefort_deleon_basic_urban_05",
+      "villefort_deleon_basic_urban_06",
+      "villefort_deleon_basic_urban_07",
+      "villefort_deleon_basic_urban_08",
+      "villefort_deleon_basic_urban_09",
+      "villefort_deleon_basic_urban_10",
+      "villefort_deleon_basic_web_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:villefort_deleon_basic_player_01",
+      "style:villefort_deleon_basic_poor_01",
+      "style:villefort_deleon_basic_poor_02",
+      "style:villefort_deleon_basic_suburban_02",
+      "style:villefort_deleon_basic_urban_01",
+      "wreck:villefort_deleon_basic_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.engine",
+   "label": "Engine",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "engine"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "598ffa6c",
+     "code": "engine_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport2_villefort_deleon\\entities\\meshes\\v_sport2_villefort_deleon__ext01_engine_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "poor_01",
+     "paints": [
+      "poor_01",
+      "suburban_01",
+      "urban_01"
+     ],
+     "looks": [
+      "villefort_deleon_basic:default",
+      "villefort_deleon_basic_burnt_01",
+      "villefort_deleon_basic_player_01",
+      "villefort_deleon_basic_poor_01",
+      "villefort_deleon_basic_poor_02",
+      "villefort_deleon_basic_poor_03",
+      "villefort_deleon_basic_poor_04",
+      "villefort_deleon_basic_poor_05",
+      "villefort_deleon_basic_poor_06",
+      "villefort_deleon_basic_poor_07",
+      "villefort_deleon_basic_poor_08",
+      "villefort_deleon_basic_poor_09",
+      "villefort_deleon_basic_poor_10",
+      "villefort_deleon_basic_poor_11",
+      "villefort_deleon_basic_poor_12",
+      "villefort_deleon_basic_poor_13",
+      "villefort_deleon_basic_poor_14",
+      "villefort_deleon_basic_poor_15",
+      "villefort_deleon_basic_q301_no_wheels_01",
+      "villefort_deleon_basic_q301_no_wheels_02",
+      "villefort_deleon_basic_suburban_01",
+      "villefort_deleon_basic_suburban_02",
+      "villefort_deleon_basic_suburban_03",
+      "villefort_deleon_basic_suburban_04",
+      "villefort_deleon_basic_suburban_05",
+      "villefort_deleon_basic_suburban_06",
+      "villefort_deleon_basic_suburban_07",
+      "villefort_deleon_basic_suburban_08",
+      "villefort_deleon_basic_suburban_09",
+      "villefort_deleon_basic_suburban_10",
+      "villefort_deleon_basic_urban_01",
+      "villefort_deleon_basic_urban_02",
+      "villefort_deleon_basic_urban_03",
+      "villefort_deleon_basic_urban_04",
+      "villefort_deleon_basic_urban_05",
+      "villefort_deleon_basic_urban_06",
+      "villefort_deleon_basic_urban_07",
+      "villefort_deleon_basic_urban_08",
+      "villefort_deleon_basic_urban_09",
+      "villefort_deleon_basic_urban_10",
+      "villefort_deleon_basic_web_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:villefort_deleon_basic_player_01",
+      "style:villefort_deleon_basic_poor_01",
+      "style:villefort_deleon_basic_poor_02",
+      "style:villefort_deleon_basic_suburban_02",
+      "style:villefort_deleon_basic_urban_01",
+      "wreck:villefort_deleon_basic_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "f4872011",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport2_villefort_deleon\\entities\\meshes\\v_sport2_villefort_deleon__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "poor_01",
+     "paints": [
+      "player_01",
+      "poor_14",
+      "poor_15",
+      "poor_12",
+      "poor_13",
+      "poor_10",
+      "poor_11",
+      "poor_09",
+      "poor_08",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_10",
+      "suburban_09",
+      "suburban_08",
+      "suburban_07",
+      "suburban_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_10",
+      "urban_05",
+      "urban_04",
+      "urban_07",
+      "urban_06",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "urban_09",
+      "urban_08"
+     ],
+     "looks": [
+      "villefort_deleon_basic:default",
+      "villefort_deleon_basic_burnt_01",
+      "villefort_deleon_basic_player_01",
+      "villefort_deleon_basic_poor_01",
+      "villefort_deleon_basic_poor_02",
+      "villefort_deleon_basic_poor_03",
+      "villefort_deleon_basic_poor_04",
+      "villefort_deleon_basic_poor_05",
+      "villefort_deleon_basic_poor_06",
+      "villefort_deleon_basic_poor_07",
+      "villefort_deleon_basic_poor_08",
+      "villefort_deleon_basic_poor_09",
+      "villefort_deleon_basic_poor_10",
+      "villefort_deleon_basic_poor_11",
+      "villefort_deleon_basic_poor_12",
+      "villefort_deleon_basic_poor_13",
+      "villefort_deleon_basic_poor_14",
+      "villefort_deleon_basic_poor_15",
+      "villefort_deleon_basic_q301_no_wheels_01",
+      "villefort_deleon_basic_q301_no_wheels_02",
+      "villefort_deleon_basic_suburban_01",
+      "villefort_deleon_basic_suburban_02",
+      "villefort_deleon_basic_suburban_03",
+      "villefort_deleon_basic_suburban_04",
+      "villefort_deleon_basic_suburban_05",
+      "villefort_deleon_basic_suburban_06",
+      "villefort_deleon_basic_suburban_07",
+      "villefort_deleon_basic_suburban_08",
+      "villefort_deleon_basic_suburban_09",
+      "villefort_deleon_basic_suburban_10",
+      "villefort_deleon_basic_urban_01",
+      "villefort_deleon_basic_urban_02",
+      "villefort_deleon_basic_urban_03",
+      "villefort_deleon_basic_urban_04",
+      "villefort_deleon_basic_urban_05",
+      "villefort_deleon_basic_urban_06",
+      "villefort_deleon_basic_urban_07",
+      "villefort_deleon_basic_urban_08",
+      "villefort_deleon_basic_urban_09",
+      "villefort_deleon_basic_urban_10",
+      "villefort_deleon_basic_web_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:villefort_deleon_basic_player_01",
+      "style:villefort_deleon_basic_poor_01",
+      "style:villefort_deleon_basic_poor_02",
+      "style:villefort_deleon_basic_suburban_02",
+      "style:villefort_deleon_basic_urban_01",
+      "wreck:villefort_deleon_basic_burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.wipers",
+   "label": "Wipers",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "wipers"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "0752cbac",
+     "code": "wipers_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "ep1\\vehicles\\sport\\v_sport2_villefort_deleon\\entities\\meshes\\v_sport2_villefort_deleon__ext01_wipers_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "poor_02",
+     "paints": [
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_04",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_01",
+      "urban_02",
+      "poor_05"
+     ],
+     "looks": [
+      "villefort_deleon_basic:default",
+      "villefort_deleon_basic_burnt_01",
+      "villefort_deleon_basic_player_01",
+      "villefort_deleon_basic_poor_01",
+      "villefort_deleon_basic_poor_02",
+      "villefort_deleon_basic_poor_03",
+      "villefort_deleon_basic_poor_04",
+      "villefort_deleon_basic_poor_05",
+      "villefort_deleon_basic_poor_06",
+      "villefort_deleon_basic_poor_07",
+      "villefort_deleon_basic_poor_08",
+      "villefort_deleon_basic_poor_09",
+      "villefort_deleon_basic_poor_10",
+      "villefort_deleon_basic_poor_11",
+      "villefort_deleon_basic_poor_12",
+      "villefort_deleon_basic_poor_13",
+      "villefort_deleon_basic_poor_14",
+      "villefort_deleon_basic_poor_15",
+      "villefort_deleon_basic_q301_no_wheels_01",
+      "villefort_deleon_basic_q301_no_wheels_02",
+      "villefort_deleon_basic_suburban_01",
+      "villefort_deleon_basic_suburban_02",
+      "villefort_deleon_basic_suburban_03",
+      "villefort_deleon_basic_suburban_04",
+      "villefort_deleon_basic_suburban_05",
+      "villefort_deleon_basic_suburban_06",
+      "villefort_deleon_basic_suburban_07",
+      "villefort_deleon_basic_suburban_08",
+      "villefort_deleon_basic_suburban_09",
+      "villefort_deleon_basic_suburban_10",
+      "villefort_deleon_basic_urban_01",
+      "villefort_deleon_basic_urban_02",
+      "villefort_deleon_basic_urban_03",
+      "villefort_deleon_basic_urban_04",
+      "villefort_deleon_basic_urban_05",
+      "villefort_deleon_basic_urban_06",
+      "villefort_deleon_basic_urban_07",
+      "villefort_deleon_basic_urban_08",
+      "villefort_deleon_basic_urban_09",
+      "villefort_deleon_basic_urban_10",
+      "villefort_deleon_basic_web_01"
+     ],
+     "origins": [
+      "look:default",
+      "style:villefort_deleon_basic_player_01",
+      "style:villefort_deleon_basic_poor_01",
+      "style:villefort_deleon_basic_poor_02",
+      "style:villefort_deleon_basic_suburban_02",
+      "style:villefort_deleon_basic_urban_01",
+      "wreck:villefort_deleon_basic_burnt_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -2133,6 +2654,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2207,6 +2740,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2281,6 +2826,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2355,6 +2912,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2390,6 +2959,18 @@
     },
     "base.interior": {
      "all": "interior_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2464,6 +3045,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2538,6 +3131,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2621,6 +3226,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2695,6 +3312,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2769,6 +3398,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2843,6 +3484,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2917,6 +3570,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -2991,6 +3656,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3065,6 +3742,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3139,6 +3828,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3213,6 +3914,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3287,6 +4000,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3361,6 +4086,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3435,6 +4172,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3509,6 +4258,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3583,6 +4344,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3657,6 +4430,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3731,6 +4516,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3805,6 +4602,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3879,6 +4688,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -3953,6 +4774,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4027,6 +4860,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4101,6 +4946,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4175,6 +5032,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4249,6 +5118,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4323,6 +5204,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4397,6 +5290,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4471,6 +5376,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4545,6 +5462,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4619,6 +5548,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4693,6 +5634,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4767,6 +5720,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4841,6 +5806,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4915,6 +5892,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   },
@@ -4989,6 +5978,18 @@
      "fr": "wheel_01_fr_a",
      "bl": "wheel_01_bl_a",
      "br": "wheel_01_br_a"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
+    },
+    "paint.wipers": {
+     "all": "wipers"
     }
    }
   }

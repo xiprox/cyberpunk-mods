@@ -15,6 +15,38 @@
  ],
  "styles": [
   {
+   "id": "player_01",
+   "code": "player_01",
+   "label": "Mackinaw MTL1",
+   "base_look": "thorton_mackinaw__basic_player_01",
+   "looks": [
+    "thorton_mackinaw__basic_player_01"
+   ],
+   "look_labels": {
+    "thorton_mackinaw__basic_player_01": "Mackinaw MTL1"
+   },
+   "options": {
+    "bumper_front.bumper": "395d0c64",
+    "bumper_back.bumper": "2c9e6625",
+    "hood_a.hood": "3bb1bfb2",
+    "trunk_a.trunk": "cd294dd0",
+    "base.body": "98218edd",
+    "base.interior": "b9d43a7b",
+    "wheel.tire": "db7655d0",
+    "wheel.wheel": "c8a072cd",
+    "door.door": "42783ce9",
+    "door.door.door_mirror": "b6d83da1",
+    "door.door.window_a": "ca6980b1",
+    "bumper_front_d.bumper": "d863c70a",
+    "door_b.door": "8ba94d8a",
+    "window.door": "6d727329",
+    "paint.chasis": "fdc0ba65",
+    "paint.engine": "70b8aa28",
+    "paint.fuel_cap": "a0606fd5"
+   },
+   "kits": []
+  },
+  {
    "id": "poor_1",
    "code": "poor_1",
    "label": "Poor",
@@ -37,6 +69,24 @@
     "thorton_mackinaw__basic_suburban_1_4",
     "thorton_mackinaw__basic_suburban_1_5"
    ],
+   "look_labels": {
+    "thorton_mackinaw__basic_poor_1": "Poor",
+    "thorton_mackinaw__basic_poor_1_2": "Poor 1 2",
+    "thorton_mackinaw__basic_poor_1_3": "Poor 1 3",
+    "thorton_mackinaw__basic_poor_1_4": "Poor 1 4",
+    "thorton_mackinaw__basic_poor_1_5": "Poor 1 5",
+    "thorton_mackinaw__basic_poor_1_6": "Poor 1 6",
+    "thorton_mackinaw__basic_poor_1_7": "Poor 1 7",
+    "thorton_mackinaw__basic_urban_1": "Urban",
+    "thorton_mackinaw__basic_urban_1_2": "Urban 1 2",
+    "thorton_mackinaw__basic_urban_1_3": "Urban 1 3",
+    "thorton_mackinaw__basic_suburban_1": "Suburban",
+    "thorton_mackinaw__basic_sixth_street": "Sixth street",
+    "thorton_mackinaw__basic_suburban_1_2": "Suburban 1 2",
+    "thorton_mackinaw__basic_suburban_1_3": "Suburban 1 3",
+    "thorton_mackinaw__basic_suburban_1_4": "Suburban 1 4",
+    "thorton_mackinaw__basic_suburban_1_5": "Suburban 1 5"
+   },
    "options": {
     "bumper_front.bumper": "395d0c64",
     "bumper_back.bumper": "2c9e6625",
@@ -51,33 +101,10 @@
     "door.door.window_a": "ca6980b1",
     "bumper_front_d.bumper": "d863c70a",
     "door_b.door": "8ba94d8a",
-    "window.door": "6d727329"
-   },
-   "kits": []
-  },
-  {
-   "id": "player_01",
-   "code": "player_01",
-   "label": "V's own",
-   "base_look": "thorton_mackinaw__basic_player_01",
-   "looks": [
-    "thorton_mackinaw__basic_player_01"
-   ],
-   "options": {
-    "bumper_front.bumper": "395d0c64",
-    "bumper_back.bumper": "2c9e6625",
-    "hood_a.hood": "3bb1bfb2",
-    "trunk_a.trunk": "cd294dd0",
-    "base.body": "98218edd",
-    "base.interior": "b9d43a7b",
-    "wheel.tire": "db7655d0",
-    "wheel.wheel": "c8a072cd",
-    "door.door": "42783ce9",
-    "door.door.door_mirror": "b6d83da1",
-    "door.door.window_a": "ca6980b1",
-    "bumper_front_d.bumper": "d863c70a",
-    "door_b.door": "8ba94d8a",
-    "window.door": "6d727329"
+    "window.door": "6d727329",
+    "paint.chasis": "fdc0ba65",
+    "paint.engine": "70b8aa28",
+    "paint.fuel_cap": "a0606fd5"
    },
    "kits": []
   },
@@ -89,6 +116,9 @@
    "looks": [
     "thorton_mackinaw__basic_valentinos_01"
    ],
+   "look_labels": {
+    "thorton_mackinaw__basic_valentinos_01": "Valentinos"
+   },
    "options": {
     "bumper_front.bumper": "395d0c64",
     "bumper_back.bumper": "2c9e6625",
@@ -103,7 +133,10 @@
     "door.door.window_a": "ca6980b1",
     "bumper_front_d.bumper": "d863c70a",
     "door_b.door": "8ba94d8a",
-    "window.door": "6d727329"
+    "window.door": "6d727329",
+    "paint.chasis": "fdc0ba65",
+    "paint.engine": "70b8aa28",
+    "paint.fuel_cap": "a0606fd5"
    },
    "kits": [
     "sticker_aac7"
@@ -1999,6 +2032,300 @@
      ]
     }
    ]
+  },
+  {
+   "id": "paint.chasis",
+   "label": "Chasis",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "chasis"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "fdc0ba65",
+     "code": "chassis_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_thorton_mackinaw\\entities\\meshes\\v_standard3_thorton_mackinaw__ext01_chassis_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entSkinnedMeshComponent"
+     ],
+     "default_paint": "red_brakes",
+     "paints": [
+      "blue_brakes",
+      "red_brakes",
+      "yellow_brakes"
+     ],
+     "looks": [
+      "thorton_mackinaw__basic:default",
+      "thorton_mackinaw__basic:player_02",
+      "thorton_mackinaw__basic_burnt_01",
+      "thorton_mackinaw__basic_player_01",
+      "thorton_mackinaw__basic_poor_1",
+      "thorton_mackinaw__basic_poor_1_2",
+      "thorton_mackinaw__basic_poor_1_3",
+      "thorton_mackinaw__basic_poor_1_4",
+      "thorton_mackinaw__basic_poor_1_5",
+      "thorton_mackinaw__basic_poor_1_6",
+      "thorton_mackinaw__basic_poor_1_7",
+      "thorton_mackinaw__basic_sixth_street",
+      "thorton_mackinaw__basic_suburban_1",
+      "thorton_mackinaw__basic_suburban_1_2",
+      "thorton_mackinaw__basic_suburban_1_3",
+      "thorton_mackinaw__basic_suburban_1_4",
+      "thorton_mackinaw__basic_suburban_1_5",
+      "thorton_mackinaw__basic_urban_1",
+      "thorton_mackinaw__basic_urban_1_2",
+      "thorton_mackinaw__basic_urban_1_3",
+      "thorton_mackinaw__basic_valentinos_01",
+      "thorton_mackinaw__cargo:burnt_01",
+      "thorton_mackinaw__cargo:cargo_01",
+      "thorton_mackinaw__cargo:cargo_02",
+      "thorton_mackinaw__cargo:cargo_03",
+      "thorton_mackinaw__cargo:cargo_04"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:cargo_01",
+      "look:cargo_02",
+      "look:cargo_03",
+      "look:cargo_04",
+      "look:default",
+      "look:player_02",
+      "style:player_01",
+      "style:poor_1",
+      "style:valentinos_01",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.engine",
+   "label": "Engine",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "Base"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "engine"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "70b8aa28",
+     "code": "engine_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_thorton_mackinaw\\entities\\meshes\\v_standard3_thorton_mackinaw__ext01_engine_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent",
+      "entPhysicalMeshComponent"
+     ],
+     "default_paint": "engine_clean_01",
+     "paints": [
+      "engine_poor_01",
+      "engine_clean_01"
+     ],
+     "looks": [
+      "thorton_mackinaw__basic:default",
+      "thorton_mackinaw__basic:player_02",
+      "thorton_mackinaw__basic_burnt_01",
+      "thorton_mackinaw__basic_player_01",
+      "thorton_mackinaw__basic_poor_1",
+      "thorton_mackinaw__basic_poor_1_2",
+      "thorton_mackinaw__basic_poor_1_3",
+      "thorton_mackinaw__basic_poor_1_4",
+      "thorton_mackinaw__basic_poor_1_5",
+      "thorton_mackinaw__basic_poor_1_6",
+      "thorton_mackinaw__basic_poor_1_7",
+      "thorton_mackinaw__basic_sixth_street",
+      "thorton_mackinaw__basic_suburban_1",
+      "thorton_mackinaw__basic_suburban_1_2",
+      "thorton_mackinaw__basic_suburban_1_3",
+      "thorton_mackinaw__basic_suburban_1_4",
+      "thorton_mackinaw__basic_suburban_1_5",
+      "thorton_mackinaw__basic_urban_1",
+      "thorton_mackinaw__basic_urban_1_2",
+      "thorton_mackinaw__basic_urban_1_3",
+      "thorton_mackinaw__basic_valentinos_01",
+      "thorton_mackinaw__cargo:burnt_01",
+      "thorton_mackinaw__cargo:cargo_01",
+      "thorton_mackinaw__cargo:cargo_02",
+      "thorton_mackinaw__cargo:cargo_03",
+      "thorton_mackinaw__cargo:cargo_04"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:cargo_01",
+      "look:cargo_02",
+      "look:cargo_03",
+      "look:cargo_04",
+      "look:default",
+      "look:player_02",
+      "style:player_01",
+      "style:poor_1",
+      "style:valentinos_01",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint.fuel_cap",
+   "label": "Fuel cap",
+   "kind": "paint",
+   "group": "paint",
+   "corners": [
+    "all"
+   ],
+   "mounts": [
+    "fuel_cap"
+   ],
+   "positions": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rotations": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "roles": [
+    "fuel_cap"
+   ],
+   "paint_only": true,
+   "options": [
+    {
+     "id": "a0606fd5",
+     "code": "fuelcap_01",
+     "vehicle": null,
+     "meshes": {
+      "all": "base\\vehicles\\standard\\v_standard3_thorton_mackinaw\\entities\\meshes\\v_standard3_thorton_mackinaw__ext01_fuelcap_01.mesh"
+     },
+     "shadows": {},
+     "classes": [
+      "entMeshComponent"
+     ],
+     "default_paint": "suburban_03",
+     "paints": [
+      "camo_01",
+      "valentinos_01",
+      "poor_01",
+      "poor_03",
+      "poor_02",
+      "poor_05",
+      "poor_04",
+      "poor_07",
+      "poor_06",
+      "suburban_05",
+      "suburban_04",
+      "suburban_03",
+      "suburban_02",
+      "suburban_01",
+      "urban_04",
+      "urban_01",
+      "urban_03",
+      "urban_02",
+      "poor_08",
+      "deathrace",
+      "panam"
+     ],
+     "looks": [
+      "thorton_mackinaw__basic:default",
+      "thorton_mackinaw__basic:player_02",
+      "thorton_mackinaw__basic_burnt_01",
+      "thorton_mackinaw__basic_player_01",
+      "thorton_mackinaw__basic_poor_1",
+      "thorton_mackinaw__basic_poor_1_2",
+      "thorton_mackinaw__basic_poor_1_3",
+      "thorton_mackinaw__basic_poor_1_4",
+      "thorton_mackinaw__basic_poor_1_5",
+      "thorton_mackinaw__basic_poor_1_6",
+      "thorton_mackinaw__basic_poor_1_7",
+      "thorton_mackinaw__basic_sixth_street",
+      "thorton_mackinaw__basic_suburban_1",
+      "thorton_mackinaw__basic_suburban_1_2",
+      "thorton_mackinaw__basic_suburban_1_3",
+      "thorton_mackinaw__basic_suburban_1_4",
+      "thorton_mackinaw__basic_suburban_1_5",
+      "thorton_mackinaw__basic_urban_1",
+      "thorton_mackinaw__basic_urban_1_2",
+      "thorton_mackinaw__basic_urban_1_3",
+      "thorton_mackinaw__basic_valentinos_01",
+      "thorton_mackinaw__cargo:burnt_01",
+      "thorton_mackinaw__cargo:cargo_01",
+      "thorton_mackinaw__cargo:cargo_02",
+      "thorton_mackinaw__cargo:cargo_03",
+      "thorton_mackinaw__cargo:cargo_04"
+     ],
+     "origins": [
+      "look:burnt_01",
+      "look:cargo_01",
+      "look:cargo_02",
+      "look:cargo_03",
+      "look:cargo_04",
+      "look:default",
+      "look:player_02",
+      "style:player_01",
+      "style:poor_1",
+      "style:valentinos_01",
+      "wreck:burnt_01"
+     ]
+    }
+   ]
   }
  ],
  "kits": [
@@ -2176,6 +2503,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2241,6 +2577,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2306,6 +2651,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2371,6 +2725,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2436,6 +2799,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2501,6 +2873,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2566,6 +2947,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2631,6 +3021,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2696,6 +3095,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2761,6 +3169,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2826,6 +3243,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2891,6 +3317,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -2956,6 +3391,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3021,6 +3465,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3086,6 +3539,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3151,6 +3613,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3216,6 +3687,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3281,6 +3761,15 @@
     },
     "bumper_front.bumper": {
      "all": "bumper_f_01_b"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   },
@@ -3295,6 +3784,15 @@
     },
     "base.body": {
      "all": "body_01"
+    },
+    "paint.chasis": {
+     "all": "chasis"
+    },
+    "paint.engine": {
+     "all": "engine"
+    },
+    "paint.fuel_cap": {
+     "all": "fuel_cap"
     }
    }
   }
