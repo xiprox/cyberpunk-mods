@@ -8,6 +8,7 @@ Various mods for Cyberpunk 2077, most of them for playing co-op on NightCoop.
 | [`nightcoop-voice`](mods/nightcoop-voice)       | Proximity and radio voice for NightCoop                                        |
 | [`nightcoop-tweaks`](mods/nightcoop-tweaks)     | Fixes and small additions to NightCoop: sending money, bike animations, sfx... |
 | [`vehicle-customizer`](mods/vehicle-customizer) | Customize cars and bikes, with NightCoop support                               |
+| [`manual-shifting`](mods/manual-shifting)       | A manual gearbox: every gear by hand, with a manual or an automatic clutch     |
 | [`passenger-radio`](mods/passenger-radio)       | Set radio from the passenger seat                                              |
 | [`no-carry-weight`](mods/no-carry-weight)       | Adds 1000 carry capacity                                                       |
 
