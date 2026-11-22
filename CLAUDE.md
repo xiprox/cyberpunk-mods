@@ -1,20 +1,30 @@
 # Cyberpunk 2077 mods
 
-Each folder in `mods/` is its own mod project; read its CLAUDE.md, README.md and RECORD.md first. This file holds what all of them share.
+Each folder in `mods/` is its own mod project. Before working on one, read its CLAUDE.md and README.md, and its plan and log in `record/areas/<mod>/`. This file holds what all of them share.
 How everything is written, from a README to a commit message, and when to run the `doc-reviewer` agent, is in [.claude/rules/writing.md](.claude/rules/writing.md).
 
-## A mod's own files
+## Layout
 
-- A new mod starts with these, without being asked:
-  - `README.md`: what it does for a player, and how it's built, installed and shared with the crew.
-  - `RECORD.md`: what we found and decided, newest entry first, each entry under a `## <YYYY-MM-DD>: <what changed>` heading. "User" marks what the user saw or heard in the game. Its top keeps an "Installed" line and a "Not yet checked in the game" line current. Add an entry when a finding or decision changes how the mod works.
-  - `CLAUDE.md`, once the mod has rules of its own: its build and test commands, what must stay in step in its code, and its commit scopes. What this file says isn't repeated there.
-- A mod idea that was scouted but not started has a file in `ideas/` with what was found. When the mod starts, that file becomes the first entry of its RECORD.md and leaves `ideas/`.
+- `mods/<mod>/` holds a mod's code, the tools that build, test, or install it, its `README.md`, and its `CLAUDE.md`.
+  A new mod starts with a README without being asked: what it does for a player, and how it's built, installed, and shared with the crew.
+  It gets a CLAUDE.md once it has rules of its own: its build and test commands, what must stay in step in its code, and its commit scopes.
+  What this file says isn't repeated there.
+- `record/` holds the plans, logs, design docs, decisions, references, and reports agents write, in the kinds [writing.md](.claude/rules/writing.md#kinds-of-document) describes, and [record/index.md](record/index.md) is the map.
+  Keep its top level to `index.md`, `decisions/`, and `areas/`, so the areas don't bury the rest.
+  Each mod has an area under its folder name, started with a `plan.md` and a `log.md` without being asked.
+  Add a log entry for each finding, decision, and game test, and keep the plan's status current.
+  When you add or move a document in `record/`, change its line in [record/index.md](record/index.md).
+  Something several mods share gets an area of its own, such as `nightcoop`, when its first finding arrives.
+  A mod idea that was scouted but not started is an area with a log and a plan that says so, and no folder in `mods/`; when the mod starts, its folder in `mods/` uses the area's name.
+- `experiments/areas/<area>/` holds probes and prototypes, and their raw output, under the area's name in `record/`.
+  A mod's code and build never read from `experiments/`: a script whose output the mod ships, or that its build needs, lives in the mod's folder, so a probe's shortcuts never ship.
+- Where raw output goes is in [writing.md](.claude/rules/writing.md#plan-log-and-design): what a log entry cites is committed in its area's `results/`.
+  Build output, zips, test-run pictures, recordings, and dumps of game files that no log entry cites stay on disk but out of git; the scouting pictures in `experiments/` are the exception.
 
 ## The game and the crew
 
 - The game is in `C:\Program Files (x86)\Steam\steamapps\common\Cyberpunk 2077` (2.5, with Cyber Engine Tweaks, Codeware, TweakXL, ArchiveXL, RED4ext and NightCoop). Look game APIs up before using them: `<game>/tools/redmod/scripts`, and Codeware's `Scripts/Codeware.Global.reds`.
-- The crew: `xip` is the user, on this PC. Bossun's log folder is `Bobson` (an older one `bossun`), his NightCoop name is `B`, and his clock is 7 h behind; he hosts from North America. Bleack runs Linux (CachyOS, GOG), clock 1 h ahead.
+- The crew: `xip` is the user, on this PC. Bossun's log folder is `bossun` in Choom Collector, and `Bobson` or `bossun` in the old collector; his NightCoop name is `B`, and his clock is 7 h behind; he hosts from North America. Bleack runs Linux (CachyOS, GOG), clock 1 h ahead. Ecto plays some sessions, with the log folder `Ecto`.
 - For anything in the game, read the logs first. The user's log collector is Choom Collector (`C:\Users\wayne\dev\tools\choom-collector`, a rewrite of CP77 Log Collector), which writes one folder per session with a folder per player inside: `C:\Users\wayne\Documents\Choom Collector Logs\<YYYY-MM-DD> <code>\<player>`. Logs from before the switch (2026-11-13) stay in the old app's `C:\Users\wayne\Documents\CP77 Collected Logs\<player>`, with no session level. In a player's folder, NightCoop's log is at `game\red4ext\plugins\NightCoop\nightcoop.log` and its crashes in `nightcoop-crash.log`.
 - The crew gets mods through the collector's Mods tab: it shares folders only, from a fixed list of places, so an archive goes in a folder of its own inside `archive/pc/mod` (the game loads it from there). Don't change either collector's code unless plainly asked.
 
@@ -46,10 +56,10 @@ How everything is written, from a README to a commit message, and when to run th
 - This folder is one git repo for all the mods, private on GitHub as `xiprox/cyberpunk-mods`. Claude commits and pushes only when asked, and proposes every commit's title and description first.
 - The mods in `release-please-config.json` are released from here, as the README's "Releases" section says, and the `publish-mod` skill adds a mod to them.
   Outside that skill, don't edit `.release-please-manifest.json`, or a released mod's `version.txt` or `CHANGELOG.md`, by hand.
-  Keep each commit to one mod's folder, since release-please goes by the files a commit touches.
-  Each mod's CLAUDE.md has its commit rules; changes to the repo itself use the scope `repo`.
-- Mods moved into `mods/` and the SDK into `vendor/` on 2026-11-08, so older RECORD.md entries name the old paths.
-- Build output, zips, test-run pictures, recordings and dumps of game files stay on disk but out of git. The vehicle customizer's scouting pictures are in git, and so are the reports of the test runs its RECORD.md cites.
+  Keep each commit to one mod: its folder in `mods/`, and its areas in `record/` and `experiments/`.
+  release-please reads only the commits that touch a released mod's folder, so a commit to the record alone never reaches a changelog.
+  Each mod's CLAUDE.md has its commit rules; changes to the repo itself, and to an area no mod owns, use the scope `repo`.
+- Mods moved into `mods/` and the SDK into `vendor/` on 2026-11-08, and each mod's `RECORD.md` was split into its area's plan and log on 2026-11-22, so older log entries name the old paths.
 
 ## Compacting
 

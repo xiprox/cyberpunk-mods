@@ -22,7 +22,7 @@ You report findings, and you don't edit files.
    - a value that's also written somewhere else, and whether the two agree
    - a property described where the mechanism should be shown
    - the same point made twice, including a closing restatement
-   - a document doing two kinds' jobs, such as status outside a RECORD's two status lines
+   - a document doing two kinds' jobs, such as status anywhere but a plan, or a log entry that was rewritten rather than overturned by a later one
    - in a README's players' part: a table, a link to a requirement, a file a player won't open, or an internal name
    - a quantity without its unit
    - a word or pattern from "Words and patterns to cut", British spellings included

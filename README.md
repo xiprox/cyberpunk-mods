@@ -11,6 +11,8 @@ Various mods for Cyberpunk 2077, most of them for playing co-op on NightCoop.
 | [`passenger-radio`](mods/passenger-radio)       | Set radio from the passenger seat                                              |
 | [`no-carry-weight`](mods/no-carry-weight)       | Adds 1000 carry capacity                                                       |
 
+Where each mod stands, and what we found and decided building it, is in its area of the record, which [record/index.md](record/index.md) maps; probes and their raw output are in `experiments/areas/`, under the same names.
+
 ## Shared tools
 
 Compile a mod's redscript without touching the game, safe while it runs:

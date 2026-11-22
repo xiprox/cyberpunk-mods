@@ -2,11 +2,12 @@
 
 ```text
 Purpose:  How everything an agent writes for people to read is written.
-Covers:   READMEs, RECORD.md files, ideas, code comments, commit messages, words in
-          the game, instructions for agents, and replies in chat. A rule made for
-          files, such as one sentence per line, holds only in files.
-Source:   Adapted from Choom Collector's .claude/rules/writing.md, which adapts
-          Dual Input's.
+Covers:   READMEs, the record (plans, logs, designs, decisions, and references),
+          code comments, commit messages, words in the game, instructions for
+          agents, and replies in chat. A rule made for files, such as one sentence
+          per line, holds only in files.
+Source:   Adapted from Dual Input's .claude/rules/writing.md, partly by way of
+          Choom Collector's.
 ```
 
 ## The test
@@ -21,18 +22,25 @@ When a rule below disagrees with this test, the test wins.
 
 Before the first sentence, know which kind you're writing.
 The kind decides who reads it and what shape it takes.
-The root [CLAUDE.md](../../CLAUDE.md) says which files every mod has.
+The root [CLAUDE.md](../../CLAUDE.md#layout) says what each folder holds, and [record/index.md](../../record/index.md) maps the record.
 
-| Kind                     | Lives in                                 | The reader wants to                                                     |
-| ------------------------ | ---------------------------------------- | ----------------------------------------------------------------------- |
-| README, for players      | `mods/<mod>/README.md`, first            | know what the mod does in the game, what it needs, and how to install it |
-| README, for developers   | `mods/<mod>/README.md`, after the players' part | build and test it, or use it from another mod                     |
-| Record                   | `mods/<mod>/RECORD.md`                   | know what we found and decided, and why the mod is this way             |
-| Idea                     | `ideas/<mod>.md`                         | know what scouting found before the mod started                         |
-| Reference                | beside what it describes                 | look one thing up                                                       |
-| Agent instructions       | `CLAUDE.md` files and `.claude/`, this file included | act correctly without asking                                |
+| Kind                   | Lives in                                             | The reader wants to                                                                       |
+| ---------------------- | ---------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| README, for players    | `mods/<mod>/README.md`, first                        | know what the mod does in the game, what it needs, and how to install it                  |
+| README, for developers | `mods/<mod>/README.md`, after the players' part      | build and test it, or use it from another mod                                             |
+| Plan                   | `record/areas/<area>/plan.md`                        | know where a mod stands: what's installed, what waits for a game test, and what's next    |
+| Log                    | `record/areas/<area>/log.md`                         | know what we found and decided, and why the mod is this way                               |
+| Design                 | `record/areas/<area>/NN-<slug>.md`                   | know what a mod, or a part of one, is meant to be and why                                 |
+| Decision               | `record/decisions/NNN-<slug>.md`                     | know why one option won                                                                   |
+| Reference              | in its area, or beside the code it describes         | look one thing up                                                                         |
+| Report                 | `record/areas/<area>/reports/<YYYY-MM-DD>-<slug>.md` | reproduce a bug we found in their mod, as that mod's developer                            |
+| Agent instructions     | `CLAUDE.md` files and `.claude/`, this file included | act correctly without asking                                                              |
 
+An area is a folder under `record/areas/`.
+Each mod has one, named as its folder in `mods/`; so does each mod idea, under the name its folder will take, and each subject several mods share, such as `nightcoop`.
+Here a log is an area's `log.md`; a file a program writes is named by its file, as `nightcoop.log` is, or called the game's logs.
 A document that's two kinds at once serves neither reader.
+A log whose top also tracks status grows a second log there: NightCoop Voice's "Installed" line had reached about 30 sentences of past builds when status moved into plans on 2026-11-22.
 
 ### README
 
@@ -55,22 +63,67 @@ The players' part uses only headings, paragraphs, lists, bold, and code, so it c
 It names no file a player won't open, and no internal name, such as a bus, a native, or a TweakDB record.
 Something only a tinkerer would touch, such as a tuning file, belongs in the developers' part or nowhere.
 
-The developers' part says how the mod works in a few sentences and links the RECORD for why, then covers what other mods can use, building and testing, and how the crew gets it.
+The developers' part says how the mod works in a few sentences and links the mod's log for why, then covers what other mods can use, building and testing, and how the crew gets it.
 
-### Record
+### Plan, log, and design
 
-A RECORD is a log: what we found and decided, newest entry first, one dated heading per entry, `## <YYYY-MM-DD>: <what changed>`.
+A plan is rewritten as things change, a log only grows, and a design doc stays as written until a log entry overturns part of it.
+
+**A plan** says where a mod stands, and it's the only place that does.
+A started mod's plan holds only what's true today, under this heading and these three lines:
+
+```text
+# <Mod>: plan
+
+Installed: the build on the user's PC, and since when.
+The crew: what Bossun, Bleack, and Ecto run, as far as their collected logs show.
+Not yet checked in the game:
+
+- one item per line, naming the log entry that says what to look for
+```
+
+Then `## Next` lists the planned work, in stages, each ending in something you can see happen in the game or a game log, or says nothing is planned.
+Work wanted but not scheduled goes under `## Later`.
+When a game test checks an item, the item leaves the plan and what was seen goes in the log.
+An idea's plan has none of the three lines: under its heading it says what the idea is, that it isn't started, and what would start it.
+An index, a README, or a design doc that says "not built yet" is a second copy of the status, and it'll be the wrong one.
+
+**A log** says what we found and decided, newest entry first, one dated heading per entry: `## <YYYY-MM-DD>: <what changed>`.
 Each entry says what we asked or saw, what we found, and what changed because of it.
+Write the entry when the result arrives, not at the end of the day.
 A result that didn't work gets the same care as one that did, because what was tried and abandoned is the part git history can't tell anyone.
 An entry isn't rewritten when a later one overturns it: the later entry says what it overturns.
+Fixing a link after a file moves isn't a rewrite.
 
-Its top keeps the status lines, "Installed" and "Not yet checked in the game" among them, and they're the only place that says what's installed and what's waiting for a game test.
-A mod is small enough that a plan of its own would be one more file to keep true, so these lines are the plan.
+Raw output a log entry cites, whether a test run's report or a probe's output, goes in the area's `results/`, its name starting with the date, and gets committed: the log is the reading, and the results are the evidence.
+Output no entry cites stays beside its probe in `experiments/areas/<area>/`, and the log gets an entry only for a finding worth keeping.
+Entries from before 2026-11-22 cite some probe output where it lies in `experiments/`, and it stays there.
 
-### Idea and reference
+**A design doc** says what a mod, or a part of one, is meant to be, and it's stable.
+It opens with three lines, so it can be judged before it's read:
 
-An idea holds what scouting found, with the same evidence markers as a record, and becomes the mod's first RECORD entry when the mod starts.
-A reference is tables and lists with no argument, and links to the record for the reasoning.
+```text
+Purpose:     What this part is for, in one line.
+Depends on:  The docs it assumes, or "nothing".
+Decides:     The questions it settles.
+```
+
+When a log entry overturns part of it, add a blockquote under the three lines naming the entry, and leave the text below as it was.
+A design doc that quietly changed is worse than one that's openly out of date.
+Once its blockquotes overturn so much that a reader can't tell what holds, rewrite it to its current state and drop the blockquotes, since git keeps the old text and the log keeps why it changed.
+
+### Decision
+
+A decision gets a file of its own when it changes which mod does what, such as splitting a mod in two, as Headset left NightCoop Voice in 0.7.0; a smaller choice, a protocol raise included, is a log entry.
+Decisions are numbered across the repository and written when they're made: `record/decisions/NNN-<slug>.md`, with the mod's folder name in the slug when it's one mod's.
+Each gives the context that forced a choice, each option with what it would cost, the decision, and what it commits us to.
+Once made, a decision isn't edited, except to add a blockquote at the top naming the decision that reverses it, and the reversing decision links back.
+Decisions made before 2026-11-22 are in the logs.
+
+### Reference
+
+A reference is tables and lists with no argument, such as what each field of a `sight.log` line means.
+The reasoning lives in a log or a design doc, and the reference links to it.
 
 ## Structure
 
@@ -88,7 +141,7 @@ A value written twice is two values that haven't disagreed yet, as Headset's REA
 This holds for numbers, rules, status, and vocabulary alike.
 
 **Describe the current state, not the edit.**
-Don't write "now", "updated to", or "no longer", except in a record entry or a commit message.
+Don't write "now", "updated to", or "no longer", except in a log entry, a design doc's blockquote, or a commit message.
 Git holds the change, and a reader arriving next year doesn't care what the text used to say.
 
 **Headings name the content.**
@@ -103,9 +156,10 @@ The condition comes before the action, "If the game is running, close it", so th
 "No known limits" is worth a line.
 
 **Links within the repository are relative, and every link's text names the target.**
-Write `[RECORD.md](RECORD.md)`, never "here" or "this doc".
+Write `[Headset's log](../headset/log.md)`, never "here" or "this doc".
+A code comment cites a log by its path from the repository's root, `record/areas/headset/log.md, 2026-11-10`, because a comment isn't a link and a reader searches for the path.
 
-**Folders and new Markdown files are kebab-case**, except the names every mod shares: `README.md`, `RECORD.md`, `CLAUDE.md`, and `CHANGELOG.md`.
+**Folders and new Markdown files are kebab-case**, except the names every mod shares: `README.md`, `CLAUDE.md`, and `CHANGELOG.md`.
 A code file follows the names of the files beside it, as `HeadsetNative.reds` and `headset_test.cpp` do.
 Dates are `YYYY-MM-DD`.
 
@@ -181,8 +235,8 @@ A mod built on a wrong claim fails in a session with the crew days later, far fr
 So every claim about the game, Wwise, NightCoop, Windows, Linux, Proton, or a library, and any other claim a reader could ask "says who?" about, says where it came from:
 
 - **Heard or seen:** the user in the game.
-  A record marks it "(user)", and quotes the user where the words matter.
-- **Measured:** we ran it, and a log or test shows it.
+  A log marks it "(user)", and quotes the user where the words matter.
+- **Measured:** we ran it, and a game log or test run shows it.
   For the game, name its version: `(measured on Cyberpunk 2077 2.5, 2026-11-14, headset log)`.
 - **Documented:** a vendor or project says so.
   Link the page.
@@ -193,7 +247,7 @@ So every claim about the game, Wwise, NightCoop, Windows, Linux, Proton, or a li
 - **Unverified:** an inference, a forum post, or a guess.
   Mark it unverified, and if anything depends on it, say what would settle it.
 
-A README's players' part and words in the game carry no markers: the RECORD holds the source.
+A README's players' part and words in the game carry no markers: the log holds the source.
 
 For a source in another of our repositories, cite the repository, the path, and the heading as text, because a link would break for anyone else: `(read in Choom Collector, README.md, "Share and follow mods")`.
 
@@ -310,7 +364,7 @@ These patterns are harder to spot, so the `doc-reviewer` agent looks for them to
 
 ## Code comments
 
-A comment's reader is working on the code and hasn't read the RECORD.
+A comment's reader is working on the code and hasn't read the log.
 The code already states what it does, so a comment earns its place by saying what the code can't: why it's this way, the input that breaks it, the ordering that matters, or the thing that was tried and didn't work.
 This holds for C++, Lua, redscript, Python, and YAML alike.
 
@@ -318,7 +372,7 @@ This holds for C++, Lua, redscript, Python, and YAML alike.
    A fact that doesn't lead to the code below gets cut, because a reader forgets facts that connect to nothing.
 2. **Define a project term in a clause before using it**, as in "a detector, the effect that reads a bang bus's level", and explain an oddity before the rule that handles it.
 3. **Cite only what a reader would doubt and couldn't check quickly**, with at most one pointer, at the end.
-   A workaround for the game's, Wwise's, NightCoop's, or Proton's behavior always cites how we know, as a document does: a RECORD entry or a vendor page.
+   A workaround for the game's, Wwise's, NightCoop's, or Proton's behavior always cites how we know, as a document does: a log entry or a vendor page.
    Skip the citation for anything a compiler or tool reports the moment it breaks.
 4. **Where a value lives in two places, say so in both:** "the declaration in `HeadsetNative.reds` must match, so change both together."
 5. **Show a format by example, and make the example explain itself:** "`Guns_Firing` is the bus of your own gun", not "a bus such as `X`".
@@ -343,7 +397,7 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org/), bec
 A `feat` or `fix` title is the changelog line, so it says what changed for a player, in the voice above: `feat(siren): partners hear the siren of the police car you drive`.
 
 - `feat` is something a player, or the author of another mod, notices, and `fix` is a bug either could hit.
-- `docs` is the README, the RECORD, or ideas, `test` is tests, `ci` and `build` are the pipeline and the build, `refactor` is a change no player notices, and `chore` is the rest.
+- `docs` is the README or the record, `test` is tests, `ci` and `build` are the pipeline and the build, `refactor` is a change no player notices, and `chore` is the rest.
 - The description says why, and what went unchecked in the game.
 - A change that needs every player to update together, such as raising a NightCoop protocol number, says so in the description.
 

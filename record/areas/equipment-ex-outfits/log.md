@@ -1,10 +1,14 @@
-# Equipment-EX outfits in co-op
+# Equipment-EX outfits: log
+
+What we found and decided about partners seeing each other's whole Equipment-EX outfit in NightCoop, newest entry first.
+
+## 2026-11-02: NightCoop sends one item per body slot, so partners see part of an outfit
 
 Partners seeing each other's whole Equipment-EX outfit in NightCoop, where today they see only part of it.
 Found on 2026-11-02 from the logs and NightCoop.dll's disassembly on build bacb705, while Bossun wore an Equipment-EX outfit, and rechecked that day on 0.2.0 (build a3ea83df, protocol 164) from its code and strings only.
 NightCoop has had newer builds since (5a51ea59 on 2026-11-13), so check all of this again first. Nothing is built.
 
-## What NightCoop does
+### What NightCoop does
 
 - It sends one item per body slot (`outfit_slots_ex`), and the slot latest in its table wins.
   So leg items in ThighLeft, ThighRight, BodyMiddle or BodyOuter replace the pants in LegsMiddle, and the pants are never sent.
@@ -20,9 +24,9 @@ NightCoop has had newer builds since (5a51ea59 on 2026-11-13), so check all of t
 
 For flickering or partly dressed partners, look for repeated "your look" lines on the sender and "body is shown ... NOT in" on the receiver before suggesting reinstalls: matching mods alone won't bring the pants back.
 
-## The plan
+### The plan
 
-Follow the recipe in [content-fallbacks.md](../vendor/nightcoop-sdk/docs/content-fallbacks.md) ("your mod changes how V looks beyond items"):
+Follow the recipe in [content-fallbacks.md](../../../vendor/nightcoop-sdk/docs/content-fallbacks.md) ("your mod changes how V looks beyond items"):
 
 - The sender reads the 54 `OutfitSlots.*` slots and calls `SetEntityState` on its own player (reliable, up to 1024 bytes a key; 12 hex characters a slot fits).
 - Partners get the value with the body's EntityID, and again when a body is re-created or a player joins late. They put the items on with `CreatePreviewItemID`, `GivePreviewItemByItemID` and `AddItemToSlot`.

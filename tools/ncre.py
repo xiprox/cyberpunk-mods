@@ -1,7 +1,7 @@
 """Read NightCoop.dll's disassembly: its script natives, functions, and the strings they use.
 
 NightCoop is closed source; this is how its script-callable natives and their
-signatures were found (see RECORD.md). Commands:
+signatures were found (record/areas/nightcoop-tweaks/log.md, 2026-10-28). Commands:
 
   disasm             write build/NightCoop.asm with llvm-objdump (needed by the rest)
   natives            every native PostRegisterTypes registers, with its signature

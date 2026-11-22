@@ -118,7 +118,7 @@ class Package:
                 p = off + 4
                 # A count that can't fit in the bytes left is garbage read at a wrong offset (read_sized can only
                 # guess where an element whose last field isn't simple ends). Walking one took a survey of the
-                # Thorton Galena Nomad's looks to 36 GB (Simple Vehicle Controls, RECORD.md, 2026-11-14).
+                # Thorton Galena Nomad's looks to 36 GB (record/areas/simple-vehicle-controls/log.md, 2026-11-14).
                 if inner in FIXED:
                     size = FIXED[inner][1]
                 elif inner == "CName" or inner.startswith(("rRef:", "raRef:")):

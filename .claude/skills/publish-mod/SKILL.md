@@ -13,12 +13,12 @@ Each step that commits, pushes, merges, or sets a repository variable waits for 
 
 Report every check that fails to the user before going further, and fix nothing they haven't agreed to.
 
-- **Played:** the mod's RECORD.md shows the crew played the version about to ship, and its "Not yet checked in the game" line holds nothing a new player would hit first.
+- **Played:** the mod's log in `record/areas/<mod>/` shows the crew played the version about to ship, and its plan's "Not yet checked in the game" list holds nothing a new player would hit first.
   Read each player's latest logs, as the root CLAUDE.md says, for that version loading and working.
 - **Game patches:** a mod that relies on the game exe's internals, such as offsets, a Wwise interface, or a function's layout, checks the game's build and switches itself off on another one, with a log line saying why, as Headset's Wwise build check does (`mods/headset/src/wwise/install.cpp`).
   A mod that only uses RED4ext, redscript, Codeware, TweakXL, ArchiveXL, or CET needs no check.
 - **Requirements:** every mod it needs is known by name: redscript for `.reds` files, Codeware for its types, TweakXL for tweaks, ArchiveXL for `.xl` files, and Native Settings for a settings page.
-- **Settings files:** a file the mod writes for players to edit starts with every value commented out, so a later starting value reaches players who already have the file (Headset's RECORD.md, 2026-11-10).
+- **Settings files:** a file the mod writes for players to edit starts with every value commented out, so a later starting value reaches players who already have the file (`record/areas/headset/log.md`, 2026-11-10).
 - **Game files:** the zip holds nothing copied unchanged from the game's files.
 - **Tests and scripts:** the mod's tests pass, and `tools/check-scripts.ps1` passes for a mod with redscript.
 
@@ -41,7 +41,7 @@ Report every check that fails to the user before going further, and fix nothing 
 
 ## 4. Release it
 
-1. Propose the commits: one for each mod's folder, and the two release-please files in a commit of their own with the scope `repo`.
+1. Propose the commits: one for each mod, its folder and its area in `record/` together, and the two release-please files in a commit of their own with the scope `repo`.
    Push once the user agrees.
 2. Run the release workflow as a dry run, which builds the mod on GitHub without releasing it: `gh workflow run release.yml -f mod=mods/<mod>`.
    When it worked, the run keeps the zip as its artifact.
@@ -53,6 +53,6 @@ Report every check that fails to the user before going further, and fix nothing 
 5. The user creates the Nexus Mods page from `nexus-page.txt`, `header.png`, and the release's zip, lists the requirements, and tags the page AI-generated.
 6. The user sends the Unique Mod ID and the File ID, shown under Advanced on the file.
    Set them as the repository variables the root README's "Releases" section names.
-7. Add a RECORD.md entry saying the mod is on Nexus Mods, from which version.
+7. Add an entry to the mod's log saying the mod is on Nexus Mods, from which version.
 
 From then on, merging the mod's release pull request uploads each new version to Nexus Mods, as the root README's "Releases" section describes.
