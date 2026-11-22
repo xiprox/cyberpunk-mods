@@ -15,6 +15,100 @@ Not yet checked in the game: anything of Far partner pins (below).
 Not yet checked in the game: anything of Silenced shots (below).
 Not yet checked in the game: anything of Horn 0.2.0 (below): that partners hear the horn played on their copy of the car, that it stops, and what the witness writes. Every player needs 0.2.0 (protocol 2).
 Not yet checked in the game: anything of Siren (below), including that partners don't hear a siren without it.
+Installed: 0.3.1 on this PC through the link, loaded at the next game start (2026-11-19); Bossun and Bleack run 0.2.0, and `dist/NightCoopTweaks-0.3.1.zip` is theirs to install.
+Not yet checked in the game: Sight trace's partners' side (`PEER`, `PEERHIT`, `LAGWALL`, `NOSIGHT`), its `DAMAGE` and `DMGWALL` lines, its `COPY` filter by facing, and whether its lines match what the crew saw.
+
+## 2026-11-19: Sight trace's first full fight, and what it can't settle alone
+
+The user's run from 2026-11-18 23:13 to 00:11, a fight with Kurt Hansen's Barghest in Dogtown, ran the trace with `DAMAGE` lines; Bossun and Bleack ran 0.2.0, so no partner's view came (measured on Cyberpunk 2077 2.5, the user's sight.log and nightcoop.log).
+NightCoop counted "forwarded 12 hit(s) 1175 HP, own world 17 hit(s) 623 HP", and the trace wrote 13 `DAMAGE` lines, one of them a `DMGWALL`.
+- The `DMGWALL` (00:08:14) took the user from 97 HP to 3: two copies of Bossun's NPCs, 55 m and 63 m off, were shooting, and each one's three rays stopped 0.5 to 0.6 m in front of its eyes, at `plastic.physmat` and `metal_heavypiercable.physmat`. That is cover just before the NPC, which it most likely fired over: our eye point is the senses component, which on a copy may sit below its head (unverified). Only Bossun's view of that moment can say whether his NPC had sight of the user's body.
+- 7 of the 13 `DAMAGE` lines had no NPC seen shooting within 80 m, among them 80.0 HP three times; the shooters were farther, out of the last second's checks, or not NPCs.
+- A `SEES` (00:11:07) from an NPC the user led had its rays stop at `metal_transparent.physmat` while the game's own sight trace reached the user ("ends 0.0 m"): the game sees through that metal, as it's built to. A `BLIND` a second later had cover 2.3 m before the NPC's eyes while the game's trace still reached the user, the same eye point question as the `DMGWALL`.
+- The 12 hit events on the user were `Attacks.NPCThermalDamageOverTime` from an exo 90 m off with clear sight; the other two were flashbangs on B's body.
+- All three games still had Combat Redefine's fire wrapper, and none sent a shot trace ("no AIWeapon.Fire frame 168" on the user's).
+- The `TEST` line read `player.stealth` "nearVisibilityDistance 6.5, farVisibilityDistance 200", the same as the "range 6.50" of peer 1's body and "range 200.00" of Bossun's player on 2026-11-18; that body's board read "loco 1", crouched, so the 6.5 m looks like the game's own crouch rule rather than a NightCoop fault (inferred).
+- One `PROBLEM`, "watch.lua:190: Function 'GetEntityID' context must be 'entEntity'", was an NPC gone between the scan and its check; the check is caught and the run went on.
+
+So a hit decided in Bossun's game can't be judged from the user's machine alone: the user's copies of his NPCs show where they are, not where his game had them, nor where it had the user.
+
+0.3.1 changes what the trace measures from:
+- Rays start at the NPC's head, the highest of the targeting parts the NPC scan finds, read at the moment, and at the weapon in its hand; the senses component is only the fallback. An NPC sees as far as its best origin does, and each line gives every origin's rays.
+- The scan tracks NPCs within 150 m, not 70 m, for when each last shot; senses and sight are still checked within 70 m.
+- A `DAMAGE` line lists NPCs seen shooting within 150 m in the last 3 s (it was 80 m and 1 s); with none, it lists the NPCs in combat facing the player, and a `DMGWALL` then needs one seen shooting.
+- An NPC gone between the scan and its check is skipped without a `PROBLEM` line.
+Not yet run in the game.
+
+## 2026-11-18: Sight trace, a witness of enemies seeing and shooting through walls
+
+"We are experiencing some instances where enemies can see us through walls and sometimes shoot us through walls. I'm suspecting NightCoop" (user).
+
+**What NightCoop does with enemies.** Each NPC has one leader, the player whose game runs its senses and decides its shots, usually the host. In every other game the NPC is a copy that plays what the leader's NPC does, and each partner is a body that follows that partner's game (documented in [npc-effects.md](../../vendor/nightcoop-sdk/docs/npc-effects.md), "Why", and [concepts.md](../../vendor/nightcoop-sdk/docs/concepts.md), "Ownership: who leads what").
+A copy "may lag behind the owner's NPC by metres" (npc-effects.md, "Damage").
+A hit on a guest from an NPC the host leads is decided in the host's game against the guest's body there, and NightCoop forwards it: in the user's session that ended at 22:20, 22 hits for 1475 HP came forwarded and 13 hits for 326 HP from NPCs the user led (measured on Cyberpunk 2077 2.5, 2026-11-18, `nightcoop-session-2026-11-18-22-20-39.log`, "damage to our player: forwarded 22 hit(s) 1475 HP, own world 13 hit(s) 326 HP").
+So a wall between a player and an enemy on that player's screen doesn't stop a hit the leader's game saw land.
+That the leader's game has the player's body where the player was a network delay ago is our inference (unverified); `LAGWALL` lines would show it.
+
+**Bossun's and the user's games sent no shot traces.** NightCoop sends a guest where each of the leader's bullets went, and the guest's copy of the NPC fires a visible bullet there, or a blank with its flash and sound when none comes (read in NightCoop.dll's strings, "npc_fire_shot").
+Bossun's game sent 30 shot traces in the session that ended at 14:18 his time, and none in the three after it (measured on Cyberpunk 2077 2.5, 2026-11-18, Bossun's `nightcoop-session-2026-11-18-14-18-39.log`, `-15-03-15.log`, `-15-20-37.log`, and `-15-34-52.log`).
+The one that ended at 15:20 counts "shot traces to partners (shot_trace) sent 0 (from a job thread 0; the shooter not shared 0, no AIWeapon.Fire frame 587)".
+The 15:03 and 15:20 sessions are his first whose logs show MuchBetterAI and Combat Redefine wrapping the NPC's fire function: "hooks: MuchBetterAI (r6/scripts/MuchBetterAI/Marksmanship/HitModel.reds:414) — @wrapMethod AIWeapon.Fire", and the same for `CombatRedefine/Core/CRD_06_ActionHooks.reds:137`. NightCoop rates both "fine: NightCoop's guard runs first, the mod's wrapper and the game's body after".
+The 15:34 session had MuchBetterAI's wrapper alone and still sent none ("no AIWeapon.Fire frame 800").
+The user's session that ended at 22:20 had Combat Redefine's alone and sent none either ("no AIWeapon.Fire frame 11"), and so does the user's run from 22:50, where Combat Redefine's wrapper is back ("no AIWeapon.Fire frame 10" at 23:03).
+Before 2026-11-18 neither mod was installed, and every session of the crew's logs from 2026-11-12 on counts "no AIWeapon.Fire frame 0".
+That any wrapper of `AIWeapon.Fire` stops the traces is inferred (unverified); a session with neither mod on the leader's machine that sends traces again would settle it.
+Without traces a guest takes the leader's hits from an NPC that fires blanks on their screen.
+
+**Forwarded hits arrive as health writes.** In the user's run from 22:50, NightCoop counted 124 forwarded hits for 1508 HP and 26 of the user's own world by 23:03, while the trace's observer on `ScriptedPuppet.OnHit` saw 27 hits on the user (measured on Cyberpunk 2077 2.5, 2026-11-18, nightcoop.log and sight.log).
+NightCoop writes a partner's forwarded hit into the player's health ("the partner's forwarded hit #{}", "the health write did not go" in NightCoop.dll's strings), and `NightCoopDamageStatus` counted "pool writes 155, inside pipelines 18" at 22:54; that most forwarded hits skip the hit event is our reading of these (unverified).
+So the trace also watches the player's health, and writes each loss with no hit event beside it as `DAMAGE`.
+
+**The incidents predate the AI mods.** Asked whether enemies saw or shot the crew through walls before MuchBetterAI and Combat Redefine went in on 2026-11-18, the user answered "Yes, from before".
+So neither mod, nor the shot traces they stop, is the root cause, though both can add to it now.
+
+**Other leads, none settled:**
+- Guns Redone Overhauled, installed since 2026-10-28, gives every Grad sniper rifle but the Buck, Buck Legendary and AirDrop presets, and the Kolac but Tiny Mike, `BaseStats.TechPierceEnabled` 1, which the game gives Tech weapons (read in `<game>/r6/tweaks/Guns Redone Overhauled v3.0 (PL)/AMSniperWeaponsPierce.yaml`). An NPC holding a weapon that pierces gets senses that trace through what it pierces (`SetHasPierceableWapon`, read in `senseComponent.script`), so such a sniper could see and shoot through thin cover (unverified). The trace now names each NPC's weapon and whether it pierces.
+- HARDCORE 22, installed through 2026-11-18, changes damage, health and the economy, not senses (read in its `HARDCORE22_README.txt`, 22.2.0).
+- The game's own NPC fire code aims at where the target was `aimingDelay` ago when that delay is above 0 (read in `weapon.script`, `IPositionProvider.CreateEntityHistoryPositionProvider`).
+- MuchBetterAI adds suppressing fire at a place with no target, `MBAI_SuppressorLaneJob` (read on this PC at 22:35 in `r6/scripts/MuchBetterAI/Marksmanship/HitModel.reds`, of a version we didn't note; the user removed the mod at 22:49). Whether it fires through walls is unverified.
+- The game lets some shots pierce surfaces: a hit event carries `hasPiercedTechSurface`, and an NPC's senses take `SetHasPierceableWapon` (read in `hitEvents.script` and `senseComponent.script`).
+- NightCoop puts a partner's body into an NPC's threats on a hit and from its squad (read in NightCoop.dll's strings: "its squad knows it: given with the place its squad knows").
+- A body's senses object differs from the player's: "range 200.00 mult 0.78" for Bossun's player and "range 6.50 mult 0.74" for peer 1's body (measured on Cyberpunk 2077 2.5, 2026-11-18, Bossun's `nightcoop-session-2026-11-18-15-20-37.log`, 15:09:33 his time). What the range does to an NPC's sight is unknown.
+
+None of these leads says which one caused a given hit, so 0.3.0 adds **Sight trace**: on every machine it writes `sight.log`, each line with the wall clock to the millisecond and NightCoop's shared clock (`SharedTimeMs`, `st=`), so the three players' logs and nightcoop.log line up.
+[docs/sight-log.md](docs/sight-log.md) lists what each tag means.
+The mod casts rays from an NPC's eyes (its senses component's place, or 1.6 m over its feet) to a body's head, chest, and knees: 1.65 m, 1.25 m, and 0.5 m up standing, and 1.05 m, 0.8 m, and 0.4 m crouched.
+These points are our choice; the game's own sight traces name knee, hip, and chest points without heights (read in `senseComponent.script`, `AdditionalTraceType`).
+The rays test the collision groups "Static" and "Terrain". The mod also notes a hit on "Vehicle", "Dynamic", or "Destructible", which we take to be cars, doors, and props (unverified), as cover on the chest ray.
+
+Each tag points to one lead, an inference until a fight's logs bear it out (unverified):
+- `LAGWALL`: the network delay of NightCoop's design.
+- `NOSIGHT`, `BLIND`, and `KNOWS`: an NPC that knew where a player was without seeing them, through NightCoop's threats, the squad, an AI mod, or the game.
+- `DMGWALL`: a forwarded hit from an NPC with no sight of the player in the player's own game, which `LAGWALL` or `NOSIGHT` lines from the leader would explain.
+- `HITWALL` with "pierced a tech surface YES", or any line whose NPC's weapon "pierces walls YES": a weapon that pierces, the game's Tech weapons or Guns Redone Overhauled's snipers.
+- `SEES` with a glass or fence material: the game's senses seeing through it.
+
+The mod calls NightCoop's SDK only from CET's onUpdate, since NightCoop refuses SDK calls from a hook's observer (the root CLAUDE.md, "NightCoop's SDK, game thread only", and the note on observers in `core/trace.lua`), so the hit observer only notes the event for the next frame.
+NightCoop doesn't wrap `ScriptedPuppet.OnHit` (read in its `nightcoop-hooks.txt`, 2026-11-18 22:17).
+
+**The first run** came the same evening, when the user restarted the game during the build and the linked mod folder loaded it (measured on Cyberpunk 2077 2.5, 2026-11-18 22:44 to 22:49, sight.log).
+Its ray self-test passed ("Static hits 'concrete.physmat' 1.50 m down"), `SUMMARY` found both partners' bodies ("peer 0 (B)'s body at (3065.2, -2306.1, 130.4), 13 m"), and the shared clock read `st=9320733` and on until the session ended, then 0.
+A copy's blackboard shows its leader's shooting: 78 `FIRE` lines in 5 min, all from copies, since the user led no NPC there.
+`COPY` fired 84 times, mostly for one copy 60 m off whose rays all stopped at a wall 2 m before it, firing at someone else; so a copy now counts as firing at us only while it faces us within 20°.
+In the next run (22:54) all 11 `HITWALL`s were `Attacks.PlayerBioGrenadeDoT`, type Effect: a poison cloud's ticks, which need no sight. So `HITWALL` is now for weapons' shots only.
+Its bullet hits on the user, 3 from NPCs the user led and none forwarded as hit events, all had clear sight from the shooter's eyes.
+
+**First findings** (measured on Cyberpunk 2077 2.5, 2026-11-18 22:54 to 22:56, the user's sight.log):
+- Two `BLIND`s came from NPCs the user led, firing at the user, so NightCoop's network decided nothing there.
+  Both NPCs stood 46 to 49 m off and 9 m below the user, who was on a ledge, and all three rays stopped at `stone.physmat` about 32 m out.
+  The first NPC's senses said "visible no ... unseen 1.1 s" while its threat entry said "visible YES ... accuracy 0.98 ... its place 0.3 m from the body": the game's threat tracker still held the user's exact place a second after its senses lost them, and the NPC kept firing at it.
+  The second's senses said "visible YES" with the game's own sight trace ending 0.0 m from the user, where our rays were blocked: from 9 m below, a few centimetres of eye or target height decide it, so our rays and the game's disagree at a ledge's edge.
+- One `KNOWS`: an NPC the user led, 69.5 m from B's body and never having seen it, held its place within 0.4 m through its shared location ("shared accuracy 0.88"), with no last-known place of its own.
+  A squad mate's sighting or NightCoop's squad share of the body (`body_threat_squad`) put it there; which one is open.
+
+None of these is NightCoop's network delay; the trace has yet to see a partner's view (`PEER`, `LAGWALL`, `NOSIGHT`), since Bossun and Bleack ran 0.2.0.
+
+Not known yet: whether a partner's body's state blackboard carries their real stance (the lines give the raw value as "loco"; the 22:47 to 22:56 lines show both "standing" and "crouched" for partners' bodies), and what the rays cost in a big fight, which frame times with Sight trace on and off would settle.
 
 ## 2026-11-17: The horn goes between copies of the mod, and every other horn is witnessed
 

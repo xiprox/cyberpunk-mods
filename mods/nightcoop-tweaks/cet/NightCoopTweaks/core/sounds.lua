@@ -250,6 +250,12 @@ function Sounds.OnEvent(fn)
     table.insert(listeners, fn)
 end
 
+-- Writes a line into nightcoop.log under the mod's id ("sdk: [xip.nightcoop-tweaks]"),
+-- beside NightCoop's own lines of that moment. Game thread only, as every SDK call.
+function Sounds.LogToNightCoop(text)
+    pcall(function() NightCoopSdk.Log(MOD_ID, 1, text) end)
+end
+
 -- Our peer id in the session, -1 out of one.
 function Sounds.LocalPeer()
     local ok, peer = pcall(function() return NightCoopSdk.LocalPeer() end)

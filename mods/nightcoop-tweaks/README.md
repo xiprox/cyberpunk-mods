@@ -57,6 +57,15 @@ The partners need nothing but NightCoop, and the **NightCoop Tweaks** window has
 
 Siren and Silenced shots send through NightCoop's SDK, which takes 10 sounds a second from a mod: past 8 a second a fast single-shot weapon drops some shots, so a siren's or a loop's stop always gets through.
 
+### Sight trace
+
+Logs what enemies see and shoot at, to find out why enemies sometimes see or shoot a player through a wall; it changes nothing in the game.
+Each player's game keeps a log, which Choom Collector collects with the others: every hit and every loss of health, and whether the enemies firing could see that player from where they stood.
+It also logs what enemies within 70 m of a player shoot at and notice, and for an enemy a partner's game controls, where that game had you when the enemy fired, next to where you were.
+When an enemy sees or shoots someone through a wall, press the key you bound to **Sight trace: mark this moment** in CET's Bindings, or **Mark this moment** in the window: every player's game with 0.3.0 or later then logs whether each enemy within 70 m can see each player.
+Your log gets the partners' side of a fight only from partners with 0.3.0 or later, and the **NightCoop Tweaks** window has a checkbox to turn it off.
+[docs/sight-log.md](docs/sight-log.md) says what each line of the log means.
+
 ## Requirements
 
 - NightCoop (with RED4ext); 0.2.0 or later, whose SDK plays sounds on partners' copies, for Horn, Siren and Silenced shots
@@ -97,6 +106,7 @@ python -I tools/check.py
 | The mod in the game (a link to `cet/NightCoopTweaks`) | `<game>\bin\x64\plugins\cyber_engine_tweaks\mods\NightCoopTweaks` |
 | The mod's own log | `cet/NightCoopTweaks/NightCoopTweaks.log` (CET writes it next to `init.lua`) |
 | What the mod sent partners, and why, line by line | `cet/NightCoopTweaks/trace.log` |
+| What enemies saw of each player, and every hit on a player (Sight trace) | `cet/NightCoopTweaks/sight.log` |
 | CET's log of script errors | `<game>\bin\x64\plugins\cyber_engine_tweaks\scripting.log` |
 | NightCoop | `<game>\red4ext\plugins\NightCoop\NightCoop.dll` |
 | NightCoop's logs | `<game>\red4ext\plugins\NightCoop\logs\` and `nightcoop.log` next to the DLL |
@@ -123,7 +133,7 @@ python -I tools/check.py
   - `trace.lua`: `trace.log`, each sound sent and why, flushed at every line, since CET writes the mod's own log only now and then
   - `vehicles.lua`: whether we sit in a vehicle's driver seat, and which of its audio resources a sound table knows (Horn, Siren)
   - `log.lua`: problems, logged once each and listed in Diagnostics
-- `cet/NightCoopTweaks/tweaks/<tweak>/` is one tweak, `tweak.lua` its entry; `sendmoney/` has `money.lua` (balance and sending), `menu.lua` (its partner-menu steps) and `window.lua` (its window section); `bikeseat/` and `farpins/` are one file each; `horn/witness.lua` writes every way the game sounds a horn to `trace.log` and stops a stray one on a partner's car; `horn/horns.lua`, `siren/sirens.lua` and `silencedshots/sounds.lua` are tables written from the game's files (below).
+- `cet/NightCoopTweaks/tweaks/<tweak>/` is one tweak, `tweak.lua` its entry; `sendmoney/` has `money.lua` (balance and sending), `menu.lua` (its partner-menu steps) and `window.lua` (its window section); `bikeseat/` and `farpins/` are one file each; `horn/witness.lua` writes every way the game sounds a horn to `trace.log` and stops a stray one on a partner's car; `horn/horns.lua`, `siren/sirens.lua` and `silencedshots/sounds.lua` are tables written from the game's files (below); `sighttrace/` has `hits.lua` (hits on players' bodies), `watch.lua` (nearby NPCs' shots and senses), `los.lua` (rays from an NPC's eyes to a player's head, chest, and knees), `who.lua` (naming NPCs and who leads them), and `sightlog.lua` (`sight.log`).
 - `tools/link.ps1` and `tools/pack.ps1` install the mod here and package it for a partner; `tools/check.py` checks its Lua.
 - `tools/make-sound-tables.py` writes the horn, siren and silenced-shot tables from the game's audio metadata with WolvenKit's command line; run it again after a game patch:
 
@@ -132,6 +142,7 @@ python -I tools/make-sound-tables.py
 ```
 - `../../tools/ncre.py` reads NightCoop's disassembly, below.
 - `docs/nightcoop-natives.txt` lists NightCoop's script natives with their signatures.
+- `docs/sight-log.md` says what each line of Sight trace's `sight.log` means.
 
 ## Adding a tweak
 

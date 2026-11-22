@@ -16,7 +16,7 @@ local Trace = require("core/trace")
 
 -- Goes in the zip's name (tools/pack.ps1) and the log's first line, to tell
 -- the builds friends run apart. Raise it for every zip that goes out.
-local VERSION = "0.2.0"
+local VERSION = "0.3.1"
 Sounds.SetVersion(VERSION)
 
 -- The tweaks, in the order their partner-menu entries and window sections appear.
@@ -27,6 +27,7 @@ local TWEAKS = {
     "tweaks/horn/tweak",
     "tweaks/siren/tweak",
     "tweaks/silencedshots/tweak",
+    "tweaks/sighttrace/tweak",
 }
 
 -- Shared parts with their own Init, Update or Shutdown, run before the tweaks.
