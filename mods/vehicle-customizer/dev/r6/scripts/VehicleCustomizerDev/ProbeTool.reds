@@ -1,4 +1,4 @@
-// Development only (vehicle-customizer/RECORD.md, tool probes of 2026-11-07): the tool, a copy of the turret gun
+// Development only (record/areas/vehicle-customizer/log.md, tool probes of 2026-11-07): the tool, a copy of the turret gun
 // (Items.VC_ProbeTool, dev/r6/tweaks/vehiclecustomizerdev/probe-tool.yaml), never fires. The weapon's state
 // machine asks WeaponTransition.ShouldShoot before every kind of shot (semi-auto, full-auto, burst, charge), so
 // the answer is no while the tool is in V's hand, and the fire button stays free for the tool's own use. Frames

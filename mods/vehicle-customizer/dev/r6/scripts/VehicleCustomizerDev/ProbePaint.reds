@@ -1,7 +1,7 @@
-// Development only (vehicle-customizer/RECORD.md, 2026-11-08): how far colour can go, before building anything.
+// Development only (record/areas/vehicle-customizer/log.md, 2026-11-08): how far colour can go, before building anything.
 // What's probed: the game's per-part paint call (VehicleCustomizationComponent.SetupUniqueCustomization, CrystalCoat's
 // unique templates), its any-colour call (SetupGenericCustomization), a colour of ours in a generated paint
-// (experiments/paint/make-probe-paints.py), and whether a palette loaded through Codeware can be edited live.
+// (experiments/areas/vehicle-customizer/paint-probe/make-probe-paints.py), and whether a palette loaded through Codeware can be edited live.
 // Each returns what it did, for the report; only the pictures say what the game drew.
 module VehicleCustomizerDev
 
@@ -194,7 +194,7 @@ public class ProbePaint extends ScriptableSystem {
         return s"door mesh: \(ArraySize(appearances)) appearances; probe \(probe), plain \(plain), dynamic \(dynamic)";
     }
 
-    // Job "paintcheck" (RECORD.md, 2026-11-08): a catalog option's meshes as the game has them, ArchiveXL's patch included.
+    // Job "paintcheck" (record/areas/vehicle-customizer/log.md, 2026-11-08): a catalog option's meshes as the game has them, ArchiveXL's patch included.
     public func LoadOption(cat: CName, option: CName) -> Int32 {
         this.m_optionPaths = VCData.Paths(cat, "option." + NameToString(option) + ".meshes");
         ArrayClear(this.m_optionTokens);

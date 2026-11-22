@@ -1,4 +1,4 @@
--- Development only (vehicle-customizer/RECORD.md): the automated test runner.
+-- Development only (record/areas/vehicle-customizer/log.md): the automated test runner.
 -- When TweakDB's VehicleCustomizerDev.autotest is true (dev/r6/tweaks/vehiclecustomizerdev/autotest.yaml, which
 -- tools/run-autotest.ps1 installs for one run), it waits for the save the main menu continued to load, runs the
 -- job named in VehicleCustomizerDev.job, and writes autotest-report.txt in this folder: one line per step,
@@ -686,7 +686,7 @@ local function sweepSteps(variant)
     return steps
 end
 
--- Job "paintcheck" (2026-11-08, RECORD.md): why the Bandit, the plain Zeyas and the Apollo ep1 report parts repainted and show
+-- Job "paintcheck" (2026-11-08, record/areas/vehicle-customizer/log.md): why the Bandit, the plain Zeyas and the Apollo ep1 report parts repainted and show
 -- none of the shop's colour. For each: the body's mesh as the game has it (are our appearances on it?), what every mesh on
 -- the car is really wearing, and a picture. A stock paint on the same meshes shows whether changing paint works there at all;
 -- the Thrax is the control, a car where the shop's colours work.
@@ -764,7 +764,7 @@ local function paintCheckSteps()
     return steps
 end
 
--- Job "cornerpaint" (2026-11-08, RECORD.md): one door painted without the others, a corner's paint over the whole car's, and
+-- Job "cornerpaint" (2026-11-08, record/areas/vehicle-customizer/log.md): one door painted without the others, a corner's paint over the whole car's, and
 -- what takes it off again: the corner cleared, or the slot painted whole. A Suburban Hella copy, a picture a step.
 local function cornerPaintSteps()
     local SLOT = CName.new("door.door")
@@ -847,7 +847,7 @@ local function cornerPaintSteps()
     return steps
 end
 
--- Job "painttool" (2026-11-08, RECORD.md): the paint tool on a Suburban Hella: handed over, its menu, a colour loaded, a door painted
+-- Job "painttool" (2026-11-08, record/areas/vehicle-customizer/log.md): the paint tool on a Suburban Hella: handed over, its menu, a colour loaded, a door painted
 -- alone, a part that can't take the colour, copying, the Whole car brush, Factory, and real presses of R and left click.
 local function paintToolSteps()
     local SLOT = CName.new("door.door")
@@ -1635,9 +1635,9 @@ local function sessionSteps()
     }
 end
 
--- Job "probes": the tool idea's unknowns (UX.md, 2026-11-07), on a Hella copy spawned in front of V.
+-- Job "probes": the tool idea's unknowns (record/areas/vehicle-customizer/01-experience.md, 2026-11-07), on a Hella copy spawned in front of V.
 -- 1: does the game's render highlight event outline one named part? 2: which part is under a ray, from each part's
--- box (probe-bounds.lua, written by experiments/tool/part-bounds.py) through its component's GetLocalToWorld?
+-- box (probe-bounds.lua, written by experiments/areas/vehicle-customizer/tool/part-bounds.py) through its component's GetLocalToWorld?
 -- 3: the turret gun's data, how it sits in V's hands, and what a weapon switch does with it (the user switches).
 local PROBE_GUN = "Items.Preset_HMG_Default"
 
@@ -2504,7 +2504,7 @@ local function toolUiSteps()
         end, 3 },
         { "toolui: check the style, picture", function()
             write("  look now " .. lookOf(v()) .. "; screen: " .. screen())
-            -- The car's tab holds only what spans the car (UX.md, "Where options live", 2026-11-07).
+            -- The car's tab holds only what spans the car (record/areas/vehicle-customizer/01-experience.md, "Where options live", 2026-11-07).
             check("no wheels on the car's tab", not screen():find("Wheels", 1, true), screen())
             shot("u6_style")
         end, 4 },
@@ -2707,9 +2707,9 @@ local function toolReadySteps()
     }
 end
 
--- Job "paint" (2026-11-08, RECORD.md): how far colour can go, in one sitting, on a Suburban Hella copy side on to V, its
+-- Job "paint" (2026-11-08, record/areas/vehicle-customizer/log.md): how far colour can go, in one sitting, on a Suburban Hella copy side on to V, its
 -- front left door in view. The game's per-part paint call with the car's own paint, a paint of ours in a colour of
--- ours (experiments/paint/make-probe-paints.py), without the mask, on two parts at once, with another family's
+-- ours (experiments/areas/vehicle-customizer/paint-probe/make-probe-paints.py), without the mask, on two parts at once, with another family's
 -- paint; whether it survives a rebuild; the any-colour call on the whole car and on one part; and editing a palette
 -- and a paint in memory. The report says what was sent; the pictures say what the game drew.
 local function paintSteps()
@@ -2828,8 +2828,8 @@ local function paintSteps()
     }
 end
 
--- Job "paintbuild" (2026-11-08, RECORD.md): paint put on while the car is built. Our paints are added to the Hella's
--- door meshes by an ArchiveXL patch (experiments/paint/make-probe-paints.py) and chosen the way any part's paint is, so
+-- Job "paintbuild" (2026-11-08, record/areas/vehicle-customizer/log.md): paint put on while the car is built. Our paints are added to the Hella's
+-- door meshes by an ArchiveXL patch (experiments/areas/vehicle-customizer/paint-probe/make-probe-paints.py) and chosen the way any part's paint is, so
 -- a rebuild should keep them. Colours of ours from the palette, and colours set in memory before they're first drawn.
 local function paintBuildSteps()
     local function P()
@@ -2900,8 +2900,8 @@ local function paintBuildSteps()
     }
 end
 
--- Job "paintscale" (2026-11-08, RECORD.md; run with -TimeoutSeconds 1500): all 89 shop colours on the Hella's doors, by
--- plain patch appearances (vcp_) and by ArchiveXL's dynamic materials (vcd_), from experiments/paint/make-probe-paints.py.
+-- Job "paintscale" (2026-11-08, record/areas/vehicle-customizer/log.md; run with -TimeoutSeconds 1500): all 89 shop colours on the Hella's doors, by
+-- plain patch appearances (vcp_) and by ArchiveXL's dynamic materials (vcd_), from experiments/areas/vehicle-customizer/paint-probe/make-probe-paints.py.
 -- For each colour: the frames while the car is rebuilt in it (paintscale.jsonl), and for the plain route a picture, every
 -- one at noon, to judge the colours on a car. Rebuilds with no change first, as the yardstick. Memory after each stage
 -- (memory.csv, by the run script). Then whether a repainted door keeps its colour far away: vc_magenta leaves the door's
@@ -3077,7 +3077,7 @@ local function paintScaleSteps()
     return steps
 end
 
--- Job "toolkeys" (2026-11-08, RECORD.md): the tool in hand under real presses (the run script's PRESS). The mouse
+-- Job "toolkeys" (2026-11-08, record/areas/vehicle-customizer/log.md): the tool in hand under real presses (the run script's PRESS). The mouse
 -- buttons and R reach Input/Key while firing is blocked; right click aims, for the zoom; R doesn't reload; the tool stays
 -- raised; and put away, it leaves nothing on the ground or in the inventory.
 local function toolKeySteps()

@@ -1,4 +1,4 @@
--- Development only (vehicle-customizer/RECORD.md): a CET window over the engine, driven by the catalog.
+-- Development only (record/areas/vehicle-customizer/log.md): a CET window over the engine, driven by the catalog.
 -- It works on the car V is in, else the one V looks at, else the last one it spawned, if that car is a pool copy
 -- (Vehicle.vc_<catalog>_<n>). Every choice goes through the engine's own calls, as the shop's will, so each one
 -- saves the build and rebuilds the car in place. It reads the catalog from TweakDB, as the engine does.

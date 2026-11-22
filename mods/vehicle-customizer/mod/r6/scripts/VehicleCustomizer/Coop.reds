@@ -1,4 +1,4 @@
-// Vehicle Customizer: co-op through NightCoop's SDK (vehicle-customizer/RECORD.md; nightcoop-sdk/docs).
+// Vehicle Customizer: co-op through NightCoop's SDK (record/areas/vehicle-customizer/log.md; nightcoop-sdk/docs).
 // In a session each car of ours has one build for everyone, in NightCoop's shared state: one key per record (one
 // record is one car in a session), kept by the host, sent to late joiners, cleared when the session ends. A change
 // goes in as "c|<build>" and every player who owns the car keeps it in their save, whoever made it; an owner's car

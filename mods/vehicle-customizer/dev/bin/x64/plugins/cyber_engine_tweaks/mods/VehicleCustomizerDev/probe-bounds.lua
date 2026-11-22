@@ -1,4 +1,4 @@
--- Written by experiments/tool/part-bounds.py from catalog/out/archer_hella__basic_01.json; each mesh's own box.
+-- Written by experiments/areas/vehicle-customizer/tool/part-bounds.py from catalog/out/archer_hella__basic_01.json; each mesh's own box.
 return {
     ["10477462907355136928"] = { path = "base\\vehicles\\sport\\v_sport1_quadra_turbo\\entities\\meshes\\v_sport1_quadra_turbo__ext01_tire_bl_01.mesh", min = { -0.4311, -0.3737, -0.3768 }, max = { 0.2079, 0.3827, 0.3804 } },
     ["4881573875357553101"] = { path = "base\\vehicles\\sport\\v_sport1_quadra_turbo\\entities\\meshes\\v_sport1_quadra_turbo__ext01_tire_bl_01_shadow.mesh", min = { -0.4275, -0.3750, -0.3771 }, max = { 0.1720, 0.3839, 0.3817 } },

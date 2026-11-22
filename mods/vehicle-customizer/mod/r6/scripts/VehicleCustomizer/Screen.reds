@@ -1,7 +1,7 @@
-// Vehicle Customizer: the customization screen (vehicle-customizer/UX.md; state and actions in Shop.reds).
+// Vehicle Customizer: the customization screen (record/areas/vehicle-customizer/01-experience.md; state and actions in Shop.reds).
 // A panel down the right of the screen in the game's own popup layer (Codeware's InGamePopup), with the mouse
 // cursor and no vignette, so the car stays in full view on the left and changes as you click. Changing a car is the
-// tools' job (Tool.reds, PaintTool.reds), so the tabs are what the tools can't do (RECORD.md, 2026-11-08): the
+// tools' job (Tool.reds, PaintTool.reds), so the tabs are what the tools can't do (record/areas/vehicle-customizer/log.md, 2026-11-08): the
 // workshop (the tools, the colour stand, repairs), the garage, a style's finishes, extra parts, wheels' fit
 // in fine steps, and moving add-ons by hand. Buttons along the bottom left step V round the car.
 module VehicleCustomizer

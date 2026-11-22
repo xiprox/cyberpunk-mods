@@ -1,4 +1,4 @@
-// Vehicle Customizer: the tool (UX.md, "a tool in your hand"; RECORD.md, 2026-11-07).
+// Vehicle Customizer: the tool (record/areas/vehicle-customizer/01-experience.md, "a tool in your hand"; record/areas/vehicle-customizer/log.md, 2026-11-07).
 // Held like a turret's gun (the heavy slot: a weapon switch drops it, anyone can pick it up), it never fires. Aimed at
 // one of our cars, the part under the crosshair is outlined green and the tool's screen shows a grid: the top row its
 // tabs (the car, then each part under the crosshair), Down goes into a row, Left and Right choose, Up goes back
@@ -181,7 +181,7 @@ public class VCTool extends ScriptableSystem {
         let size = root.GetSize();
         let w = size.X > 10.0 ? size.X : 500.0;
         let h = size.Y > 10.0 ? size.Y : 500.0;
-        // No backing rectangle: an empty canvas is black on the screen, and a backing added here hid the menu (RECORD.md).
+        // No backing rectangle: an empty canvas is black on the screen, and a backing added here hid the menu (record/areas/vehicle-customizer/log.md).
         let rows = 4;
         let r = 0;
         while r < rows {
@@ -755,7 +755,7 @@ public class VCTool extends ScriptableSystem {
             ArrayPush(this.m_kinds, n"takeoff");
             return;
         }
-        // The whole car: only what spans the car (UX.md, "Where options live"); rims and tires are on their parts.
+        // The whole car: only what spans the car (record/areas/vehicle-customizer/01-experience.md, "Where options live"); rims and tires are on their parts.
         if tab.IsCar() {
             ArrayPush(this.m_kinds, n"style");
             let carPaints = this.CarPaints(cat, build);
@@ -1646,7 +1646,7 @@ private func RequestWeaponUnequipNotifyUpperBody(stateContext: ref<StateContext>
 }
 
 // The tools are always held raised and pointed ahead, and don't reload. The paint tool doesn't aim either: right click is
-// its own key (UX.md, "The paint tool and the tool rack"; user, 2026-11-08: a click mustn't go halfway to aiming and back).
+// its own key (record/areas/vehicle-customizer/01-experience.md, "The paint tool and the tool rack"; user, 2026-11-08: a click mustn't go halfway to aiming and back).
 // The wrench aims, for the zoom on details such as a rim's fit (user, 2026-11-08).
 @wrapMethod(AimingStateDecisions)
 protected const func EnterCondition(stateContext: ref<StateContext>, scriptInterface: ref<StateGameScriptInterface>) -> Bool {

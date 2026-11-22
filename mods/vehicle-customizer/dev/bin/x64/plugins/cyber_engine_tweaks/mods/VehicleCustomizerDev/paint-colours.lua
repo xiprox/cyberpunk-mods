@@ -1,4 +1,4 @@
--- Written by experiments/paint/make-probe-paints.py: the shop's colours, as the paints' names end.
+-- Written by experiments/areas/vehicle-customizer/paint-probe/make-probe-paints.py: the shop's colours, as the paints' names end.
 return {
     "alpine",
     "ice_white",

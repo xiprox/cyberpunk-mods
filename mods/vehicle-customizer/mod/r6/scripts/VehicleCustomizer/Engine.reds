@@ -1,4 +1,4 @@
-// Vehicle Customizer: the engine (vehicle-customizer/RECORD.md).
+// Vehicle Customizer: the engine (record/areas/vehicle-customizer/log.md).
 // It keeps every customizable car's build with the savegame, and puts the build on as the game builds the car:
 // when it's called (the builder carries the car's record) and when it changes look. A rebuild in place is a
 // switch between a look's twins, <look>__vc_a and <look>__vc_b, which the mod's ArchiveXL archive adds to
@@ -363,7 +363,7 @@ public class VCEngine extends ScriptableSystem {
     // --- the garage follows ownership ---
     // A shop copy is this player's when it has a saved build, which belongs to the character; the game's garage belongs
     // to the world. So a copy bought as a guest is unlocked in the host's world only, while its build comes home with
-    // the character, and NightCoop never carries a mod's copies into a host's world (RECORD.md, 2026-11-10: in ten
+    // the character, and NightCoop never carries a mod's copies into a host's world (record/areas/vehicle-customizer/log.md, 2026-11-10: in ten
     // entries it opened only the game's own cars). The garage is brought in line with ownership: a few seconds after
     // any world loads, and every 10 s in a session. Only owned copies are asked about, a handful at most.
     private func OnPlayerAttach(request: ref<PlayerAttachRequest>) {
@@ -629,7 +629,7 @@ public class VCEngine extends ScriptableSystem {
             }
         }
         // Parts outside the catalog's slots (a slot exists only where a model has alternatives): a shop colour on the
-        // whole car reaches them too, if they have it (shop-paints.yaml, experiments/paint/list-parts.py).
+        // whole car reaches them too, if they have it (shop-paints.yaml, paint/list-parts.py).
         if VCEngine.IsShopPaint(build.paint) {
             let extras = VCData.Paths(cat, "shopMeshes");
             if ArraySize(extras) > 0 {
@@ -746,7 +746,7 @@ public class VCEngine extends ScriptableSystem {
     // Where a part must be moved along the axle so its middle is where this car's own tire sits (catalog wheelCenter).
     // Pivots differ by up to 20 cm from car to car, and a part scaled about its pivot slides too, so without this a
     // wheel from elsewhere sat in or out of the arch and a rim sat off-centre in its tire (measured 2026-11-08,
-    // experiments/tool/wheel-fit.py). scaleX is the part's width scale; set the rim's or tire's set, the middle being
+    // experiments/areas/vehicle-customizer/tool/wheel-fit.py). scaleX is the part's width scale; set the rim's or tire's set, the middle being
     // that set's tire's (a rim keeps the place it had against the tire it came with).
     private func AxleShift(cat: CName, set: CName, front: Bool, scaleX: Float) -> Float {
         let none: Vector3;
@@ -900,7 +900,7 @@ public class VCEngine extends ScriptableSystem {
     // The shadow of a part: a mesh bound to it with "shadow" in its name, else one named after it with "_shadow"
     // (the Quadra's tire_01_fl_a_shadow hangs off the wheel's mount point, beside its tire).
     // A bike's frame, forks and handlebar are skinned meshes, a class of their own and not a MeshComponent, with the same
-    // mesh and meshAppearance (RECORD.md, 2026-11-08).
+    // mesh and meshAppearance (record/areas/vehicle-customizer/log.md, 2026-11-08).
     private func FindSkinned(parts: array<ref<IComponent>>, name: CName) -> ref<entSkinnedMeshComponent> {
         if !IsNameValid(name) {
             return null;
@@ -1274,7 +1274,7 @@ public class VCEngine extends ScriptableSystem {
 
     // A new rim or tire goes back to the automatic fit: both widths as measured, for the player to adjust from
     // (user, 2026-11-08). A fit can't be fully automatic: on the game's own pairs the best rule got size, width and
-    // place all within 1 cm for 9% of them (experiments/tool/wheel-fit.py). The wheel's size stays: it's how big
+    // place all within 1 cm for 9% of them (experiments/areas/vehicle-customizer/tool/wheel-fit.py). The wheel's size stays: it's how big
     // the player wants the wheel, not a match between two parts.
     private static func AutoFit(build: ref<VCBuild>, axle: CName) {
         if !Equals(axle, n"b") {
@@ -1406,7 +1406,7 @@ public class VCEngine extends ScriptableSystem {
         this.Change(vehicle, build);
     }
 
-    // One corner of a slot's part, over the slot's paint (UX.md: aiming at one door paints that door); a slot with one part
+    // One corner of a slot's part, over the slot's paint (record/areas/vehicle-customizer/01-experience.md: aiming at one door paints that door); a slot with one part
     // has the corner "all". No paint takes the corner's back off.
     public func ChooseCornerPaint(vehicle: ref<VehicleObject>, slot: CName, corner: CName, paint: CName) {
         let cat = this.CatalogOf(vehicle.GetRecordID());

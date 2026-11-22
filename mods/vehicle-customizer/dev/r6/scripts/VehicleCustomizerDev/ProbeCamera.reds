@@ -1,4 +1,4 @@
-// Development only (vehicle-customizer/RECORD.md, tool probe 5 of 2026-11-07): a live picture of a car part.
+// Development only (record/areas/vehicle-customizer/log.md, tool probe 5 of 2026-11-07): a live picture of a car part.
 // The game's TV streaming camera (base\media\tv\entities\streaming_cameras\streaming_camera.ent) is one
 // render-to-texture camera component, off in the file, 1280 by 600, field of view 20, drawing into
 // streaming_camera_dynamic_texture.dtex; streaming_camera_ink_atlas.inkatlas shows that texture. The probe job

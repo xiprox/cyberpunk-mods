@@ -1,4 +1,4 @@
-// Vehicle Customizer: one car's build, as catalog IDs (vehicle-customizer/RECORD.md, 2026-11-06).
+// Vehicle Customizer: one car's build, as catalog IDs (record/areas/vehicle-customizer/log.md, 2026-11-06).
 // The layers, bottom to top: the look (a style's base look or one of its factory paints), a whole-car paint, a
 // part option per slot with an optional paint of its own, and add-on kits with an offset each. Written as a
 // short text so it can be saved with the game and, later, sent to co-op partners in NightCoop's entity state
@@ -24,7 +24,7 @@ public class VCBuild {
     public let slots: array<CName>;
     public let options: array<CName>;
     public let paints: array<CName>;
-    // One corner's paint, over its slot's (UX.md: aiming at one door paints that door): corner=<slot>:<corner>:<paint>.
+    // One corner's paint, over its slot's (record/areas/vehicle-customizer/01-experience.md: aiming at one door paints that door): corner=<slot>:<corner>:<paint>.
     public let cornerSlots: array<CName>;
     public let cornerNames: array<CName>;
     public let cornerPaints: array<CName>;

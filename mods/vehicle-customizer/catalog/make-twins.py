@@ -1,4 +1,4 @@
-"""Builds the mod's ArchiveXL archive of twin looks for every catalog (RECORD.md, 2026-11-05 and 2026-11-06).
+"""Builds the mod's ArchiveXL archive of twin looks for every catalog (record/areas/vehicle-customizer/log.md, 2026-11-05 and 2026-11-06).
 
 For each catalog in catalog/out/*.json, a patch entity file adds two entries of our own for every look the
 catalog's entity file offers, <look>__vc_a and <look>__vc_b, pointing at the same look in the same .app: the
@@ -9,7 +9,7 @@ file, a copy of the Hella's (catalog/templates/entity_patch.ent.json), is ignore
 Steps: patch JSON per catalog in build/twins/, WolvenKit turns them into .ent files, WolvenKit packs them as
 mod/archive/pc/mod/vehiclecustomizer/vehiclecustomizer.archive, and the .xl next to it lists every patch and its
 target. They sit in a folder of their own so the log collector's Mods tab, which shares top-level folders only,
-can send them to the crew (RECORD.md, 2026-11-06 evening).
+can send them to the crew (record/areas/vehicle-customizer/log.md, 2026-11-06 evening).
 
 Usage: python -I make-twins.py
 """

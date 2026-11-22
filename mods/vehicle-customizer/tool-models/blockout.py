@@ -1,6 +1,6 @@
 """The tools' placeholder bodies and their real screens, written as glb for WolvenKit to import (run by make-tools.py).
 Blender's stock glTF exporter, no add-on. Blender's axes here are the tool's own: X right, Y forward, Z up, metres, origin
-at the Lexington's weapon origin, so V's hands fit the grip as they fit the pistol's (RECORD.md, 2026-11-08).
+at the Lexington's weapon origin, so V's hands fit the grip as they fit the pistol's (record/areas/vehicle-customizer/log.md, 2026-11-08).
 A placeholder: it proves the plumbing in the game. The final shapes replace make_body(); the screen and its numbers stay.
 
 usage: blender -b --factory-startup -P blockout.py -- <out folder>
@@ -14,7 +14,7 @@ import bmesh
 from mathutils import Matrix, Vector
 
 # The screen: 16 x 7 cm on the rear end, 4 cm left of the tool's line, its bottom edge level with the slide's underside
-# and turned up to V's eye (eye in tool space, from the Lexington's idlepose_shoulder; RECORD.md).
+# and turned up to V's eye (eye in tool space, from the Lexington's idlepose_shoulder; record/areas/vehicle-customizer/log.md).
 SCREEN_W = 0.16
 SCREEN_H = 0.07
 SCREEN_CENTRE = Vector((-0.04, -0.076, 0.035))

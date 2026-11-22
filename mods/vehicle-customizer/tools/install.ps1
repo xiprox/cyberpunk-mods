@@ -1,6 +1,6 @@
 # Installs the mod (mod\) and the dev harness (dev\) into the game, only with the game closed. -ModOnly leaves the
 # dev harness out. Partners never get dev\: the crew gets the mod's three folders through the log collector's Mods
-# tab (RECORD.md, 2026-11-06 evening), listed at the end.
+# tab (record/areas/vehicle-customizer/log.md, 2026-11-06 evening), listed at the end.
 param([switch]$ModOnly)
 $ErrorActionPreference = 'Stop'
 $g = 'C:\Program Files (x86)\Steam\steamapps\common\Cyberpunk 2077'
@@ -10,7 +10,7 @@ if (Get-Process Cyberpunk2077 -ErrorAction SilentlyContinue) {
 }
 $roots = if ($ModOnly) { @('mod') } else { @('mod', 'dev') }
 foreach ($root in $roots) {
-    # Only the game's own folders: dev\ also holds runs\ and captures\.
+    # Only the game's own folders: dev\ also holds runs\.
     Get-ChildItem "$p\$root" -Directory | Where-Object { 'bin', 'r6', 'archive', 'red4ext' -contains $_.Name } | ForEach-Object {
         Copy-Item $_.FullName $g -Recurse -Force
     }

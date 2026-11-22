@@ -1,7 +1,7 @@
-# Vehicle customizer test (vehicle-customizer/RECORD.md).
+# Vehicle customizer test (record/areas/vehicle-customizer/log.md).
 # Adds twin looks, <look>__vc_a and <look>__vc_b, to the Hella's entity file, both pointing at the same look,
 # so switching between them rebuilds a car where it stands. Only the look list is patched.
-# Built by experiments/areas/game-files/make-twin-looks.py.
+# Built by experiments/areas/vehicle-customizer/game-files/make-twin-looks.py.
 #
 # The archive also holds vehicle_customizer_test\hella_kit_patch.app (make-kit-patch.py), which added the Nomad
 # kit to every look of every Hella of the basic family, traffic included. It worked and is switched off here so

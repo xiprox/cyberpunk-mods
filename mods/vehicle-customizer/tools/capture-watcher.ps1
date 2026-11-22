@@ -1,13 +1,14 @@
 # Screenshots for the Shop scouting window's capture key (scout.lua, Page Down). The key writes
 # capture-<time>.json and capture-request.txt into the dev mod's CET folder; this watcher, running beside the game,
-# saves the game window as dev/captures/<time>.jpg and moves the JSON next to it. Steam's F12 doesn't work when the
-# game is started from its executable, which is how the tools start it.
+# saves the game window as <time>.jpg in experiments/areas/vehicle-customizer/shop-scouting/captures/ at the repository's
+# root and moves the JSON next to it. Steam's F12 doesn't work when the game is started from its executable, which is
+# how the tools start it.
 # Run with: powershell -File tools/capture-watcher.ps1   (waits for the game, stops when it closes)
 param([int]$WaitForGameMinutes = 10)
 
 $g = "C:\Program Files (x86)\Steam\steamapps\common\Cyberpunk 2077"
 $cet = "$g\bin\x64\plugins\cyber_engine_tweaks\mods\VehicleCustomizerDev"
-$out = Join-Path (Split-Path -Parent $PSScriptRoot) "dev\captures"
+$out = Join-Path $PSScriptRoot "..\..\..\experiments\areas\vehicle-customizer\shop-scouting\captures"
 New-Item -ItemType Directory -Force $out | Out-Null
 
 Add-Type -AssemblyName System.Drawing

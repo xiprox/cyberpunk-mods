@@ -1,4 +1,4 @@
-# Temporary copies for the in-game test (vehicle-customizer/RECORD.md): two of V's Archer Hella,
+# Temporary copies for the in-game test (record/areas/vehicle-customizer/log.md): two of V's Archer Hella,
 # and three vehicles V can't own in the game.
 # The VehicleCustomizerTest window adds them to the garage and removes them again.
 # Delete this folder once the test is over.
@@ -8,7 +8,7 @@ Vehicle.v_standard2_archer_hella_player_vctest:
   $base: Vehicle.v_standard2_archer_hella_player
 
 # Spawns with another of the Hella's looks, chosen only by this record. The name must be one of the
-# looks the Hella's entity file lists (experiments/areas/game-files/results/hella-looks-*.txt):
+# looks the Hella's entity file lists (experiments/areas/vehicle-customizer/game-files/results/hella-looks-*.txt):
 # any other name gets a random look on every spawn, as deathrace_01 did in the first run.
 Vehicle.v_standard2_archer_hella_player_vctest_b:
   $base: Vehicle.v_standard2_archer_hella_player

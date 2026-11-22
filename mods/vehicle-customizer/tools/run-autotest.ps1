@@ -1,4 +1,4 @@
-# Runs one automated in-game test with nobody at the PC (vehicle-customizer/RECORD.md).
+# Runs one automated in-game test with nobody at the PC (record/areas/vehicle-customizer/log.md).
 #   powershell -File tools/run-autotest.ps1 -Job dump
 # Installs dev/ (and mod/ when it exists) over the game folder, switches the test on for this run only
 # (VehicleCustomizerDev.autotest and .job in r6/tweaks/vehiclecustomizerdev/autotest.yaml), launches the game
@@ -31,7 +31,7 @@ New-Item -ItemType Directory -Force $run | Out-Null
 # Install: the dev harness and the mod; then the flag for this run.
 foreach ($root in 'dev', 'mod') {
     if (Test-Path "$p\$root") {
-        # Only the game's own folders: dev\ also holds runs\ and captures\.
+        # Only the game's own folders: dev\ also holds runs\.
         Get-ChildItem "$p\$root" -Directory | Where-Object { 'bin', 'r6', 'archive', 'red4ext' -contains $_.Name } | ForEach-Object {
             Copy-Item $_.FullName $g -Recurse -Force
         }
@@ -45,17 +45,18 @@ foreach ($rel in 'archive\pc\mod\vehiclecustomizer.archive', 'archive\pc\mod\veh
     }
 }
 # The old test (test/) comes out once the mod is in: its service would also take twin rebuilds of any Hella and
-# its wrap would refuse resets beside the engine's. Moved into test\removed-from-game\, logs and all, not
-# deleted; its TweakXL copies (r6\tweaks\vehiclecustomizertest) stay, so the save keeps those records.
-$keep = Join-Path $p "test\removed-from-game"
+# its wrap would refuse resets beside the engine's. Moved, logs and all, into the old test's folder in
+# experiments/areas/vehicle-customizer/old-test/ at the repository's root, not deleted; its TweakXL copies
+# (r6\tweaks\vehiclecustomizertest) stay, so the save keeps those records.
+$keep = Join-Path $p "..\..\experiments\areas\vehicle-customizer\old-test"
 foreach ($rel in 'r6\scripts\VehicleCustomizerTest', 'bin\x64\plugins\cyber_engine_tweaks\mods\VehicleCustomizerTest',
                  'archive\pc\mod\vehiclecustomizertest.archive', 'archive\pc\mod\vehiclecustomizertest.archive.xl') {
     if (Test-Path "$g\$rel") {
         $dest = Join-Path $keep $rel
-        if (Test-Path $dest) { throw "test\removed-from-game already has $rel; look at both before going on." }
+        if (Test-Path $dest) { throw "the old test's folder already has $rel; look at both before going on." }
         New-Item -ItemType Directory -Force (Split-Path $dest) | Out-Null
         Move-Item "$g\$rel" $dest
-        "moved the old test's $rel out of the game into test\removed-from-game"
+        "moved the old test's $rel out of the game into $keep"
     }
 }
 New-Item -ItemType Directory -Force (Split-Path $flag) | Out-Null

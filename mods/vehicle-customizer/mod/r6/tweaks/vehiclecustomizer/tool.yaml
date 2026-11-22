@@ -1,9 +1,9 @@
-# The customizer's tools (UX.md, "a tool in your hand"; RECORD.md, 2026-11-08): small controllers that direct the shop's
+# The customizer's tools (record/areas/vehicle-customizer/01-experience.md, "a tool in your hand"; record/areas/vehicle-customizer/log.md, 2026-11-08): small controllers that direct the shop's
 # machines, held like a pistol (user). Each is its own clean weapon, built up from nothing rather than from a gun (user): what
 # it takes from the Lexington is only the hold (friendlyName picks V's arm animations) and the rig and gun animations its
 # .app files name. Meshes and screen are in archive/pc/mod/vehiclecustomizer/vehiclecustomizer_tools.archive
 # (tool-models/make-tools.py). ToolRules.reds stops what no record can: melee, citizens reacting, idle breaks, the corner panel.
-# Started nearly bare on purpose; what the game turns out to need gets added back, with the reason here (RECORD.md).
+# Started nearly bare on purpose; what the game turns out to need gets added back, with the reason here (record/areas/vehicle-customizer/log.md).
 Items.VC_ToolBase:
   $type: gamedataWeaponItem_Record
   itemType: ItemType.Wea_Handgun

@@ -1,4 +1,4 @@
-// Vehicle Customizer: the rims and tires a car can wear, for the tool and the F7 screen alike (UX.md, "Where
+// Vehicle Customizer: the rims and tires a car can wear, for the tool and the F7 screen alike (record/areas/vehicle-customizer/01-experience.md, "Where
 // options live", 2026-11-07). Rims and tires are chosen apart from the shared wheel list (wheels.yaml): each mesh once,
 // a set's id naming its rim or its tire; this car's own come first (its catalog's ownRims and ownTires), then every
 // other vehicle's of its kind (car or bike), in the list's order (by the car each comes from).

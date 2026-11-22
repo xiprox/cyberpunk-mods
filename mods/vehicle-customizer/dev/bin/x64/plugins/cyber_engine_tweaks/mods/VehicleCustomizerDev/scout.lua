@@ -1,4 +1,4 @@
--- Scouting shop candidates (SHOPS.md): teleport near a place, not into it, look around, clear out enemies,
+-- Scouting shop candidates (record/areas/vehicle-customizer/02-shops.md): teleport near a place, not into it, look around, clear out enemies,
 -- mark spots for the record. A dev aid while the user picks the shops; drawn while CET's overlay is open.
 local scout = { status = "", note = "" }
 
@@ -7,7 +7,7 @@ local STANDOFF = 50 -- metres from the place: near enough to walk, far enough no
 -- and gives up after 8 s (across the map, loading can take a while).
 local FIRST_TRY, GIVE_UP = 1.5, 8
 
--- From SHOPS.md (garages.py's sites). feel is a guess from who the place's job involves.
+-- From record/areas/vehicle-customizer/02-shops.md (garages.py's sites). feel is a guess from who the place's job involves.
 local places = {
     { group = "With a car lift" },
     { "Jake Estevez's garage", "Heywood, The Glen", "6th Street front", -1439.1, -1293.8, 46.8,

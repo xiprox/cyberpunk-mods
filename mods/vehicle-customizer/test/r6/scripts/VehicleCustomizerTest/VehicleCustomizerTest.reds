@@ -1,4 +1,4 @@
-// In-game test for the vehicle customizer (vehicle-customizer/RECORD.md).
+// In-game test for the vehicle customizer (record/areas/vehicle-customizer/log.md).
 // Adds the Archer Quartz Nomad's front kit to the stock-look Hella test copy while the car is being built,
 // since a part added to a car already in the world didn't join it. Codeware's Entity/Extract event hands
 // over the car's builder before the car exists, and the builder's look takes new parts. The CET test window
@@ -367,7 +367,7 @@ public class KitService extends ScriptableService {
 // When the player gets into a car that supports CrystalCoat, the game puts it back on its record's look
 // (VehicleObject.OnMountingEvent calls this with false), and CrystalCoat Continuity does the same to a car that
 // appears near the player. That undoes the twin or base look the customizer gives the copy, and the rebuild
-// it causes comes by a look name the service doesn't take for the copy, so the car turns stock (RECORD.md,
+// it causes comes by a look name the service doesn't take for the copy, so the car turns stock (record/areas/vehicle-customizer/log.md,
 // 2026-11-06). The copy keeps its look; CrystalCoat on it goes with it.
 @wrapMethod(VehicleComponent)
 public final func EnableCustomizableAppearance(val: Bool) -> Void {

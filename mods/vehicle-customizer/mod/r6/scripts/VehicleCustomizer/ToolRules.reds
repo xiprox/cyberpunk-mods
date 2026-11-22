@@ -1,4 +1,4 @@
-// Vehicle Customizer: what keeps the tools from acting like guns, where no weapon record can (RECORD.md, 2026-11-08; user: not
+// Vehicle Customizer: what keeps the tools from acting like guns, where no weapon record can (record/areas/vehicle-customizer/log.md, 2026-11-08; user: not
 // scare citizens, no idle animations, no melee, no wrong HUD). Both tools, wrench and paint.
 module VehicleCustomizer
 

@@ -1,4 +1,4 @@
-"""Generates the customizer's catalog for one car model from the game's own files (RECORD.md, 2026-11-06).
+"""Generates the customizer's catalog for one car model from the game's own files (record/areas/vehicle-customizer/log.md, 2026-11-06).
 
 For the model it writes:
 - styles: the looks the copy's entity file offers, grouped by the parts they carry; each style has a base look
@@ -23,7 +23,7 @@ import struct
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROBES = os.path.join(HERE, "..", "experiments", "areas", "game-files")
+DATA = os.path.join(HERE, "data")  # scan-paths.py and parts.py write it
 sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "tools"))
 import pkg  # noqa: E402
 import rdar  # noqa: E402
@@ -101,7 +101,7 @@ def short_id(text):
 
 class Reader:
     def __init__(self):
-        present = json.load(open(os.path.join(PROBES, "data", "parts.json"), encoding="utf-8"))["present"]
+        present = json.load(open(os.path.join(DATA, "parts.json"), encoding="utf-8"))["present"]
         self.present = present
         self.depot = pkg.Depot()
         self.depot.add_names(present)

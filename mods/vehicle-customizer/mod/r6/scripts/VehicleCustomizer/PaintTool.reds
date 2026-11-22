@@ -1,4 +1,4 @@
-// Vehicle Customizer: the paint tool (UX.md, "The paint tool and the tool rack"; RECORD.md, 2026-11-08). Load a colour, point and click.
+// Vehicle Customizer: the paint tool (record/areas/vehicle-customizer/01-experience.md, "The paint tool and the tool rack"; record/areas/vehicle-customizer/log.md, 2026-11-08). Load a colour, point and click.
 // Empty, its screen is the menu: the top row is Factory and Swatches (Custom is left out for now, user), Down goes in. Swatches: Up
 // and Down between groups, Left and Right along one. Factory: the aimed part's own paints, the list locked when you go in. Enter or
 // a right click in a list loads. Loaded, it shows the colour and left click paints: the part under the crosshair, that corner alone,

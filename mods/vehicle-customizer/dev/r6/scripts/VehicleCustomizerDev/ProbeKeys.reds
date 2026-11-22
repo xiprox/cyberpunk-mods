@@ -1,4 +1,4 @@
-// Development only (vehicle-customizer/RECORD.md, job "toolkeys", 2026-11-08): whether the mouse buttons and R reach
+// Development only (record/areas/vehicle-customizer/log.md, job "toolkeys", 2026-11-08): whether the mouse buttons and R reach
 // Codeware's Input/Key callback with the tool in hand, and what the player's state machine does meanwhile. The paint
 // tool's left and right click depend on the first; the tool's wraps (Tool.reds) on the second.
 module VehicleCustomizerDev

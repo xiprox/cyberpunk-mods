@@ -1,4 +1,4 @@
--- In-game tests for the vehicle customizer (vehicle-customizer/RECORD.md).
+-- In-game tests for the vehicle customizer (record/areas/vehicle-customizer/log.md).
 -- On the test Hella (the stock-look file copy), part, look and add-on choices are saved in builds.txt, sent to
 -- the redscript service (r6/scripts/VehicleCustomizerTest), and built into the car, which rebuilds where it
 -- stands. On any other Hella or a Nazare-family bike, part buttons change the car you sit in or look at and

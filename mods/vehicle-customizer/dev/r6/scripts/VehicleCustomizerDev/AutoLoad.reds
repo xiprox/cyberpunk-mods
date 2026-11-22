@@ -1,4 +1,4 @@
-// Development only (vehicle-customizer/RECORD.md): lets an automated test run start without anyone at the PC.
+// Development only (record/areas/vehicle-customizer/log.md): lets an automated test run start without anyone at the PC.
 // When the TweakDB flat VehicleCustomizerDev.autotest is true, which only tools/run-autotest.ps1 sets, for one
 // run, the main menu does what its Continue button does as soon as it knows the newest save and the start screen
 // ("press to continue", which only a key press closes; the run script taps Space) has gone, once per game launch.

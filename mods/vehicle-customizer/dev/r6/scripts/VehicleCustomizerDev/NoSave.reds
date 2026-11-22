@@ -1,4 +1,4 @@
-// Development only (vehicle-customizer/RECORD.md): saving during an automated test run.
+// Development only (record/areas/vehicle-customizer/log.md): saving during an automated test run.
 // While tools/run-autotest.ps1's flag is set (VehicleCustomizerDev.autotest), the game is told saving is locked,
 // as it is during a chase or an autodrive, so neither an autosave nor anything else writes the playthrough's
 // saves with a test's unlocked cars and builds in them. A job that tests saving lifts the lock only for its own

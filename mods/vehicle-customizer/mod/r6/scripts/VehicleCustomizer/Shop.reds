@@ -1,4 +1,4 @@
-// Vehicle Customizer: the customization screen's state and actions (vehicle-customizer/RECORD.md, UX.md).
+// Vehicle Customizer: the customization screen's state and actions (record/areas/vehicle-customizer/log.md, record/areas/vehicle-customizer/01-experience.md).
 // F7 opens and closes the screen (Screen.reds) anywhere in the world. It works on the car V is in, else the one V
 // looks at, else the nearest of the shop's cars within 25 m, and keeps that car while the screen is closed. Every
 // choice goes through the engine, so it shows on the car at once and is saved; an undo list and the build as it was

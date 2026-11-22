@@ -22,7 +22,7 @@ public abstract class VCToolScreens {
 
     // The screen and its case keep their size on the player's screen at any field of view (user, 2026-11-08): a thing's size on
     // screen goes with 1 / (distance * tan(fov / 2)), so they move along the tool, nearer the eye as the view widens. 0.292 m
-    // is the screen's distance from the eye at the default 80 (RECORD.md). Only this player's own tool moves: a partner's copy
+    // is the screen's distance from the eye at the default 80 (record/areas/vehicle-customizer/log.md). Only this player's own tool moves: a partner's copy
     // in this game stays as built, since the fit is for the eye of whoever holds it.
     public static func FitToFov(game: GameInstance, weapon: ref<WeaponObject>) {
         if !IsDefined(weapon) || weapon.GetOwner() != GetPlayer(game) {

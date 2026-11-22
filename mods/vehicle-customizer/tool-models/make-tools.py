@@ -1,4 +1,4 @@
-"""Builds the held tools' archive from the game's own Lexington files and blockout.py's meshes (RECORD.md, 2026-11-08).
+"""Builds the held tools' archive from the game's own Lexington files and blockout.py's meshes (record/areas/vehicle-customizer/log.md, 2026-11-08).
 
 Reads the templates out of the game with WolvenKit, edits their JSON, imports our geometry, and packs
 mod/archive/pc/mod/vehiclecustomizer/vehiclecustomizer_tools.archive with its .archive.xl. Game files stay in work/, out of git.
@@ -32,7 +32,7 @@ SHADOW_COMPONENT = "Mesh7743"
 SCREEN_COMPONENT = "vc_tool_screen"
 HOUSING_COMPONENT = "vc_tool_housing"
 WIDGET_COMPONENT = "vc_tool_screen_ui"
-WIDGET_SIZE = (512.0, 512.0)  # square, as the game draws it; the screen shows its middle band (blockout.py). 1024 blanked the screen, or the backing did (RECORD.md)
+WIDGET_SIZE = (512.0, 512.0)  # square, as the game draws it; the screen shows its middle band (blockout.py). 1024 blanked the screen, or the backing did (record/areas/vehicle-customizer/log.md)
 TOOLS = {"wrench": ("Items.VC_Tool", "VC_Tool_Wrench"), "paint": ("Items.VC_PaintTool", "VC_Tool_Paint")}
 TEXTS = [
     ("vc_tool_wrench_name", "Shop Wrench"),
@@ -41,7 +41,7 @@ TEXTS = [
     ("vc_tool_paint_desc", "Directs a shop's paint machines. Load a color and apply it to whatever you aim at."),
 ]
 
-# The screen's material: the Militech HMG's counter (the one seen working in the game, RECORD.md 2026-11-07), with its ghost
+# The screen's material: the Militech HMG's counter (the one seen working in the game, record/areas/vehicle-customizer/log.md 2026-11-07), with its ghost
 # layers and scanlines turned down so small text stays sharp. The game's own device screens (base\materials\screen\screen_ui.mi
 # and its neighbours) all set Metalness 0 and keep the smooth default surface, so they behave like glass. Metalness left at 0.9
 # turned the screen into a white sheet in the sun, and RoughnessScale 0.85 into a flat grey board (user's screenshots, 2026-11-08).

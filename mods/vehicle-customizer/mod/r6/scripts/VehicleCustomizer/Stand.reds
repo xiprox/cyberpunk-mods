@@ -1,4 +1,4 @@
-// Vehicle Customizer: the colour stand, put up from F7's Workshop tab for everyone in a session (RECORD.md,
+// Vehicle Customizer: the colour stand, put up from F7's Workshop tab for everyone in a session (record/areas/vehicle-customizer/log.md,
 // 2026-11-08). Where it stands is one key of the session's state, so a late joiner reads it like any other, and each
 // player's game spawns its own copy: nothing about the stand goes through NightCoop's sync. Out of a session it's only
 // V's, until the next load. The clicks that ask for it aren't on the game thread, so the work waits for NightCoop's

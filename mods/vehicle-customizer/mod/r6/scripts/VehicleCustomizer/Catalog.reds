@@ -1,4 +1,4 @@
-// Vehicle Customizer: reading the catalogs (vehicle-customizer/RECORD.md, catalog/make-catalogs.py).
+// Vehicle Customizer: reading the catalogs (record/areas/vehicle-customizer/log.md, catalog/make-catalogs.py).
 // A catalog is per entity file and lives in TweakDB under VehicleCustomizer.<catalog>, written by TweakXL from
 // mod/r6/tweaks/vehiclecustomizer. Every choice in a build is an ID from it: a style (its base look), a slot,
 // an option, a paint name, a kit.
@@ -70,7 +70,7 @@ public abstract class VCData {
     // Whether a list of names from the catalog has this one, compared as text: the first suite run (2026-11-06)
     // found a style never matched when compared as names, while the text comparisons of PartOf all did.
     // Whether a catalog option can wear a paint: one of its mesh's own, or one of the shop's colours if its meshes all have
-    // them (shop-paints.yaml, written by experiments/paint/make-paints.py).
+    // them (shop-paints.yaml, written by paint/make-paints.py).
     public static func Offers(cat: CName, option: CName, offered: array<CName>, paint: CName) -> Bool {
         if VCData.Has(offered, paint) {
             return true;
