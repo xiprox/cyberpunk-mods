@@ -38,7 +38,8 @@ It follows NightCoop's "Player markers" setting, the **NightCoop Tweaks** window
 
 NightCoop doesn't pass a car's horn on, so partners never heard you honk.
 With this mod they hear the horn of the car or bike you drive, its own sound, from their copy of it, for as long as you hold the key; a police car's is its police horn.
-The partners need nothing but NightCoop, and the **NightCoop Tweaks** window has a checkbox to turn it off.
+It also stops a horn your game starts by itself on a partner's car, which they never honked: a car alarm, the traffic system's honk, or a honk after a crash.
+Every player needs this mod, at the same version, and the **NightCoop Tweaks** window has a checkbox to turn your horn off for the others.
 
 ### Siren
 
@@ -54,7 +55,7 @@ With this mod they hear the shot an NPC firing that weapon silenced makes, from 
 A weapon counts as silenced the way the game counts it, so a silencer or an iconic with one built in (Panam's Overwatch); one the game gives no silenced NPC sound plays its plain one.
 The partners need nothing but NightCoop, and the **NightCoop Tweaks** window has a checkbox to turn it off.
 
-Horn, Siren and Silenced shots send through NightCoop's SDK, which takes 10 sounds a second from a mod: past 8 a second a fast single-shot weapon drops some shots, so a horn's, a siren's or a loop's stop always gets through.
+Siren and Silenced shots send through NightCoop's SDK, which takes 10 sounds a second from a mod: past 8 a second a fast single-shot weapon drops some shots, so a siren's or a loop's stop always gets through.
 
 ## Requirements
 
@@ -95,6 +96,7 @@ python -I tools/check.py
 |---|---|
 | The mod in the game (a link to `cet/NightCoopTweaks`) | `<game>\bin\x64\plugins\cyber_engine_tweaks\mods\NightCoopTweaks` |
 | The mod's own log | `cet/NightCoopTweaks/NightCoopTweaks.log` (CET writes it next to `init.lua`) |
+| What the mod sent partners, and why, line by line | `cet/NightCoopTweaks/trace.log` |
 | CET's log of script errors | `<game>\bin\x64\plugins\cyber_engine_tweaks\scripting.log` |
 | NightCoop | `<game>\red4ext\plugins\NightCoop\NightCoop.dll` |
 | NightCoop's logs | `<game>\red4ext\plugins\NightCoop\logs\` and `nightcoop.log` next to the DLL |
@@ -117,10 +119,11 @@ python -I tools/check.py
   - `effects.lua`: the effects an entity can play, listed in Diagnostics and played from the console with `GetMod("NightCoopTweaks").Effect("name")`, for finding a game effect's name
   - `notify.lua`: the game's on-screen message
   - `ref.lua`: comparing game objects and EntityIDs, and holding a game object without keeping it alive
-  - `sounds.lua`: game sounds played on partners' copies of our body or car through NightCoop's SDK (the mod registers with it for that)
+  - `sounds.lua`: the mod's registration with NightCoop's SDK (protocol 2), game sounds played on partners' copies of our body or car, messages to partners' copies of the mod, and the SDK's events
+  - `trace.lua`: `trace.log`, each sound sent and why, flushed at every line, since CET writes the mod's own log only now and then
   - `vehicles.lua`: whether we sit in a vehicle's driver seat, and which of its audio resources a sound table knows (Horn, Siren)
   - `log.lua`: problems, logged once each and listed in Diagnostics
-- `cet/NightCoopTweaks/tweaks/<tweak>/` is one tweak, `tweak.lua` its entry; `sendmoney/` has `money.lua` (balance and sending), `menu.lua` (its partner-menu steps) and `window.lua` (its window section); `bikeseat/` and `farpins/` are one file each; `horn/horns.lua`, `siren/sirens.lua` and `silencedshots/sounds.lua` are tables written from the game's files (below).
+- `cet/NightCoopTweaks/tweaks/<tweak>/` is one tweak, `tweak.lua` its entry; `sendmoney/` has `money.lua` (balance and sending), `menu.lua` (its partner-menu steps) and `window.lua` (its window section); `bikeseat/` and `farpins/` are one file each; `horn/witness.lua` writes every way the game sounds a horn to `trace.log` and stops a stray one on a partner's car; `horn/horns.lua`, `siren/sirens.lua` and `silencedshots/sounds.lua` are tables written from the game's files (below).
 - `tools/link.ps1` and `tools/pack.ps1` install the mod here and package it for a partner; `tools/check.py` checks its Lua.
 - `tools/make-sound-tables.py` writes the horn, siren and silenced-shot tables from the game's audio metadata with WolvenKit's command line; run it again after a game patch:
 

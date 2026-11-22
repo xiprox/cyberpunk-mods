@@ -22,6 +22,16 @@ function Vehicles.Drives(vehicle)
     return NameToString(info.slotId.id):find(DRIVER_SLOT, 1, true) ~= nil
 end
 
+-- The vehicle the local player sits in, any seat, or nil.
+function Vehicles.Mounted()
+    local player = Game.GetPlayer()
+    if not player then
+        return nil
+    end
+    local info = Game.GetMountingFacility():GetMountingInfoSingleWithIds(player:GetEntityID())
+    return info and Game.FindEntityByID(info.parentId) or nil
+end
+
 -- The vehicle's audio resource, as `known` (a table by resource name) has it:
 -- the record's player_audio_resource, else its AudioResourceName. When the
 -- table has neither, the name to report.

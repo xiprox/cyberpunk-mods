@@ -12,8 +12,115 @@ Checked in the game by 2026-11-08: opening the menu from the phone's Contacts wo
 Not yet checked in the game: that both F and Enter do it there, whether the mouse wheel moves the selection, whether the amounts come back after cancelling the slider (below), whether map pins give nicknames, and whether NightCoop's dialog votes leave our choice list alone.
 CET writes small logs out only now and then, so during a session the mod's log is empty: the NightCoop Tweaks window's Diagnostics section shows what the partner menu sees, which keys reach the mod, and any error.
 Not yet checked in the game: anything of Far partner pins (below).
-Not yet checked in the game: anything of Horn and Silenced shots (below).
+Not yet checked in the game: anything of Silenced shots (below).
+Not yet checked in the game: anything of Horn 0.2.0 (below): that partners hear the horn played on their copy of the car, that it stops, and what the witness writes. Every player needs 0.2.0 (protocol 2).
 Not yet checked in the game: anything of Siren (below), including that partners don't hear a siren without it.
+
+## 2026-11-17: The horn goes between copies of the mod, and every other horn is witnessed
+
+"Implement super verbose logging if needed. The next time I ask you to check the logs, I want you to know what happened and why. Handle every single thing that can generate the horn sound" (user).
+Two horn problems were open: a partner's horn stranded by quick taps (2026-11-15), and a horn on Bleack's copy of the user's car from the crash on, which nothing traced had started (2026-11-16).
+
+**Our horn no longer goes through NightCoop's sound.** NightCoop plays a mod's sound with `AudioSystem.Play` and stops it with `AudioSystem.Stop` (2026-11-15), and nothing on the driver's side can see or stop what it leaves playing.
+In 0.2.0 the driver's copy of the mod sends its own messages on channel 1 (`NightCoopSdk.Send`, reliable, to everyone with the mod): "on" with the horn's number, the car's network id and its horn events, "hold" every 0.5 s while the key is held, and "off" on release.
+Each partner's copy finds its copy of the car by the network id (`EntityOfRef`), or else by the car NightCoop says the driver sits in (`PartnerVehicle`). It plays the horn there with `GameObject.PlaySoundEvent`, the game's way for a sound on an entity, which it uses on vehicles itself (`vehicleComponent.script`, `driver_combat_hud.script`), so the horn should go with the car (unverified).
+That copy stops the horn on "off", before the same player's next "on", after 1.5 s with no word, when the car leaves its world, and when the player leaves the session or its world, with a second stop 0.5 s later. Only events of the horn table are played.
+If that way turns out silent, `GetMod("NightCoopTweaks").HornPlayWay("system")` plays partners' horns the way NightCoop did, until Reload All Mods.
+The mod registers at protocol 2 with `UsesChannels` (256), so every player needs 0.2.0, and partners without the mod hear no horn.
+
+**Every other horn is witnessed** (`tweaks/horn/witness.lua`), on every machine, in `trace.log`:
+- the horn as the game's script toggles it (`VehicleComponent.ToggleVehicleHorn`), with why, from the observed caller: the horn key or another input (`OnAction`), a timed honk (`OnVehicleQuestHornEvent`: a quest, or `PlayDelayedHonk` after a collision or melee bump), a car hitting the player (`OnVehicleHornProbEvent`), or a timed honk's end;
+- alarm honks (`VehicleComponent.OnCarAlarmHonk`), an alarm forced on or ended by its timer, and every car within 60 m whose alarm goes on or off;
+- the traffic system's `Horn` and `HornForced` (`VehicleObject.OnTrafficAudioEvent`, whose script body is empty, so the honk plays natively);
+- the game knocking out a car's driver (`TriggerUnconsciousBehaviorForPassengers`), bumps of 2 or more on players' cars, and vehicle destruction;
+- which car each player sits in, and a crash of any of those cars: its speed falling by 8 m/s or more within 0.4 s.
+A horn farther than 150 m from us, in no player's car, is counted but not written.
+
+**A stray horn on a partner's car is stopped.** NightCoop syncs none of these, so a horn our game starts on our copy of a car a partner leads is heard by us alone. That car counts as a partner's once a partner sat in it this session, while NightCoop says a partner leads it.
+On a horn toggled by our game, an alarm honk or alarm, or a traffic horn on such a car, the witness calls `ToggleHorn(false)`, stops the horn events of its player and traffic resources, and switches its alarm off (`VehicleComponentPS.DisableAlarm`). After a crash, a bump of 6.5 or more (the game's `minUnconsciousImpact`) or a knocked-out driver, it does that again 0.3, 1.5 and 4 s later.
+It leaves a car alone while a partner's horn of ours plays on it. Whether these stops reach the horn of 2026-11-16 is unknown, since what started it is unknown; the next one will be written with what came before it.
+
+All hooked functions are in the game's type dump (14 checked). An offline run of the real `core/sounds.lua`, `core/trace.lua`, the horn tweak and the witness, with the game, CET and the SDK stubbed, went through: our press, holds and release; two quick taps; a partner's horn released, one ended by the watchdog, one cut by the next, and one by the partner leaving; a message with an unknown event; our game honking a partner's car; an alarm honk, a traffic `HornForced`, an alarm, a crash and its three stops; and a timed honk of our own car. Each did and wrote what it should. That says nothing about what the game plays.
+
+## 2026-11-16: The crash set off no alarm; the stuck horn followed quick taps
+
+"We just crashed the Hozuki earlier and Bleack was hearing the continuous horn" (user).
+All three ran 0.1.7. Times are on the user's clock (Bossun's is 7 h behind, Bleack's 1 h ahead); the user was peer 5, Bossun peer 0, Bleack peer 3.
+
+- 23:27:56: the user took the wheel of the Hozuki (net id 0x004f8e8a), Bossun in the back.
+- 23:28:08 to 23:28:10: the user's trace has 14 presses about 0.2 s apart, each released after 40 to 100 ms, with the car standing still at (-218.9, -38.8). Each sent its start and its stop event, and one stop of the horn went 0.4 s after the last. Bleack's NightCoop played 29 partners' mod sounds in that minute, all of them.
+- 23:29:37: Bleack got into the car.
+- 23:31:19: the crash. The car's damage went from 0.05 to 0.24 (the user's nightcoop.log), and the user got out at 23:31:23.
+
+At the crash no machine's trace has a horn call or a horn sound sent, and Bleack's alarm watch logged no alarm. The watch reads alarms in the game: the user's caught one at 22:45:35, a car 2 m away, for 11 s. The only mod sounds Bleack's NightCoop played that minute were two of Bossun's silenced shots (16:31:07 and 16:31:30 on his clock).
+So the crash horn wasn't an alarm or a horn of ours started at the crash. The only horn Bleack's game got from us around then was the user's quick taps, the pattern `HornTest("burst")` copies, three minutes before.
+Bleack heard it only from the crash on, not after the taps, though he rode in the car for 1.7 min between them (user).
+So nothing the trace sees started it: no mod horn sound, no horn through `ToggleVehicleHorn`, no alarm. What's left is a horn the engine starts at a crash without the scripts, on Bleack's copy of the car (unverified), as an NPC car's horn blares when its driver is knocked out.
+That makes two problems, not one: the quick-tap strand (2026-11-15, Bossun parked, no crash) and a crash horn. The reports of 2026-11-15 fit the second too: horns at cars Bossun had crashed, one at a bumper torn off.
+Telling the crash horn apart needs no code: with "Partners hear your horn" unticked in every player's NightCoop Tweaks window, no horn of ours plays anywhere. A crash horn then is the game's or NightCoop's.
+
+## 2026-11-15: A car's alarm honks its own horn, which the trace now watches
+
+"Another scenario it happens in is I think if the car is damaged. We just crashed and the horn went off" (user, about 22:27).
+Bossun's trace has no press of his at a crash that didn't also send both stops: his presses at 15:28:10 (2.7 s) and 15:28:31 (2.3 s) each did, and the user's NightCoop played them.
+
+The game's car alarm honks the car's horn by itself: `VehicleComponent.OnCarAlarmHonk` follows the `Vehicle.UseCarAlarmStim` blackboard, and the alarm's state is native, `vehicleControllerPS.IsAlarmOn()` and `SetAlarm` (read in `vehicleComponent.script` and `vehicleController.script`).
+No ToggleVehicleHorn call goes with it, so the mod never sees it, and the audio metadata has no alarm event of its own (read in `cooked_metadata.audio_metadata`, 2.5).
+So a horn that starts at a crash may be the alarm of the user's own copy of the car, which NightCoop makes with nobody at the wheel as far as the game knows (unverified).
+
+0.1.7 traces every car within 60 m of us once a second, writing a line when its alarm goes on and when it goes off, or the car goes or leaves the 60 m, with the car's entity and place. A fault in that watch turns only the watch off, not the horn. It reads the alarm through `VehicleComponentPS.GetVehicleControllerPSConst()`, a private function, or failing that the way that function finds the controller (`CreatePersistentID` and `GetConstAccessToPSObject`); whether CET can call either is unchecked.
+0.1.7 is otherwise the second 0.1.6: both went out as 0.1.6, so the trace's net-id format tells them apart.
+
+The user ran `HornTest("guarded")` at 22:27:16 and `HornTest("burst")` at 22:27:29 while driving, then `StopHorns()` at 22:27:36. What they heard isn't recorded yet.
+
+## 2026-11-15: Every horn stop reaches the partner, and the horn still sticks
+
+With 0.1.6 loaded on all three machines, Bossun honked the Hozuki he drove with the user beside him (net id 0x0046b4e2), many times in quick taps. One horn went on sounding, and a couple more honks ended it, "as it typically does" (user).
+
+Bossun's `trace.log` has 46 presses between 15:06:34 and 15:08:02 on his clock, the car parked.
+Each sent its start and its stop event to 2 partners, with no refusal, 14 to 24 ms after the press or release.
+Each also sent the stop of the horn itself 0.4 s later, unless a new press came first: taps were 62 to 1331 ms long, and 29 of the 45 next presses came within 0.4 s of the release before them, the quickest after 42 ms.
+Bossun sent 88 sounds from 15:06:13 to 15:07:12, and the user's NightCoop played 88 partners' mod sounds from 22:06:12 to 22:07:12 (`sdk_fx:sound`, 200 to 288).
+So every start and every stop reached the user's game, and the stuck horn is how that game plays them.
+
+How partners' NightCoop plays them is read now, not inferred: `HandleEffect` (`SdkSpawns.cpp`) looks up `gameGameAudioSystem` and calls its `Play` and `Stop` by name (read in build 5a51ea59's disassembly, the strings at 0x180d4de4a and 0x180d4ded6).
+That is `AudioSystem.Play(event, entity)` and `AudioSystem.Stop(event, entity)` in script, which `HornTest()` calls.
+
+The best explanation so far (unverified): a sound started this way plays at the entity's place and stays there, so the horn is left behind the car. When a new start of the same event comes before the stop of the last one, the older instance can no longer be reached by a stop, and keeps sounding.
+That fits each thing seen: isolated honks end, quick taps leave one going, it stays where it started, and a later honk ends it (perhaps the game's limit on how many instances of a horn play at once, unverified).
+`HornTest("burst")` plays five 0.1 s taps 0.15 s apart as 0.1.6 sends them, and `HornTest("guarded")` the same taps with a stop of the horn before each start and right after each stop event. If the first leaves a horn going on the user's own machine and the second doesn't, that proves it and gives the fix.
+
+The trace's net ids were wrong in two ways, both fixed:
+- CET hands a Uint64 over in a form LuaJIT's bit library doesn't take, so it printed as one decimal number. The trace decodes it from its digits now.
+- The horn's trace lines asked NightCoop for the net id inside the hook of `ToggleVehicleHorn`, which isn't the game thread. NightCoop refused each call ("a mod called a game-thread function of the SDK from another thread", 115 by 15:11:52 on Bossun's clock) and the trace wrote "not synced". The sounds themselves go out from CET's `onUpdate` and were never refused. The trace now asks for the net id only from there.
+
+## 2026-11-15: A partner's horn goes on sounding where the honk started
+
+The user heard horns sounding nonstop from several cars Bossun had driven, then one from a bumper lying on the road where Bossun had been.
+"It doesn't even need the bumper. The noise gets left behind in empty space" (user).
+So the horn stays where it started, while the car drives on.
+
+What the logs say, from Choom Collector's session `2026-11-15 2HN-ZHN` (times on the user's clock; Bossun is peer 0, the user peer 1, Bleack peer 2):
+- All three ran 0.1.5, registered with the SDK between 21:33 and 21:35.
+- Bossun drove two traffic cars: net id 0x0046b127, `Vehicle.v_standard25_mahir_supron`, from 21:35:42 to 21:38:30, and 0x0046b171, `Vehicle.v_sport1_herrera_riptide`, from 21:38:37 until NightCoop stopped sharing it at 21:41:33. Then another Riptide, 0x0046b206. nightcoop.log names records by TweakDB id only; the names come from matching those ids against the strings in NightCoop's DLL.
+- The user's NightCoop played partners' mod sounds: its `sdk_fx:sound` count was 3 by 21:38:11, then rose by 62, 21 and 15 in the next three minutes. No machine logged a mod effect it refused ("not shown here ... (sdk_fx)").
+- Both records name a player resource with a stop event, `v_car_mahir_supron` and `v_car_herrera_riptide`, and no `audioResourceName` (read in `r6/cache/tweakdb.bin`). So the tweak sent horns that have a stop, not the `_traffic` ones, which have none.
+
+What we don't know: whether Bossun's stops went out.
+His NightCoop Tweaks log ends at 14:27 on his clock, before the session, since CET writes it only now and then, and NightCoop logs the mod sounds it refuses but not the ones it plays.
+The horn staying where it started fits the reading of 2026-11-13 that partners' NightCoop plays a mod's sound with `AudioSystem.Play(event, entity)` (unverified).
+The game itself uses that call only for a sound with no entity: `GameObject.PlaySound` queues an event on an entity that has one.
+The first try on 2026-11-13 had the same symptom: Bleack and Ecto heard a horn go on at the car after it was left.
+
+0.1.6 traces instead of guessing a fix:
+- `trace.log` in the mod's folder, flushed at every line: each horn press, release and stop with the car's entity, NightCoop net id and place, and each sound sent with how many partners NightCoop sent it to, or why it refused. The wall clock on each line lines it up with nightcoop.log, and Choom Collector collects the file from every player.
+- `GetMod("NightCoopTweaks").HornTest()`, sitting in a car, plays its horn on our own machine the way partners' NightCoop would play ours (`AudioSystem.Play` and `Stop` with the car's EntityID), holds it 3 s, then stops it as a release does. `HornTest("event")` does the same the game's way (`GameObject.PlaySoundEvent` and `StopSoundEvent`). Driving off during the test shows whether the horn follows the car and stops, with no partner needed.
+- `GetMod("NightCoopTweaks").StopHorns()` stops every horn event of the table with no entity, for a horn left playing here: whether it ends says whether anything but its own emitter reaches it.
+
+Also fixed on the way: a honk within 0.4 s of the last one in the same car was cut off at partners by the last one's second stop. The second stop is called off now, as the siren's is.
+
+An offline run of the real `core/trace.lua`, `core/sounds.lua` and the horn tweak, with the game, CET and the SDK stubbed, went through a press and release, a second honk 0.2 s after a release, getting out with the key held, both kinds of `HornTest`, and `StopHorns`; each sent and traced what it should.
+Not yet checked in the game: all of 0.1.6, including whether CET lets the mod write `trace.log` and whether `EntityRef` gives the net id nightcoop.log shows.
 
 ## 2026-11-14: Partners hear the siren of the police car we drive
 

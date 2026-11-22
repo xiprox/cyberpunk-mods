@@ -12,10 +12,11 @@ local Choices = require("core/choices")
 local Effects = require("core/effects")
 local Phone = require("core/phone")
 local Sounds = require("core/sounds")
+local Trace = require("core/trace")
 
 -- Goes in the zip's name (tools/pack.ps1) and the log's first line, to tell
 -- the builds friends run apart. Raise it for every zip that goes out.
-local VERSION = "0.1.5"
+local VERSION = "0.2.0"
 Sounds.SetVersion(VERSION)
 
 -- The tweaks, in the order their partner-menu entries and window sections appear.
@@ -140,6 +141,7 @@ end
 
 registerForEvent("onInit", function()
     spdlog.info("NightCoop Tweaks " .. VERSION)
+    Trace.Open(VERSION)
     runAll(parts, "Init")
 end)
 
@@ -151,6 +153,7 @@ registerForEvent("onShutdown", function()
     for i = #parts, 1, -1 do
         run(parts[i], "Shutdown")
     end
+    Trace.Close()
 end)
 
 registerForEvent("onOverlayOpen", function()
