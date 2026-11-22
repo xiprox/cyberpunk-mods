@@ -1,12 +1,18 @@
-# Record
+# Passenger radio: log
 
 What we found and decided while making Passenger radio, newest entry first.
-[README.md](README.md) says what the mod is; this file says why it's that way.
+[README.md](../../../mods/passenger-radio/README.md) says what the mod is; this file says why it's that way.
 
 "User" marks what the user saw or heard in the game. "Logs" marks what the collected logs show.
+Paths in entries are from `mods/passenger-radio/`, unless they start with `record/` or `experiments/`.
 
-Installed: on the user's PC since 2026-11-02; Input Loader still loaded it on 2026-11-11. Whether the others have it isn't known; all three have Input Loader working.
-Not yet checked in the game: that the station change was heard (the logs show it, nobody has said so), and whether a passenger getting out turns the radio off for the whole car (below).
+## 2026-11-22: The record moves into record/areas
+
+Until this entry the log was `mods/passenger-radio/RECORD.md`, and its first lines held the mod's status.
+The status moved into [plan.md](plan.md), cut to what holds now, and the lines as they stood are kept here:
+
+> Installed: on the user's PC since 2026-11-02; Input Loader still loaded it on 2026-11-11. Whether the others have it isn't known; all three have Input Loader working.
+> Not yet checked in the game: that the station change was heard (the logs show it, nobody has said so), and whether a passenger getting out turns the radio off for the whole car (below).
 
 ## 2026-11-02: A passenger's radio reaches the whole car
 

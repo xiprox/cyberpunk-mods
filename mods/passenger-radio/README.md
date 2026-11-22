@@ -4,7 +4,7 @@ The radio key in a passenger's seat.
 The game's `VehiclePassenger` input context leaves out the `VehicleInsideWheel` action that the driving contexts and `DelamainTaxi` have, so a passenger can't open the radio.
 This adds only that action, not `VehicleAuxillary`, which would also bring the siren and visual customization.
 Story rides stay without a radio: `IsRadioEnabled` is false with the `VehicleScene` tag, and this doesn't lift it.
-[RECORD.md](RECORD.md) says what we found and where it stands.
+[The log in record/areas/passenger-radio](../../record/areas/passenger-radio/log.md) says what we found, and [its plan](../../record/areas/passenger-radio/plan.md) where it stands.
 
 ## Installing
 
