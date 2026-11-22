@@ -116,15 +116,25 @@ class Package:
                 inner = typ[6:]
                 n = struct.unpack_from("<I", d, b + off)[0]
                 p = off + 4
+                # A count that can't fit in the bytes left is garbage read at a wrong offset (read_sized can only
+                # guess where an element whose last field isn't simple ends). Walking one took a survey of the
+                # Thorton Galena Nomad's looks to 36 GB (Simple Vehicle Controls, RECORD.md, 2026-11-14).
                 if inner in FIXED:
                     size = FIXED[inner][1]
+                elif inner == "CName" or inner.startswith(("rRef:", "raRef:")):
+                    size = 2
+                elif inner.startswith(("handle:", "whandle:")):
+                    size = 4
+                else:
+                    size = 2  # a class element holds at least its field count
+                if n * size > end - p:
+                    return f"<{typ}: {n} items can't fit in {end - p} bytes>"
+                if inner in FIXED or inner == "CName" or inner.startswith(("rRef:", "raRef:", "handle:", "whandle:")):
                     return [self.value(inner, p + i * size, p + (i + 1) * size) for i in range(n)]
-                if inner == "CName" or inner.startswith(("rRef:", "raRef:")):
-                    return [self.value(inner, p + i * 2, p + (i + 1) * 2) for i in range(n)]
-                if inner.startswith(("handle:", "whandle:")):
-                    return [self.value(inner, p + i * 4, p + (i + 1) * 4) for i in range(n)]
                 out = []
                 for _ in range(n):  # class elements: walk them to find their sizes
+                    if p >= end:
+                        break
                     obj, size = self.read_sized(p, end)
                     out.append(obj)
                     p += size
