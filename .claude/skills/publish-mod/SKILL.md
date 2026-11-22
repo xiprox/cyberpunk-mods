@@ -25,7 +25,7 @@ Report every check that fails to the user before going further, and fix nothing 
 ## 2. Make it releasable
 
 1. Give the mod a `tools/stage.ps1 -Out <folder>` that builds it, runs its tests, and lays it out in the folder as the game folder is, like `mods/headset/tools/stage.ps1`.
-   If a test needs an audio device or the game, make it skip itself when the `CI` environment variable is set, which GitHub's build machines set (documented in GitHub's list of default environment variables).
+   If a test needs an audio device or the game, skip it when the `CI` environment variable is set, which GitHub's build machines set, as `mods/nightcoop-voice/tools/stage.ps1` does; that script also shows how to pass arguments so PowerShell doesn't drop them.
 2. Give it a `release.json` with `zip`, the zip's name before the version, and `title`, the file's name on Nexus Mods, like `mods/headset/release.json`.
 3. Give it a `version.txt` holding the version the crew last played, and have the build read its version from there, as `mods/headset/CMakeLists.txt` does.
 4. Add the mod to `release-please-config.json`, with `"release-type": "simple"` and `"component"` set to its folder name, and to `.release-please-manifest.json` at the version in `version.txt`.
@@ -46,7 +46,7 @@ Report every check that fails to the user before going further, and fix nothing 
 2. Run the release workflow as a dry run, which builds the mod on GitHub without releasing it: `gh workflow run release.yml -f mod=mods/<mod>`.
    When it worked, the run keeps the zip as its artifact.
 3. After the push, release-please opens the mod's release pull request, with the next version from the mod's `feat` and `fix` commits.
-   A mod with earlier commits gets all of them in its first changelog (unverified: Headset had none).
+   A mod with earlier commits gets all of them in its first changelog: NightCoop Voice's listed a feature that had since moved to Headset, so read the changelog with the user before merging.
    If the user wants a different first version, a commit in the mod's folder with the footer `Release-As: <version>` sets it.
 4. Run `tools/check-scripts.ps1` on the mod, then merge the pull request on the user's go-ahead.
    GitHub publishes the release with the zip attached, as it did `headset-v0.5.0`.
