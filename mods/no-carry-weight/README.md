@@ -2,7 +2,7 @@
 
 Adds 1000 to V's carry capacity, so carry weight practically stops mattering.
 It adds to the game's base of 200, so perks, cyberware and boosters still count. 1000 rather than more keeps the menus' weight readout short.
-[RECORD.md](RECORD.md) says where it stands.
+[The plan in record/areas/no-carry-weight](../../record/areas/no-carry-weight/plan.md) says where it stands.
 
 ## Installing
 
