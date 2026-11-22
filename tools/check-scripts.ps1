@@ -2,7 +2,7 @@
 # can't appear over the running game. The game's own cache isn't touched: the output goes to the temp folder.
 #   powershell -File tools/check-scripts.ps1 -Mod nightcoop-voice
 param(
-    [Parameter(Mandatory = $true)][ValidateSet('nightcoop-voice', 'vehicle-customizer', 'headset')][string]$Mod,
+    [Parameter(Mandatory = $true)][ValidateSet('nightcoop-voice', 'vehicle-customizer', 'headset', 'simple-vehicle-controls', 'manual-shifting', 'passenger-take-control')][string]$Mod,
     [int]$Seconds = 90
 )
 $g = 'C:\Program Files (x86)\Steam\steamapps\common\Cyberpunk 2077'
@@ -28,6 +28,19 @@ switch ($Mod) {
         $ours = @(Get-Item "$p\game\scripts")
         $skipPlugins = @('Headset')
         $warn = 'WARN.*HeadsetNative|HeadsetNative.*(error|WARN)'
+    }
+    'manual-shifting' {
+        $ours = @(Get-Item "$p\game\scripts")
+        $skipPlugins = @('ManualShifting')
+        $warn = 'WARN.*ManualShifting|ManualShifting.*(error|WARN)'
+    }
+    'simple-vehicle-controls' {
+        $ours = @(Get-Item "$p\game\r6\scripts\SimpleVehicleControls")
+        $warn = 'WARN.*SimpleVehicleControls|SimpleVehicleControls.*(error|WARN)'
+    }
+    'passenger-take-control' {
+        $ours = @(Get-Item "$p\game\r6\scripts\PassengerTakeControl")
+        $warn = 'WARN.*PassengerTakeControl|PassengerTakeControl.*(error|WARN)'
     }
     'vehicle-customizer' {
         foreach ($root in 'test', 'dev', 'mod') {
