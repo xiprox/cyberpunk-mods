@@ -53,7 +53,7 @@ Headset is a RED4ext plugin that registers a Wwise effect plug-in with the game'
 A detector on each bus that carries bangs, such as `Guns_Firing`, turns the bus's level into an estimate of real-world loudness, with an offset for each bus.
 A clamp on each bus a headset's microphones would pick up turns that bus down by how far the detectors' estimates, added as power, are over the threshold, and adds the leak through the cups.
 Noise cancelling is three bands on the same buses, and V's voice and breathing get their body path on `VO_V` and `VO_V_Onos`.
-The starting values are in `src/headset/control.hpp`, each detector's offset is in `src/wwise/places.hpp`, and [RECORD.md](RECORD.md) says why each part is the way it is, and what the game's banks showed.
+The starting values are in `src/headset/control.hpp`, each detector's offset is in `src/wwise/places.hpp`, and [the log in record/areas/headset](../../record/areas/headset/log.md) says why each part is the way it is, and what the game's banks showed.
 
 The effect's interface was read from the game's exe, not from a Wwise SDK, so before touching Wwise the plugin checks that the game's effects carry the build number `src/wwise/ak.hpp` was read from (`kBuildVersion`, at least `kMinBuildStamps` of them).
 On any other build it logs why and stays off.

@@ -1,6 +1,6 @@
 // Wwise as the game's exe has it: version 2023.1.19, build number 0x7E701. There's no SDK here. The order of the plug-in
 // functions is in Audiokinetic's reference, and the slots, sizes and offsets were read from the game's own effects
-// (RECORD.md). A bus effect's functions are called through these exact positions, so don't reorder anything.
+// (record/areas/headset/log.md). A bus effect's functions are called through these exact positions, so don't reorder anything.
 #pragma once
 
 #include <cstddef>

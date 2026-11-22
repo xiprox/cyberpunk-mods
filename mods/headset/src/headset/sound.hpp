@@ -1,6 +1,6 @@
 // What one channel of a bus sounds like through the headset. Ported from "headset3" in NightCoop Voice, tuned there by ear
 // ("feels fantastic"): the outside microphones' thinner sound, which the clamp turns down, and what gets through the cups, which
-// nothing turns down. A real headset lets a gunshot through its cups by far more than through its microphones (RECORD.md).
+// nothing turns down. A real headset lets a gunshot through its cups by far more than through its microphones (record/areas/headset/log.md).
 #pragma once
 
 #include <algorithm>
