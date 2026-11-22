@@ -4,7 +4,7 @@
 -- NightCoop passes a police AV's horn on, but no car's. Through NightCoop's own
 -- sound (PlaySoundOn) a partner's copy of our horn could go on sounding where it
 -- started, after quick taps, which nothing on the sender's side could stop
--- (RECORD.md, 2026-11-15). So the horn goes between copies of this mod:
+-- (record/areas/nightcoop-tweaks/log.md, 2026-11-15). So the horn goes between copies of this mod:
 -- - The driver's copy sends "on" (the car's NightCoop network id and its horn
 --   events, from the game's audio metadata, tools/make-sound-tables.py), "hold"
 --   every HOLD_SECONDS while the key is held, and "off" on release.
@@ -312,7 +312,7 @@ end
 
 -- HornTest's sound calls, one of two ways. AudioSystem.Play and Stop with the
 -- car's EntityID and no emitter is how NightCoop plays a partner's mod sound:
--- its HandleEffect calls gameGameAudioSystem's Play and Stop by name (RECORD.md,
+-- its HandleEffect calls gameGameAudioSystem's Play and Stop by name (record/areas/nightcoop-tweaks/log.md,
 -- 2026-11-15). "event" is how the game plays a sound on an entity, and how this
 -- tweak plays a partner's horn (GameObject.PlaySoundEvent and StopSoundEvent).
 local function testSound(event, stop)

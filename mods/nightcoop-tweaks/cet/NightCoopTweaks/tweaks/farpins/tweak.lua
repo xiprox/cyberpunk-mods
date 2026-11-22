@@ -4,7 +4,7 @@
 -- 150 m, and its map pin is attached to that body, so the pin goes with it.
 -- NightCoop goes on knowing where they are, so while a partner has no body here
 -- this puts a pin of the same kind at their position; NightCoop's own hooks give
--- that kind of pin its icon and keep it on the minimap's edge. RECORD.md has why.
+-- that kind of pin its icon and keep it on the minimap's edge. record/areas/nightcoop-tweaks/log.md has why.
 -- This is the watcher's side: the partner needs nothing.
 
 local Log = require("core/log")

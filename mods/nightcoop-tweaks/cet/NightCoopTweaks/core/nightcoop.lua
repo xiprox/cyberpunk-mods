@@ -1,4 +1,4 @@
--- NightCoop's script natives (see docs/nightcoop-natives.txt), the session,
+-- NightCoop's script natives (see record/areas/nightcoop/natives.txt), the session,
 -- where the partners are, and their nicknames.
 
 local NightCoop = {}

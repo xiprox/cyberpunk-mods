@@ -18,7 +18,7 @@
 -- NightCoop syncs none of these, so on our copy of a car a partner leads, a
 -- horn our own game starts is heard by us alone: the partner never honked. It
 -- is stopped (ToggleHorn(false), the car's horn events, its alarm), and after a
--- crash of such a car the stops go three more times. RECORD.md has why.
+-- crash of such a car the stops go three more times. record/areas/nightcoop-tweaks/log.md has why.
 
 local Ref = require("core/ref")
 local Trace = require("core/trace")

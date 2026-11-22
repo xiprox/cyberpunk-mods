@@ -13,7 +13,7 @@
 -- Only the machine that leads an NPC runs its senses and its aim, so these
 -- come from NPCs we lead. A copy (an NPC a partner leads) gets FIRE lines with
 -- the sight to our own player, and the partner who leads it sends us its view
--- (tweak.lua, "view" messages). RECORD.md, 2026-11-18, has why.
+-- (tweak.lua, "view" messages). record/areas/nightcoop-tweaks/log.md, 2026-11-18, has why.
 
 local Los = require("tweaks/sighttrace/los")
 local SightLog = require("tweaks/sighttrace/sightlog")

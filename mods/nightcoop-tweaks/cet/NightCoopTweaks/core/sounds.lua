@@ -6,7 +6,7 @@
 --
 -- Tweaks queue sounds with Sounds.Play from anywhere (a hook, an observer);
 -- they go out from Update, CET's onUpdate, since NightCoop takes SDK calls on
--- the game thread only. RECORD.md has why it's done this way.
+-- the game thread only. record/areas/nightcoop-tweaks/log.md has why it's done this way.
 --
 -- This is also the mod's one registration for everything else of the SDK:
 -- messages to partners' copies of the mod (Sounds.Send, Sounds.OnEvent), which

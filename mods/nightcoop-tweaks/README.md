@@ -1,7 +1,7 @@
 # NightCoop Tweaks
 
 Personal additions to [NightCoop](https://nightcoop.net), the Cyberpunk 2077 co-op mod, as one Cyber Engine Tweaks mod.
-[RECORD.md](RECORD.md) says what we found about NightCoop and the game, and why the tweaks work the way they do.
+[The log in record/areas/nightcoop-tweaks](../../record/areas/nightcoop-tweaks/log.md) says what we found about NightCoop and the game, and why the tweaks work the way they do.
 
 ## Tweaks
 
@@ -64,7 +64,7 @@ Each player's game keeps a log, which Choom Collector collects with the others: 
 It also logs what enemies within 70 m of a player shoot at and notice, and for an enemy a partner's game controls, where that game had you when the enemy fired, next to where you were.
 When an enemy sees or shoots someone through a wall, press the key you bound to **Sight trace: mark this moment** in CET's Bindings, or **Mark this moment** in the window: every player's game with 0.3.0 or later then logs whether each enemy within 70 m can see each player.
 Your log gets the partners' side of a fight only from partners with 0.3.0 or later, and the **NightCoop Tweaks** window has a checkbox to turn it off.
-[docs/sight-log.md](docs/sight-log.md) says what each line of the log means.
+[record/areas/nightcoop-tweaks/sight-log.md](../../record/areas/nightcoop-tweaks/sight-log.md) says what each line of the log means.
 
 ## Requirements
 
@@ -141,8 +141,8 @@ python -I tools/check.py
 python -I tools/make-sound-tables.py
 ```
 - `../../tools/ncre.py` reads NightCoop's disassembly, below.
-- `docs/nightcoop-natives.txt` lists NightCoop's script natives with their signatures.
-- `docs/sight-log.md` says what each line of Sight trace's `sight.log` means.
+- `record/areas/nightcoop/natives.txt` lists NightCoop's script natives with their signatures.
+- `record/areas/nightcoop-tweaks/sight-log.md` says what each line of Sight trace's `sight.log` means.
 
 ## Adding a tweak
 
@@ -195,4 +195,4 @@ python -I ../../tools/ncre.py natives
 ```
 
 Then `fn`, `strings`, `where` and `xref` show a native's code and the strings it uses; `python -I ../../tools/ncre.py --help` lists them.
-After a NightCoop update, regenerate `docs/nightcoop-natives.txt` and check that the natives the mod calls kept their signatures.
+After a NightCoop update, regenerate `record/areas/nightcoop/natives.txt` and check that the natives the mod calls kept their signatures.

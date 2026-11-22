@@ -4,7 +4,7 @@
 -- A camera going to first-person turns the player's wrappers player_tpp_head off
 -- and player_fpp_head on, and NightCoop passes that to the partner's body, whose
 -- graph plays a bike by its third-person clips. So a body keeps these two as a
--- third-person body has them, whatever the rider's camera. RECORD.md has why.
+-- third-person body has them, whatever the rider's camera. record/areas/nightcoop-tweaks/log.md has why.
 -- This is the watcher's side: the rider needs nothing.
 
 local NightCoop = require("core/nightcoop")

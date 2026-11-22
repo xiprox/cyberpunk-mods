@@ -5,7 +5,7 @@
 -- its log). This plays the shot an NPC firing that weapon silenced makes, from
 -- the game's audio metadata (tools/make-sound-tables.py), on partners' copy
 -- of our body through NightCoop's SDK. The shooter's side: partners need
--- nothing. RECORD.md has why.
+-- nothing. record/areas/nightcoop-tweaks/log.md has why.
 --
 -- A shot is silenced by the game's own rule (ShootEvents.OnEnter): the weapon's
 -- CanSilentKill stat above 0, which a silencer gives, and some iconics have

@@ -1,22 +1,29 @@
-# Record
+# NightCoop Tweaks: log
 
 What we found and decided while building NightCoop Tweaks, newest entry first.
-[README.md](README.md) says what the tweaks do; this file says why they're that way.
+[README.md](../../../mods/nightcoop-tweaks/README.md) says what the tweaks do; this file says why they're that way.
 
 "User" marks what the user saw in the game.
-Versions on this PC: Cyberpunk 2077 (CET reports 3.0.88.46235), NightCoop build bacb705, Cyber Engine Tweaks 1.38.1, Codeware installed.
 
-Checked in the game on 2026-10-29: a send from the menu shows the progress bar (user).
-Checked in the game on 2026-11-03: the quantity slider opens and closes in the world (user), and a send through it arrives (Bossun's 1 eddy, offered at 14:34:24 on their clock, received at 22:34:25 on Bleack's).
-Checked in the game by 2026-11-08: opening the menu from the phone's Contacts works well (user).
-Not yet checked in the game: that both F and Enter do it there, whether the mouse wheel moves the selection, whether the amounts come back after cancelling the slider (below), whether map pins give nicknames, and whether NightCoop's dialog votes leave our choice list alone.
 CET writes small logs out only now and then, so during a session the mod's log is empty: the NightCoop Tweaks window's Diagnostics section shows what the partner menu sees, which keys reach the mod, and any error.
-Not yet checked in the game: anything of Far partner pins (below).
-Not yet checked in the game: anything of Silenced shots (below).
-Not yet checked in the game: anything of Horn 0.2.0 (below): that partners hear the horn played on their copy of the car, that it stops, and what the witness writes. Every player needs 0.2.0 (protocol 2).
-Not yet checked in the game: anything of Siren (below), including that partners don't hear a siren without it.
-Installed: 0.3.1 on this PC through the link, loaded at the next game start (2026-11-19); Bossun and Bleack run 0.2.0, and `dist/NightCoopTweaks-0.3.1.zip` is theirs to install.
-Not yet checked in the game: Sight trace's partners' side (`PEER`, `PEERHIT`, `LAGWALL`, `NOSIGHT`), its `DAMAGE` and `DMGWALL` lines, its `COPY` filter by facing, and whether its lines match what the crew saw.
+Paths in entries are from `mods/nightcoop-tweaks/`, unless they start with `record/` or `experiments/`.
+
+## 2026-11-22: The record moves into record/areas
+
+Until this entry the log was `mods/nightcoop-tweaks/RECORD.md`, and its first lines held the mod's status.
+The status moved into [plan.md](plan.md), cut to what holds now, and the lines as they stood are kept here:
+
+> Versions on this PC: Cyberpunk 2077 (CET reports 3.0.88.46235), NightCoop build bacb705, Cyber Engine Tweaks 1.38.1, Codeware installed.
+> Checked in the game on 2026-10-29: a send from the menu shows the progress bar (user).
+> Checked in the game on 2026-11-03: the quantity slider opens and closes in the world (user), and a send through it arrives (Bossun's 1 eddy, offered at 14:34:24 on their clock, received at 22:34:25 on Bleack's).
+> Checked in the game by 2026-11-08: opening the menu from the phone's Contacts works well (user).
+> Not yet checked in the game: that both F and Enter do it there, whether the mouse wheel moves the selection, whether the amounts come back after cancelling the slider (below), whether map pins give nicknames, and whether NightCoop's dialog votes leave our choice list alone.
+> Not yet checked in the game: anything of Far partner pins (below).
+> Not yet checked in the game: anything of Silenced shots (below).
+> Not yet checked in the game: anything of Horn 0.2.0 (below): that partners hear the horn played on their copy of the car, that it stops, and what the witness writes. Every player needs 0.2.0 (protocol 2).
+> Not yet checked in the game: anything of Siren (below), including that partners don't hear a siren without it.
+> Installed: 0.3.1 on this PC through the link, loaded at the next game start (2026-11-19); Bossun and Bleack run 0.2.0, and `dist/NightCoopTweaks-0.3.1.zip` is theirs to install.
+> Not yet checked in the game: Sight trace's partners' side (`PEER`, `PEERHIT`, `LAGWALL`, `NOSIGHT`), its `DAMAGE` and `DMGWALL` lines, its `COPY` filter by facing, and whether its lines match what the crew saw.
 
 ## 2026-11-19: Sight trace's first full fight, and what it can't settle alone
 
@@ -43,7 +50,7 @@ Not yet run in the game.
 
 "We are experiencing some instances where enemies can see us through walls and sometimes shoot us through walls. I'm suspecting NightCoop" (user).
 
-**What NightCoop does with enemies.** Each NPC has one leader, the player whose game runs its senses and decides its shots, usually the host. In every other game the NPC is a copy that plays what the leader's NPC does, and each partner is a body that follows that partner's game (documented in [npc-effects.md](../../vendor/nightcoop-sdk/docs/npc-effects.md), "Why", and [concepts.md](../../vendor/nightcoop-sdk/docs/concepts.md), "Ownership: who leads what").
+**What NightCoop does with enemies.** Each NPC has one leader, the player whose game runs its senses and decides its shots, usually the host. In every other game the NPC is a copy that plays what the leader's NPC does, and each partner is a body that follows that partner's game (documented in [npc-effects.md](../../../vendor/nightcoop-sdk/docs/npc-effects.md), "Why", and [concepts.md](../../../vendor/nightcoop-sdk/docs/concepts.md), "Ownership: who leads what").
 A copy "may lag behind the owner's NPC by metres" (npc-effects.md, "Damage").
 A hit on a guest from an NPC the host leads is decided in the host's game against the guest's body there, and NightCoop forwards it: in the user's session that ended at 22:20, 22 hits for 1475 HP came forwarded and 13 hits for 326 HP from NPCs the user led (measured on Cyberpunk 2077 2.5, 2026-11-18, `nightcoop-session-2026-11-18-22-20-39.log`, "damage to our player: forwarded 22 hit(s) 1475 HP, own world 13 hit(s) 326 HP").
 So a wall between a player and an enemy on that player's screen doesn't stop a hit the leader's game saw land.
@@ -76,7 +83,7 @@ So neither mod, nor the shot traces they stop, is the root cause, though both ca
 - A body's senses object differs from the player's: "range 200.00 mult 0.78" for Bossun's player and "range 6.50 mult 0.74" for peer 1's body (measured on Cyberpunk 2077 2.5, 2026-11-18, Bossun's `nightcoop-session-2026-11-18-15-20-37.log`, 15:09:33 his time). What the range does to an NPC's sight is unknown.
 
 None of these leads says which one caused a given hit, so 0.3.0 adds **Sight trace**: on every machine it writes `sight.log`, each line with the wall clock to the millisecond and NightCoop's shared clock (`SharedTimeMs`, `st=`), so the three players' logs and nightcoop.log line up.
-[docs/sight-log.md](docs/sight-log.md) lists what each tag means.
+[sight-log.md](sight-log.md) lists what each tag means.
 The mod casts rays from an NPC's eyes (its senses component's place, or 1.6 m over its feet) to a body's head, chest, and knees: 1.65 m, 1.25 m, and 0.5 m up standing, and 1.05 m, 0.8 m, and 0.4 m crouched.
 These points are our choice; the game's own sight traces name knee, hip, and chest points without heights (read in `senseComponent.script`, `AdditionalTraceType`).
 The rays test the collision groups "Static" and "Terrain". The mod also notes a hit on "Vehicle", "Dynamic", or "Destructible", which we take to be cars, doors, and props (unverified), as cover on the chest ray.
@@ -508,6 +515,6 @@ A successful call answers "inventory: transfer 0x... requested for peer N".
 ## 2026-10-28: How NightCoop and the game are read
 
 NightCoop is a closed-source RED4ext plugin with no API documentation.
-Its script natives are registered in `PostRegisterTypes`, and `tools/re/ncre.py natives` reads their names and signatures from the disassembly ([docs/nightcoop-natives.txt](docs/nightcoop-natives.txt)); CET calls them as `Game.<Name>(...)`.
+Its script natives are registered in `PostRegisterTypes`, and `tools/re/ncre.py natives` reads their names and signatures from the disassembly ([record/areas/nightcoop/natives.txt](../nightcoop/natives.txt)); CET calls them as `Game.<Name>(...)`.
 NightCoop also exports a C interface, `NightCoopAddonApi`, for one native addon at a time; it's undocumented and these tweaks don't need it.
 For the game, REDmod ships the script sources of this exact version in `<game>\tools\redmod\scripts`, and NightCoop dumps every class, property and function into `rtti-names-*.txt` next to its DLL.

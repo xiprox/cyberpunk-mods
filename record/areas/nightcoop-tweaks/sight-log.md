@@ -1,7 +1,7 @@
 # sight.log
 
 What each line of Sight trace's `sight.log` means.
-[RECORD.md](../RECORD.md), 2026-11-18, says why the tweak exists and what it has found.
+[log.md](log.md), 2026-11-18, says why the tweak exists and what it has found.
 
 Each line starts with the wall clock to the millisecond, then `st=` and NightCoop's shared session clock in ms, which is the same on every machine and 0 out of a session, then a tag:
 

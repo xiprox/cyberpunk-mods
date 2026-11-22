@@ -8,7 +8,7 @@
 -- audio metadata (tools/make-sound-tables.py), on partners' copy of the car
 -- through NightCoop's SDK, whenever the siren sound of the car we drive goes on
 -- or off. The lights aren't this tweak's. The driver's side: partners need
--- nothing. RECORD.md has why.
+-- nothing. record/areas/nightcoop-tweaks/log.md has why.
 
 local Log = require("core/log")
 local Ref = require("core/ref")

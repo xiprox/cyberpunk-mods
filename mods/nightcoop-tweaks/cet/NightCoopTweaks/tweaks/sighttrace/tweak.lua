@@ -22,7 +22,7 @@
 --   REPORT        NightCoop's own sense and threat reports at such moments
 --   SUMMARY       every 10 s in a fight: counts, the round trip, our place
 --
--- RECORD.md, 2026-11-18, has what we know and what this is to settle.
+-- record/areas/nightcoop-tweaks/log.md, 2026-11-18, has what we know and what this is to settle.
 
 local Log = require("core/log")
 local NightCoop = require("core/nightcoop")

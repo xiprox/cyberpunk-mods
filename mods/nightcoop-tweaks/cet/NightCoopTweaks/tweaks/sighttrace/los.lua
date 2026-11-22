@@ -4,7 +4,7 @@
 -- heights (AdditionalTraceType in senseComponent.script). A player all three
 -- rays reach is in plain view; one none reach is behind a wall on this
 -- machine. Seen from well below a ledge, a few centimetres of height decide a
--- ray, so there our rays and the game's can disagree (RECORD.md, 2026-11-18).
+-- ray, so there our rays and the game's can disagree (record/areas/nightcoop-tweaks/log.md, 2026-11-18).
 --
 -- The walls are the collision groups "Static" and "Terrain". Cars, doors and
 -- props ("Vehicle", "Dynamic", "Destructible") are cover a bullet can go
@@ -157,7 +157,7 @@ end
 -- NPC scan), read now; its weapon in hand; else its senses component or its
 -- feet + 1.6 m (Los.Eye). The senses component alone put an NPC's eyes below
 -- the cover it fired over: in the 2026-11-19 00:08 DMGWALL both shooters' rays
--- stopped 0.5 m before them (RECORD.md, 2026-11-19).
+-- stopped 0.5 m before them (record/areas/nightcoop-tweaks/log.md, 2026-11-19).
 function Los.Origins(npc, components, weapon)
     local root = Los.Place(npc)
     if not root then

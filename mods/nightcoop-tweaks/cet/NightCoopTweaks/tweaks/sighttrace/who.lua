@@ -92,7 +92,7 @@ end
 -- Redone Overhauled sets TechPierceEnabled on the Grad and Kolac sniper rifles,
 -- which don't pierce in the game, and an NPC with a weapon that pierces has
 -- senses that see through what it pierces (SetHasPierceableWapon in
--- senseComponent.script) (RECORD.md, 2026-11-18).
+-- senseComponent.script) (record/areas/nightcoop-tweaks/log.md, 2026-11-18).
 function Who.WeaponText(weapon)
     if not weapon then
         return "no weapon"
